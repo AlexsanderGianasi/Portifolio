@@ -1,0 +1,56 @@
+:root {
+  --heading: 'Plus Jakarta Sans Variable', sans-serif;
+  --body: 'Inter Variable', sans-serif;
+  --radius: 16px;
+  --gutter: clamp(1rem, 3.4vw, 3.4rem);
+  --space: clamp(3rem, 6.5vw, 6rem);
+  --duration-ui: 180ms;
+  --duration-reveal: 480ms;
+  --ease: cubic-bezier(.22,.75,.2,1);
+  color-scheme: light;
+  --bg: #f7f7fc;
+  --surface: #efedf9;
+  --panel: #fff;
+  --raised: #ebe8f7;
+  --line: #e4e1f2;
+  --control: #7a718d;
+  --text: #15152b;
+  --muted: #505067;
+  --brand: #7c3aed;
+  --brand-strong: #5b21b6;
+  --accent: #5b21b6;
+  --accent-fill: #5b21b6;
+  --accent-ink: #fff;
+  --positive: #22c55e;
+  --hero-accent: #6619d3;
+  --gradient-ink: linear-gradient(100deg, #27068e, #5410ce 62%, #7610d6);
+  --gradient-button: linear-gradient(105deg, #7410d9, #3507ac);
+  --footer: #15152e;
+  --success-text: #146142;
+  --error-text: #a51137;
+  --shadow-overlay: 0 14px 25px #24203924;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0b14;
+  --surface: #151424;
+  --panel: #1a192b;
+  --raised: #282341;
+  --line: #353049;
+  --control: #777286;
+  --text: #f5f5fa;
+  --muted: #b6b3ca;
+  --brand: #a56bff;
+  --brand-strong: #9e6af5;
+  --accent: #c4b5fd;
+  --accent-fill: #c4b5fd;
+  --accent-ink: #1e1532;
+  --positive: #4ade80;
+  --hero-accent: #bb91ff;
+  --gradient-ink: linear-gradient(100deg, #e0ccff, #bf91ff 58%, #c58bff);
+  --gradient-button: linear-gradient(105deg, #7733d6, #4d229a);
+  --success-text: #a8e1c4;
+  --error-text: #ffb4b9;
+  --shadow-overlay: 0 14px 25px #07070a55;
+}

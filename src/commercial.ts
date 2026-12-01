@@ -1,5 +1,6 @@
 import { AppWindow, BookOpen, Bot, Building2, CalendarDays, CodeXml, LayoutTemplate, ShoppingBag, Workflow, Wrench } from 'lucide-react'
-import { links } from './content'
+import type { LucideIcon } from 'lucide-react'
+import { links } from './content.ts'
 import type { Locale } from './content'
 
 export const local = (pt: string, en: string) => ({ pt, en })
@@ -7,20 +8,63 @@ const { format: currency } = new Intl.NumberFormat('pt-BR', { style: 'currency',
 export const brl = (value: number) => currency(value)
 export const whatsapp = (message: string) => `${links.whatsapp}?text=${encodeURIComponent(message)}`
 
-export const services = [
-  { icon: LayoutTemplate, title: local('Landing Pages', 'Landing Pages'), price: 597, description: local('Uma página para apresentar uma oferta e receber contatos.', 'A focused page to present an offer and receive inquiries.'), benefit: local('Guiar visitantes até o orçamento ou a inscrição.', 'Guide visitors to a quote or signup.') },
-  { icon: Building2, title: local('Sites Institucionais', 'Company Websites'), price: 997, description: local('Apresente sua empresa, produtos e serviços em um só lugar.', 'Present your company, products, and services in one place.'), benefit: local('Facilitar a descoberta da empresa e o contato.', 'Make your business easier to find and contact.') },
-  { icon: BookOpen, title: local('Catálogos Digitais', 'Digital Catalogs'), price: 497, description: local('Organize produtos ou serviços por categoria.', 'Organize products or services by category.'), benefit: local('Ajudar o cliente a comparar e pedir orçamento.', 'Help customers compare options and request a quote.') },
-  { icon: AppWindow, title: local('Portfólios Profissionais', 'Professional Portfolios'), price: 497, description: local('Apresente seus projetos, sua trajetória e os canais de contato.', 'Showcase your projects, background, and contact channels.'), benefit: local('Compartilhar seu trabalho com clientes e recrutadores.', 'Share your work with clients and recruiters.') },
-  { icon: ShoppingBag, title: local('Lojas Virtuais', 'Online Stores'), price: 1497, description: local('Uma vitrine organizada com produtos, variações e jornada de compra.', 'An organized storefront with products, variants, and a shopping flow.'), benefit: local('Facilitar a escolha e o fechamento de pedidos.', 'Make it easier to choose products and place orders.') },
-  { icon: CalendarDays, title: local('Sistemas de Agendamento', 'Booking Systems'), price: 997, description: local('Apresente os horários disponíveis por serviço e profissional.', 'Show available times by service and team member.'), benefit: local('Reduzir a troca de mensagens para marcar horários.', 'Reduce the back-and-forth of arranging appointments.') },
-  { icon: Bot, title: local('Agentes de Inteligência Artificial', 'AI Agents'), description: local('Responda perguntas recorrentes e encaminhe os casos à equipe.', 'Answer common questions and hand requests over to the team.'), benefit: local('Liberar tempo da equipe para atendimentos complexos.', 'Give the team more time for complex requests.') },
-  { icon: Workflow, title: local('Automações Empresariais', 'Business Automation'), description: local('Conecte ferramentas e organize tarefas repetitivas.', 'Connect tools and organize recurring tasks.'), benefit: local('Diminuir retrabalho e manter informações alinhadas.', 'Reduce rework and keep information in sync.') },
-  { icon: CodeXml, title: local('Sistemas Personalizados', 'Custom Systems'), quoteOnly: true, description: local('Reúna os dados e etapas de trabalho que fazem parte da sua rotina.', 'Bring the data and steps of your daily work together.'), benefit: local('Centralizar informações e facilitar o acompanhamento.', 'Centralize information and make progress easier to track.') },
-  { icon: Wrench, title: local('Manutenção de Sites', 'Website Maintenance'), price: 99, monthly: true, description: local('Planeje ajustes e atualizações após a publicação.', 'Plan adjustments and updates after launch.'), benefit: local('Manter conteúdo e funcionalidades em dia.', 'Keep content and features up to date.') },
+type Localized = Record<Locale, string>
+
+export type Service = {
+  slug: string
+  category: keyof typeof serviceCategories
+  icon: LucideIcon
+  title: Localized
+  description: Localized
+  benefit: Localized
+  price?: number
+  monthly?: boolean
+  quoteOnly?: boolean
+}
+
+export const services: readonly Service[] = [
+  { slug: 'landing-pages', category: 'websites' as const, icon: LayoutTemplate, title: local('Landing Pages', 'Landing Pages'), price: 597, description: local('Uma página para apresentar uma oferta e receber contatos.', 'A focused page to present an offer and receive inquiries.'), benefit: local('Guiar visitantes até o orçamento ou a inscrição.', 'Guide visitors to a quote or signup.') },
+  { slug: 'sites-institucionais', category: 'websites' as const, icon: Building2, title: local('Sites Institucionais', 'Company Websites'), price: 997, description: local('Apresente sua empresa, produtos e serviços em um só lugar.', 'Present your company, products, and services in one place.'), benefit: local('Facilitar a descoberta da empresa e o contato.', 'Make your business easier to find and contact.') },
+  { slug: 'catalogos-digitais', category: 'websites' as const, icon: BookOpen, title: local('Catálogos Digitais', 'Digital Catalogs'), price: 497, description: local('Organize produtos ou serviços por categoria.', 'Organize products or services by category.'), benefit: local('Ajudar o cliente a comparar e pedir orçamento.', 'Help customers compare options and request a quote.') },
+  { slug: 'portfolios', category: 'websites' as const, icon: AppWindow, title: local('Portfólios Profissionais', 'Professional Portfolios'), price: 497, description: local('Apresente seus projetos, sua trajetória e os canais de contato.', 'Showcase your projects, background, and contact channels.'), benefit: local('Compartilhar seu trabalho com clientes e recrutadores.', 'Share your work with clients and recruiters.') },
+  { slug: 'lojas-virtuais', category: 'websites' as const, icon: ShoppingBag, title: local('Lojas Virtuais', 'Online Stores'), price: 1497, description: local('Uma vitrine organizada com produtos, variações e jornada de compra.', 'An organized storefront with products, variants, and a shopping flow.'), benefit: local('Facilitar a escolha e o fechamento de pedidos.', 'Make it easier to choose products and place orders.') },
+  { slug: 'agendamento', category: 'systems' as const, icon: CalendarDays, title: local('Sistemas de Agendamento', 'Booking Systems'), price: 997, description: local('Apresente os horários disponíveis por serviço e profissional.', 'Show available times by service and team member.'), benefit: local('Reduzir a troca de mensagens para marcar horários.', 'Reduce the back-and-forth of arranging appointments.') },
+  { slug: 'agentes-ia', category: 'ai' as const, icon: Bot, title: local('Agentes de Inteligência Artificial', 'AI Agents'), description: local('Responda perguntas recorrentes e encaminhe os casos à equipe.', 'Answer common questions and hand requests over to the team.'), benefit: local('Liberar tempo da equipe para atendimentos complexos.', 'Give the team more time for complex requests.') },
+  { slug: 'automacoes', category: 'automation' as const, icon: Workflow, title: local('Automações Empresariais', 'Business Automation'), description: local('Conecte ferramentas e organize tarefas repetitivas.', 'Connect tools and organize recurring tasks.'), benefit: local('Diminuir retrabalho e manter informações alinhadas.', 'Reduce rework and keep information in sync.') },
+  { slug: 'sistemas-personalizados', category: 'systems' as const, icon: CodeXml, title: local('Sistemas Personalizados', 'Custom Systems'), quoteOnly: true, description: local('Reúna os dados e etapas de trabalho que fazem parte da sua rotina.', 'Bring the data and steps of your daily work together.'), benefit: local('Centralizar informações e facilitar o acompanhamento.', 'Centralize information and make progress easier to track.') },
+  { slug: 'manutencao', category: 'websites' as const, icon: Wrench, title: local('Manutenção de Sites', 'Website Maintenance'), price: 99, monthly: true, description: local('Planeje ajustes e atualizações após a publicação.', 'Plan adjustments and updates after launch.'), benefit: local('Manter conteúdo e funcionalidades em dia.', 'Keep content and features up to date.') },
+  {
+    icon: CalendarDays, slug: 'odontoflow', category: 'dental' as const, title: local('OdontoFlow', 'OdontoFlow'), quoteOnly: true,
+    description: local('Website para clínicas odontológicas com uma experiência de demonstração de agendamento.', 'Website for dental clinics with a demo booking experience.'),
+    benefit: local('Organize tratamentos, perguntas frequentes e solicitações em um só lugar.', 'Keep treatments, questions, and inquiries in one place.'),
+  },
 ]
 
-export const plans = [
+export const serviceCategories = {
+  websites: local('Websites', 'Websites'),
+  systems: local('Sistemas personalizados', 'Custom systems'),
+  automation: local('Automação', 'Automation'),
+  ai: local('Inteligência artificial', 'Artificial intelligence'),
+  dental: local('Soluções odontológicas', 'Dental solutions'),
+}
+
+type Plan = {
+  name: Localized
+  description: Localized
+  audience: Localized
+  setup?: number
+  monthly?: number
+  setupOffer?: number
+  monthlyOffer?: number
+  recommended?: boolean
+  features: readonly Localized[]
+  benefit?: Localized
+  terms?: Localized
+  estimate?: Localized
+  quoteUrl?: string
+}
+
+const assistantPlans: readonly Plan[] = [
   {
     name: local('Essencial', 'Essential'), setup: 1290, monthly: 199,
     description: local('Uma página comercial e um primeiro fluxo de atendimento.', 'A commercial page and an initial customer support flow.'),
@@ -42,7 +86,7 @@ export const plans = [
     ],
   },
   {
-    name: local('Premium', 'Premium'), setup: 2990, monthly: 599,
+    name: local('Personalizado', 'Custom'), setup: 2990, monthly: 599,
     description: local('Fluxos de atendimento e integrações para rotinas mais complexas.', 'Support flows and integrations for more complex workflows.'),
     audience: local('Para operações que precisam conectar várias ferramentas.', 'For operations that need to connect multiple tools.'),
     features: [
@@ -51,6 +95,10 @@ export const plans = [
       local('Relatórios avançados', 'Advanced reports'), local('Suporte prioritário', 'Priority support'),
     ],
   },
+]
+
+export const planGroups = [
+  { id: 'atendimento', title: local('Atendimento e automação', 'Support and automation'), plans: assistantPlans },
 ]
 
 export const commercialCopy = {

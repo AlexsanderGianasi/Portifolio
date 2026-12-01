@@ -1,20 +1,23 @@
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import '@fontsource-variable/inter/wght.css'
-import '@fontsource-variable/space-grotesk/wght.css'
+import '@fontsource-variable/plus-jakarta-sans/wght.css'
 import { App } from './App'
 import { portfolioHref } from './site-metadata'
+import type { PortfolioPage } from './site-metadata'
+import './design-tokens.css'
 import './styles.css'
+import './premium.css'
 
 const root = document.getElementById('root')
 const locale = document.documentElement.lang === 'en' ? 'en' : 'pt'
-const page = document.body.dataset.page === 'services' ? 'services' : 'home'
+const page = (document.body.dataset.page ?? 'home') as PortfolioPage
 const fragment = window.location.hash
 const movedSections = ['#services', '#plans', '#process', '#faq']
 
 if (page === 'home' && movedSections.includes(fragment)) {
   window.location.replace(portfolioHref('services', locale) + fragment)
 } else if (root) {
-  const app = <App locale={locale} page={page} />
+  const app = <App locale={locale} page={page} slug={document.body.dataset.slug} />
   if (root.dataset.prerendered) hydrateRoot(root, app)
   else createRoot(root).render(app)
 }

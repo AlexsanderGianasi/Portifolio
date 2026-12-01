@@ -4,9 +4,9 @@ import tseslint from 'typescript-eslint'
 import hooks from 'eslint-plugin-react-hooks'
 
 export default [
-  { ignores: ['dist/**', '.prerender/**', 'projects/Projeto-Padaria/**', '**/*.local/**'] },
+  { ignores: ['dist/**', '.prerender/**', 'test-results/**', 'playwright-report/**', 'projects/Projeto-Padaria/**', '**/*.local/**'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   { files: ['src/**/*.{ts,tsx}', 'projects/{padaria,odontoflow}/**/*.{ts,tsx}'], languageOptions: { globals: globals.browser }, plugins: { 'react-hooks': hooks }, rules: hooks.configs.recommended.rules },
-  { files: ['scripts/**/*.mjs'], languageOptions: { globals: globals.node } },
+  { files: ['scripts/**/*.mjs', 'playwright.config.mjs', 'tests/**/*.mjs'], languageOptions: { globals: globals.node } },
 ]

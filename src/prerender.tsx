@@ -6,11 +6,12 @@ import { Bakery } from '../projects/padaria/Bakery'
 import { OdontoFlow } from '../projects/odontoflow/OdontoFlow'
 import type { Locale } from './content'
 import type { PortfolioPage } from './site-metadata'
+import { profile } from './profile'
 
-export { escapeHtml, getSiteMetadata, portfolioHref, portfolioPages, siteMetadata } from './site-metadata'
+export { escapeHtml, expandedRoutes, getSiteMetadata, portfolioHref, portfolioPages, siteMetadata } from './site-metadata'
 
-export function render(locale: Locale, page: PortfolioPage) {
-  return renderToString(<App locale={locale} page={page} />)
+export function render(locale: Locale, page: PortfolioPage, slug?: string) {
+  return renderToString(<App locale={locale} page={page} slug={slug} />)
 }
 
 export function renderDemos() {
@@ -26,6 +27,6 @@ export const shareImage = portrait
 export const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
-  name: 'Alexsander Gianasi',
+  name: profile.fullName,
   sameAs: [links.github, links.linkedin, links.instagram],
 }

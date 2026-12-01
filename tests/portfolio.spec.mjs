@@ -1,0 +1,68 @@
+import { expect, test } from '@playwright/test'
+
+test('Home apresenta três destaques e permite explorar o catálogo', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Alex Gianasi')
+  await expect(page.locator('.project-card h3')).toHaveText(['HS Imãs', 'OdontoFlow', 'Bella Massa'])
+  await expect(page.locator('.hero-visual img')).toHaveJSProperty('complete', true)
+  await page.getByRole('button', { name: 'Pausar faixa de tecnologias' }).click()
+  await expect(page.locator('.marquee')).toHaveAttribute('data-paused', 'true')
+  await page.getByRole('button', { name: 'IA & Automação' }).click()
+  await expect(page.locator('.project-card')).toHaveCount(1)
+  await page.getByRole('link', { name: 'Ver todos os projetos' }).click()
+  await expect(page).toHaveURL(/projetos\/$/)
+  await expect(page.locator('.project-card')).toHaveCount(3)
+  await page.getByRole('searchbox').fill('bella massa')
+  await expect(page.locator('.project-card')).toHaveCount(1)
+  await page.getByRole('link', { name: 'Detalhes de Bella Massa' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bella Massa')
+  const [demo] = await Promise.all([
+    page.waitForEvent('popup'),
+    page.getByRole('link', { name: 'Visualizar projeto (abre em nova aba)', exact: true }).click(),
+  ])
+  await expect(demo).toHaveURL(/projects\/padaria\/$/)
+})
+
+test('preferências de tema e idioma atravessam as rotas', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'dark' })
+  await page.goto('/')
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await page.getByRole('button', { name: 'Tema claro' }).click()
+  await expect(page.getByRole('button', { name: 'Tema claro' })).toHaveAttribute('aria-pressed', 'true')
+  await page.goto('/servicos/')
+  await expect(page.locator('html')).not.toHaveAttribute('data-theme', 'dark')
+  await page.getByRole('link', { name: /Ver em inglês/ }).click()
+  await expect(page).toHaveURL(/en\/services\/$/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Digital solutions')
+})
+
+test('menu mobile e formulário respondem ao teclado e aos estados de erro', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+  const menu = page.getByRole('button', { name: 'Abrir menu' })
+  await menu.press('Enter')
+  await expect(page.getByRole('button', { name: 'Fechar menu' })).toHaveAttribute('aria-expanded', 'true')
+  await page.keyboard.press('Escape')
+  await expect(menu).toBeFocused()
+  await page.route('https://api.emailjs.com/**', (route) => route.fulfill({ status: 500, body: 'Test error' }))
+  await page.goto('/contato/')
+  await page.getByRole('button', { name: 'Enviar mensagem' }).click()
+  await expect(page.getByLabel('Nome', { exact: true })).toBeFocused()
+  await page.getByLabel('Nome', { exact: true }).fill('Teste')
+  await page.getByLabel('Seu e-mail').fill('example@example.test')
+  await page.getByLabel('Mensagem', { exact: true }).fill('Verificação automática do formulário.')
+  await page.getByRole('button', { name: 'Enviar mensagem' }).click()
+  await expect(page.getByRole('status')).toContainText('O envio falhou')
+})
+
+test('404 tem retorno e o FAQ é acessível na rota de serviços', async ({ page }) => {
+  const response = await page.goto('/endereco-que-nao-existe/')
+  expect(response.status()).toBe(404)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Página não encontrada.')
+  await page.getByRole('link', { name: 'Voltar ao início' }).click()
+  await expect(page).toHaveURL('/')
+  await page.goto('/servicos/#faq')
+  await page.getByText('Quanto custa desenvolver um site?', { exact: true }).click()
+  await expect(page.getByText(/Escopo, conteúdo e integrações/)).toBeVisible()
+})

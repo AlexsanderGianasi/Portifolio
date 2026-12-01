@@ -1,20 +1,11 @@
 import {
   Atom, Braces, CodeXml, Figma, FileCode2, GitBranch, Github, Layers3, PenTool, SquareCode,
 } from 'lucide-react'
+import { profile } from './profile.ts'
 
 export type Locale = 'pt' | 'en'
 
-export const links = {
-  github: 'https://github.com/AlexsanderGianasi',
-  linkedin: 'https://www.linkedin.com/in/alexsandergianasi/',
-  instagram: 'https://www.instagram.com/alexziin_/',
-  whatsapp: 'https://wa.me/5511949355910',
-  email: 'alexsandergianase@gmail.com',
-  resume: './assets/downloads/Alexsander_Gianasi_Curriculo.pdf',
-} as const
-
-export const portrait = { src: './assets/img/ft2.webp', width: 900, height: 1350 }
-export const heroPortrait = { src: './assets/img/hero-cutout.webp', width: 848, height: 1060 }
+export const { links, images: { hero: heroPortrait, about: portrait } } = profile
 
 
 export const technologies = [
@@ -27,11 +18,14 @@ export const technologies = [
 export const copy = {
   pt: {
     skip: 'Pular para o conteúdo', navigation: 'Navegação principal', openMenu: 'Abrir menu', closeMenu: 'Fechar menu',
-    nav: { home: 'Início', services: 'Serviços', portfolio: 'Projetos', skills: 'Competências', plans: 'Planos', about: 'Sobre', faq: 'Dúvidas', contact: 'Contato' },
-    language: 'EN — Ver em inglês', download: 'Baixar currículo',
+    nav: { home: 'Início', services: 'Serviços', portfolio: 'Projetos', skills: 'Habilidades', plans: 'Planos', about: 'Sobre', faq: 'Dúvidas', contact: 'Contato' },
+    language: 'EN — Ver em inglês', download: 'Baixar currículo', theme: 'Alternar entre tema claro e escuro',
+    greeting: 'Olá, eu sou',
     available: 'Disponível para novos projetos', headline: 'Sites, interfaces', highlight: 'e automações.',
     intro: 'Desenvolvo sites responsivos, interfaces web e automações para simplificar tarefas do dia a dia.',
     explore: 'Explorar projetos', portrait: 'Retrato de Alexsander Gianasi',
+    heroPortrait: 'Ilustração de Alex Gianasi com moletom roxo e as mãos juntas',
+    aboutPortrait: 'Ilustração de Alex Gianasi com moletom roxo e notebook',
     role: 'Desenvolvedor front-end',
     skillsTitle: 'O que eu faço', skillsIntro: 'Do desenho da interface ao código, desenvolvo projetos web para situações reais.',
     skills: [
@@ -45,6 +39,9 @@ export const copy = {
     servicesTitle: 'Serviços avulsos', servicesIntro: 'Escolha o ponto de partida para o seu projeto. O orçamento final depende do escopo.',
     servicesLink: 'Ver serviços e planos',
     projectsTitle: 'Projetos em destaque', code: 'Ver código',
+    projectsIntro: 'Sites e experiências web para negócios de diferentes áreas.',
+    filterProjects: 'Filtrar projetos', allProjects: 'Todos', projectDetails: 'Funcionalidades',
+    projectCount: (count: number) => count === 1 ? '1 projeto exibido' : `${count} projetos exibidos`,
     processTitle: 'Meu processo de trabalho', processIntro: 'Da primeira conversa à entrega, com espaço para revisar cada etapa.',
     process: [
       { title: 'Entendimento', body: 'Conversamos sobre seu objetivo, público e a rotina que você quer melhorar.' },
@@ -82,10 +79,13 @@ export const copy = {
   en: {
     skip: 'Skip to content', navigation: 'Main navigation', openMenu: 'Open menu', closeMenu: 'Close menu',
     nav: { home: 'Home', services: 'Services', portfolio: 'Projects', skills: 'Skills', plans: 'Plans', about: 'About', faq: 'FAQ', contact: 'Contact' },
-    language: 'PT — View in Portuguese', download: 'Download résumé',
+    language: 'PT — View in Portuguese', download: 'Download résumé', theme: 'Switch between light and dark themes',
+    greeting: 'Hi, I’m',
     available: 'Available for new projects', headline: 'Websites, interfaces', highlight: 'and automation.',
     intro: 'I build responsive websites, web interfaces, and automations that simplify everyday tasks.',
     explore: 'Explore projects', portrait: 'Portrait of Alexsander Gianasi',
+    heroPortrait: 'Illustration of Alex Gianasi in a purple hoodie with his hands clasped',
+    aboutPortrait: 'Illustration of Alex Gianasi in a purple hoodie with a laptop',
     role: 'Front-end developer',
     skillsTitle: 'What I do', skillsIntro: 'From interface design to code, I build web projects for real use cases.',
     skills: [
@@ -99,6 +99,9 @@ export const copy = {
     servicesTitle: 'Individual services', servicesIntro: 'Choose a starting point for your project. The final quote depends on the scope.',
     servicesLink: 'View services and plans',
     projectsTitle: 'Featured projects', code: 'View source',
+    projectsIntro: 'Websites and web experiences for businesses in different industries.',
+    filterProjects: 'Filter projects', allProjects: 'All', projectDetails: 'Features',
+    projectCount: (count: number) => count === 1 ? '1 project shown' : `${count} projects shown`,
     processTitle: 'How a project works', processIntro: 'From our first conversation to delivery, with time to review each step.',
     process: [
       { title: 'Discovery', body: 'We discuss your goals, audience and the workflow you want to improve.' },
