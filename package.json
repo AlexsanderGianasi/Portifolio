@@ -4,8 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "dev:bakery": "node scripts/bakery.mjs --dev",
-    "build": "npm run typecheck && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node scripts/render.mjs && node scripts/bakery.mjs",
+    "build": "npm run typecheck && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node scripts/render.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings 0"

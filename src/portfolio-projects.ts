@@ -1,16 +1,5 @@
 import { local } from './commercial'
 import type { Locale } from './content'
-import { demoImage, demoSites } from './demos/data'
-
-export const projectCategories = {
-  all: local('Todos', 'All'),
-  landing: local('Landing Pages', 'Landing Pages'),
-  institutional: local('Sites Institucionais', 'Company Websites'),
-  ecommerce: local('E-commerce', 'E-commerce'),
-  systems: local('Sistemas Web', 'Web Systems'),
-  automation: local('Automações', 'Automation'),
-}
-export type ProjectCategory = keyof typeof projectCategories
 
 const projectStatus = {
   real: local('Projeto real', 'Client project'),
@@ -27,13 +16,12 @@ export type Project = {
   title: string
   description: Localized
   image: ProjectImage
-  categories: readonly Exclude<ProjectCategory, 'all'>[]
+  category: Localized
   technologies: readonly string[]
   features?: Record<Locale, readonly string[]>
   status: keyof typeof projectStatus
   demoUrl: string
   repositoryUrl?: string
-  bilingual?: boolean
 }
 
 export const projects: readonly Project[] = [
@@ -42,7 +30,7 @@ export const projects: readonly Project[] = [
     title: 'HS Imãs',
     description: local('Site institucional para uma empresa de soluções magnéticas industriais, com produtos, serviços e canais de contato.', 'Company website for an industrial magnetic solutions business, with products, services, and contact channels.'),
     image: { src: './assets/img/hs.webp', width: 1440, height: 816, alt: local('Página inicial da HS Imãs com uma placa magnética industrial em destaque', 'HS Imãs homepage showcasing an industrial magnetic plate') },
-    categories: ['institutional'],
+    category: local('Site institucional', 'Company website'),
     technologies: ['HTML', 'CSS', 'JavaScript'],
     features: { pt: ['Layout responsivo', 'Vitrine de produtos e serviços', 'Canais de contato integrados'], en: ['Responsive layout', 'Product and service showcase', 'Integrated contact channels'] },
     status: 'real',
@@ -53,33 +41,21 @@ export const projects: readonly Project[] = [
     id: 'bella-massa',
     title: 'Bella Massa',
     description: local('Vitrine de uma padaria artesanal com cardápio, promoções, galeria e formulário demonstrativo.', 'Artisan bakery showcase with a menu, promotions, gallery, and a demo form.'),
-    image: { src: './assets/img/bella-massa.webp', width: 506, height: 506, alt: local('Pães artesanais da Bella Massa', 'Artisan breads from Bella Massa') },
-    categories: ['institutional'],
-    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    image: { src: './assets/img/bella-massa-site.webp', width: 960, height: 600, alt: local('Página inicial da Bella Massa com pães artesanais em destaque', 'Bella Massa homepage featuring artisan breads') },
+    category: local('Padaria artesanal', 'Artisan bakery'),
+    technologies: ['React', 'TypeScript', 'CSS'],
     status: 'personal',
     demoUrl: './projects/padaria/',
     repositoryUrl: 'https://github.com/AlexsanderGianasi/Projeto-Padaria',
   },
-  ...demoSites.map((site): Project => ({
-    id: site.slug,
-    title: site.name,
-    description: site.intro,
-    image: { src: demoImage(site.slug, 0, './'), width: 380, height: 252, alt: site.imageAlt },
-    categories: [site.category],
+  {
+    id: 'odontoflow',
+    title: 'OdontoFlow',
+    description: local('Site demonstrativo de uma clínica odontológica, com tratamentos, perguntas frequentes e agendamento simulado.', 'Dental clinic demo with treatments, frequently asked questions, and simulated booking.'),
+    image: { src: './assets/img/odontoflow-site.webp', width: 960, height: 600, alt: local('Página inicial da OdontoFlow com botão de agendamento e foto do consultório', 'OdontoFlow homepage with a booking button and a photo of the treatment room') },
+    category: local('Clínica odontológica', 'Dental clinic'),
     technologies: ['React', 'TypeScript', 'CSS'],
     status: 'demo',
-    demoUrl: `./projects/${site.slug}/`,
-    bilingual: true,
-  })),
-  {
-    id: 'smart-agenda',
-    title: 'Smart Agenda',
-    description: local('Demonstração de agendamento com área do cliente, calendário e painel administrativo local.', 'Booking demo with a customer flow, calendar, and local admin dashboard.'),
-    image: { src: './demo-media/smart-agenda.webp', width: 760, height: 506, alt: local('Painel da Smart Agenda com calendário e indicadores', 'Smart Agenda dashboard with calendar and indicators') },
-    categories: ['systems', 'automation'],
-    technologies: ['React', 'TypeScript', 'localStorage'],
-    status: 'demo',
-    demoUrl: './projects/smart-agenda/',
-    bilingual: true,
+    demoUrl: './projects/odontoflow/',
   },
 ]

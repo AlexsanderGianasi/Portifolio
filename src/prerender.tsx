@@ -2,21 +2,21 @@ import { renderToString } from 'react-dom/server'
 import { App } from './App'
 import { heroPortrait, links, portrait } from './content'
 import { projects } from './portfolio-projects'
-import { DemoWebsite } from './demos/DemoWebsite'
-import { SmartAgenda } from './demos/SmartAgenda'
-import { demoSites } from './demos/data'
+import { Bakery } from '../projects/padaria/Bakery'
+import { OdontoFlow } from '../projects/odontoflow/OdontoFlow'
 import type { Locale } from './content'
+import type { PortfolioPage } from './site-metadata'
 
-export { escapeHtml, siteMetadata } from './site-metadata'
+export { escapeHtml, getSiteMetadata, portfolioHref, portfolioPages, siteMetadata } from './site-metadata'
 
-export function render(locale: Locale) {
-  return renderToString(<App locale={locale} />)
+export function render(locale: Locale, page: PortfolioPage) {
+  return renderToString(<App locale={locale} page={page} />)
 }
 
 export function renderDemos() {
   return [
-    ...demoSites.map((site) => ({ slug: site.slug, html: renderToString(<DemoWebsite site={site} locale="pt" />) })),
-    { slug: 'smart-agenda', html: renderToString(<SmartAgenda locale="pt" />) },
+    { path: 'projects/padaria/index.html', html: renderToString(<Bakery />) },
+    { path: 'projects/odontoflow/index.html', html: renderToString(<OdontoFlow />) },
   ]
 }
 
