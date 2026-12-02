@@ -7,12 +7,26 @@ import type { PortfolioPage } from './site-metadata'
 import './design-tokens.css'
 import './styles.css'
 import './premium.css'
+import './motion.css'
+import './loading-screen.css'
+import './logo-loop.css'
 
 const root = document.getElementById('root')
 const locale = document.documentElement.lang === 'en' ? 'en' : 'pt'
 const page = (document.body.dataset.page ?? 'home') as PortfolioPage
 const fragment = window.location.hash
 const movedSections = ['#services', '#plans', '#process', '#faq']
+
+if (page === 'home' && !fragment) {
+  try {
+    if (!sessionStorage.getItem('portfolio-intro')) {
+      document.documentElement.setAttribute('data-home-entry', '')
+      sessionStorage.setItem('portfolio-intro', 'seen')
+    }
+  } catch {
+    // The hero stays visible when browser storage is unavailable.
+  }
+}
 
 if (page === 'home' && movedSections.includes(fragment)) {
   window.location.replace(portfolioHref('services', locale) + fragment)

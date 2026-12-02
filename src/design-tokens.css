@@ -6,6 +6,9 @@
   --space: clamp(3rem, 6.5vw, 6rem);
   --duration-ui: 180ms;
   --duration-reveal: 480ms;
+  --stagger: 65ms;
+  --reveal-distance: .45rem;
+  --header-height: 3.8rem;
   --ease: cubic-bezier(.22,.75,.2,1);
   color-scheme: light;
   --bg: #f7f7fc;

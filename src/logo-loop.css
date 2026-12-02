@@ -1,0 +1,64 @@
+.logo-loop {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  border-block: 1px solid var(--line);
+  padding: .32rem clamp(.12rem, 2vw, .65rem);
+}
+
+.logo-loop-viewport {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  container-type: inline-size;
+}
+
+.logo-loop-viewport[data-loop-enabled] {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+}
+
+.logo-loop-viewport[data-dragging] { cursor: grabbing; }
+.logo-loop-track { display: flex; width: max-content; }
+.logo-loop-list {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-around;
+  box-sizing: border-box;
+  gap: var(--logo-loop-gap);
+  min-width: 100cqw;
+  margin: 0;
+  padding: .25rem var(--logo-loop-gap) .25rem 0;
+  list-style: none;
+}
+
+.logo-loop-viewport:not([data-loop-enabled]) .logo-loop-list[aria-hidden='true'] { display: none; }
+.logo-loop-list li {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: .45rem;
+  color: var(--text);
+  font-size: .84rem;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.logo-loop-icon { display: inline-flex; align-items: center; color: var(--accent); }
+.logo-loop-icon :is(img, svg) { width: var(--logo-loop-height); height: var(--logo-loop-height); object-fit: contain; }
+[data-theme='dark'] .logo-loop-icon img:is([data-brand='github'], [data-brand='nextdotjs']) { filter: invert(1); }
+.logo-loop-control { min-width: 2.75rem; border-color: var(--line); border-radius: 99px; background: var(--panel); }
+.logo-loop:not(:has([data-loop-enabled])) .logo-loop-control { visibility: hidden; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .logo-loop-icon { transition: transform 260ms var(--ease); }
+  .logo-loop-list li:hover .logo-loop-icon { transform: scale(1.16); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-loop-control { display: none; }
+}

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import type { ReactNode } from 'react'
 import {
   ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, BriefcaseBusiness, Check, ChevronDown, CodeXml, Download,
-  Github, Globe2, Instagram, Linkedin, Mail, Menu, MessageCircle, Moon, Send, Sparkles, Sun, UserRound, X,
+  Github, Globe2, Instagram, Linkedin, Mail, Menu, MessageCircle, Moon, Mouse, Send, Sparkles, Sun, X,
 } from 'lucide-react'
 import { copy, heroPortrait, links, portrait } from './content'
 import type { Copy, Locale } from './content'
@@ -14,10 +14,13 @@ import { portfolioHref } from './site-metadata'
 import type { PortfolioPage } from './site-metadata'
 import { profile } from './profile'
 import { serverThemeIsDark, setTheme, subscribeTheme, themeIsDark } from './theme'
-import { homeContent as homeText } from './home-content'
-import { AboutHighlights, Indicators, Skills, TechMarquee } from './home-sections'
-import { usePortfolioMotion } from './motion'
+import { homeContent as homeText, serviceHighlights } from './home-content'
+import { AboutHighlights, Indicators, Skills, TechnologyLoop } from './home-sections'
+import { useMotionMarker, usePortfolioMotion } from './motion'
+import { transitionResults } from './motion-interactions'
 import { CampaignBanner } from './campaigns'
+import { contactFields, contactHref } from './contact-intent'
+import { LoadingScreen } from './loading-screen'
 
 const name = profile.brandName
 const socials = [
@@ -28,15 +31,21 @@ const socials = [
 ]
 const homeNav = ['home', 'about', 'portfolio', 'skills'] as const
 
-function ExternalLink({ href, className, children, label }: { href: string; className?: string; children: ReactNode; label?: string }) {
-  return <a href={href} target="_blank" rel="noopener noreferrer" className={className} aria-label={label}>{children}</a>
+function ExternalLink({ href, className, children, label, magnetic }: { href: string; className?: string; children: ReactNode; label?: string; magnetic?: boolean }) {
+  return <a href={href} target="_blank" rel="noopener noreferrer" className={className} aria-label={label} data-motion-pointer={magnetic ? 'magnetic' : undefined}>
+    {magnetic ? <span className="magnetic-content">{children}</span> : children}
+  </a>
+}
+
+function MagneticLink({ href, className, children }: { href: string; className: string; children: ReactNode }) {
+  return <a href={href} className={className} data-motion-pointer="magnetic"><span className="magnetic-content">{children}</span></a>
 }
 
 function SocialLinks({ t }: { t: Copy }) {
   return (
     <ul className="socials" role="list">
       {socials.map(({ name, href, icon: Icon }) => (
-        <li key={name}><ExternalLink href={href} label={`${name} (${t.newTab})`} className="icon-button"><Icon size={18} /></ExternalLink></li>
+        <li key={name}><ExternalLink href={href} label={`${name} (${t.newTab})`} className="icon-button"><Icon size={18} /><span className="social-tooltip" aria-hidden="true">{name}</span></ExternalLink></li>
       ))}
     </ul>
   )
@@ -54,28 +63,14 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
   const header = useRef<HTMLElement>(null)
   const home = portfolioHref('home', locale)
   const isDark = useSyncExternalStore(subscribeTheme, themeIsDark, serverThemeIsDark)
-  usePortfolioMotion(header, page === 'home')
+  usePortfolioMotion(header, page === 'home' ? setActive : undefined)
+  useMotionMarker(nav, `${active}:${open}`, '[aria-current]')
 
   useEffect(() => {
     if (open) nav.current?.querySelector('a')?.focus()
   }, [open])
 
-  useEffect(() => {
-    if (page !== 'home' || !('IntersectionObserver' in window)) return
-    const observer = new IntersectionObserver((entries) => {
-      const current = entries.find((entry) => entry.isIntersecting)
-      if (current) setActive(current.target.id)
-    }, { rootMargin: '-18% 0px -58% 0px' })
-
-    for (const id of [...homeNav, 'contact']) {
-      const section = document.getElementById(id)
-      if (section) observer.observe(section)
-    }
-    return () => observer.disconnect()
-  }, [page])
-
   function follow(id: string) {
-    setActive(id)
     if (!open) return
     setOpen(false)
     document.getElementById(id)?.focus({ preventScroll: true })
@@ -94,9 +89,9 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
         <a href={page === 'home' ? '#home' : home} className="wordmark" onClick={() => follow('home')}><Wordmark /></a>
         <nav ref={nav} id="main-nav" className="main-nav" aria-label={t.navigation} data-open={open}>
           {homeNav.map((id) => (
-            <a href={page === 'home' ? `#${id}` : id === 'portfolio' ? portfolioHref('projects', locale) : id === 'about' ? portfolioHref('about', locale) : `${home}#${id}`} key={id} aria-current={page === 'home' && active === id ? 'location' : page === id || (id === 'portfolio' && (page === 'projects' || page === 'project')) ? 'page' : undefined} onClick={() => follow(id)}>{t.nav[id]}</a>
+            <a href={page === 'home' ? `#${id}` : id === 'portfolio' ? portfolioHref('projects', locale) : id === 'about' ? portfolioHref('about', locale) : `${home}#${id}`} key={id} aria-current={page === 'home' ? active === id ? 'location' : undefined : page === id || (id === 'portfolio' && (page === 'projects' || page === 'project')) ? 'page' : undefined} onClick={() => follow(id)}>{t.nav[id]}</a>
           ))}
-          <a href={portfolioHref('services', locale)} aria-current={page === 'services' || page === 'service' ? 'page' : undefined}>{t.nav.services}</a>
+          <a href={portfolioHref('services', locale)} aria-current={page === 'services' || page === 'service' ? 'page' : page === 'home' && active === 'featured-services' ? 'location' : undefined}>{t.nav.services}</a>
           <a href={page === 'home' ? '#contact' : portfolioHref('contact', locale)} aria-current={page === 'contact' ? 'page' : active === 'contact' ? 'location' : undefined} onClick={() => follow('contact')}>{t.nav.contact}</a>
         </nav>
         <div className="header-actions">
@@ -120,15 +115,15 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
 
 function Hero({ locale, t }: { locale: Locale; t: Copy }) {
   return (
-    <section className="hero wrap" id="home" aria-labelledby="hero-title" tabIndex={-1}>
+    <section className="hero wrap" id="home" aria-labelledby="hero-title" tabIndex={-1} data-motion-pointer="hero" data-ambient>
       <div className="hero-copy">
         <p className="hero-greeting">{t.greeting}</p>
-        <h1 id="hero-title">Alex <span>Gianasi</span></h1>
+        <h1 id="hero-title"><span className="hero-first-name">Alex</span> <span className="hero-last-name">Gianasi</span></h1>
         <p className="hero-role">{homeText.role[locale]}</p>
         <p className="hero-intro">{homeText.intro[locale]}</p>
         <div className="actions hero-actions">
           <a href="#portfolio" className="button button-primary">{homeText.explore[locale]}<ArrowRight size={18} /></a>
-          <a href="#about" className="button">{t.aboutTitle}<UserRound size={17} /></a>
+          <a href={portfolioHref('services', locale)} className="button">{homeText.exploreServices[locale]}<ArrowUpRight size={17} /></a>
         </div>
         <div className="hero-links">
           <SocialLinks t={t} />
@@ -136,7 +131,10 @@ function Hero({ locale, t }: { locale: Locale; t: Copy }) {
         </div>
       </div>
       <figure className="hero-visual">
-        <span className="hero-orbit" aria-hidden="true" />
+        <span className="hero-ambient-light" aria-hidden="true" />
+        <svg className="hero-orbit" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true">
+          <ellipse cx="100" cy="50" rx="98" ry="48" pathLength="100" vectorEffect="non-scaling-stroke" />
+        </svg>
         <span className="hero-code" aria-hidden="true"><CodeXml size={30} /></span>
         <img src={heroPortrait.src} srcSet={heroPortrait.srcSet} sizes={heroPortrait.sizes} width={heroPortrait.width} height={heroPortrait.height} alt={t.heroPortrait} fetchPriority="high" />
         <figcaption className="availability"><BriefcaseBusiness size={16} aria-hidden="true" />{homeText.available[locale]}<span aria-hidden="true" /></figcaption>
@@ -153,7 +151,7 @@ function ProjectCard({ project, locale, t }: { project: Project; locale: Locale;
   const { image } = project
   const text = commercialCopy[locale]
   return (
-    <article className="project-card" aria-labelledby={project.id}>
+    <article className="project-card" aria-labelledby={project.id} data-motion-pointer="tilt">
       <div className="project-preview">
         <a href={portfolioHref('project', locale, project.slug)} aria-label={`${local('Detalhes de', 'Details about')[locale]} ${project.title}`}>
           <img src={image.src} width={image.width} height={image.height} alt="" loading="lazy" decoding="async" />
@@ -162,9 +160,10 @@ function ProjectCard({ project, locale, t }: { project: Project; locale: Locale;
       </div>
       <div className="project-body">
         <div className="project-title">
-          <h3 id={project.id}>{project.title}</h3>
+          <h3 id={project.id}><a href={portfolioHref('project', locale, project.slug)}>{project.title}</a></h3>
           <ExternalLink className="icon-button project-open" href={project.demoUrl} label={`${text.visit} ${project.title} (${t.newTab})`}><ArrowUpRight size={19} /></ExternalLink>
         </div>
+        <p className="project-meta">{project.category[locale]}</p>
         <p>{project.description[locale]}</p>
         <ul className="tags" role="list">{project.technologies.map((technology) => <li key={technology}>{technology}</li>)}</ul>
       </div>
@@ -173,24 +172,26 @@ function ProjectCard({ project, locale, t }: { project: Project; locale: Locale;
 }
 
 function QuoteLink({ href, label, t, className = 'button', subject }: { href: string; label: string; t: Copy; className?: string; subject: string }) {
-  return <ExternalLink className={className} href={href} label={`${label} · ${subject} (${t.newTab})`}>{label}<ArrowUpRight size={16} /></ExternalLink>
+  return <ExternalLink className={className} href={href} label={`${label} · ${subject} (${t.newTab})`} magnetic={className.includes('button-primary')}>{label}<ArrowUpRight size={16} /></ExternalLink>
 }
 
 function ProjectGallery({ locale, t }: { locale: Locale; t: Copy }) {
   const [filter, setFilter] = useState<'all' | ProjectGroup>('all')
+  const filters = useRef<HTMLDivElement>(null)
+  useMotionMarker(filters, filter, '[aria-pressed="true"]')
   const groups = Object.keys(projectGroups) as ProjectGroup[]
   const visible = filter === 'all' ? featuredProjects : featuredProjects.filter(({ group }) => group.includes(filter))
   return (
     <section className="wrap project-showcase" id="portfolio" aria-labelledby="portfolio-title" tabIndex={-1} data-reveal>
       <div className="showcase-header">
         <SectionHeading id="portfolio-title" title={t.projectsTitle} description={homeText.portfolioIntro[locale]} accent />
-        <div className="project-filters" role="group" aria-label={t.filterProjects}>
-          <button type="button" aria-pressed={filter === 'all'} onClick={() => setFilter('all')}>{t.allProjects}</button>
-          {groups.map((group) => <button key={group} type="button" aria-pressed={filter === group} onClick={() => setFilter(group)}>{projectGroups[group][locale]}</button>)}
+        <div ref={filters} className="project-filters" role="group" aria-label={t.filterProjects}>
+          <button type="button" aria-pressed={filter === 'all'} onClick={() => transitionResults(() => setFilter('all'))}>{t.allProjects}</button>
+          {groups.map((group) => <button key={group} type="button" aria-pressed={filter === group} onClick={() => transitionResults(() => setFilter(group))}>{projectGroups[group][locale]}</button>)}
         </div>
       </div>
       <p className="visually-hidden" role="status">{t.projectCount(visible.length)}</p>
-      {visible.length ? <div className="projects" key={filter}>{visible.map((project) => <ProjectCard key={project.id} project={project} locale={locale} t={t} />)}</div> :
+      {visible.length ? <div className="projects">{visible.map((project) => <ProjectCard key={project.id} project={project} locale={locale} t={t} />)}</div> :
         <p className="empty-results">{local('Nenhum destaque nessa categoria.', 'No featured projects in this category.')[locale]}</p>}
       <a className="text-link showcase-all" href={portfolioHref('projects', locale)}>{local('Ver todos os projetos', 'View all projects')[locale]}<ArrowRight size={17} /></a>
     </section>
@@ -199,14 +200,22 @@ function ProjectGallery({ locale, t }: { locale: Locale; t: Copy }) {
 
 function Services({ locale, t }: { locale: Locale; t: Copy }) {
   const text = commercialCopy[locale]
+  const [selection, setSelection] = useState('all')
+  const filters = useRef<HTMLDivElement>(null)
+  useMotionMarker(filters, selection, '[aria-pressed="true"]')
+  const categories = Object.entries(serviceCategories)
   return (
-    <section className="wrap section" id="services" aria-labelledby="services-title" tabIndex={-1}>
+    <section className="wrap section" id="services" aria-labelledby="services-title" tabIndex={-1} data-reveal>
       <SectionHeading id="services-title" title={t.servicesTitle} description={t.servicesIntro} />
-      {Object.entries(serviceCategories).map(([category, categoryTitle]) => <section className="service-category" key={category}>
+      <div ref={filters} className="project-filters service-filters" role="group" aria-label={local('Categorias de serviços', 'Service categories')[locale]}>
+        <button type="button" aria-pressed={selection === 'all'} onClick={() => transitionResults(() => setSelection('all'))}>{t.allProjects}</button>
+        {categories.map(([category, title]) => <button type="button" key={category} aria-pressed={selection === category} onClick={() => transitionResults(() => setSelection(category))}>{title[locale]}</button>)}
+      </div>
+      {categories.filter(([category]) => selection === 'all' || selection === category).map(([category, categoryTitle]) => <section className="service-category" key={category} data-reveal>
       <h3>{categoryTitle[locale]}</h3>
       <div className="services-grid">
         {services.filter((service) => service.category === category).map(({ icon: Icon, slug, title, description, benefit, price, monthly, quoteOnly }) => (
-          <article className="service-card" key={title.pt}>
+          <article className="service-card" key={title.pt} data-motion-pointer="tilt">
             <header><span className="feature-icon"><Icon size={23} /></span><h4><a href={portfolioHref('service', locale, slug)}>{title[locale]} <ArrowUpRight size={15} /></a></h4></header>
             <p>{description[locale]}</p>
             <p className="service-benefit"><Check size={16} />{benefit[locale]}</p>
@@ -222,16 +231,34 @@ function Services({ locale, t }: { locale: Locale; t: Copy }) {
   )
 }
 
+function FeaturedServices({ locale }: { locale: Locale }) {
+  const featured = serviceHighlights.flatMap(({ slug, title, detail }) => {
+    const service = services.find((item) => item.slug === slug)
+    return service ? [{ ...service, title, detail }] : []
+  })
+  return <section className="wrap featured-services" id="featured-services" aria-labelledby="featured-services-title" data-reveal>
+    <SectionHeading id="featured-services-title" title={homeText.servicesTitle[locale]} description={homeText.servicesIntro[locale]} />
+    <div className="featured-service-grid">
+      {featured.map(({ icon: Icon, slug, title, detail, price }) => <article className="service-card" key={slug} data-motion-pointer="tilt">
+        <header><span className="feature-icon"><Icon size={22} /></span><h3><a href={portfolioHref('service', locale, slug)}>{title[locale]}<ArrowUpRight size={15} aria-hidden="true" /></a></h3></header>
+        <p>{detail[locale]}</p>
+        {price == null && <p className="featured-service-note">{commercialCopy[locale].consultation}</p>}
+      </article>)}
+    </div>
+    <a href={portfolioHref('services', locale)} className="text-link">{homeText.allServices[locale]}<ArrowRight size={17} /></a>
+  </section>
+}
+
 function Plans({ locale, t }: { locale: Locale; t: Copy }) {
   const text = commercialCopy[locale]
   return (
-    <section className="wrap section" id="plans" aria-labelledby="plans-title" tabIndex={-1}>
+    <section className="wrap section" id="plans" aria-labelledby="plans-title" tabIndex={-1} data-reveal>
       <SectionHeading id="plans-title" title={text.planTitle} description={text.planIntro} />
       {planGroups.map(({ id, title, plans }) => <section className="service-category" key={id}>
       <h3>{title[locale]}</h3>
       <div className="plans-grid">
         {plans.map(({ name, description, audience, setup, monthly, setupOffer, monthlyOffer, recommended, features, benefit, terms, estimate, quoteUrl }) => (
-          <article className="plan-card" key={name.pt} data-recommended={recommended || undefined}>
+          <article className="plan-card" key={name.pt} data-recommended={recommended || undefined} data-motion-pointer="tilt" data-ambient={recommended || undefined}>
             {recommended && <span className="project-status status-demo">{text.recommended}</span>}
             <h4>{name[locale]}</h4><p>{description[locale]}</p><p>{audience[locale]}</p>
             <dl className="plan-prices">
@@ -243,6 +270,7 @@ function Plans({ locale, t }: { locale: Locale; t: Copy }) {
             <ul className="project-features" role="list">{features.map((feature) => <li key={feature.pt}><Check size={17} />{feature[locale]}</li>)}</ul>
             {terms && <p>{terms[locale]}</p>}
             <QuoteLink href={quoteUrl ?? whatsapp(text.message(name[locale]))} label={text.quote} t={t} className={recommended ? 'button button-primary' : 'button'} subject={name[locale]} />
+            <a className="text-link" href={contactHref(locale, 'quote', name[locale])}>{contactFields.plan[locale]}</a>
           </article>
         ))}
       </div>
@@ -261,7 +289,7 @@ function About({ locale, t, long = false }: { locale: Locale; t: Copy; long?: bo
   const Title = long ? 'h1' : 'h2'
   return (
     <section className="wrap section about" id="about" aria-labelledby="about-title" tabIndex={-1} data-reveal>
-      <figure className="about-photo">
+      <figure className="about-photo" data-scroll-depth data-ambient>
         <span className="hero-code" aria-hidden="true"><CodeXml size={27} /></span>
         <img src={portrait.src} srcSet={portrait.srcSet} sizes={portrait.sizes} width={portrait.width} height={portrait.height} alt={t.aboutPortrait} loading={long ? 'eager' : 'lazy'} decoding="async" />
       </figure>
@@ -348,7 +376,7 @@ function ProjectDetail({ locale, t, slug }: { locale: Locale; t: Copy; slug?: st
   const { image, title } = project
   const text = commercialCopy[locale]
   const related = projects.filter((item) => item.id !== project.id && item.group.some((group) => project.group.includes(group))).slice(0, 3)
-  return <article className="wrap section detail-page">
+  return <article className="wrap section detail-page" data-page-entry>
     <a className="text-link" href={portfolioHref('projects', locale)}>{local('← Todos os projetos', '← All projects')[locale]}</a>
     <span className={`project-status status-${project.status}`}>{projectStatus[project.status][locale]}</span>
     <h1>{title}</h1>
@@ -359,23 +387,29 @@ function ProjectDetail({ locale, t, slug }: { locale: Locale; t: Copy; slug?: st
       {project.repositoryUrl && <ExternalLink className="button" href={project.repositoryUrl} label={`${t.code} (${t.newTab})`}>{t.code}<Github size={17} /></ExternalLink>}
       <QuoteLink href={whatsapp(text.similarMessage(title))} label={text.similar} subject={title} t={t} />
     </div>
-    <img className="detail-cover" src={image.src} alt={image.alt[locale]} width={image.width} height={image.height} />
-    {project.caseStudy && <section className="case-study" aria-label={local('Estudo de caso', 'Case study')[locale]}>
+    <figure className="case-cover-frame" data-scroll-depth><img className="detail-cover" src={image.src} alt={image.alt[locale]} width={image.width} height={image.height} /></figure>
+    {project.caseStudy && <section className="case-study" aria-label={local('Estudo de caso', 'Case study')[locale]} data-reveal>
       {([
         ['context', local('Contexto', 'Context')], ['problem', local('Desafio', 'Challenge')],
-        ['solution', local('Solução', 'Solution')], ['learning', local('Aprendizado', 'Learning')],
+        ['solution', local('Solução', 'Solution')], ['contribution', local('Minha participação', 'My contribution')],
+        ['design', local('Decisões de design', 'Design decisions')], ['technical', local('Decisões técnicas', 'Technical decisions')],
+        ['learning', local('Aprendizado', 'Learning')],
       ] as const).map(([key, label]) => {
         const value = project.caseStudy?.[key]
         return value && <div key={key}><h2>{label[locale]}</h2><p>{value[locale]}</p></div>
       })}
     </section>}
-    {project.features && <section><h2>{t.projectDetails}</h2><ul className="project-features" role="list">
+    {project.features && <section data-reveal><h2>{t.projectDetails}</h2><ul className="project-features" role="list">
       {project.features[locale].map((feature) => <li key={feature}><Check size={18} />{feature}</li>)}
     </ul></section>}
-    {project.gallery?.length ? <section><h2>{local('Galeria', 'Gallery')[locale]}</h2><div className="case-study project-gallery">{project.gallery.map((item) =>
+    {project.gallery?.length ? <section data-reveal><h2>{local('Galeria', 'Gallery')[locale]}</h2><div className="case-study project-gallery">{project.gallery.map((item) =>
       <img className="detail-cover" key={item.src} src={item.src} width={item.width} height={item.height} alt={item.alt[locale]} loading="lazy" />,
     )}</div></section> : null}
     {related.length > 0 && <section><SectionHeading id="related-projects" title={local('Projetos relacionados', 'Related projects')[locale]} /><div className="projects">{related.map((item) => <ProjectCard key={item.id} project={item} locale={locale} t={t} />)}</div></section>}
+    {project.status !== 'personal' && <section className="case-contact">
+      <h2>{contactFields.project[locale]}</h2>
+      <MagneticLink href={contactHref(locale, 'quote', title)} className="button button-primary">{text.quote}<ArrowRight size={17} /></MagneticLink>
+    </section>}
   </article>
 }
 
@@ -383,14 +417,15 @@ function ServiceDetail({ locale, t, slug }: { locale: Locale; t: Copy; slug?: st
   const service = services.find((item) => item.slug === slug)
   if (!service) return <NotFound locale={locale} />
   const text = commercialCopy[locale]
-  return <article className="wrap section detail-page">
+  return <article className="wrap section detail-page" data-page-entry>
     <a className="text-link" href={portfolioHref('services', locale)}>{local('← Todos os serviços', '← All services')[locale]}</a>
-    <span className="feature-icon"><service.icon size={23} /></span>
+    <span className="feature-icon service-detail-icon" data-scroll-depth><service.icon size={23} /></span>
     <h1>{service.title[locale]}</h1><p>{service.description[locale]}</p>
     <h2>{local('Como o serviço ajuda', 'How this service helps')[locale]}</h2><p>{service.benefit[locale]}</p>
     <p className="service-price">{service.price ? <>{text.from} <strong>{brl(service.price)}{service.monthly && text.perMonth}</strong></> : text.quoteOnly}</p>
     <div className="actions">
       <QuoteLink href={whatsapp(text.message(service.title[locale]))} label={text.quote} subject={service.title[locale]} t={t} className="button button-primary" />
+      <a className="button" href={contactHref(locale, 'quote', service.title[locale])}>{contactFields.form[locale]}</a>
       {slug === 'odontoflow' && <a className="button" href={portfolioHref('project', locale, slug)}>{local('Ver demonstração', 'View demo')[locale]}<ArrowRight size={17} /></a>}
     </div>
   </article>
@@ -406,18 +441,18 @@ function NotFound({ locale }: { locale: Locale }) {
 }
 
 function HomeContact({ locale, t }: { locale: Locale; t: Copy }) {
-  return <section className="wrap home-contact" id="contact" aria-labelledby="home-contact-title" tabIndex={-1} data-reveal>
+  return <section className="wrap home-contact" id="contact" aria-labelledby="home-contact-title" tabIndex={-1} data-reveal data-ambient>
     <div className="home-contact-title"><Send size={35} aria-hidden="true" /><h2 id="home-contact-title">{homeText.cta[locale]}</h2></div>
     <p>{homeText.ctaIntro[locale]}</p>
     <div className="actions">
-      <a className="button" href={portfolioHref('contact', locale)}><Mail size={17} />{homeText.contact[locale]}</a>
-      <a className="button" href="#portfolio">{homeText.seeProjects[locale]}<ArrowRight size={17} /></a>
+      <MagneticLink className="button" href={portfolioHref('contact', locale)}><Mail size={17} />{homeText.contact[locale]}</MagneticLink>
+      <MagneticLink className="button" href={contactHref(locale, 'quote')}>{commercialCopy[locale].quote}<ArrowRight size={17} /></MagneticLink>
+      <ExternalLink href={links.whatsapp} className="contact-direct" label={`${t.whatsapp} (${t.newTab})`}><MessageCircle size={17} /><span>WhatsApp</span></ExternalLink>
     </div>
-    <ExternalLink href={links.whatsapp} className="contact-direct" label={`${t.whatsapp} (${t.newTab})`}><MessageCircle size={17} /><span>WhatsApp</span></ExternalLink>
   </section>
 }
 
-function Contact({ t, standalone = false }: { t: Copy; standalone?: boolean }) {
+function Contact({ t, locale, standalone = false }: { t: Copy; locale: Locale; standalone?: boolean }) {
   return (
     <section className="wrap section contact" id="contact" aria-labelledby="contact-title" tabIndex={-1}>
       <div className="contact-layout">
@@ -427,9 +462,9 @@ function Contact({ t, standalone = false }: { t: Copy; standalone?: boolean }) {
           <a href={`mailto:${links.email}`} className="email-link"><Mail size={18} />{links.email}</a>
         </div>
       </div>
-      {standalone ? <div className="form-disclosure"><ContactForm t={t} /></div> : <details className="form-disclosure">
+      {standalone ? <div className="form-disclosure"><ContactForm t={t} locale={locale} /></div> : <details className="form-disclosure">
         <summary>{t.formDisclosure}<ChevronDown size={17} /></summary>
-        <ContactForm t={t} />
+        <ContactForm t={t} locale={locale} />
       </details>}
     </section>
   )
@@ -441,25 +476,30 @@ export function App({ locale, page, slug }: { locale: Locale; page: PortfolioPag
   const servicesPage = portfolioHref('services', locale)
   return (
     <div className={`site site-${page}`}>
+      <LoadingScreen locale={locale} />
       <a className="skip-link" href={page === 'home' ? '#main' : `${portfolioHref(page, locale, slug)}#main`}>{t.skip}</a>
       <Header locale={locale} page={page} slug={slug} t={t} />
       <main id="main" tabIndex={-1}>
         {page === 'home' ? <>
-          <Hero locale={locale} t={t} />
-          <TechMarquee locale={locale} />
+          <div className="first-screen">
+            <Hero locale={locale} t={t} />
+            <a className="scroll-cue" href="#portfolio" data-ambient><Mouse size={21} aria-hidden="true" />{homeText.exploreWork[locale]}<ArrowDown size={14} aria-hidden="true" /></a>
+            <TechnologyLoop locale={locale} />
+          </div>
           <ProjectGallery locale={locale} t={t} />
           <About locale={locale} t={t} />
           <Skills locale={locale} />
+          <FeaturedServices locale={locale} />
           <Indicators locale={locale} />
           <HomeContact locale={locale} t={t} />
-        </> : page === 'services' ? <><ServicesPage locale={locale} t={t} /><Contact t={t} /></> :
+        </> : page === 'services' ? <><ServicesPage locale={locale} t={t} /><Contact t={t} locale={locale} /></> :
           page === 'about' ? <><About locale={locale} t={t} long /><Skills locale={locale} /></> :
           page === 'projects' ? <ProjectCatalog locale={locale} t={t} /> :
           page === 'project' ? <ProjectDetail locale={locale} t={t} slug={slug} /> :
           page === 'service' ? <ServiceDetail locale={locale} t={t} slug={slug} /> :
-          page === 'contact' ? <Contact t={t} standalone /> : <NotFound locale={locale} />}
+          page === 'contact' ? <Contact t={t} locale={locale} standalone /> : <NotFound locale={locale} />}
       </main>
-      <footer className="site-footer">
+      <footer className="site-footer" data-ambient>
         <div className="wrap footer-inner">
           <div className="footer-brand"><a className="wordmark" href={page === 'home' ? '#home' : home}><Wordmark /></a><p>{homeText.role[locale]}</p></div>
           <nav aria-label={t.footerNavigation}>

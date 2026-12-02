@@ -6,6 +6,22 @@ import { escapeHtml, expandedRoutes, getSiteMetadata, portfolioPages } from './s
 import { clinic } from './projects/odontoflow/clinic.ts'
 import { themeInitScript } from './src/theme.ts'
 
+const loaderInitScript = `{
+  const root = document.documentElement
+  const startLoader = (mode) => {
+    root.setAttribute('data-portfolio-loading', mode)
+    setTimeout(() => root.removeAttribute('data-portfolio-loading'), 3000)
+  }
+  if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+    startLoader('reload')
+  } else try {
+    if (!location.hash && !sessionStorage.getItem('portfolio-loader-seen')) {
+      sessionStorage.setItem('portfolio-loader-seen', 'true')
+      startLoader('initial')
+    }
+  } catch {}
+}`
+
 const mainPages = (Object.keys(portfolioPages) as (keyof typeof portfolioPages)[]).flatMap((page) => (
   (['pt', 'en'] as const).map((locale) => ({
     page, locale, path: fileURLToPath(new URL(portfolioPages[page][locale], import.meta.url)),
@@ -81,7 +97,7 @@ export default defineConfig({
         html: html
           .replace('__PORTFOLIO_TITLE__', () => escapeHtml(metadata.title))
           .replace('__PORTFOLIO_DESCRIPTION__', () => escapeHtml(metadata.description)),
-        tags: [{ tag: 'script', children: themeInitScript, injectTo: 'head' }],
+        tags: [{ tag: 'script', children: `${themeInitScript}\n${loaderInitScript}`, injectTo: 'head' }],
       }
     },
   }],

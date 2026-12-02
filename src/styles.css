@@ -152,10 +152,10 @@ p { color: var(--muted); }
 .faq details[open] summary svg, .form-disclosure[open] summary svg { transform: rotate(180deg); }
 .contact-form { display: grid; gap: .47rem; padding: .73rem; min-width: 0; }
 .contact-form label { margin-top: .15rem; font-size: .85rem; font-weight: 600; }
-.contact-form input, .contact-form textarea { width: 100%; min-height: 2.75rem; padding: .54rem .62rem; border: 1px solid var(--control); border-radius: 7px; color: var(--text); background: var(--bg); }
+.contact-form input, .contact-form select, .contact-form textarea { width: 100%; min-height: 2.75rem; padding: .54rem .62rem; border: 1px solid var(--control); border-radius: 7px; color: var(--text); background: var(--bg); font: inherit; }
 .contact-form textarea { resize: vertical; }
 .contact-form button { justify-self: start; }
-.contact-form button[aria-disabled="true"] { opacity: .72; cursor: wait; }
+.contact-form button:disabled { opacity: .72; cursor: wait; }
 .feedback { min-height: 1.45rem; color: var(--success-text); font-size: .86rem; }
 .feedback[data-status="error"], .feedback[data-status="required"] { color: var(--error-text); }
 .feedback[data-status="sending"] { color: var(--muted); }

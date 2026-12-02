@@ -1,15 +1,25 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
-import { Send } from 'lucide-react'
+import { LoaderCircle, Send } from 'lucide-react'
 import { links } from './content'
-import type { Copy } from './content'
+import type { Copy, Locale } from './content'
+import { contactFields, contactReasons, isContactReason } from './contact-intent'
 
 
 type FormStatus = 'idle' | 'sending' | 'sent' | 'error' | 'required'
 
-export function ContactForm({ t }: { t: Copy }) {
+export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
   const [status, setStatus] = useState<FormStatus>('idle')
   const pending = useRef(false)
+  const reasonField = useRef<HTMLSelectElement>(null)
+  const subjectField = useRef<HTMLInputElement>(null)
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const reason = params.get('reason') ?? ''
+    if (reasonField.current && isContactReason(reason)) reasonField.current.value = reason
+    if (subjectField.current) subjectField.current.value = (params.get('subject') ?? '').replace(/[\r\n]+/g, ' ').trim().slice(0, 120)
+  }, [])
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
@@ -26,8 +36,18 @@ export function ContactForm({ t }: { t: Copy }) {
     pending.current = true
     setStatus('sending')
     try {
-      const { sendForm } = await import('@emailjs/browser')
-      await sendForm('service_rk54nfk', 'template_oa9mpf3', form, { publicKey: '7OMytcdtO0Or0HZEn' })
+      const { send } = await import('@emailjs/browser')
+      const reason = String(fields.get('reason') ?? '')
+      const reasonLabel = isContactReason(reason) ? contactReasons[reason][locale] : ''
+      const subject = String(fields.get('subject') ?? '').trim()
+      const message = [
+        reasonLabel && `${contactFields.reason[locale]}: ${reasonLabel}`,
+        subject && `${contactFields.subject[locale]}: ${subject}`,
+        String(fields.get('message')).trim(),
+      ].filter(Boolean).join('\n\n')
+      await send('service_rk54nfk', 'template_oa9mpf3', {
+        name: String(fields.get('name')).trim(), email: String(fields.get('email')).trim(), reason: reasonLabel, subject, message,
+      }, { publicKey: '7OMytcdtO0Or0HZEn' })
       form.reset()
       setStatus('sent')
     } catch {
@@ -44,10 +64,19 @@ export function ContactForm({ t }: { t: Copy }) {
       <input type="text" autoComplete="name" id="name" name="name" maxLength={120} required />
       <label htmlFor="email">{t.email}</label>
       <input type="email" autoComplete="email" id="email" name="email" maxLength={254} required />
+      <label htmlFor="contact-reason">{contactFields.reason[locale]}</label>
+      <select id="contact-reason" name="reason" ref={reasonField} defaultValue="">
+        <option value="">{contactFields.select[locale]}</option>
+        {Object.entries(contactReasons).map(([value, label]) => <option key={value} value={value}>{label[locale]}</option>)}
+      </select>
+      <label htmlFor="contact-subject">{contactFields.subject[locale]}</label>
+      <input type="text" id="contact-subject" name="subject" maxLength={120} ref={subjectField} />
       <label htmlFor="message">{t.message}</label>
       <textarea id="message" name="message" rows={4} maxLength={3000} required />
-      <button type="submit" className="button" aria-disabled={status === 'sending'}>{t.submit}<Send size={16} /></button>
-      <p className="feedback" data-status={status} role="status">{status !== 'idle' && t[status]}</p>
+      <button type="submit" className="button" disabled={status === 'sending'}>
+        {t.submit}{status === 'sending' ? <LoaderCircle className="form-spinner" size={16} aria-hidden="true" /> : <Send size={16} />}
+      </button>
+      <p className="feedback" data-status={status} role="status"><span key={status}>{status !== 'idle' && t[status]}</span></p>
     </form>
   )
 }
