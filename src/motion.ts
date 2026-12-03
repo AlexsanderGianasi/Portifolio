@@ -1,6 +1,8 @@
 import { useEffect } from 'react'
 import type { RefObject } from 'react'
 import { bindPointerMotion } from './pointer-motion'
+import { createScrollReveal, scrollRevealSelector } from './scroll-reveal'
+import { bindSmoothWheel } from './smooth-wheel'
 
 const sectionIds = ['portfolio', 'about', 'skills', 'featured-services', 'contact']
 
@@ -17,9 +19,7 @@ export function useMotionMarker(ref: RefObject<HTMLElement | null>, state: strin
       const container = group.getBoundingClientRect()
       const item = selected.getBoundingClientRect()
       group.style.setProperty('--marker-x', `${item.left - container.left - group.clientLeft}px`)
-      group.style.setProperty('--marker-y', `${item.top - container.top - group.clientTop}px`)
       group.style.setProperty('--marker-scale', String(item.width / 100))
-      group.style.setProperty('--marker-height', `${item.height}px`)
       group.setAttribute('data-marker', state)
     }
     update()
@@ -39,43 +39,53 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
     const large = matchMedia('(min-width: 48rem)')
     const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-scroll-depth]'))
     const stopPointer = bindPointerMotion(document.body)
+    const stopWheel = bindSmoothWheel(preference)
+    const scrollReveal = createScrollReveal()
     let frame = 0
     let active = ''
     const update = () => {
       frame = 0
       const y = window.scrollY
-      const distance = document.documentElement.scrollHeight - window.innerHeight
+      const viewport = window.innerHeight
+      const distance = document.documentElement.scrollHeight - viewport
       const headerHeight = bar.offsetHeight
+      const allowMotion = !preference.matches && !document.hidden
+      const motion = allowMotion && large.matches
+      const heroShift = hero && motion && y < hero.offsetHeight ? Math.min(y * .04, 17) : 0
+      const depthOffsets = sections.map((section) => {
+        if (!motion || !section.hasAttribute('data-in-view')) return null
+        const { top, height } = section.getBoundingClientRect()
+        return Math.max(-12, Math.min(12, (viewport / 2 - top - height / 2) * .045))
+      })
+      if (allowMotion) scrollReveal.measure()
+      const threshold = headerHeight + Math.min(viewport * .22, 150)
+      const current = onSection ? stableSections.find((section) => section.getBoundingClientRect().top <= threshold) : undefined
       const height = `${headerHeight}px`
       const root = document.documentElement
       if (root.style.getPropertyValue('--header-height') !== height) root.style.setProperty('--header-height', height)
-      bar.setAttribute('data-scrolled', String(y > 12))
+      const scrolled = String(y > 12)
+      if (bar.getAttribute('data-scrolled') !== scrolled) bar.setAttribute('data-scrolled', scrolled)
       bar.style.setProperty('--scroll-progress', String(distance > 0 ? Math.min(1, y / distance) : 0))
       if (onSection) {
-        const threshold = headerHeight + Math.min(window.innerHeight * .22, 150)
-        const current = stableSections.find((section) => section.getBoundingClientRect().top <= threshold)
         const id = distance > 0 && y >= distance - 1 ? 'contact' : current?.id ?? 'home'
         if (id !== active) {
           active = id
           onSection(id)
         }
       }
-      const motion = !preference.matches && large.matches && !document.hidden
-      if (hero) hero.style.setProperty('--hero-shift', `${motion && y < hero.offsetHeight ? Math.min(y * .04, 17) : 0}px`)
-      for (const section of sections) {
-        if (!motion || !section.hasAttribute('data-in-view')) {
-          section.style.removeProperty('--scroll-depth')
-          continue
-        }
-        const position = section.getBoundingClientRect()
-        const offset = (window.innerHeight / 2 - position.top - position.height / 2) * .045
-        section.style.setProperty('--scroll-depth', `${Math.max(-12, Math.min(12, offset))}px`)
-      }
+      if (hero) hero.style.setProperty('--hero-shift', `${heroShift}px`)
+      sections.forEach((section, index) => {
+        const offset = depthOffsets[index]
+        if (offset === null) section.style.removeProperty('--scroll-depth')
+        else section.style.setProperty('--scroll-depth', `${offset}px`)
+      })
+      scrollReveal.update(y, viewport, headerHeight, distance - y, allowMotion)
     }
     const schedule = () => { if (!frame) frame = requestAnimationFrame(update) }
+    const layoutChanged = () => { scrollReveal.invalidate(); schedule() }
     update()
     window.addEventListener('scroll', schedule, { passive: true })
-    window.addEventListener('resize', schedule)
+    window.addEventListener('resize', layoutChanged)
     preference.addEventListener('change', schedule)
     large.addEventListener('change', schedule)
     const visibility = () => {
@@ -84,50 +94,66 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
     }
     document.addEventListener('visibilitychange', visibility)
     visibility()
-    const resize = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(schedule) : null
+    const resize = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(layoutChanged) : null
     resize?.observe(bar)
     resize?.observe(document.body)
     const reveal = 'IntersectionObserver' in window
-      ? new IntersectionObserver((entries, observer) => {
+      ? new IntersectionObserver((entries) => {
           for (const { isIntersecting, target } of entries) {
-            const retain = target.matches('[data-ambient], [data-scroll-depth]')
-            if (retain) target.toggleAttribute('data-in-view', isIntersecting)
-            if (!isIntersecting || !target.hasAttribute('data-reveal')) continue
-            target.classList.add('is-revealed')
-            if (!retain) observer.unobserve(target)
+            target.toggleAttribute('data-in-view', isIntersecting)
           }
           schedule()
         }, { threshold: .05 })
       : null
-    const animated = '[data-reveal], [data-ambient], [data-scroll-depth]'
+    const nearby = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+      for (const { target, isIntersecting } of entries) {
+        if (target instanceof HTMLElement) scrollReveal.setVisible(target, isIntersecting)
+      }
+      schedule()
+    }, { rootMargin: '160px 0px' }) : null
+    const animated = '[data-ambient], [data-scroll-depth]'
+    const register = (element: Element) => {
+      if (element.matches(animated)) reveal?.observe(element)
+      if (element.matches(scrollRevealSelector)) nearby?.observe(element)
+    }
     document.documentElement.toggleAttribute('data-motion-observed', Boolean(reveal))
-    document.querySelectorAll(animated).forEach((element) => reveal?.observe(element))
-    const additions = reveal ? new MutationObserver((records) => {
+    const targets = `${animated}, ${scrollRevealSelector}`
+    document.querySelectorAll(targets).forEach(register)
+    const additions = nearby ? new MutationObserver((records) => {
       for (const { addedNodes, removedNodes } of records) {
         for (const node of removedNodes) {
           if (!(node instanceof Element) || node.isConnected) continue
-          if (node.matches(animated)) reveal.unobserve(node)
-          node.querySelectorAll(animated).forEach((element) => reveal.unobserve(element))
+          const unregister = (element: Element) => {
+            reveal?.unobserve(element)
+            nearby.unobserve(element)
+            if (element instanceof HTMLElement) scrollReveal.setVisible(element, false)
+          }
+          if (node.matches(targets)) unregister(node)
+          node.querySelectorAll(targets).forEach(unregister)
         }
         for (const node of addedNodes) {
           if (!(node instanceof Element) || !node.isConnected) continue
-          if (node.matches(animated)) reveal.observe(node)
-          node.querySelectorAll(animated).forEach((element) => reveal.observe(element))
+          register(node)
+          node.querySelectorAll(targets).forEach(register)
         }
       }
+      layoutChanged()
     }) : null
-    additions?.observe(document.querySelector('main') ?? document.body, { childList: true, subtree: true })
+    additions?.observe(document.querySelector('main') ?? document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] })
     return () => {
       cancelAnimationFrame(frame)
       reveal?.disconnect()
+      nearby?.disconnect()
+      scrollReveal.clear()
       additions?.disconnect()
       document.documentElement.removeAttribute('data-motion-observed')
       window.removeEventListener('scroll', schedule)
-      window.removeEventListener('resize', schedule)
+      window.removeEventListener('resize', layoutChanged)
       preference.removeEventListener('change', schedule)
       large.removeEventListener('change', schedule)
       document.removeEventListener('visibilitychange', visibility)
       stopPointer()
+      stopWheel()
       resize?.disconnect()
     }
   }, [header, onSection])

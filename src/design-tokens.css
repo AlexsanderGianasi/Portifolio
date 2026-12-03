@@ -7,7 +7,11 @@
   --duration-ui: 180ms;
   --duration-reveal: 480ms;
   --stagger: 65ms;
-  --reveal-distance: .45rem;
+  --scroll-edge-blur: 4px;
+  --scroll-entry-distance: 74px;
+  --scroll-exit-distance: 52px;
+  --scroll-edge-scale: .075;
+  --scroll-quiet-distance: 24px;
   --header-height: 3.8rem;
   --ease: cubic-bezier(.22,.75,.2,1);
   color-scheme: light;

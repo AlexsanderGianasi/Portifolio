@@ -32,8 +32,7 @@ export const homeContent = {
   footerNote: local('Desenvolvido com propósito, qualidade e atenção aos detalhes.', 'Built with purpose, quality, and attention to detail.'),
   rights: local('Todos os direitos reservados.', 'All rights reserved.'),
   top: local('Voltar ao topo', 'Back to top'),
-  pause: local('Pausar faixa de tecnologias', 'Pause technology strip'),
-  play: local('Retomar faixa de tecnologias', 'Resume technology strip'),
+  loopControls: local('Use as setas para percorrer a lista. Pressione Espaço ou toque na faixa para alternar a pausa.', 'Use the arrow keys to browse. Press Space or tap the track to toggle pause.'),
 }
 
 export const pillars = [

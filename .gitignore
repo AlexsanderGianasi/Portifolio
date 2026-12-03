@@ -5,3 +5,10 @@ test-results/
 playwright-report/
 *.local
 /projects/Projeto-Padaria/
+/uploads/*
+!/uploads/README.md
+!/uploads/AGENTS.md
+/docs/project-imports.json.lock
+/docs/project-imports.json.*.tmp
+/docs/project-imports.json
+/docs/project-imports/

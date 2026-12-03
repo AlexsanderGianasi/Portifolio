@@ -1,7 +1,6 @@
 .logo-loop {
   display: flex;
   align-items: center;
-  gap: .55rem;
   border-block: 1px solid var(--line);
   padding: .32rem clamp(.12rem, 2vw, .65rem);
 }
@@ -51,14 +50,8 @@
 .logo-loop-icon { display: inline-flex; align-items: center; color: var(--accent); }
 .logo-loop-icon :is(img, svg) { width: var(--logo-loop-height); height: var(--logo-loop-height); object-fit: contain; }
 [data-theme='dark'] .logo-loop-icon img:is([data-brand='github'], [data-brand='nextdotjs']) { filter: invert(1); }
-.logo-loop-control { min-width: 2.75rem; border-color: var(--line); border-radius: 99px; background: var(--panel); }
-.logo-loop:not(:has([data-loop-enabled])) .logo-loop-control { visibility: hidden; }
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .logo-loop-icon { transition: transform 260ms var(--ease); }
   .logo-loop-list li:hover .logo-loop-icon { transform: scale(1.16); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .logo-loop-control { display: none; }
 }

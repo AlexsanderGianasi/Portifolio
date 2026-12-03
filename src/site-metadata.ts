@@ -1,5 +1,5 @@
 import type { Locale } from './content'
-import { projects } from './portfolio-projects.ts'
+import { projectEntries, projects } from './portfolio-projects.ts'
 import { services } from './commercial.ts'
 
 export const portfolioPages = {
@@ -7,7 +7,7 @@ export const portfolioPages = {
   services: { pt: 'servicos.html', en: 'services.html' },
 } as const
 
-export type PortfolioPage = keyof typeof portfolioPages | 'about' | 'projects' | 'project' | 'service' | 'contact' | 'not-found'
+export type PortfolioPage = keyof typeof portfolioPages | 'about' | 'projects' | 'project' | 'project-technical' | 'service' | 'contact' | 'not-found'
 
 const sections = {
   pt: { about: 'sobre', projects: 'projetos', services: 'servicos', contact: 'contato' },
@@ -17,14 +17,15 @@ const sections = {
 export function portfolioHref(page: PortfolioPage, locale: Locale, slug?: string) {
   if (page === 'home') return locale === 'pt' ? './' : './en.html'
   if (page === 'not-found') return locale === 'pt' ? './404.html' : './en/404.html'
+  if (page === 'project-technical') return `./${sections[locale].projects}/${slug}/${locale === 'pt' ? 'tecnica' : 'technical'}/`
   if (page === 'project' || page === 'service') return `./${sections[locale][page === 'project' ? 'projects' : 'services']}/${slug}/`
   return `./${sections[locale][page]}/`
 }
 
-export const expandedRoutes = (['pt', 'en'] as const).flatMap((locale) => {
+export const getExpandedRoutes = (review = false) => (['pt', 'en'] as const).flatMap((locale) => {
   const items: { page: PortfolioPage; slug?: string }[] = [
     { page: 'about' }, { page: 'projects' }, { page: 'services' }, { page: 'contact' }, { page: 'not-found' },
-    ...projects.map(({ slug }) => ({ page: 'project' as const, slug })),
+    ...(review ? projectEntries : projects).flatMap(({ slug }) => [{ page: 'project' as const, slug }, { page: 'project-technical' as const, slug }]),
     ...services.map(({ slug }) => ({ page: 'service' as const, slug })),
   ]
   return items.map(({ page, slug }) => {
@@ -33,6 +34,8 @@ export const expandedRoutes = (['pt', 'en'] as const).flatMap((locale) => {
     return { page, slug, locale, path, base, file: path.endsWith('/') ? `${path}index.html` : path }
   })
 })
+
+export const expandedRoutes = getExpandedRoutes()
 
 export const siteMetadata = {
   pt: {
@@ -60,14 +63,22 @@ const serviceMetadata = {
   },
 } as const
 
-export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: string) {
+export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: string, review = false) {
   const metadata = siteMetadata[locale]
   if (page === 'home') return metadata
   if (page === 'services') return { ...metadata, ...serviceMetadata[locale] }
-  const entity = page === 'project' ? projects.find((item) => item.slug === slug) : services.find((item) => item.slug === slug)
-  if (entity && (page === 'project' || page === 'service')) {
-    const title = typeof entity.title === 'string' ? entity.title : entity.title[locale]
-    return { ...metadata, title: `${title} | Alex Gianasi`, description: entity.description[locale] }
+  if (page === 'project' || page === 'project-technical') {
+    const project = (review ? projectEntries : projects).find((item) => item.slug === slug)
+    if (!project) return metadata
+    const technical = page === 'project-technical'
+    const suffix = technical ? (locale === 'pt' ? 'Estudo técnico' : 'Technical case study') : (locale === 'pt' ? 'Projetos' : 'Projects')
+    const description = technical ? project.caseStudy?.technical?.[locale] ?? project.technical?.[0]?.text?.[locale] ?? project.fullDescription[locale] : project.description[locale]
+    return { ...metadata, title: `${project.title} | ${suffix} — Alex Gianasi`, description,
+      image: project.image, imageAlt: project.image?.alt[locale] ?? metadata.imageAlt }
+  }
+  if (page === 'service') {
+    const service = services.find((item) => item.slug === slug)
+    return service ? { ...metadata, title: `${service.title[locale]} | Alex Gianasi`, description: service.description[locale] } : metadata
   }
   const labels = {
     about: { pt: 'Sobre mim', en: 'About me' },
@@ -75,7 +86,6 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
     contact: { pt: 'Contato', en: 'Contact' },
     'not-found': { pt: 'Página não encontrada', en: 'Page not found' },
   }
-  if (page === 'project' || page === 'service') return metadata
   return { ...metadata, title: `${labels[page][locale]} | Alex Gianasi` }
 }
 

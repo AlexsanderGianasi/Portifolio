@@ -10,6 +10,8 @@ import './premium.css'
 import './motion.css'
 import './loading-screen.css'
 import './logo-loop.css'
+import './scroll-reveal.css'
+import './project-presentation.css'
 
 const root = document.getElementById('root')
 const locale = document.documentElement.lang === 'en' ? 'en' : 'pt'

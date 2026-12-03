@@ -5,11 +5,18 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "pnpm run typecheck && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node scripts/render.mjs",
+    "build": "pnpm run typecheck && pnpm projects:validate && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node scripts/render.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "projects:scan": "node scripts/projects.mjs scan",
+    "projects:status": "node scripts/projects.mjs status",
+    "projects:validate": "node scripts/projects.mjs validate",
+    "projects:watch": "node scripts/projects.mjs watch",
+    "projects:record": "node scripts/projects.mjs record",
+    "projects:review": "vite --mode review --host 127.0.0.1",
+    "test:projects": "node --test tests/project-import.test.mjs tests/project-publish.test.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

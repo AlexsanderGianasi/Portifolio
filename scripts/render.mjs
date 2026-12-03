@@ -1,5 +1,5 @@
-import { cp, mkdir, readFile, writeFile } from 'node:fs/promises'
-import { escapeHtml, expandedRoutes, getSiteMetadata, person, portfolioHref, portfolioPages, render, renderDemos, shareImage, siteMetadata, staticAssets } from '../.prerender/prerender.js'
+import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
+import { escapeHtml, expandedRoutes, getSiteMetadata, person, portfolioHref, portfolioPages, projects, render, renderDemos, shareImage, siteMetadata, staticAssets } from '../.prerender/prerender.js'
 
 const dist = new URL('../dist/', import.meta.url)
 const source = new URL('../', import.meta.url)
@@ -10,7 +10,24 @@ const routes = expandedRoutes.map(({ page, locale, file, slug, base }) => ({ kin
 for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...routes]) {
   const page = new URL(file, dist)
   const template = templates[templateFile ?? file]
-  const { title, description, socialLocale, imageAlt } = getSiteMetadata(kind, locale, slug)
+  const { title, description, socialLocale, imageAlt, image } = getSiteMetadata(kind, locale, slug)
+  const cover = image ?? shareImage
+  const project = (kind === 'project' || kind === 'project-technical') && projects.find((item) => item.slug === slug && item.published)
+  const structured = project ? {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': kind === 'project-technical' ? 'TechArticle' : 'CreativeWork',
+        name: project.title, description, inLanguage: locale === 'pt' ? 'pt-BR' : 'en', keywords: project.technologies,
+        ...(project.createdAt && { dateCreated: project.createdAt }),
+        ...(project.updatedAt && { dateModified: project.updatedAt }),
+        ...(site && { url: new URL(portfolioHref(kind, locale, slug), site).href, image: new URL(cover.src, site).href }),
+      },
+      ...(site ? [{ '@type': 'BreadcrumbList', itemListElement: [
+        ['home', locale === 'pt' ? 'Início' : 'Home'], ['projects', locale === 'pt' ? 'Projetos' : 'Projects'], [kind, project.title],
+      ].map(([page, name], index) => ({ '@type': 'ListItem', position: index + 1, name, item: new URL(portfolioHref(page, locale, slug), site).href })) }] : []),
+    ],
+  } : { ...person, ...(site && { url: site.href }) }
   const html = render(locale, kind, slug)
   const canonical = site && new URL(portfolioHref(kind, locale, slug), site).href
   const alternates = site && kind !== 'not-found' ? [
@@ -19,11 +36,11 @@ for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...r
     `<link rel="alternate" hreflang="en" href="${escapeHtml(new URL(portfolioHref(kind, 'en', slug), site).href)}">`,
     `<link rel="alternate" hreflang="x-default" href="${escapeHtml(new URL(portfolioHref(kind, 'pt', slug), site).href)}">`,
     `<meta property="og:url" content="${escapeHtml(canonical)}">`,
-    `<meta property="og:image" content="${escapeHtml(new URL(shareImage.src, site).href)}">`,
-    `<meta property="og:image:width" content="${shareImage.width}">`,
-    `<meta property="og:image:height" content="${shareImage.height}">`,
+    `<meta property="og:image" content="${escapeHtml(new URL(cover.src, site).href)}">`,
+    `<meta property="og:image:width" content="${cover.width}">`,
+    `<meta property="og:image:height" content="${cover.height}">`,
     `<meta property="og:image:alt" content="${escapeHtml(imageAlt)}">`,
-    `<meta name="twitter:card" content="summary">`,
+    `<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}">`,
   ].join('\n    ') : ''
   const metadata = [
     `<meta property="og:type" content="website">`,
@@ -32,7 +49,7 @@ for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...r
     `<meta property="og:locale:alternate" content="${siteMetadata[locale === 'en' ? 'pt' : 'en'].socialLocale}">`,
     `<meta property="og:title" content="${escapeHtml(title)}">`,
     `<meta property="og:description" content="${escapeHtml(description)}">`,
-    `<script type="application/ld+json">${JSON.stringify({ ...person, ...(site && { url: site.href }) })}</script>`,
+    `<script type="application/ld+json">${JSON.stringify(structured).replace(/</g, '\\u003c')}</script>`,
     alternates,
   ].join('\n    ')
   if (!template.includes('<div id="root"></div>') || !template.includes('<!-- metadata -->')) {
@@ -66,4 +83,18 @@ for (const { path, html } of renderDemos()) {
   const template = await readFile(page, 'utf8')
   if (!template.includes('<div id="root"></div>')) throw new Error(`Prerender placeholder missing from ${path}`)
   await writeFile(page, template.replace('<div id="root"></div>', () => `<div id="root" data-prerendered="true">${html}</div>`))
+}
+
+// The imported Next.js export already targets /projects/padaria at the domain root.
+if (site && site.pathname !== '/') {
+  const relativePath = 'projects/padaria'
+  const demo = new URL(relativePath + '/', dist)
+  const mount = new URL(relativePath, site).pathname
+  for (const file of await readdir(demo, { recursive: true })) {
+    if (!/\.(?:html|js|txt|css)$/.test(file)) continue
+    const path = new URL(file.replaceAll('\\', '/'), demo)
+    const content = await readFile(path, 'utf8')
+    const rebased = content.replaceAll('/' + relativePath, () => mount)
+    if (content !== rebased) await writeFile(path, rebased)
+  }
 }

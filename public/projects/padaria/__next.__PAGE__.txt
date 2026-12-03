@@ -1,0 +1,14 @@
+1:"$Sreact.fragment"
+2:I[62184,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"PortfolioMotion"]
+3:I[63780,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"Navbar"]
+4:I[98924,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"HeroSection"]
+5:I[4008,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"AboutSection"]
+6:I[74653,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"ProductsSection"]
+7:I[51936,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"PromoSection"]
+8:I[42121,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"GallerySection"]
+9:I[9785,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"ContactSection"]
+a:I[76841,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js","/projects/padaria/_next/static/chunks/019heu8t6_-b_.js"],"Footer"]
+b:I[97367,["/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js","/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js"],"OutletBoundary"]
+c:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":[false,["$","main",null,{"className":"custom-cursor","children":[["$","div",null,{"className":"fixed bottom-3 left-3 z-[60] rounded-lg bg-foreground px-3 py-2 text-sm text-background","children":"Demonstração de portfólio"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],false,["$","$L7",null,{}],false,["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{}],false]}]]}],[["$","script","script-0",{"src":"/projects/padaria/_next/static/chunks/019heu8t6_-b_.js","async":true}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"iUupTJcewW4iLgJ166BTh"}
+d:null

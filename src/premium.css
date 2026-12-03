@@ -127,6 +127,58 @@
 .catalog-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); align-items: end; gap: .62rem; margin-block: 1.35rem .55rem; padding: 1rem; background: var(--surface); border-radius: var(--radius); }
 .catalog-controls label { display: grid; gap: .2rem; font-size: .86rem; font-weight: 650; }
 .catalog-controls input, .catalog-controls select { width: 100%; min-height: 2.75rem; padding: .38rem .55rem; border: 1px solid var(--control); border-radius: .6rem; color: var(--text); background: var(--panel); font: inherit; }
+.catalog-controls label:has(select) { position: relative; min-width: 0; }
+.catalog-controls label:has(select)::after {
+  position: absolute;
+  inset-inline-end: .8rem;
+  inset-block-end: 1.18rem;
+  width: .43rem;
+  height: .43rem;
+  border-inline-end: 2px solid currentColor;
+  border-block-end: 2px solid currentColor;
+  color: var(--accent);
+  rotate: 45deg;
+  pointer-events: none;
+  content: '';
+}
+.catalog-controls select {
+  appearance: none;
+  min-width: 0;
+  padding-inline: .7rem 2rem;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  transition: border-color var(--duration-ui);
+}
+.catalog-controls select:is(:hover, :focus-visible) { border-color: var(--accent); }
+.catalog-controls option { color: var(--text); background: var(--panel); }
+
+@supports (appearance: base-select) and selector(::picker(select)) {
+  .catalog-controls select, .catalog-controls select::picker(select) { appearance: base-select; }
+  .catalog-controls select::picker-icon { display: none; }
+  .catalog-controls label:has(select:open)::after { rotate: 225deg; inset-block-end: 1rem; }
+  .catalog-controls select:open { border-color: var(--accent); }
+  .catalog-controls select::picker(select) {
+    max-block-size: min(18rem, 45dvh);
+    margin-block: .4rem;
+    padding: .3rem;
+    border: 1px solid var(--control);
+    border-radius: .75rem;
+    color: var(--text);
+    background: var(--panel);
+    box-shadow: var(--shadow-overlay);
+    overscroll-behavior: contain;
+  }
+  .catalog-controls option {
+    min-height: 2.75rem;
+    padding: .45rem .65rem;
+    border-radius: .45rem;
+    cursor: pointer;
+    white-space: normal;
+  }
+  .catalog-controls option:checked { color: var(--accent); background: var(--raised); }
+  .catalog-controls option:is(:hover, :focus-visible) { color: var(--accent-ink); background: var(--accent-fill); }
+  .catalog-controls option::checkmark { order: 1; margin-inline-start: auto; }
+}
 .filter-results { margin-bottom: .62rem; }
 .detail-page { display: grid; gap: .6rem; }
 .detail-page > .text-link { width: fit-content; }
@@ -154,10 +206,8 @@
 .campaign { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .8rem; margin-top: 1rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); }
 .campaign > div { display: grid; gap: .3rem; justify-items: start; }
 .campaign img { width: min(100%, 19rem); object-fit: contain; }
-@keyframes soft-reveal { from { opacity: .78; transform: translateY(var(--reveal-distance)); } to { opacity: 1; transform: none; } }
 @keyframes code-float { 50% { translate: 0 -.34rem; } }
 @media (prefers-reduced-motion: no-preference) {
-  .is-revealed { animation: soft-reveal var(--duration-reveal) var(--ease); }
 }
 @media (min-width: 35rem) {
   .indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); }

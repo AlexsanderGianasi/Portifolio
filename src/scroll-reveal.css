@@ -1,0 +1,61 @@
+@media (prefers-reduced-motion: no-preference) {
+  [data-scroll-reveal][data-reveal-edge] {
+    --reveal-distance: var(--scroll-entry-distance);
+    --reveal-direction: 1;
+    --reveal-blur: var(--scroll-edge-blur);
+    --reveal-opacity-loss: .92;
+    --reveal-scale-loss: var(--scroll-edge-scale);
+    opacity: calc(1 - max(0, var(--reveal-strength)) * var(--reveal-opacity-loss));
+    translate: 0 calc(var(--reveal-strength) * var(--reveal-distance) * var(--reveal-direction));
+    scale: calc(1 - var(--reveal-strength) * var(--reveal-scale-loss));
+  }
+  /* Short headlines carry the blur so image and card surfaces remain cheap to animate. */
+  :is(h1, h2)[data-scroll-reveal='quiet'][data-reveal-edge]:not(:focus-within),
+  .section-heading[data-reveal-edge]:not(:focus-within) > h2,
+  .hero-copy[data-reveal-edge]:not(:focus-within, :has(.hero-actions:hover)) > h1,
+  [data-scroll-reveal='cta'][data-reveal-edge]:not(:focus-within) h2 {
+    filter: blur(calc(max(0, var(--reveal-strength)) * var(--reveal-blur)));
+  }
+  [data-scroll-reveal][data-reveal-edge='top'] {
+    --reveal-distance: var(--scroll-exit-distance);
+    --reveal-direction: -1;
+  }
+  [data-scroll-reveal='quiet'][data-reveal-edge],
+  [data-scroll-reveal='hero'][data-reveal-edge] {
+    --reveal-blur: calc(var(--scroll-edge-blur) * .54);
+    --reveal-distance: var(--scroll-quiet-distance);
+    --reveal-opacity-loss: .68;
+    --reveal-scale-loss: 0;
+  }
+  [data-scroll-reveal='footer'][data-reveal-edge] {
+    --reveal-opacity-loss: .17;
+    translate: none;
+    scale: none;
+  }
+  [data-scroll-reveal='cta'][data-reveal-edge] { --reveal-opacity-loss: .85; }
+  [data-scroll-reveal][data-reveal-edge]:focus-within,
+  .hero-copy[data-reveal-edge]:has(.hero-actions:hover),
+  .project-card[data-reveal-edge][data-pointing] {
+    opacity: 1;
+    translate: none;
+    scale: none;
+  }
+}
+
+@media (max-width: 63.99rem) {
+  :root {
+    --scroll-edge-blur: 3.5px;
+    --scroll-entry-distance: 56px;
+    --scroll-exit-distance: 38px;
+    --scroll-quiet-distance: 20px;
+  }
+}
+@media (max-width: 47.99rem) {
+  :root {
+    --scroll-edge-blur: 1.8px;
+    --scroll-entry-distance: 42px;
+    --scroll-exit-distance: 30px;
+    --scroll-edge-scale: .045;
+    --scroll-quiet-distance: 16px;
+  }
+}

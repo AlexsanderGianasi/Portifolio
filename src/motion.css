@@ -125,6 +125,7 @@
 }
 
 @keyframes text-rise { from { opacity: .72; translate: 0 .38em; } }
+@keyframes page-entry-reveal { from { clip-path: inset(8% 0 0); } to { clip-path: inset(0); } }
 @keyframes orbit-draw { from { stroke-dasharray: 67 33; stroke-dashoffset: 33; } to { stroke-dasharray: 100 0; stroke-dashoffset: 0; } }
 @keyframes hover-light { 50% { opacity: .52; scale: .92; } }
 @keyframes status-pulse { 45% { opacity: .36; scale: 1.45; } 75%, 100% { opacity: 0; scale: 1.9; } }
@@ -160,7 +161,7 @@
   .hero[data-pointing] .hero-visual :is(img,.availability,.hero-code),
   .hero[data-pointing] .hero-visual::before,
   .hero[data-pointing] :is(.hero-orbit,.hero-ambient-light) { transition: none; }
-  .hero-visual .hero-code, .about.is-revealed .hero-code,
+  .hero-visual .hero-code, .about-photo .hero-code,
   .hero-visual .availability { animation: code-float var(--motion-float) ease-in-out infinite; }
   .hero-visual .availability { animation-delay: -2.2s; }
   [data-home-entry] .hero-visual .availability {
@@ -182,13 +183,8 @@
   :is(.campaign,.site-footer)::before { animation: hover-light var(--motion-ambient) ease-in-out infinite; }
   .plan-card[data-recommended='true']::before { animation: border-breathe var(--motion-ambient) ease-in-out infinite; }
   .scroll-cue svg:last-child { animation: code-float 3.4s ease-in-out infinite; }
-  [data-page-entry] > :is(h1,p,.detail-actions,.case-cover-frame) { animation: text-rise var(--duration-reveal) var(--ease); }
-  .is-revealed :is(.project-card,.capability,.case-study > div,.project-gallery img,.about-highlights li,.service-card,.plan-card) {
-    animation: text-rise var(--duration-reveal) var(--ease) var(--item-delay, 0ms) backwards;
-  }
-  :is(.project-card,.capability,.case-study > div,.project-gallery img,.about-highlights li,.service-card,.plan-card):nth-child(2) { --item-delay: var(--stagger); }
-  :is(.project-card,.capability,.case-study > div,.project-gallery img,.about-highlights li,.service-card,.plan-card):nth-child(3) { --item-delay: calc(var(--stagger) * 2); }
-  :is(.project-card,.capability,.case-study > div,.project-gallery img,.about-highlights li,.service-card,.plan-card):nth-child(4) { --item-delay: calc(var(--stagger) * 3); }
+  [data-page-entry] > :is(h1,p,.case-cover-frame) { animation: page-entry-reveal var(--duration-reveal) var(--ease); }
+  [data-page-entry] > .detail-actions { animation: text-rise var(--duration-reveal) var(--ease); }
   .form-spinner { animation: spin-feedback .8s linear infinite; }
   .feedback:not([data-status='idle']) span { animation: appear var(--duration-ui) var(--ease); }
   .faq details[open] > p, .comparison[open] > dl { animation: appear var(--duration-ui) var(--ease); }
@@ -261,23 +257,6 @@
     content: '';
   }
 }
-.project-filters[data-marker] { position: relative; isolation: isolate; }
-.project-filters[data-marker]::before {
-  position: absolute;
-  z-index: 1;
-  inset: 0 auto auto 0;
-  width: 100px;
-  height: 2px;
-  background: #b991ff;
-  clip-path: inset(0 12% round 2px);
-  translate: var(--marker-x) calc(var(--marker-y) + var(--marker-height) - 5px);
-  scale: var(--marker-scale) 1;
-  transform-origin: left center;
-  pointer-events: none;
-  transition: translate var(--motion-hover) var(--ease), scale var(--motion-hover) var(--ease);
-  content: '';
-}
-
 @media (max-width: 56.99rem) and (prefers-reduced-motion: no-preference) {
   html[data-motion-observed] .main-nav { opacity: 0; transform: translateY(-.3rem); transition: opacity var(--duration-ui), transform var(--duration-ui), display var(--duration-ui) allow-discrete; }
   html[data-motion-observed] .main-nav[data-open='true'] { opacity: 1; transform: none; }

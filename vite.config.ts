@@ -1,8 +1,9 @@
 import { fileURLToPath } from 'node:url'
-import { readFile } from 'node:fs/promises'
-import { resolve } from 'node:path'
+import { realpathSync } from 'node:fs'
+import { readFile, readdir } from 'node:fs/promises'
+import { join, resolve } from 'node:path'
 import { defineConfig } from 'vite'
-import { escapeHtml, expandedRoutes, getSiteMetadata, portfolioPages } from './src/site-metadata.ts'
+import { escapeHtml, getExpandedRoutes, getSiteMetadata, portfolioPages } from './src/site-metadata.ts'
 import { clinic } from './projects/odontoflow/clinic.ts'
 import { themeInitScript } from './src/theme.ts'
 
@@ -28,83 +29,147 @@ const mainPages = (Object.keys(portfolioPages) as (keyof typeof portfolioPages)[
   }))
 ))
 const clinicPage = fileURLToPath(new URL('./projects/odontoflow/index.html', import.meta.url))
-const bakeryPage = fileURLToPath(new URL('./projects/padaria/index.html', import.meta.url))
+const bakeryExport = new URL('./public/projects/padaria/index.html', import.meta.url)
 const normalizePath = (path: string) => path.replaceAll('\\', '/')
-const htmlPaths = new Set([
-  ...Object.values(portfolioPages).flatMap((pages) => Object.values(pages).map((file) => `/${file}`)),
-  ...expandedRoutes.map(({ file }) => `/${file}`),
-  '/projects/odontoflow/index.html', '/projects/padaria/index.html',
-])
+const privateImportPath = /(?:^|\/)uploads(?:\/|$)|(?:^|\/)docs\/(?:project-imports(?:\/|\.json(?:\.|$))|PROJECT_IMPORT_(?:WORKFLOW|PROMPT)\.md$)/i
+const draftModule = '\0portfolio-empty-drafts'
 
-export default defineConfig({
-  appType: 'mpa',
-  base: './',
-  plugins: [{
-    name: 'portfolio-head',
-    configurePreviewServer(server) {
-      return () => {
+async function checkPublic(folder: string) {
+  for (const file of await readdir(folder, { withFileTypes: true })) {
+    const path = join(folder, file.name)
+    if (file.isSymbolicLink() || /^(?:uploads$|\.git$|\.env(?:\.|$))/i.test(file.name) || /\.(?:pem|key|pfx|p12)$/i.test(file.name)) {
+      throw new Error(`Arquivo ou pasta privada em public/: ${file.name}`)
+    }
+    if (file.isDirectory()) await checkPublic(path)
+  }
+}
+
+export default defineConfig(({ mode, command }) => {
+  const review = mode === 'review' && command === 'serve'
+  if (mode === 'review' && command === 'build') throw new Error('O modo de revisão pode ser usado somente no servidor local.')
+  const expandedRoutes = getExpandedRoutes(review)
+  const htmlPaths = new Set([
+    ...Object.values(portfolioPages).flatMap((pages) => Object.values(pages).map((file) => `/${file}`)),
+    ...expandedRoutes.map(({ file }) => `/${file}`),
+    '/projects/odontoflow/index.html', '/projects/padaria/index.html',
+  ])
+
+  return {
+    appType: 'mpa',
+    base: './',
+    server: {
+      host: review ? '127.0.0.1' : undefined,
+      fs: { deny: ['.env', '.env.*', '*.{crt,pem,key,pfx,p12}', '**/.git/**', '**/uploads/**', '**/docs/project-imports/**', '**/docs/project-imports.json*', '**/docs/PROJECT_IMPORT_*.md', ...(!review ? ['**/src/project-drafts.ts'] : [])] },
+    },
+    plugins: [{
+      name: 'portfolio-head',
+      enforce: 'pre',
+      async buildStart() {
+        if (command === 'build') await checkPublic(fileURLToPath(new URL('./public/', import.meta.url)))
+      },
+      resolveId(id) {
+        if (!review && id === './project-drafts.ts') return draftModule
+      },
+      load(id) {
+        if (id === draftModule) return 'export const projectDrafts = []'
+        const path = normalizePath(id.split('?')[0])
+        let real = path
+        if (!path.includes('/node_modules/')) {
+          try { real = normalizePath(realpathSync(path)) } catch { /* virtual modules have no file path */ }
+        }
+        if (privateImportPath.test(path) || privateImportPath.test(real)) this.error('O material privado de importação não pode fazer parte do site.')
+      },
+      configurePreviewServer(server) {
+        return () => {
+          server.middlewares.use(async (request, response, next) => {
+            if (request.method !== 'GET' || !request.headers.accept?.includes('text/html')) return next()
+            const path = new URL(request.url ?? '/', 'http://localhost').pathname
+            if (htmlPaths.has(path)) return next()
+            try {
+              const page = await readFile(resolve(server.config.root, server.config.build.outDir, '404.html'))
+              response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end(page)
+            } catch {
+              next()
+            }
+          })
+        }
+      },
+      configureServer(server) {
         server.middlewares.use(async (request, response, next) => {
-          if (request.method !== 'GET' || !request.headers.accept?.includes('text/html')) return next()
-          const path = new URL(request.url ?? '/', 'http://localhost').pathname
-          if (htmlPaths.has(path)) return next()
+          if (review) {
+            if (!['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(request.socket.remoteAddress ?? '')) {
+              response.writeHead(403).end()
+              return
+            }
+            response.setHeader('X-Robots-Tag', 'noindex, nofollow')
+          }
+          let path: string
+          try { path = normalizePath(decodeURIComponent(new URL(request.url ?? '/', 'http://localhost').pathname)).slice(1) }
+          catch { response.writeHead(400).end(); return }
+          if (privateImportPath.test(path) || (!review && /(?:^|\/)project-drafts\.ts$/i.test(path))) {
+            response.writeHead(404).end()
+            return
+          }
+          if (path === 'projects/padaria') {
+            response.writeHead(308, { Location: '/projects/padaria/' }).end()
+            return
+          }
+          if (path === 'projects/padaria/' || path === 'projects/padaria/index.html') {
+            try {
+              const html = await readFile(bakeryExport)
+              response.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }).end(html)
+            } catch (error) {
+              next(error)
+            }
+            return
+          }
+          const route = expandedRoutes.find((item) => item.path === path || item.path === `${path}/` || item.file === path)
+          if (!route) return next()
+          if (route.path === `${path}/`) {
+            response.writeHead(308, { Location: `/${route.path}` }).end()
+            return
+          }
           try {
-            const page = await readFile(resolve(server.config.root, server.config.build.outDir, '404.html'))
-            response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end(page)
-          } catch {
-            next()
+            const file = portfolioPages.home[route.locale]
+            const template = await readFile(new URL(`./${file}`, import.meta.url), 'utf8')
+            const metadata = getSiteMetadata(route.page, route.locale, route.slug, review)
+            const html = await server.transformIndexHtml(`/${file}`, template)
+            response.writeHead(route.page === 'not-found' ? 404 : 200, { 'Content-Type': 'text/html; charset=utf-8' })
+            response.end(html
+              .replace('<head>', `<head><base href="${route.base}">`)
+              .replace('<body>', `<body data-page="${route.page}"${route.slug ? ` data-slug="${escapeHtml(route.slug)}"` : ''}>`)
+              .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(metadata.title)}</title>`)
+              .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeHtml(metadata.description)}">`))
+          } catch (error) {
+            next(error)
           }
         })
-      }
-    },
-    configureServer(server) {
-      server.middlewares.use(async (request, response, next) => {
-        const path = new URL(request.url ?? '/', 'http://localhost').pathname.slice(1)
-        const route = expandedRoutes.find((item) => item.path === path || item.path === `${path}/` || item.file === path)
-        if (!route) return next()
-        if (route.path === `${path}/`) {
-          response.writeHead(308, { Location: `/${route.path}` }).end()
-          return
+      },
+      transformIndexHtml(html, { filename }) {
+        const path = normalizePath(filename)
+        if (path === normalizePath(clinicPage)) return {
+          html: html
+            .replace('__CLINIC_NAME__', () => escapeHtml(clinic.name))
+            .replace('__CLINIC_DESCRIPTION__', () => escapeHtml(clinic.description))
+            .replace('__CLINIC_BACKGROUND__', () => escapeHtml(clinic.colors.background)),
+          tags: [{ tag: 'link', attrs: { rel: 'icon', type: 'image/svg+xml', href: clinic.brand.logo }, injectTo: 'head' }],
         }
-        try {
-          const file = portfolioPages.home[route.locale]
-          const template = await readFile(new URL(`./${file}`, import.meta.url), 'utf8')
-          const metadata = getSiteMetadata(route.page, route.locale, route.slug)
-          const html = await server.transformIndexHtml(`/${file}`, template)
-          response.writeHead(route.page === 'not-found' ? 404 : 200, { 'Content-Type': 'text/html; charset=utf-8' })
-          response.end(html
-            .replace('<head>', `<head><base href="${route.base}">`)
-            .replace('<body>', `<body data-page="${route.page}"${route.slug ? ` data-slug="${escapeHtml(route.slug)}"` : ''}>`)
-            .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(metadata.title)}</title>`)
-            .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeHtml(metadata.description)}">`))
-        } catch (error) {
-          next(error)
+        const entry = mainPages.find((item) => path === normalizePath(item.path))
+        if (!entry) return html
+        const metadata = getSiteMetadata(entry.page, entry.locale)
+        return {
+          html: html
+            .replace('__PORTFOLIO_TITLE__', () => escapeHtml(metadata.title))
+            .replace('__PORTFOLIO_DESCRIPTION__', () => escapeHtml(metadata.description)),
+          tags: [{ tag: 'script', children: `${themeInitScript}\n${loaderInitScript}`, injectTo: 'head' }],
         }
-      })
+      },
+    }],
+    build: {
+      rolldownOptions: { input: {
+        ...Object.fromEntries(mainPages.map(({ page, locale, path }) => [`${page}-${locale}`, path])),
+        odontoflow: clinicPage,
+      } },
     },
-    transformIndexHtml(html, { filename }) {
-      const path = normalizePath(filename)
-      if (path === normalizePath(clinicPage)) return {
-        html: html
-          .replace('__CLINIC_NAME__', () => escapeHtml(clinic.name))
-          .replace('__CLINIC_DESCRIPTION__', () => escapeHtml(clinic.description))
-          .replace('__CLINIC_BACKGROUND__', () => escapeHtml(clinic.colors.background)),
-        tags: [{ tag: 'link', attrs: { rel: 'icon', type: 'image/svg+xml', href: clinic.brand.logo }, injectTo: 'head' }],
-      }
-      const entry = mainPages.find((item) => path === normalizePath(item.path))
-      if (!entry) return html
-      const metadata = getSiteMetadata(entry.page, entry.locale)
-      return {
-        html: html
-          .replace('__PORTFOLIO_TITLE__', () => escapeHtml(metadata.title))
-          .replace('__PORTFOLIO_DESCRIPTION__', () => escapeHtml(metadata.description)),
-        tags: [{ tag: 'script', children: `${themeInitScript}\n${loaderInitScript}`, injectTo: 'head' }],
-      }
-    },
-  }],
-  build: {
-    rolldownOptions: { input: {
-      ...Object.fromEntries(mainPages.map(({ page, locale, path }) => [`${page}-${locale}`, path])),
-      padaria: bakeryPage, odontoflow: clinicPage,
-    } },
-  },
+  }
 })

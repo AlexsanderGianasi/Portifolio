@@ -38,7 +38,7 @@ export function CampaignBanner({ locale }: { locale: Locale }) {
   const { image, title, description, terms, cta, discount, offerPrice, countdown, end } = campaign
   const seconds = Math.max(0, Math.ceil((Date.parse(end) - now) / 1000))
   const clock = [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60, seconds % 60].map((value) => String(value).padStart(2, '0')).join(':')
-  return <section className="wrap campaign" aria-labelledby="campaign-title" data-motion-pointer="spotlight" data-atmosphere={campaign.atmosphere} data-reveal data-ambient>
+  return <section className="wrap campaign" aria-labelledby="campaign-title" data-motion-pointer="spotlight" data-atmosphere={campaign.atmosphere} data-scroll-reveal="cta" data-ambient>
     <div>
       <h2 id="campaign-title">{title[locale]}</h2><p>{description[locale]}</p>
       {discount && <strong>{discount[locale]}</strong>}

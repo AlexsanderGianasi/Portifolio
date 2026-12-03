@@ -1,5 +1,5 @@
 // Horizontal LogoLoop adaptation based on the React Bits source supplied with the request.
-import { useEffect, useRef } from 'react'
+import { useEffect, useId, useRef } from 'react'
 import type { CSSProperties, ReactNode } from 'react'
 
 export type LogoItem = { title: string; node: ReactNode }
@@ -7,17 +7,17 @@ export type LogoItem = { title: string; node: ReactNode }
 type LogoLoopProps = {
   logos: readonly LogoItem[]
   ariaLabel: string
-  paused: boolean
+  controlsHint: string
   speed?: number
   logoHeight?: number
   gap?: number
 }
 
-export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24, gap = 32 }: LogoLoopProps) {
+export function LogoLoop({ logos, ariaLabel, controlsHint, speed = 42, logoHeight = 24, gap = 32 }: LogoLoopProps) {
   const viewport = useRef<HTMLDivElement>(null)
   const track = useRef<HTMLDivElement>(null)
   const first = useRef<HTMLUListElement>(null)
-  const controller = useRef<((paused: boolean) => void) | null>(null)
+  const hint = useId()
 
   useEffect(() => {
     const region = viewport.current
@@ -31,13 +31,12 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
     let duration = 0
     let visible = !('IntersectionObserver' in window)
     let hovering = false
-    let focused = false
     let stopped = false
     let glide = 0
-    let drag: { id: number; x: number; time: number; velocity: number } | undefined
+    let drag: { id: number; x: number; time: number; velocity: number; startX: number; moved: boolean } | undefined
 
     const sync = () => {
-      if (animation && visible && !document.hidden && !stopped && !hovering && !focused && !drag && !glide) animation.play()
+      if (animation && visible && !document.hidden && !stopped && !hovering && !region.matches(':focus-visible') && !drag && !glide) animation.play()
       else animation?.pause()
     }
 
@@ -49,9 +48,13 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
       duration = distance * millisecondsPerPixel
       if (motion.matches || duration <= 0 || typeof strip.animate !== 'function') {
         region.removeAttribute('data-loop-enabled')
+        region.removeAttribute('aria-describedby')
+        region.removeAttribute('aria-keyshortcuts')
         return
       }
       region.setAttribute('data-loop-enabled', '')
+      region.setAttribute('aria-describedby', hint)
+      region.setAttribute('aria-keyshortcuts', 'Space ArrowLeft ArrowRight')
       region.scrollLeft = 0
       animation = strip.animate(
         [{ transform: 'translateX(0)' }, { transform: `translateX(-${distance}px)` }],
@@ -74,12 +77,10 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
 
     const enter = (event: PointerEvent) => { if (event.pointerType === 'mouse') { hovering = true; sync() } }
     const leave = () => { hovering = false; sync() }
-    const focus = () => { focused = true; sync() }
-    const blur = () => { focused = false; sync() }
     const down = (event: PointerEvent) => {
       if (!animation || event.button !== 0 || !event.isPrimary) return
       stopGlide()
-      drag = { id: event.pointerId, x: event.clientX, time: event.timeStamp, velocity: 0 }
+      drag = { id: event.pointerId, x: event.clientX, time: event.timeStamp, velocity: 0, startX: event.clientX, moved: false }
       region.setPointerCapture(event.pointerId)
       region.setAttribute('data-dragging', '')
       sync()
@@ -88,16 +89,21 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
       if (!drag || drag.id !== event.pointerId) return
       const delta = drag.x - event.clientX
       const elapsed = Math.max(1, event.timeStamp - drag.time)
-      drag = { id: drag.id, x: event.clientX, time: event.timeStamp, velocity: Math.max(-1.6, Math.min(1.6, delta / elapsed)) }
+      drag.moved ||= Math.abs(drag.startX - event.clientX) > 6
+      drag.x = event.clientX
+      drag.time = event.timeStamp
+      drag.velocity = Math.max(-1.6, Math.min(1.6, delta / elapsed))
       shift(delta)
     }
     const end = (event: PointerEvent) => {
       if (!drag || drag.id !== event.pointerId) return
+      const tap = event.type === 'pointerup' && event.pointerType === 'touch' && !drag.moved
       let velocity = event.type === 'pointerup' && event.timeStamp - drag.time < 75 ? drag.velocity : 0
       drag = undefined
       region.removeAttribute('data-dragging')
       if (region.hasPointerCapture(event.pointerId)) region.releasePointerCapture(event.pointerId)
-      if (!stopped && Math.abs(velocity) > .08) {
+      if (tap) stopped = !stopped
+      else if (!stopped && Math.abs(velocity) > .08) {
         let previous = performance.now()
         const step = (now: number) => {
           const elapsed = Math.min(32, now - previous)
@@ -113,15 +119,16 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
     }
 
     const key = (event: KeyboardEvent) => {
+      if (animation && event.key === ' ') {
+        event.preventDefault()
+        if (!event.repeat) stopped = !stopped
+        stopGlide()
+        sync()
+        return
+      }
       if (!animation || (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight')) return
       event.preventDefault()
       shift(event.key === 'ArrowRight' ? 72 : -72)
-    }
-
-    controller.current = (next) => {
-      stopped = next
-      if (stopped) stopGlide()
-      sync()
     }
 
     const observer = 'IntersectionObserver' in window ? new IntersectionObserver(([entry]) => {
@@ -144,12 +151,11 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
     region.addEventListener('pointerup', end)
     region.addEventListener('pointercancel', end)
     region.addEventListener('lostpointercapture', end)
-    region.addEventListener('focus', focus)
-    region.addEventListener('blur', blur)
+    region.addEventListener('focus', sync)
+    region.addEventListener('blur', sync)
     region.addEventListener('keydown', key)
 
     return () => {
-      controller.current = null
       stopGlide()
       animation?.cancel()
       observer?.disconnect()
@@ -164,19 +170,16 @@ export function LogoLoop({ logos, ariaLabel, paused, speed = 42, logoHeight = 24
       region.removeEventListener('pointerup', end)
       region.removeEventListener('pointercancel', end)
       region.removeEventListener('lostpointercapture', end)
-      region.removeEventListener('focus', focus)
-      region.removeEventListener('blur', blur)
+      region.removeEventListener('focus', sync)
+      region.removeEventListener('blur', sync)
       region.removeEventListener('keydown', key)
     }
-  }, [logos, speed])
-
-  useEffect(() => {
-    controller.current?.(paused)
-  }, [paused, logos, speed])
+  }, [hint, logos, speed])
 
   const css = { '--logo-loop-height': `${logoHeight}px`, '--logo-loop-gap': `${gap}px` } as CSSProperties
   return (
     <div className="logo-loop-viewport" ref={viewport} tabIndex={0} role="group" aria-label={ariaLabel} style={css}>
+      <span className="visually-hidden" id={hint}>{controlsHint}</span>
       <div className="logo-loop-track" ref={track}>
         {[false, true].map((duplicate) => (
           <ul className="logo-loop-list" ref={duplicate ? undefined : first} key={String(duplicate)} aria-hidden={duplicate || undefined} role="list">
