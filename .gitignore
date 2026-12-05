@@ -1,4 +1,5 @@
 node_modules/
+/.vite-review/
 dist/
 .prerender/
 test-results/

@@ -1,8 +1,10 @@
 import { useEffect } from 'react'
 import type { RefObject } from 'react'
 import { bindPointerMotion } from './pointer-motion'
+import { bindVariableProximity } from './variable-proximity'
 import { createScrollReveal, scrollRevealSelector } from './scroll-reveal'
 import { bindSmoothWheel } from './smooth-wheel'
+import { createJourneyProgress } from './journey-progress'
 
 const sectionIds = ['portfolio', 'about', 'skills', 'featured-services', 'contact']
 
@@ -29,7 +31,7 @@ export function useMotionMarker(ref: RefObject<HTMLElement | null>, state: strin
   }, [ref, state, selector])
 }
 
-export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSection?: (id: string) => void) {
+export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSection?: (id: string) => void, nativeScroll = false) {
   useEffect(() => {
     const bar = header.current
     if (!bar) return
@@ -39,7 +41,9 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
     const large = matchMedia('(min-width: 48rem)')
     const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-scroll-depth]'))
     const stopPointer = bindPointerMotion(document.body)
-    const stopWheel = bindSmoothWheel(preference)
+    const site = bar.closest<HTMLElement>('.site')
+    const proximity = site ? bindVariableProximity(site) : undefined
+    const stopWheel = nativeScroll ? undefined : bindSmoothWheel(preference)
     const scrollReveal = createScrollReveal()
     let frame = 0
     let active = ''
@@ -63,6 +67,7 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
       const height = `${headerHeight}px`
       const root = document.documentElement
       if (root.style.getPropertyValue('--header-height') !== height) root.style.setProperty('--header-height', height)
+      journey?.update(y, viewport, headerHeight)
       const scrolled = String(y > 12)
       if (bar.getAttribute('data-scrolled') !== scrolled) bar.setAttribute('data-scrolled', scrolled)
       bar.style.setProperty('--scroll-progress', String(distance > 0 ? Math.min(1, y / distance) : 0))
@@ -82,7 +87,13 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
       scrollReveal.update(y, viewport, headerHeight, distance - y, allowMotion)
     }
     const schedule = () => { if (!frame) frame = requestAnimationFrame(update) }
-    const layoutChanged = () => { scrollReveal.invalidate(); schedule() }
+    const journey = createJourneyProgress(schedule)
+    const layoutChanged = () => {
+      proximity?.clear()
+      scrollReveal.invalidate()
+      journey?.invalidate()
+      schedule()
+    }
     update()
     window.addEventListener('scroll', schedule, { passive: true })
     window.addEventListener('resize', layoutChanged)
@@ -142,6 +153,7 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
     additions?.observe(document.querySelector('main') ?? document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] })
     return () => {
       cancelAnimationFrame(frame)
+      journey?.dispose()
       reveal?.disconnect()
       nearby?.disconnect()
       scrollReveal.clear()
@@ -153,8 +165,9 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
       large.removeEventListener('change', schedule)
       document.removeEventListener('visibilitychange', visibility)
       stopPointer()
-      stopWheel()
+      proximity?.dispose()
+      stopWheel?.()
       resize?.disconnect()
     }
-  }, [header, onSection])
+  }, [header, nativeScroll, onSection])
 }

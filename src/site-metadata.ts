@@ -1,17 +1,18 @@
 import type { Locale } from './content'
 import { projectEntries, projects } from './portfolio-projects.ts'
 import { services } from './commercial.ts'
+import { journeyHero } from './journey-content.ts'
 
 export const portfolioPages = {
   home: { pt: 'index.html', en: 'en.html' },
   services: { pt: 'servicos.html', en: 'services.html' },
 } as const
 
-export type PortfolioPage = keyof typeof portfolioPages | 'about' | 'projects' | 'project' | 'project-technical' | 'service' | 'contact' | 'not-found'
+export type PortfolioPage = keyof typeof portfolioPages | 'about' | 'journey' | 'projects' | 'project' | 'project-technical' | 'service' | 'contact' | 'not-found'
 
 const sections = {
-  pt: { about: 'sobre', projects: 'projetos', services: 'servicos', contact: 'contato' },
-  en: { about: 'en/about', projects: 'en/projects', services: 'en/services', contact: 'en/contact' },
+  pt: { about: 'sobre', journey: 'sobre/trajetoria', projects: 'projetos', services: 'servicos', contact: 'contato' },
+  en: { about: 'en/about', journey: 'en/about/journey', projects: 'en/projects', services: 'en/services', contact: 'en/contact' },
 }
 
 export function portfolioHref(page: PortfolioPage, locale: Locale, slug?: string) {
@@ -24,7 +25,7 @@ export function portfolioHref(page: PortfolioPage, locale: Locale, slug?: string
 
 export const getExpandedRoutes = (review = false) => (['pt', 'en'] as const).flatMap((locale) => {
   const items: { page: PortfolioPage; slug?: string }[] = [
-    { page: 'about' }, { page: 'projects' }, { page: 'services' }, { page: 'contact' }, { page: 'not-found' },
+    { page: 'about' }, { page: 'journey' }, { page: 'projects' }, { page: 'services' }, { page: 'contact' }, { page: 'not-found' },
     ...(review ? projectEntries : projects).flatMap(({ slug }) => [{ page: 'project' as const, slug }, { page: 'project-technical' as const, slug }]),
     ...services.map(({ slug }) => ({ page: 'service' as const, slug })),
   ]
@@ -67,6 +68,15 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
   const metadata = siteMetadata[locale]
   if (page === 'home') return metadata
   if (page === 'services') return { ...metadata, ...serviceMetadata[locale] }
+  if (page === 'journey') return {
+    ...metadata,
+    title: locale === 'pt' ? 'Minha trajetória | Alex Gianasi — Desenvolvedor Front-End' : 'My Journey | Alex Gianasi — Front-End Developer',
+    description: locale === 'pt'
+      ? 'Conheça minha jornada na tecnologia, da curiosidade pelos computadores aos projetos reais, à Engenharia de Software e aos meus objetivos profissionais.'
+      : 'Explore my journey in technology, from curiosity about computers to client projects, Software Engineering, and my professional goals.',
+    image: journeyHero.image,
+    imageAlt: journeyHero.image.alt[locale],
+  }
   if (page === 'project' || page === 'project-technical') {
     const project = (review ? projectEntries : projects).find((item) => item.slug === slug)
     if (!project) return metadata

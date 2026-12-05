@@ -57,6 +57,8 @@ export default defineConfig(({ mode, command }) => {
   return {
     appType: 'mpa',
     base: './',
+    // Review fixtures can share node_modules with the running development server.
+    cacheDir: review ? '.vite-review' : undefined,
     server: {
       host: review ? '127.0.0.1' : undefined,
       fs: { deny: ['.env', '.env.*', '*.{crt,pem,key,pfx,p12}', '**/.git/**', '**/uploads/**', '**/docs/project-imports/**', '**/docs/project-imports.json*', '**/docs/PROJECT_IMPORT_*.md', ...(!review ? ['**/src/project-drafts.ts'] : [])] },

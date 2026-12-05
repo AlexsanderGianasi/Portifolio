@@ -11,7 +11,9 @@ import './motion.css'
 import './loading-screen.css'
 import './logo-loop.css'
 import './scroll-reveal.css'
+import './variable-proximity.css'
 import './project-presentation.css'
+import './journey.css'
 
 const root = document.getElementById('root')
 const locale = document.documentElement.lang === 'en' ? 'en' : 'pt'

@@ -1,0 +1,22 @@
+.portfolio-proximity-ink {
+  position: fixed;
+  z-index: 40;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  user-select: none;
+}
+
+.portfolio-proximity-ink span {
+  position: absolute;
+  white-space: pre;
+  font-kerning: none;
+  font-synthesis: none;
+  font-weight: calc(var(--proximity-base) + var(--proximity-strength) * var(--proximity-amount));
+  opacity: var(--proximity-amount);
+  -webkit-text-stroke: var(--proximity-stroke) currentColor;
+}
+
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .portfolio-proximity-ink { display: none; }
+}

@@ -27,6 +27,19 @@ for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...r
         ['home', locale === 'pt' ? 'Início' : 'Home'], ['projects', locale === 'pt' ? 'Projetos' : 'Projects'], [kind, project.title],
       ].map(([page, name], index) => ({ '@type': 'ListItem', position: index + 1, name, item: new URL(portfolioHref(page, locale, slug), site).href })) }] : []),
     ],
+  } : kind === 'journey' ? {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'ProfilePage', name: title, description, inLanguage: locale === 'pt' ? 'pt-BR' : 'en',
+        mainEntity: { '@type': 'Person', name: person.name, sameAs: person.sameAs, ...(site && { url: site.href }) },
+        ...(site && { url: new URL(portfolioHref(kind, locale), site).href, image: new URL(cover.src, site).href }),
+      },
+      ...(site ? [{ '@type': 'BreadcrumbList', itemListElement: [
+        { '@type': 'ListItem', position: 1, name: locale === 'pt' ? 'Início' : 'Home', item: new URL(portfolioHref('home', locale), site).href },
+        { '@type': 'ListItem', position: 2, name: locale === 'pt' ? 'Minha trajetória' : 'My journey', item: new URL(portfolioHref(kind, locale), site).href },
+      ] }] : []),
+    ],
   } : { ...person, ...(site && { url: site.href }) }
   const html = render(locale, kind, slug)
   const canonical = site && new URL(portfolioHref(kind, locale, slug), site).href

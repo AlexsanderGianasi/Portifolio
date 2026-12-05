@@ -21,6 +21,8 @@ import { transitionResults } from './motion-interactions'
 import { CampaignBanner } from './campaigns'
 import { contactFields, contactHref } from './contact-intent'
 import { LoadingScreen } from './loading-screen'
+import { Journey } from './journey'
+import { journeyHero } from './journey-content'
 import { learnAboutProject, missingDemo, openProject, ProjectIllustration, ProjectPerspective } from './project-presentation'
 
 const name = profile.brandName
@@ -62,14 +64,39 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
   const toggle = useRef<HTMLButtonElement>(null)
   const nav = useRef<HTMLElement>(null)
   const header = useRef<HTMLElement>(null)
+  const aboutMenu = useRef<HTMLDetailsElement>(null)
+  const aboutOpenedByHover = useRef(false)
   const home = portfolioHref('home', locale)
+  const aboutHref = page === 'home' ? '#about' : `${home}#about`
   const isDark = useSyncExternalStore(subscribeTheme, themeIsDark, serverThemeIsDark)
-  usePortfolioMotion(header, page === 'home' ? setActive : undefined)
-  useMotionMarker(nav, `${active}:${open}`, '[aria-current]')
+  usePortfolioMotion(header, page === 'home' ? setActive : undefined, page === 'journey')
+  useMotionMarker(nav, `${active}:${open}`, ':scope > a[aria-current], .about-nav-toggle > summary[aria-current]')
 
   useEffect(() => {
     if (open) nav.current?.querySelector('a')?.focus()
   }, [open])
+
+  useEffect(() => {
+    const closeOutside = (event: PointerEvent) => {
+      const menu = aboutMenu.current
+      if (menu?.open && event.target instanceof Node && !menu.contains(event.target)) closeAboutMenu(menu)
+    }
+    const dismissHover = (event: KeyboardEvent) => {
+      const menu = aboutMenu.current
+      if (event.key === 'Escape' && aboutOpenedByHover.current && menu?.open) closeAboutMenu(menu)
+    }
+    document.addEventListener('pointerdown', closeOutside)
+    document.addEventListener('keydown', dismissHover)
+    return () => {
+      document.removeEventListener('pointerdown', closeOutside)
+      document.removeEventListener('keydown', dismissHover)
+    }
+  }, [])
+
+  function closeAboutMenu(menu: HTMLDetailsElement) {
+    aboutOpenedByHover.current = false
+    menu.open = false
+  }
 
   function follow(id: string) {
     if (!open) return
@@ -89,8 +116,34 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
       <div className="wrap header-inner">
         <a href={page === 'home' ? '#home' : home} className="wordmark" onClick={() => follow('home')}><Wordmark /></a>
         <nav ref={nav} id="main-nav" className="main-nav" aria-label={t.navigation} data-open={open}>
-          {homeNav.map((id) => (
-            <a href={page === 'home' ? `#${id}` : id === 'portfolio' ? portfolioHref('projects', locale) : id === 'about' ? portfolioHref('about', locale) : `${home}#${id}`} key={id} aria-current={page === 'home' ? active === id ? 'location' : undefined : page === id || (id === 'portfolio' && (page === 'projects' || page === 'project' || page === 'project-technical')) ? 'page' : undefined} onClick={() => follow(id)}>{t.nav[id]}</a>
+          {homeNav.map((id) => id === 'about' ? (
+            <details key={id} ref={aboutMenu} className="about-nav-toggle" data-active={page === 'journey' || undefined}
+              onPointerEnter={(event) => {
+                if (event.pointerType !== 'mouse' || event.currentTarget.open) return
+                aboutOpenedByHover.current = true
+                event.currentTarget.open = true
+              }} onPointerLeave={(event) => {
+                if (aboutOpenedByHover.current && !event.currentTarget.contains(document.activeElement)) closeAboutMenu(event.currentTarget)
+              }} onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget)) closeAboutMenu(event.currentTarget)
+              }} onKeyDown={(event) => {
+                if (event.key !== 'Escape' || !event.currentTarget.open) return
+                event.stopPropagation()
+                event.currentTarget.querySelector('summary')?.focus()
+                closeAboutMenu(event.currentTarget)
+              }}>
+              <summary aria-current={page === 'home' && active === id ? 'location' : undefined} onClick={(event) => {
+                if (!aboutOpenedByHover.current) return
+                event.preventDefault()
+                aboutOpenedByHover.current = false
+              }}>{t.nav[id]}<ChevronDown size={15} aria-hidden="true" /></summary>
+              <div className="about-menu">
+                <a href={aboutHref} onClick={() => { if (aboutMenu.current) closeAboutMenu(aboutMenu.current); follow('about') }}>{t.aboutTitle}</a>
+                <a href={portfolioHref('journey', locale)} aria-current={page === 'journey' ? 'page' : undefined}>{journeyHero.label[locale]}</a>
+              </div>
+            </details>
+          ) : (
+            <a href={page === 'home' ? `#${id}` : id === 'portfolio' ? portfolioHref('projects', locale) : `${home}#${id}`} key={id} aria-current={page === 'home' ? active === id ? 'location' : undefined : id === 'portfolio' && (page === 'projects' || page === 'project' || page === 'project-technical') ? 'page' : undefined} onClick={() => follow(id)}>{t.nav[id]}</a>
           ))}
           <a href={portfolioHref('services', locale)} aria-current={page === 'services' || page === 'service' ? 'page' : page === 'home' && active === 'featured-services' ? 'location' : undefined}>{t.nav.services}</a>
           <a href={page === 'home' ? '#contact' : portfolioHref('contact', locale)} aria-current={page === 'contact' ? 'page' : active === 'contact' ? 'location' : undefined} onClick={() => follow('contact')}>{t.nav.contact}</a>
@@ -297,7 +350,7 @@ function About({ locale, t, long = false }: { locale: Locale; t: Copy; long?: bo
         <p data-scroll-reveal="quiet">{homeText.aboutIntro[locale]}</p>
         {long && t.about.map((paragraph) => <p data-scroll-reveal="quiet" key={paragraph}>{paragraph}</p>)}
         <AboutHighlights locale={locale} />
-        {!long && <a className="text-link" data-scroll-reveal="quiet" href={portfolioHref('about', locale)}>{homeText.moreAbout[locale]}<ArrowRight size={16} /></a>}
+        {!long && <a className="text-link" data-scroll-reveal="quiet" href={portfolioHref('journey', locale)}>{homeText.moreAbout[locale]}<ArrowRight size={16} /></a>}
       </div>
     </section>
   )
@@ -537,6 +590,7 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
           <Indicators locale={locale} />
           <HomeContact locale={locale} t={t} />
         </> : page === 'services' ? <><ServicesPage locale={locale} t={t} /><Contact t={t} locale={locale} /></> :
+          page === 'journey' ? <Journey locale={locale} /> :
           page === 'about' ? <><About locale={locale} t={t} long /><Skills locale={locale} /></> :
           page === 'projects' ? <ProjectCatalog locale={locale} t={t} /> :
           page === 'project' || page === 'project-technical' ? <ProjectDetail locale={locale} t={t} slug={slug} technical={page === 'project-technical'} onPerspectiveChange={changePerspective} /> :
