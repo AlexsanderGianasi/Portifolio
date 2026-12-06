@@ -41,7 +41,6 @@ p { color: var(--muted); }
 .wordmark { display: inline-flex; min-width: 0; align-items: center; gap: .55rem; min-height: 2.75rem; font-size: clamp(.93rem, 3.6vw, 1.11rem); font-weight: 700; letter-spacing: -.022em; }
 .brand-mark { flex: none; width: 2.15rem; height: 2.15rem; }
 .header-actions { display: flex; flex: none; align-items: center; gap: .3rem; }
-.theme-toggle { min-width: 2.75rem; border-radius: 99px; color: var(--accent); }
 .language { gap: .31rem; padding-inline: .43rem; border-color: transparent; background: transparent; color: var(--muted); }
 .site-header .header-contact { display: none; }
 .main-nav { position: absolute; inset: 100% 0 auto; display: none; flex-direction: column; padding: .4rem; border: 1px solid var(--line); border-radius: 0 0 12px 12px; background: var(--panel); box-shadow: 0 14px 25px #07070a55; }

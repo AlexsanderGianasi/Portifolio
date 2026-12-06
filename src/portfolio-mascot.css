@@ -1,0 +1,141 @@
+.portfolio-mascot {
+  --mascot-size: clamp(3.25rem, 5vw, 3.6rem);
+  --mascot-edge: clamp(.8rem, 2vw, 1.4rem);
+  --mascot-right: calc(var(--mascot-edge) + env(safe-area-inset-right, 0px));
+  --mascot-bottom: calc(var(--mascot-edge) + env(safe-area-inset-bottom, 0px));
+  display: none;
+}
+
+@supports selector(:popover-open) {
+  .portfolio-mascot { display: block; }
+}
+
+.portfolio-mascot__launcher {
+  position: fixed;
+  z-index: 9;
+  right: var(--mascot-right);
+  bottom: var(--mascot-bottom);
+  inline-size: var(--mascot-size);
+  block-size: var(--mascot-size);
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--brand) 52%, var(--line));
+  border-radius: 50%;
+  background: var(--brand-strong);
+  box-shadow: var(--shadow-overlay);
+}
+
+.portfolio-mascot__launcher:hover,
+.portfolio-mascot:has(:popover-open) .portfolio-mascot__launcher {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-overlay), 0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent);
+}
+
+.portfolio-mascot__orb {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  border-radius: inherit;
+  background:
+    radial-gradient(ellipse at 31% 20%, color-mix(in srgb, white 36%, transparent), transparent 53%),
+    radial-gradient(ellipse at 80% 88%, color-mix(in srgb, var(--accent) 45%, transparent), transparent 55%),
+    var(--gradient-button);
+  pointer-events: none;
+  forced-color-adjust: none;
+}
+
+.portfolio-mascot__gaze,
+.portfolio-mascot__eyes {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+}
+
+.portfolio-mascot__gaze {
+  transform: translate(var(--mascot-gaze-x, 0px), var(--mascot-gaze-y, 0px));
+  transition: transform var(--duration-ui) var(--ease);
+}
+
+.portfolio-mascot__eyes {
+  grid-auto-flow: column;
+  gap: calc(var(--mascot-size) * .15);
+}
+
+.portfolio-mascot__eyes > span {
+  inline-size: calc(var(--mascot-size) * .11);
+  block-size: calc(var(--mascot-size) * .24);
+  border-radius: 99px;
+  background: white;
+}
+
+.portfolio-mascot__panel {
+  position: fixed;
+  inset: auto var(--mascot-right) calc(var(--mascot-bottom) + var(--mascot-size) + .7rem) auto;
+  margin: 0;
+  inline-size: min(21rem, calc(100% - var(--mascot-right) - var(--mascot-edge) - env(safe-area-inset-left, 0px)));
+  max-block-size: calc(100dvh - var(--mascot-bottom) - var(--mascot-size) - 1.4rem);
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: auto;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: var(--shadow-overlay);
+}
+
+.portfolio-mascot__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+}
+
+.portfolio-mascot__header h2 {
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.portfolio-mascot__header .icon-button {
+  flex: none;
+}
+
+.portfolio-mascot__panel p {
+  margin-block: .45rem 1rem;
+  color: var(--muted);
+}
+
+.portfolio-mascot__actions {
+  display: grid;
+  justify-items: start;
+  gap: .55rem;
+}
+
+.portfolio-mascot__actions .text-link { min-height: 2.75rem; }
+
+@media (max-width: 86rem) {
+  .site:has(.portfolio-mascot) .footer-bottom { padding-inline-end: 3.65rem; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-mascot__launcher { transition: box-shadow var(--duration-ui) var(--ease); }
+  .portfolio-mascot__orb:not([data-looking]) .portfolio-mascot__eyes { animation: mascot-glance 10s ease-in-out infinite; }
+  .portfolio-mascot__eyes > span { animation: mascot-blink 5.6s ease-in-out infinite; }
+  [data-motion-hidden] .portfolio-mascot__eyes,
+  [data-motion-hidden] .portfolio-mascot__eyes > span { animation-play-state: paused; }
+  .portfolio-mascot__panel:popover-open { animation: mascot-panel-enter var(--duration-ui) var(--ease); }
+}
+
+@keyframes mascot-glance {
+  0%, 28%, 45%, 76%, 100% { translate: 0; }
+  35%, 40% { translate: -.13rem -.06rem; }
+  62%, 70% { translate: .17rem .04rem; }
+}
+
+@keyframes mascot-blink {
+  0%, 46%, 50%, 100% { scale: 1; }
+  48% { scale: 1 .12; }
+}
+
+@keyframes mascot-panel-enter {
+  from { opacity: 0; transform: translateY(.3rem); }
+}

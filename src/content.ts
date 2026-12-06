@@ -19,7 +19,8 @@ export const copy = {
   pt: {
     skip: 'Pular para o conteúdo', navigation: 'Navegação principal', openMenu: 'Abrir menu', closeMenu: 'Fechar menu',
     nav: { home: 'Início', services: 'Serviços', portfolio: 'Projetos', skills: 'Habilidades', plans: 'Planos', about: 'Sobre', faq: 'Dúvidas', contact: 'Contato' },
-    language: 'EN — Ver em inglês', download: 'Baixar currículo', theme: 'Alternar entre tema claro e escuro',
+    language: 'EN — Ver em inglês', download: 'Baixar currículo',
+    theme: { label: 'Tema do site', light: 'Tema claro', system: 'Tema do sistema', dark: 'Tema escuro' },
     greeting: 'Olá, eu sou',
     available: 'Disponível para novos projetos', headline: 'Sites, interfaces', highlight: 'e automações.',
     intro: 'Desenvolvo sites responsivos, interfaces web e automações para simplificar tarefas do dia a dia.',
@@ -79,7 +80,8 @@ export const copy = {
   en: {
     skip: 'Skip to content', navigation: 'Main navigation', openMenu: 'Open menu', closeMenu: 'Close menu',
     nav: { home: 'Home', services: 'Services', portfolio: 'Projects', skills: 'Skills', plans: 'Plans', about: 'About', faq: 'FAQ', contact: 'Contact' },
-    language: 'PT — View in Portuguese', download: 'Download résumé', theme: 'Switch between light and dark themes',
+    language: 'PT — View in Portuguese', download: 'Download résumé',
+    theme: { label: 'Site theme', light: 'Light theme', system: 'System theme', dark: 'Dark theme' },
     greeting: 'Hi, I’m',
     available: 'Available for new projects', headline: 'Websites, interfaces', highlight: 'and automation.',
     intro: 'I build responsive websites, web interfaces, and automations that simplify everyday tasks.',

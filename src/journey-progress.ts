@@ -8,6 +8,7 @@ export function createJourneyProgress(schedule: () => void) {
   const links = Array.from(body.querySelectorAll<HTMLAnchorElement>('[data-journey-link]'))
   const mobileLabel = body.querySelector('[data-journey-current]')
   const count = body.querySelector('[data-journey-current-count]')
+  const announcement = body.querySelector('[data-journey-announcement]')
   const stage = bindJourneyStage(body, schedule)
   const growth = chapters.findIndex((chapter) => chapter.hasAttribute('data-journey-growth'))
   let positions: number[] = []
@@ -38,23 +39,22 @@ export function createJourneyProgress(schedule: () => void) {
         readingIndex = (upcoming < 0 ? chapters.length : upcoming) - 1
       }
       const index = scene ?? readingIndex
-      const current = chapters[index]?.dataset.journeyFrame
+      const current = chapters[index]?.dataset.journeyFrame ?? 'abertura'
       if (current !== active) {
         for (const link of links) {
           if (link.dataset.journeyLink === current) link.setAttribute('aria-current', 'location')
           else link.removeAttribute('aria-current')
         }
-        if (mobileLabel) {
-          const label = links.find((link) => link.dataset.journeyLink === current)?.dataset.journeyLabel
-          mobileLabel.textContent = label ? ` · ${label}` : ''
-        }
+        const label = links.find((link) => link.dataset.journeyLink === current)?.dataset.journeyLabel
+        if (mobileLabel) mobileLabel.textContent = label && index >= 0 ? ` · ${label}` : ''
         if (count) count.textContent = `${String(index + 1).padStart(2, '0')} / ${chapters.length}`
+        if (announcement) announcement.textContent = scene === null ? '' : label ?? ''
         active = current
       }
       const distance = Math.max(1, end - positions[0] - viewport + header)
       const next = (scene === null
         ? Math.max(0, Math.min(1, (readingLine - positions[0]) / distance))
-        : stage?.progress(scroll) ?? 0).toFixed(3)
+        : stage?.progress() ?? 0).toFixed(3)
       if (next !== progress) {
         body.style.setProperty('--journey-progress', next)
         progress = next

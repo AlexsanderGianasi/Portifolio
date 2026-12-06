@@ -1,51 +1,59 @@
-const storageKey = 'alex-gianasi-theme'
 const darkColor = '#0b0b14'
 const lightColor = '#f7f7fc'
-const themeChange = 'portfolio:theme-change'
+const systemThemeQuery = '(prefers-color-scheme: dark)'
+const storageKey = 'alex-gianasi-theme'
 
-export const themeInitScript = `try {
-  const choice = localStorage.getItem('${storageKey}')
-  if (choice === 'dark' || (!choice && matchMedia('(prefers-color-scheme: dark)').matches)) {
+export type Theme = 'light' | 'system' | 'dark'
+
+let choice: Theme | undefined
+const listeners = new Set<() => void>()
+
+export const themeInitScript = `{
+  let theme
+  try { theme = localStorage.getItem('${storageKey}') } catch {}
+  if (theme === 'dark' || (theme !== 'light' && matchMedia('${systemThemeQuery}').matches)) {
     document.documentElement.dataset.theme = 'dark'
-    document.querySelector('meta[name="theme-color"]').content = '${darkColor}'
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '${darkColor}')
   }
-} catch {}`
+}`
 
-export function setTheme(theme: 'light' | 'dark') {
+export const defaultTheme = (): Theme => 'system'
+
+export function getTheme(): Theme {
+  if (choice === undefined) {
+    let stored
+    try { stored = localStorage.getItem(storageKey) } catch { /* Follow the system when storage is blocked. */ }
+    choice = stored === 'light' || stored === 'dark' ? stored : defaultTheme()
+  }
+  return choice
+}
+
+function applyTheme(dark: boolean) {
   const root = document.documentElement
-  const dark = theme === 'dark'
   if (dark) root.dataset.theme = 'dark'
   else delete root.dataset.theme
   document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', dark ? darkColor : lightColor)
+}
 
+export function setTheme(theme: Theme) {
+  choice = theme
   try {
-    localStorage.setItem(storageKey, theme)
-  } catch {
-    // Keep the selected theme for this page when storage is unavailable.
-  }
-  window.dispatchEvent(new Event(themeChange))
+    if (theme === 'system') localStorage.removeItem(storageKey)
+    else localStorage.setItem(storageKey, theme)
+  } catch { /* Apply the choice for this page even when storage is blocked. */ }
+
+  applyTheme(theme === 'dark' || (theme === 'system' && matchMedia(systemThemeQuery).matches))
+  listeners.forEach((listener) => listener())
 }
 
-export function subscribeTheme(callback: () => void) {
-  const preference = matchMedia('(prefers-color-scheme: dark)')
-  const systemChanged = (event: MediaQueryListEvent) => {
-    try {
-      if (localStorage.getItem(storageKey)) return
-    } catch {
-      // Follow the system preference when storage is unavailable.
-    }
-    if (event.matches) document.documentElement.dataset.theme = 'dark'
-    else delete document.documentElement.dataset.theme
-    document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', event.matches ? darkColor : lightColor)
-    callback()
-  }
-  window.addEventListener(themeChange, callback)
-  preference.addEventListener('change', systemChanged)
+export function subscribeTheme(listener: () => void) {
+  const system = matchMedia(systemThemeQuery)
+  const syncSystem = () => { if (getTheme() === 'system') applyTheme(system.matches) }
+  listeners.add(listener)
+  system.addEventListener('change', syncSystem)
+  syncSystem()
   return () => {
-    window.removeEventListener(themeChange, callback)
-    preference.removeEventListener('change', systemChanged)
+    listeners.delete(listener)
+    system.removeEventListener('change', syncSystem)
   }
 }
-
-export const themeIsDark = () => document.documentElement.dataset.theme === 'dark'
-export const serverThemeIsDark = () => false

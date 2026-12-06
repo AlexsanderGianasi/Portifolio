@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import {
   ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, BriefcaseBusiness, Check, ChevronDown, CodeXml, Download,
-  Github, Globe2, Instagram, Linkedin, Mail, Menu, MessageCircle, Moon, Mouse, Send, Sparkles, Sun, X,
+  Github, Globe2, Instagram, Linkedin, Mail, Menu, MessageCircle, Mouse, Send, Sparkles, X,
 } from 'lucide-react'
 import { copy, heroPortrait, links, portrait } from './content'
 import type { Copy, Locale } from './content'
@@ -13,7 +13,7 @@ import type { Project, ProjectGroup } from './portfolio-projects'
 import { getSiteMetadata, portfolioHref } from './site-metadata'
 import type { PortfolioPage } from './site-metadata'
 import { profile } from './profile'
-import { serverThemeIsDark, setTheme, subscribeTheme, themeIsDark } from './theme'
+import { ThemeSwitcher } from './theme-switcher'
 import { homeContent as homeText, serviceHighlights } from './home-content'
 import { AboutHighlights, Indicators, Skills, TechnologyLoop } from './home-sections'
 import { useMotionMarker, usePortfolioMotion } from './motion'
@@ -21,6 +21,7 @@ import { transitionResults } from './motion-interactions'
 import { CampaignBanner } from './campaigns'
 import { contactFields, contactHref } from './contact-intent'
 import { LoadingScreen } from './loading-screen'
+import { PortfolioMascot } from './portfolio-mascot'
 import { Journey } from './journey'
 import { journeyHero } from './journey-content'
 import { learnAboutProject, missingDemo, openProject, ProjectIllustration, ProjectPerspective } from './project-presentation'
@@ -68,7 +69,6 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
   const aboutOpenedByHover = useRef(false)
   const home = portfolioHref('home', locale)
   const aboutHref = page === 'home' ? '#about' : `${home}#about`
-  const isDark = useSyncExternalStore(subscribeTheme, themeIsDark, serverThemeIsDark)
   usePortfolioMotion(header, page === 'home' ? setActive : undefined, page === 'journey')
   useMotionMarker(nav, `${active}:${open}`, ':scope > a[aria-current], .about-nav-toggle > summary[aria-current]')
 
@@ -149,10 +149,7 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
           <a href={page === 'home' ? '#contact' : portfolioHref('contact', locale)} aria-current={page === 'contact' ? 'page' : active === 'contact' ? 'location' : undefined} onClick={() => follow('contact')}>{t.nav.contact}</a>
         </nav>
         <div className="header-actions">
-          <div className="theme-toggle" role="group" aria-label={t.theme}>
-            <button className="light-theme icon-button" type="button" aria-pressed={!isDark} aria-label={locale === 'pt' ? 'Tema claro' : 'Light theme'} onClick={() => setTheme('light')}><Sun size={16} /></button>
-            <button className="dark-theme icon-button" type="button" aria-pressed={isDark} aria-label={locale === 'pt' ? 'Tema escuro' : 'Dark theme'} onClick={() => setTheme('dark')}><Moon size={15} /></button>
-          </div>
+          <ThemeSwitcher labels={t.theme} />
           <a className="language icon-button" href={portfolioHref(page, locale === 'pt' ? 'en' : 'pt', slug)} hrefLang={locale === 'pt' ? 'en' : 'pt-BR'} aria-label={t.language}>
             <Globe2 size={16} /><span>{locale === 'pt' ? 'EN' : 'PT'}</span>
           </a>
@@ -168,11 +165,12 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
 }
 
 function Hero({ locale, t }: { locale: Locale; t: Copy }) {
+  const [firstName, ...lastNames] = profile.fullName.split(' ')
   return (
     <section className="hero wrap" id="home" aria-labelledby="hero-title" tabIndex={-1} data-motion-pointer="hero" data-ambient>
       <div className="hero-copy" data-scroll-reveal="hero">
         <p className="hero-greeting">{t.greeting}</p>
-        <h1 id="hero-title"><span className="hero-first-name">Alex</span> <span className="hero-last-name">Gianasi</span></h1>
+        <h1 id="hero-title"><span className="hero-first-name">{firstName}</span> <span className="hero-last-name">{lastNames.join(' ')}</span></h1>
         <p className="hero-role">{homeText.role[locale]}</p>
         <p className="hero-intro">{homeText.intro[locale]}</p>
         <div className="actions hero-actions">
@@ -616,6 +614,7 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
           <a className="icon-button" href={page === 'home' ? '#main' : `${portfolioHref(page, locale, slug)}#main`} aria-label={homeText.top[locale]}><ArrowUp size={18} /></a>
         </div>
       </footer>
+      <PortfolioMascot locale={locale} />
     </div>
   )
 }

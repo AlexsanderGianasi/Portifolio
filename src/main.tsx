@@ -14,6 +14,7 @@ import './scroll-reveal.css'
 import './variable-proximity.css'
 import './project-presentation.css'
 import './journey.css'
+import './portfolio-mascot.css'
 
 const root = document.getElementById('root')
 const locale = document.documentElement.lang === 'en' ? 'en' : 'pt'

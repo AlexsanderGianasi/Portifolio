@@ -49,25 +49,6 @@
 .project-filters button { transition: background-color var(--duration-ui), color var(--duration-ui), border-color var(--duration-ui); }
 .site-header { transition: background-color var(--motion-hover) var(--ease), border-color var(--motion-hover) var(--ease); }
 .scroll-progress { background: var(--gradient-button); }
-.theme-toggle { position: relative; isolation: isolate; }
-.theme-toggle::before {
-  position: absolute;
-  z-index: -1;
-  inset: 2px auto 2px 2px;
-  width: calc((100% - 4px) / 2);
-  border-radius: 50%;
-  background: var(--footer);
-  transition: translate var(--motion-hover) var(--motion-settle);
-  content: '';
-}
-[data-theme='dark'] .theme-toggle::before { translate: 100% 0; }
-.theme-toggle .icon-button,
-.theme-toggle .light-theme,
-[data-theme='dark'] .theme-toggle .dark-theme { background: transparent; }
-.theme-toggle .light-theme, [data-theme='dark'] .theme-toggle .dark-theme { color: #fff; }
-.theme-toggle .dark-theme, [data-theme='dark'] .theme-toggle .light-theme { color: var(--text); }
-.theme-toggle svg { transition: rotate var(--motion-hover) var(--motion-settle); }
-.theme-toggle [aria-pressed='true'] svg { rotate: -12deg; }
 .language:hover svg { rotate: -12deg; }
 .language svg, .menu-toggle svg { transition: rotate var(--duration-ui) var(--ease); }
 .menu-toggle[aria-expanded='true'] svg { rotate: 8deg; }
@@ -274,7 +255,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .theme-toggle svg, .language:hover svg, .menu-toggle[aria-expanded='true'] svg { rotate: none; }
+  .language:hover svg, .menu-toggle[aria-expanded='true'] svg { rotate: none; }
   .case-cover-frame[data-in-view] img, .project-gallery img { transform: none; }
   .project-open:active { scale: 1; }
   [data-home-entry] .hero-visual .availability { animation: none; }

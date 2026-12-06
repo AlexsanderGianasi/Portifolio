@@ -8,11 +8,6 @@
 .wordmark { font-size: clamp(.98rem, 2vw, 1.35rem); font-weight: 760; }
 .site-header .brand-mark { width: clamp(1.8rem, 3.8vw, 2.8rem); height: auto; }
 .scroll-progress { position: absolute; inset: auto 0 0; height: 2px; background: var(--brand); transform: scaleX(var(--scroll-progress, 0)); transform-origin: left; pointer-events: none; }
-.theme-toggle { display: inline-flex; flex: none; gap: 0; padding: 2px; border: 1px solid var(--line); }
-.theme-toggle .icon-button { min-width: 2.25rem; min-height: 2.25rem; border: 0; border-radius: 50%; background: transparent; color: var(--text); }
-.theme-toggle .icon-button svg { display: block; }
-.theme-toggle .light-theme, [data-theme="dark"] .theme-toggle .dark-theme { background: var(--footer); color: white; }
-[data-theme="dark"] .theme-toggle .light-theme { background: transparent; color: var(--text); }
 .button-primary, .project-filters button[aria-pressed="true"] { border-color: transparent; background: var(--gradient-button); color: #fff; }
 .button-primary:hover, .project-filters button[aria-pressed="true"]:hover { border-color: transparent; background: #4a16a6; color: #fff; }
 .button svg { transition: translate var(--duration-ui) var(--ease); }
@@ -219,9 +214,9 @@
   .first-screen { min-block-size: calc(100vh - var(--header-height)); min-block-size: calc(100svh - var(--header-height)); }
   .site-header .wordmark { padding-right: clamp(.2rem, 1.6vw, 1.75rem); border-right: 1px solid var(--line); }
   .header-actions { gap: clamp(.1rem, .6vw, .65rem); }
-  .theme-toggle .icon-button { min-width: 1.85rem; min-height: 1.85rem; }
   .hero { grid-template-columns: minmax(0, .95fr) minmax(0, 1fr); }
   .hero-copy { padding-bottom: 1.5rem; }
+  .hero h1 { font-size: clamp(2.7rem, 4.8vw, 4.125rem); }
   .hero-visual { min-height: clamp(20rem, 53svh, 34rem); align-self: center; }
   .availability { inset: 19% 4% auto auto; }
   .project-showcase .showcase-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
@@ -234,6 +229,13 @@
 }
 @media (max-width: 39rem) {
   .hero-visual .availability { inset: 0 2% auto auto; }
+}
+@media (max-width: 24rem) {
+  .site-header .header-inner { --gutter: .625rem; gap: .3rem; }
+  .site-header .wordmark { gap: .3rem; }
+  .header-actions { gap: .15rem; }
+  .header-actions .language { min-width: 1.75rem; padding-inline: .15rem; }
+  .header-actions .language svg { display: none; }
 }
 @media (min-width: 57rem) and (max-width: 68rem) {
   .main-nav a, .header-actions .button { font-size: .75rem; }

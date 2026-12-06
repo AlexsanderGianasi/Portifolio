@@ -142,25 +142,27 @@ export const journeySteps = {
   ],
 }
 
-const sceneMotion: Record<string, { length: number; hue: number; depth: number; drift: number; artLeft?: boolean }> = {
-  abertura: { length: .93, hue: 274, depth: 390, drift: .45 },
-  curiosidade: { length: 1.12, hue: 253, depth: 355, drift: 1, artLeft: true },
-  minecraft: { length: 1.08, hue: 167, depth: 460, drift: .9 },
-  descoberta: { length: 1.14, hue: 268, depth: 370, drift: 1, artLeft: true },
-  rotina: { length: 1.12, hue: 29, depth: 340, drift: .82 },
-  proposito: { length: 1.1, hue: 331, depth: 305, drift: .68, artLeft: true },
-  'primeiro-projeto': { length: 1.3, hue: 242, depth: 460, drift: 1 },
-  evolucao: { length: 1.27, hue: 285, depth: 360, drift: .65 },
-  'inteligencia-artificial': { length: 1.25, hue: 261, depth: 465, drift: 1, artLeft: true },
-  valores: { length: 1.15, hue: 274, depth: 305, drift: .55 },
-  futuro: { length: .55, hue: 318, depth: 490, drift: .76, artLeft: true },
+const sceneMotion: Record<string, { length: number; depth: number; drift: number; x: number; y: number; artLeft?: boolean; duration?: number }> = {
+  abertura: { length: .93, depth: 690, drift: .86, x: 0, y: 0 },
+  curiosidade: { length: 1.12, depth: 730, drift: 1, x: -92, y: -25, artLeft: true },
+  minecraft: { length: 1.08, depth: 770, drift: 1, x: 68, y: 14 },
+  descoberta: { length: 1.14, depth: 655, drift: .95, x: -78, y: -32, artLeft: true },
+  rotina: { length: 1.12, depth: 625, drift: .86, x: 52, y: 23 },
+  proposito: { length: 1.1, depth: 705, drift: .78, x: -55, y: -18, artLeft: true },
+  'primeiro-projeto': { length: 1.3, depth: 745, drift: .93, x: 77, y: -6 },
+  evolucao: { length: 1.27, depth: 640, drift: .72, x: 50, y: -39 },
+  'inteligencia-artificial': { length: 1.25, depth: 730, drift: .9, x: -81, y: 7, artLeft: true },
+  valores: { length: 1.15, depth: 790, drift: .6, x: 0, y: 0 },
+  futuro: { length: .55, depth: 700, drift: .76, x: -65, y: -37, artLeft: true },
 }
 
 let position = 0
+let worldZ = 0
 export const journeyTimeline = ['abertura', ...journeyChapters.map(({ id }) => id)].map((id) => {
-  const motion = sceneMotion[id] ?? { length: 1, hue: 270, depth: 360, drift: .7 }
-  const scene = { id, position, ...motion }
-  position += motion.length
+  const { x, y, depth, ...motion } = sceneMotion[id] ?? { length: 1, depth: 680, drift: .7, x: 0, y: 0 }
+  const scene = { id, position, ...motion, camera: { x, y, z: worldZ } }
+  position += scene.length
+  worldZ += depth
   return scene
 })
 
