@@ -4,7 +4,9 @@ test('um gesto percorre o capítulo em dois segundos sem acumular a inércia', a
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/sobre/trajetoria/')
   const active = page.locator('[data-journey-active]')
-  await expect(active).toHaveAttribute('data-journey-frame', 'abertura')
+  await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
+  await expect(page.getByRole('heading', { level: 1, name: 'Tudo começou com a curiosidade.' })).toBeInViewport()
+  await expect(page.locator('[data-journey-current-count]')).toHaveText('01 / 10')
   await expect(page.locator('.portfolio-loading-screen')).toBeHidden()
   const visible = page.locator('[data-journey-visible]')
   const camera = () => visible.evaluateAll((frames) => frames.map((frame) => ({
@@ -27,15 +29,15 @@ test('um gesto percorre o capítulo em dois segundos sem acumular a inércia', a
   })
   await page.mouse.move(700, 720)
   await page.mouse.wheel(0, 14)
-  await expect(stage).toHaveAttribute('data-journey-target', 'curiosidade')
+  await expect(stage).toHaveAttribute('data-journey-target', 'minecraft')
   await expect(visible).toHaveCount(2)
   await expect.poll(async () => {
     const [near, far] = await camera()
     return near.width > opening.width * 1.15 && near.depth > 0 && far.depth < 0
       && [near, far].some(({ words }) => new Set(words).size > 1)
   }, { intervals: [25, 45, 65] }).toBe(true)
-  await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
-  await expect(page).toHaveURL(/\/sobre\/trajetoria\/#curiosidade$/)
+  await expect(active).toHaveAttribute('data-journey-frame', 'minecraft')
+  await expect(page).toHaveURL(/\/sobre\/trajetoria\/#minecraft$/)
   const duration = Number(await stage.getAttribute('data-measured-duration'))
   expect(duration).toBeGreaterThanOrEqual(1700)
   expect(duration).toBeLessThan(2500)
@@ -49,16 +51,16 @@ test('um gesto percorre o capítulo em dois segundos sem acumular a inércia', a
       await new Promise((resolve) => setTimeout(resolve, 36))
     }
   })
-  await expect(page.locator('[data-journey-stage]')).toHaveAttribute('data-journey-target', 'minecraft')
-  await expect(active).toHaveAttribute('data-journey-frame', 'minecraft')
+  await expect(stage).toHaveAttribute('data-journey-target', 'descoberta')
+  await expect(active).toHaveAttribute('data-journey-frame', 'descoberta')
   await tail
-  await expect(active).toHaveAttribute('data-journey-frame', 'minecraft')
+  await expect(active).toHaveAttribute('data-journey-frame', 'descoberta')
   await expect(page.locator('[data-journey-passing]')).toHaveCount(0)
   await page.waitForTimeout(220)
   await page.mouse.wheel(0, -460)
-  await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
+  await expect(active).toHaveAttribute('data-journey-frame', 'minecraft')
   await page.keyboard.press('PageUp')
-  await expect(active).toHaveAttribute('data-journey-frame', 'abertura')
+  await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
 })
 
 test('capítulos diretos, histórico e modo leitura preservam o ponto da história', async ({ page }) => {
@@ -94,7 +96,8 @@ test.describe('trajetória por toque', () => {
   test('permite ler um capítulo longo e só avança no gesto seguinte ao limite', async ({ page }) => {
     await page.goto('/sobre/trajetoria/#abertura')
     const active = page.locator('[data-journey-active]')
-    await expect(active).toHaveAttribute('data-journey-frame', 'abertura')
+    await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
+    await expect(page.getByRole('heading', { level: 1, name: 'Tudo começou com a curiosidade.' })).toBeInViewport()
     expect(await active.evaluate((frame) => frame.scrollHeight - frame.clientHeight)).toBeGreaterThan(15)
     const touch = await page.context().newCDPSession(page)
     const swipe = async () => {
@@ -106,11 +109,11 @@ test.describe('trajetória por toque', () => {
     }
     await swipe()
     await expect.poll(() => active.evaluate((frame) => frame.scrollTop)).toBeGreaterThan(10)
-    await expect(active).toHaveAttribute('data-journey-frame', 'abertura')
+    await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
     await page.waitForTimeout(250)
     await active.evaluate((frame) => frame.scrollTo({ top: frame.scrollHeight, behavior: 'instant' }))
     await swipe()
-    await expect(page.locator('[data-journey-stage]')).toHaveAttribute('data-journey-target', 'curiosidade')
-    await expect(active).toHaveAttribute('data-journey-frame', 'curiosidade')
+    await expect(page.locator('[data-journey-stage]')).toHaveAttribute('data-journey-target', 'minecraft')
+    await expect(active).toHaveAttribute('data-journey-frame', 'minecraft')
   })
 })

@@ -1,6 +1,6 @@
 # Minha trajetória — experiência cinematográfica
 
-A página em português fica em `/sobre/trajetoria/` e a versão em inglês em `/en/about/journey/`. A abertura e os dez capítulos usam o conteúdo bilíngue de `src/journey-content.ts`. O Vite inclui o texto no HTML estático.
+A página em português fica em `/sobre/trajetoria/` e a versão em inglês em `/en/about/journey/`. A página começa em **Curiosidade**, o primeiro dos dez capítulos bilíngues de `src/journey-content.ts`. O Vite inclui o texto no HTML estático. Links antigos com `#abertura` levam ao início do primeiro capítulo.
 
 Um gesto de rolagem inicia uma transição de cerca de dois segundos. O palco fica fixo abaixo do header e a câmera em X, Y e Z, as imagens em perspectiva e a revelação por palavra seguem a mesma linha do tempo. O índice permite ir diretamente a qualquer capítulo. No último capítulo, a rolagem volta ao fluxo do documento em direção ao rodapé. Os capítulos têm URLs compartilháveis, como `/sobre/trajetoria/#minecraft`.
 

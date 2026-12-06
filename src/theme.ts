@@ -48,7 +48,11 @@ export function setTheme(theme: Theme) {
 
 export function subscribeTheme(listener: () => void) {
   const system = matchMedia(systemThemeQuery)
-  const syncSystem = () => { if (getTheme() === 'system') applyTheme(system.matches) }
+  const syncSystem = () => {
+    if (getTheme() !== 'system') return
+    applyTheme(system.matches)
+    listener()
+  }
   listeners.add(listener)
   system.addEventListener('change', syncSystem)
   syncSystem()

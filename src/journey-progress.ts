@@ -16,7 +16,7 @@ export function createJourneyProgress(schedule: () => void) {
   let active: string | undefined
   let progress = ''
   let growthProgress = ''
-  let readingIndex = -1
+  let readingIndex = 0
   let cinematic = false
 
   return {
@@ -36,17 +36,17 @@ export function createJourneyProgress(schedule: () => void) {
           end = body.getBoundingClientRect().bottom + scroll
         }
         const upcoming = positions.findIndex((position) => position > readingLine)
-        readingIndex = (upcoming < 0 ? chapters.length : upcoming) - 1
+        readingIndex = Math.max(0, (upcoming < 0 ? chapters.length : upcoming) - 1)
       }
       const index = scene ?? readingIndex
-      const current = chapters[index]?.dataset.journeyFrame ?? 'abertura'
+      const current = chapters[index].dataset.journeyFrame
       if (current !== active) {
         for (const link of links) {
           if (link.dataset.journeyLink === current) link.setAttribute('aria-current', 'location')
           else link.removeAttribute('aria-current')
         }
         const label = links.find((link) => link.dataset.journeyLink === current)?.dataset.journeyLabel
-        if (mobileLabel) mobileLabel.textContent = label && index >= 0 ? ` · ${label}` : ''
+        if (mobileLabel) mobileLabel.textContent = label ? ` · ${label}` : ''
         if (count) count.textContent = `${String(index + 1).padStart(2, '0')} / ${chapters.length}`
         if (announcement) announcement.textContent = scene === null ? '' : label ?? ''
         active = current

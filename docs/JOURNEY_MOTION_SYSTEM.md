@@ -18,7 +18,7 @@ O ambiente projeta duas órbitas e dois planos de partículas com distâncias di
 
 ## Texto e acessibilidade
 
-`JourneyReveal` preserva as palavras reais em HTML, seus espaços e a hierarquia dos títulos. Os títulos, o subtítulo da abertura e as citações usam opacidade, máscara, deslocamento e desfoque por palavra. Os parágrafos são animados por bloco. A linha do tempo controla a desmontagem e a reconstrução. As cenas em movimento ficam fora da ordem de foco, e o índice aponta o destino e anuncia o capítulo ao estabilizar.
+`JourneyReveal` preserva as palavras reais em HTML, seus espaços e a hierarquia dos títulos. Os títulos e as citações usam opacidade, máscara, deslocamento e desfoque por palavra. Os parágrafos são animados por bloco. A linha do tempo controla a desmontagem e a reconstrução. As cenas em movimento ficam fora da ordem de foco, e o índice aponta o destino e anuncia o capítulo ao estabilizar.
 
 O índice adiciona uma entrada ao histórico. Os gestos atualizam o fragmento atual para permitir recarregar e compartilhar o capítulo. Links diretos e o histórico restauram a cena estável. O fluxo de leitura é o fallback para JavaScript desabilitado, movimento reduzido e janelas menores que 320 × 544 px com fonte padrão.
 

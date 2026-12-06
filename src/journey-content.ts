@@ -13,15 +13,8 @@ type Chapter = {
   quote?: Localized
 }
 
-export const journeyHero = {
+export const journeyInfo = {
   label: local('Minha trajetória', 'My journey'),
-  title: [local('Muito além', 'More than'), local('do código.', 'code.')],
-  subtitle: local('Todo desenvolvedor tem uma história. Esta é a minha.', 'Every developer has a story. This is mine.'),
-  description: local(
-    'Tenho 22 anos e sou apaixonado por tecnologia, aprendizado e pela possibilidade de transformar ideias em realidade. Minha jornada começou com a curiosidade e continua sendo construída através de novos desafios, conhecimentos e propósitos.',
-    'I’m 22 and passionate about technology, learning, and turning ideas into reality. My journey began with curiosity and continues through new challenges, new things to learn, and new reasons to keep going.',
-  ),
-  explore: local('Explorar minha história', 'Explore my story'),
   projects: local('Conhecer meus projetos', 'Explore my projects'),
   image: { src: './images/journey/hero.webp', width: 1200, height: 896, alt: local('Ilustração de Alex com moletom roxo, gesticulando com uma das mãos', 'Illustration of Alex in a purple hoodie, gesturing with one hand') },
 }
@@ -143,7 +136,6 @@ export const journeySteps = {
 }
 
 const sceneMotion: Record<string, { length: number; depth: number; drift: number; x: number; y: number; artLeft?: boolean; duration?: number }> = {
-  abertura: { length: .93, depth: 690, drift: .86, x: 0, y: 0 },
   curiosidade: { length: 1.12, depth: 730, drift: 1, x: -92, y: -25, artLeft: true },
   minecraft: { length: 1.08, depth: 770, drift: 1, x: 68, y: 14 },
   descoberta: { length: 1.14, depth: 655, drift: .95, x: -78, y: -32, artLeft: true },
@@ -158,7 +150,7 @@ const sceneMotion: Record<string, { length: number; depth: number; drift: number
 
 let position = 0
 let worldZ = 0
-export const journeyTimeline = ['abertura', ...journeyChapters.map(({ id }) => id)].map((id) => {
+export const journeyTimeline = journeyChapters.map(({ id }) => {
   const { x, y, depth, ...motion } = sceneMotion[id] ?? { length: 1, depth: 680, drift: .7, x: 0, y: 0 }
   const scene = { id, position, ...motion, camera: { x, y, z: worldZ } }
   position += scene.length

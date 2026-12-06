@@ -169,7 +169,7 @@ export function bindJourneyStage(body: HTMLElement, schedule: () => void) {
     visible = []
     lastPaint = ''
     priorScroll = window.scrollY
-    if (preserve && (nextMode || current > 0)) {
+    if (preserve) {
       const target = nextMode ? markers[current] : frames[current]
       target.scrollIntoView({ behavior: 'instant' })
       priorScroll = window.scrollY
@@ -314,13 +314,12 @@ export function bindJourneyStage(body: HTMLElement, schedule: () => void) {
     },
     update(scroll: number, header: number, readingChapter: number) {
       const nextMode = compatible.matches && !reading
-      const alignCompact = initial && nextMode && !wide.matches && scroll === 0 && !location.hash
       button.hidden = !compatible.matches
       const pressed = String(!nextMode)
       if (button.getAttribute('aria-pressed') !== pressed) button.setAttribute('aria-pressed', pressed)
       if (nextMode !== enabled) {
         const onTrack = stage.getBoundingClientRect().bottom > header
-        if (nextMode) current = Math.max(0, initial && location.hash ? requested() : readingChapter + 1)
+        if (nextMode) current = Math.max(0, initial && location.hash ? requested() : readingChapter)
         enterMode(nextMode, onTrack && (!initial || Boolean(location.hash)))
         scroll = window.scrollY
       }
@@ -332,17 +331,13 @@ export function bindJourneyStage(body: HTMLElement, schedule: () => void) {
         distances = markers.map(({ offsetTop }) => offsetTop)
         viewport = { width: stage.clientWidth, height: stage.clientHeight, contentWidth: chapters.clientWidth, compact: !wide.matches }
         textCenters = frames.map((frame) => {
-          const copy = frame.querySelector<HTMLElement>('.journey-hero-copy, .journey-chapter-copy')
+          const copy = frame.querySelector<HTMLElement>('.journey-chapter-copy')
           return copy ? copy.offsetLeft + copy.offsetWidth / 2 : viewport.contentWidth / 2
         })
       }
       if (restoreChapter) {
         restoreChapter = false
         settle(Math.max(0, requested()))
-        seek(current)
-        scroll = window.scrollY
-      }
-      if (alignCompact) {
         seek(current)
         scroll = window.scrollY
       }
@@ -361,7 +356,7 @@ export function bindJourneyStage(body: HTMLElement, schedule: () => void) {
         if (progress < 1) {
           paint(passage.from, passage.to, progress, true)
           schedule()
-          return current - 1
+          return current
         }
         const finished = passage
         settle(finished.to)
@@ -372,7 +367,7 @@ export function bindJourneyStage(body: HTMLElement, schedule: () => void) {
       } else {
         paint(current, current, 0, false)
       }
-      return current - 1
+      return current
     },
     progress() { return visualProgress },
   }

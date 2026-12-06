@@ -1,7 +1,7 @@
 import type { Locale } from './content'
 import { projectEntries, projects } from './portfolio-projects.ts'
 import { services } from './commercial.ts'
-import { journeyHero } from './journey-content.ts'
+import { journeyInfo } from './journey-content.ts'
 
 export const portfolioPages = {
   home: { pt: 'index.html', en: 'en.html' },
@@ -74,8 +74,8 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
     description: locale === 'pt'
       ? 'Conheça minha jornada na tecnologia, da curiosidade pelos computadores aos projetos reais, à Engenharia de Software e aos meus objetivos profissionais.'
       : 'Explore my journey in technology, from curiosity about computers to client projects, Software Engineering, and my professional goals.',
-    image: journeyHero.image,
-    imageAlt: journeyHero.image.alt[locale],
+    image: journeyInfo.image,
+    imageAlt: journeyInfo.image.alt[locale],
   }
   if (page === 'project' || page === 'project-technical') {
     const project = (review ? projectEntries : projects).find((item) => item.slug === slug)

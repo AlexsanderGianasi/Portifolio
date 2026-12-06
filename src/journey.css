@@ -38,72 +38,43 @@
 .about-nav-toggle:not([open]) .about-menu { display: none; }
 
 .journey { position: relative; isolation: isolate; overflow-x: clip; }
-.journey::before {
+.journey-stage { position: relative; isolation: isolate; }
+.journey-lighting {
   position: absolute;
-  z-index: -1;
-  inset: 0 0 auto;
-  height: min(65rem, 115svh);
-  background: radial-gradient(ellipse at 79% 26%, color-mix(in srgb, var(--brand) 19%, transparent), transparent 66%);
+  z-index: -2;
+  inset: 0;
   pointer-events: none;
-  content: '';
 }
-.journey-breadcrumb { display: flex; align-items: center; gap: .65rem; padding-top: 1.25rem; color: var(--muted); font-size: .87rem; }
-.journey-breadcrumb a { color: var(--accent); text-underline-offset: .2em; }
-.journey-hero {
-  display: grid;
-  align-items: center;
-  gap: clamp(1.5rem, 4vw, 4.5rem);
-  padding-block: clamp(2.35rem, 5.75vw, 6.5rem);
+.journey-lighting-viewport {
+  --journey-beam: color-mix(in srgb, var(--brand) 15%, transparent);
+  position: sticky;
+  top: var(--header-height);
+  height: calc(100svh - var(--header-height));
+  overflow: clip;
+  mask-image: linear-gradient(#000 12%, #000b 52%, transparent 100%);
 }
-.journey-hero-copy { min-width: 0; }
-.journey-kicker { width: fit-content; padding: .32rem .7rem; border: 1px solid var(--line); border-radius: 99px; color: var(--accent); font-size: .85rem; font-weight: 700; }
-.journey-hero h1 {
-  margin-block: .72rem 1rem;
-  font: 750 clamp(2.95rem, 7.2vw, 6rem)/.99 var(--heading);
-  letter-spacing: -.045em;
-}
-.journey-title-line { display: block; }
-.journey-title-line:last-child { color: var(--accent); }
-.journey-hero-copy > p:not(.journey-kicker) { max-width: 55ch; margin-bottom: .75rem; color: var(--muted); }
-.journey-hero-copy > .journey-lead { font-size: clamp(1.16rem, 2.15vw, 1.5rem); font-weight: 680; color: var(--text); }
-.journey-hero-copy .actions { margin-top: 1.25rem; }
-.journey-hero-copy > .journey-scroll-note { margin: 1rem 0 0; font-size: .82rem; }
-.journey-hero-art { position: relative; isolation: isolate; margin: 1rem .65rem 0; }
-.journey-hero-art::before {
+[data-theme='dark'] .journey-lighting-viewport { --journey-beam: color-mix(in srgb, var(--brand) 24%, transparent); }
+.journey-lighting-viewport:not(:has([data-light-rays-ready]))::before {
   position: absolute;
-  z-index: -1;
-  inset: 7% -1% -5% 12%;
-  border-radius: 38% 25% 28% 17%;
-  rotate: -8deg;
-  background: var(--gradient-button);
+  inset: 0;
+  background:
+    radial-gradient(ellipse 48% 72% at 50% 0%, var(--journey-beam), transparent 88%),
+    conic-gradient(from 128deg at 50% -16%, transparent 12deg, var(--journey-beam) 31deg, transparent 37deg 49deg, var(--journey-beam) 68deg, transparent 85deg);
   content: '';
 }
-.journey-orbit { position: absolute; z-index: -1; inset: 0 -3% 0 -3%; border: 1px solid var(--brand); border-radius: 48%; rotate: -19deg; opacity: .45; }
-.journey-hero-art img, .journey-scene img {
+.journey-lighting .light-rays,
+.journey-lighting canvas { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; }
+.journey-lighting canvas { display: block; }
+.journey-scene img {
   display: block;
   width: 100%;
   height: auto;
   border-radius: calc(var(--radius) * 1.2);
   object-fit: contain;
 }
-.journey-hero-art img { box-shadow: var(--shadow-overlay); border: 1px solid var(--line); }
-.journey-hero-code {
-  position: absolute;
-  z-index: 1;
-  inset: 9% auto auto -.7rem;
-  display: grid;
-  width: 3.15rem;
-  height: 3.15rem;
-  place-items: center;
-  border-radius: var(--radius);
-  color: var(--accent);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow-overlay);
-}
-
 .journey-body { display: grid; gap: 1.35rem; }
 .journey-track { position: relative; }
+.journey-track:not([data-cinematic]) .journey-body { padding-top: 1rem; }
 .journey-markers, .journey-atmosphere { display: none; }
 .journey-calibration { display: none; }
 [data-cinematic] .journey-calibration {
@@ -195,10 +166,11 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
   border-top: 1px solid var(--line);
 }
 .journey-chapter[data-layout="warm"] { background: radial-gradient(ellipse at 70% 52%, color-mix(in srgb, var(--journey-warm) 20%, transparent), transparent 74%); }
+.journey-chapter:first-child { border-top: 0; }
 .journey-chapter-copy { min-width: 0; }
 .journey-chapter-label { display: flex; align-items: center; gap: .65rem; margin: 0 0 .5rem; color: var(--accent); font-weight: 700; font-size: .86rem; }
 .journey-chapter-label span { border-bottom: 1px solid var(--brand); font-variant-numeric: tabular-nums; }
-.journey-chapter h2 {
+.journey-chapter :is(h1, h2) {
   margin: 0 0 .85rem;
   font: 745 clamp(1.95rem, 3.8vw, 3.4rem)/1.08 var(--heading);
   letter-spacing: -.036em;
@@ -257,8 +229,6 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
 
 @media (min-width: 57rem) {
   .about-nav-toggle > summary { padding-inline: clamp(.34rem, .75vw, .75rem); }
-  .journey-hero { grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr); min-height: max(34rem, calc(100svh - var(--header-height) - 3rem)); }
-  .journey-hero-art { margin: 1rem 0; }
   .journey-chapter { grid-template-columns: minmax(0, 1fr) minmax(0, .92fr); }
   .journey-chapter[data-reverse="true"] > .journey-scene { grid-column: 1; grid-row: 1; }
   .journey-chapter[data-reverse="true"][data-scene] > .journey-chapter-copy { grid-column: 2; grid-row: 1; }
@@ -277,7 +247,6 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
   .journey-index { display: block; }
   .journey-index > p { margin: 0 0 .55rem; color: var(--accent); font-weight: 750; }
   .journey-index a { min-height: clamp(2.05rem, 4.9svh, 2.3rem); }
-  .journey-index .journey-index-home { color: var(--accent); font-weight: 750; padding-left: 0; }
   .journey-index ol { position: relative; padding-left: .7rem; border-left: 1px solid var(--line); }
   .journey-index ol::before {
     position: absolute;
@@ -309,11 +278,11 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
   [data-cinematic] .journey-stage {
     position: sticky;
     top: var(--header-height);
-    isolation: isolate;
     height: var(--journey-screen);
     overflow: clip;
     background: var(--bg);
   }
+  [data-cinematic] .journey-lighting-viewport { position: absolute; inset: 0; height: 100%; }
   [data-cinematic] .journey-body { height: 100%; }
   [data-cinematic] .journey-rail { position: relative; top: 0; align-self: center; }
   [data-cinematic] a[data-journey-target] {
@@ -383,20 +352,18 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
     filter: blur(calc(var(--word-travel) * 7px));
     clip-path: inset(-.15em -.1em calc(var(--word-travel) * 28% - .15em) -.1em);
   }
-  [data-cinematic] [data-journey-passing] :is(.journey-lead, .journey-quote) {
-    --scene-text: var(--scene-prose);
-  }
   [data-cinematic] [data-journey-passing] .journey-quote {
+    --scene-text: var(--scene-prose);
     border-color: color-mix(in srgb, var(--line) calc(var(--scene-prose) * 100%), transparent);
   }
-  [data-cinematic] [data-journey-passing] :is(.journey-prose p, [data-journey-prose], .journey-kicker, .journey-chapter-label, .journey-routine, .journey-milestone, .journey-scroll-note) {
+  [data-cinematic] [data-journey-passing] :is(.journey-prose p, .journey-chapter-label, .journey-routine, .journey-milestone) {
     opacity: var(--scene-prose);
     translate: 0 calc((1 - var(--scene-prose)) * 10px);
   }
   [data-cinematic] [data-journey-passing] .journey-prose p + p {
     opacity: clamp(0, (var(--scene-prose) - .12) / .88, 1);
   }
-  [data-cinematic] [data-journey-passing] :is(.journey-prose p, [data-journey-prose]) {
+  [data-cinematic] [data-journey-passing] .journey-prose p {
     filter: blur(calc((1 - var(--scene-prose)) * 2.5px));
   }
   [data-cinematic] [data-journey-passing] :is(.journey-study, .journey-project, .journey-method, .journey-next, .journey-chapter > .journey-steps) {
@@ -406,8 +373,7 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
   [data-cinematic] [data-journey-passing] [data-journey-frame] .actions {
     opacity: var(--scene-prose);
   }
-  [data-cinematic] .journey-hero h1 { font-size: clamp(3rem, 5.8vw, 6rem); }
-  [data-cinematic] .journey-chapter h2 { font-size: clamp(2.05rem, 3.35vw, 3.4rem); }
+  [data-cinematic] .journey-chapter :is(h1, h2) { font-size: clamp(2.05rem, 3.35vw, 3.4rem); }
   [data-cinematic] .journey-chapter[data-layout="sticky"] .journey-prose p + p { margin-top: .8rem; }
   [data-cinematic] .journey-chapter[data-scene] > .journey-chapter-copy { grid-column: 1; grid-row: 1; }
   [data-cinematic] .journey-chapter[data-scene] > .journey-scene { grid-column: 2; grid-row: 1; }
@@ -433,7 +399,6 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
     clip-path: inset(0 var(--scene-mask, 0%) 0 var(--scene-mask, 0%));
   }
   [data-cinematic] [data-journey-frame] > figure img { max-height: min(49svh, 34rem); }
-  [data-cinematic] .journey-hero > figure img { max-height: min(66svh, 42rem); }
   [data-cinematic] .journey-quote { padding-block: .65rem; font-size: clamp(1.2rem, 2vw, 1.85rem); }
   [data-cinematic] :is(.journey-project, .journey-method, .journey-next, .journey-chapter[data-layout="sticky"] > .journey-steps) { grid-column: 1 / -1; }
   [data-cinematic] :is(.journey-project, .journey-method, .journey-chapter[data-layout="sticky"]) .journey-steps {
@@ -563,8 +528,7 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
       rotateY(calc(var(--scene-yaw, 0deg) * .45));
   }
   [data-journey-compact] [data-journey-passing] .journey-word { filter: blur(calc(var(--word-travel) * 4px)); }
-  [data-journey-compact] .journey-hero h1 { font-size: clamp(2.75rem, 9vw, 4.6rem); }
-  [data-journey-compact] .journey-chapter h2 { font-size: clamp(1.85rem, 6vw, 2.9rem); }
+  [data-journey-compact] .journey-chapter :is(h1, h2) { font-size: clamp(1.85rem, 6vw, 2.9rem); }
   [data-journey-compact] [data-journey-frame] > figure img { max-height: min(42svh, 25rem); }
   [data-journey-compact] .journey-project { grid-template-columns: minmax(0, 1fr); }
   [data-journey-compact] .journey-project-preview { grid-row: auto; }

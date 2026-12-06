@@ -13,7 +13,7 @@ import type { Project, ProjectGroup } from './portfolio-projects'
 import { getSiteMetadata, portfolioHref } from './site-metadata'
 import type { PortfolioPage } from './site-metadata'
 import { profile } from './profile'
-import { ThemeSwitcher } from './theme-switcher'
+import { ThemeSwitcher, ThemeSystemReset } from './theme-switcher'
 import { homeContent as homeText, serviceHighlights } from './home-content'
 import { AboutHighlights, Indicators, Skills, TechnologyLoop } from './home-sections'
 import { useMotionMarker, usePortfolioMotion } from './motion'
@@ -23,7 +23,7 @@ import { contactFields, contactHref } from './contact-intent'
 import { LoadingScreen } from './loading-screen'
 import { PortfolioMascot } from './portfolio-mascot'
 import { Journey } from './journey'
-import { journeyHero } from './journey-content'
+import { journeyInfo } from './journey-content'
 import { learnAboutProject, missingDemo, openProject, ProjectIllustration, ProjectPerspective } from './project-presentation'
 
 const name = profile.brandName
@@ -139,7 +139,7 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
               }}>{t.nav[id]}<ChevronDown size={15} aria-hidden="true" /></summary>
               <div className="about-menu">
                 <a href={aboutHref} onClick={() => { if (aboutMenu.current) closeAboutMenu(aboutMenu.current); follow('about') }}>{t.aboutTitle}</a>
-                <a href={portfolioHref('journey', locale)} aria-current={page === 'journey' ? 'page' : undefined}>{journeyHero.label[locale]}</a>
+                <a href={portfolioHref('journey', locale)} aria-current={page === 'journey' ? 'page' : undefined}>{journeyInfo.label[locale]}</a>
               </div>
             </details>
           ) : (
@@ -611,6 +611,7 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
         <div className="wrap footer-bottom">
           <span>© {new Date().getUTCFullYear()} {name}. {homeText.rights[locale]}</span>
           <span>{homeText.footerNote[locale]}</span>
+          <ThemeSystemReset label={t.theme.reset} />
           <a className="icon-button" href={page === 'home' ? '#main' : `${portfolioHref(page, locale, slug)}#main`} aria-label={homeText.top[locale]}><ArrowUp size={18} /></a>
         </div>
       </footer>
