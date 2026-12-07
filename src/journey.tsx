@@ -101,12 +101,12 @@ export function Journey({ locale }: { locale: Locale }) {
   const nextLabel = local('Próximo capítulo', 'Next chapter')[locale]
   return <div className="journey" id="abertura">
     <div className="journey-track" data-journey-track style={{ '--journey-length': lastScene && lastScene.position + lastScene.length } as CSSProperties}>
+      <JourneyLighting />
       {import.meta.env.DEV && typeof window !== 'undefined' && new URLSearchParams(window.location.search).has('journey-debug') && <JourneyCalibration />}
       <div className="journey-markers" data-journey-markers>
         {journeyTimeline.map(({ id, position }) => <div key={id} data-journey-marker={id} style={{ '--journey-position': position } as CSSProperties} />)}
       </div>
       <div className="journey-stage" data-journey-stage data-ambient data-motion-pointer="journey">
-        <JourneyLighting />
         <div className="journey-atmosphere" aria-hidden="true">
           <div className="journey-environment">
             <i className="journey-orbit-plane" data-journey-plane />

@@ -168,10 +168,13 @@ export default defineConfig(({ mode, command }) => {
       },
     }],
     build: {
-      rolldownOptions: { input: {
-        ...Object.fromEntries(mainPages.map(({ page, locale, path }) => [`${page}-${locale}`, path])),
-        odontoflow: clinicPage,
-      } },
+      rolldownOptions: {
+        input: {
+          ...Object.fromEntries(mainPages.map(({ page, locale, path }) => [`${page}-${locale}`, path])),
+          odontoflow: clinicPage,
+        },
+        output: { comments: { legal: true } },
+      },
     },
   }
 })

@@ -37,19 +37,25 @@
 .about-menu a[aria-current] { color: var(--accent); background: var(--raised); }
 .about-nav-toggle:not([open]) .about-menu { display: none; }
 
-.journey { position: relative; isolation: isolate; overflow-x: clip; }
+.site-journey .site-header {
+  border-bottom: 0;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 76%, transparent), color-mix(in srgb, var(--bg) 42%, transparent) 66%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+.journey { position: relative; isolation: isolate; overflow-x: clip; background: var(--bg); }
 .journey-stage { position: relative; isolation: isolate; }
 .journey-lighting {
   position: absolute;
-  z-index: -2;
-  inset: 0;
+  z-index: -1;
+  inset: calc(-1 * var(--header-height)) 0 0;
   pointer-events: none;
 }
 .journey-lighting-viewport {
   --journey-beam: color-mix(in srgb, var(--brand) 15%, transparent);
   position: sticky;
-  top: var(--header-height);
-  height: calc(100svh - var(--header-height));
+  top: 0;
+  height: 100svh;
   overflow: clip;
   mask-image: linear-gradient(#000 12%, #000b 52%, transparent 100%);
 }
@@ -280,9 +286,7 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
     top: var(--header-height);
     height: var(--journey-screen);
     overflow: clip;
-    background: var(--bg);
   }
-  [data-cinematic] .journey-lighting-viewport { position: absolute; inset: 0; height: 100%; }
   [data-cinematic] .journey-body { height: 100%; }
   [data-cinematic] .journey-rail { position: relative; top: 0; align-self: center; }
   [data-cinematic] a[data-journey-target] {
