@@ -23,6 +23,7 @@ export const homeContent = {
   moreAbout: local('Conheça minha trajetória', 'Read about my background'),
   skillsTitle: local('Minhas principais habilidades', 'My main skills'),
   skillsIntro: local('Tecnologias e ferramentas que utilizo no dia a dia.', 'Technologies and tools I use day to day.'),
+  skillsMore: local('Curiosidade, aprendizado contínuo e responsabilidade orientam a forma como desenvolvo cada projeto.', 'Curiosity, continuous learning, and responsibility guide how I build each project.'),
   learning: local('Em aprofundamento', 'Currently exploring'),
   tools: local('Tecnologias que utilizo', 'Technologies I use'),
   cta: local('Vamos construir algo incrível juntos?', 'Let’s build something great together'),
@@ -47,6 +48,12 @@ export const skillGroups = [
   { title: local('Ferramentas e IA', 'Tools and AI'), body: local('Prototipagem, colaboração e apoio de IA na análise, implementação e revisão.', 'Prototyping, collaboration, and AI assistance for analysis, implementation, and review.'), tools: ['Codex', 'Claude Code', 'Git', 'Figma'], learning: ['Docker'] },
   { title: local('Outros', 'Other skills'), body: local('Conhecimentos que complementam o desenvolvimento web.', 'Skills that complement web development.'), tools: ['Python', 'Linux'], learning: ['C', 'WSL'] },
 ]
+
+export const technologyIcons: Readonly<Record<string, string>> = {
+  HTML: 'html5', CSS: 'css', JavaScript: 'javascript', TypeScript: 'typescript', React: 'react',
+  'Next.js': 'nextdotjs', 'Node.js': 'nodedotjs', 'Tailwind CSS': 'tailwindcss', Python: 'python',
+  C: 'c', PostgreSQL: 'postgresql', Git: 'git', GitHub: 'github', Docker: 'docker', Figma: 'figma',
+}
 
 export const indicators = [
   { title: local('4–5 anos', '4–5 years'), detail: local('de estudo e prática', 'of study and practice') },

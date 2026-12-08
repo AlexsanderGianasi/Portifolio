@@ -8,16 +8,17 @@ export const portfolioPages = {
   services: { pt: 'servicos.html', en: 'services.html' },
 } as const
 
-export type PortfolioPage = keyof typeof portfolioPages | 'about' | 'journey' | 'projects' | 'project' | 'project-technical' | 'service' | 'contact' | 'not-found'
+export type PortfolioPage = keyof typeof portfolioPages | 'about' | 'journey' | 'projects' | 'project' | 'project-technical' | 'service' | 'skills' | 'skills-soft' | 'contact' | 'not-found'
 
 const sections = {
-  pt: { about: 'sobre', journey: 'sobre/trajetoria', projects: 'projetos', services: 'servicos', contact: 'contato' },
-  en: { about: 'en/about', journey: 'en/about/journey', projects: 'en/projects', services: 'en/services', contact: 'en/contact' },
+  pt: { about: 'sobre', journey: 'sobre/trajetoria', projects: 'projetos', services: 'servicos', skills: 'habilidades', contact: 'contato' },
+  en: { about: 'en/about', journey: 'en/about/journey', projects: 'en/projects', services: 'en/services', skills: 'en/skills', contact: 'en/contact' },
 }
 
 export function portfolioHref(page: PortfolioPage, locale: Locale, slug?: string) {
   if (page === 'home') return locale === 'pt' ? './' : './en.html'
   if (page === 'not-found') return locale === 'pt' ? './404.html' : './en/404.html'
+  if (page === 'skills-soft') return `./${sections[locale].skills}/soft-skills/`
   if (page === 'project-technical') return `./${sections[locale].projects}/${slug}/${locale === 'pt' ? 'tecnica' : 'technical'}/`
   if (page === 'project' || page === 'service') return `./${sections[locale][page === 'project' ? 'projects' : 'services']}/${slug}/`
   return `./${sections[locale][page]}/`
@@ -25,7 +26,7 @@ export function portfolioHref(page: PortfolioPage, locale: Locale, slug?: string
 
 export const getExpandedRoutes = (review = false) => (['pt', 'en'] as const).flatMap((locale) => {
   const items: { page: PortfolioPage; slug?: string }[] = [
-    { page: 'about' }, { page: 'journey' }, { page: 'projects' }, { page: 'services' }, { page: 'contact' }, { page: 'not-found' },
+    { page: 'about' }, { page: 'journey' }, { page: 'projects' }, { page: 'services' }, { page: 'skills' }, { page: 'skills-soft' }, { page: 'contact' }, { page: 'not-found' },
     ...(review ? projectEntries : projects).flatMap(({ slug }) => [{ page: 'project' as const, slug }, { page: 'project-technical' as const, slug }]),
     ...services.map(({ slug }) => ({ page: 'service' as const, slug })),
   ]
@@ -68,6 +69,12 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
   const metadata = siteMetadata[locale]
   if (page === 'home') return metadata
   if (page === 'services') return { ...metadata, ...serviceMetadata[locale] }
+  if (page === 'skills' || page === 'skills-soft') {
+    const perspective = page === 'skills' ? 'Hard Skills' : 'Soft Skills'
+    return { ...metadata, title: `${perspective} | Alexsander Gianasi`, description: locale === 'pt'
+      ? 'Conheça as competências de Alexsander Gianasi, com projetos, formação em Engenharia de Software e histórias sobre como aprende e trabalha.'
+      : 'Explore Alexsander Gianasi’s skills through projects, Software Engineering studies, and stories about how he learns and works.' }
+  }
   if (page === 'journey') return {
     ...metadata,
     title: locale === 'pt' ? 'Minha trajetória | Alex Gianasi — Desenvolvedor Front-End' : 'My Journey | Alex Gianasi — Front-End Developer',

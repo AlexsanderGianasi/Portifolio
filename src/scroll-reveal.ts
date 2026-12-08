@@ -1,4 +1,4 @@
-export const scrollRevealSelector = '[data-scroll-reveal]'
+export const scrollRevealSelector = '[data-scroll-reveal]:not([data-scroll-reveal-off] *)'
 
 type Bounds = { top: number; bottom: number; stagger: number }
 

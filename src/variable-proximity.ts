@@ -1,8 +1,8 @@
 // Variable Proximity from 000h by Cojeev — MIT licence
 // https://cojeev.com/ui/docs/variable-proximity/
 
-const textSelector = 'h1, h2, h3, h4, h5, h6, p, blockquote, li, dt, dd, figcaption, a, button, summary, label, th, td, .footer-bottom > span'
-const excluded = 'svg, [hidden], [inert], [aria-hidden="true"], .visually-hidden, input, select, textarea, [contenteditable], dialog'
+const textSelector = 'h1, h2, h3, h4, h5, h6, p, blockquote, li, dt, dd, figcaption, th, td, .footer-bottom > span'
+const excluded = 'svg, [hidden], [inert], [aria-hidden="true"], .visually-hidden, a, button, input, select, textarea, label, summary, [role="button"], [role="tab"], [contenteditable], dialog'
 const variableFont = /^(?:"|')?(?:Inter Variable|Plus Jakarta Sans Variable)(?:"|'|,|$)/
 
 type Letter = {

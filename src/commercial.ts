@@ -48,7 +48,7 @@ export const serviceCategories = {
   dental: local('Soluções odontológicas', 'Dental solutions'),
 }
 
-type Plan = {
+export type Plan = {
   name: Localized
   description: Localized
   audience: Localized
@@ -62,6 +62,20 @@ type Plan = {
   terms?: Localized
   estimate?: Localized
   quoteUrl?: string
+}
+
+export const serviceTints: Readonly<Record<string, string>> = {
+  'landing-pages': '#8753e5',
+  'sites-institucionais': '#3f71df',
+  'catalogos-digitais': '#078aa7',
+  portfolios: '#9260d5',
+  'lojas-virtuais': '#087b68',
+  agendamento: '#07887e',
+  'agentes-ia': '#8a4cde',
+  automacoes: '#a56315',
+  'sistemas-personalizados': '#5a64cf',
+  manutencao: '#4976a2',
+  odontoflow: '#0784ad',
 }
 
 const assistantPlans: readonly Plan[] = [

@@ -1,4 +1,9 @@
-.about-nav-toggle { position: relative; }
+.header-dropdown, .about-nav-toggle { position: relative; }
+.header-dropdown[data-split='true'] { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.header-dropdown[data-split='true'] .about-nav-toggle { position: static; }
+.header-dropdown[data-split='true'] .about-nav-toggle > summary { justify-content: center; padding-inline: .32rem; }
+.main-nav .header-dropdown > a[data-nav-current] { color: var(--accent); }
+.project-showcase[id='portfolio'] { scroll-margin-top: calc(var(--header-height) + 1rem); }
 .about-nav-toggle summary, .journey-mobile-index summary {
   display: grid;
   place-items: center;
@@ -234,6 +239,8 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
 .journey-next { display: grid; gap: .7rem; margin: 0; color: var(--accent); }
 
 @media (min-width: 57rem) {
+  .header-dropdown[data-split='true'] > a { padding-inline-end: .1rem; }
+  .header-dropdown[data-split='true'] .about-nav-toggle > summary { min-width: 1.6rem; }
   .about-nav-toggle > summary { padding-inline: clamp(.34rem, .75vw, .75rem); }
   .journey-chapter { grid-template-columns: minmax(0, 1fr) minmax(0, .92fr); }
   .journey-chapter[data-reverse="true"] > .journey-scene { grid-column: 1; grid-row: 1; }
@@ -243,6 +250,9 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
 }
 @media (max-width: 56.99rem) {
   .about-menu { position: static; min-width: 0; padding: .16rem .35rem; border: 0; box-shadow: none; }
+  .header-dropdown[data-split='true'] { display: block; }
+  .header-dropdown[data-split='true'] > a { display: flex; padding-inline-end: 3rem; }
+  .header-dropdown[data-split='true'] summary { position: absolute; inset: 0 0 auto auto; }
 }
 @media (min-width: 57rem) and (max-width: 67.99rem) {
   .about-nav-toggle > summary { font-size: .75rem; }

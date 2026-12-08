@@ -5,6 +5,14 @@ import type { Locale } from './content'
 
 const loadingLabel = { pt: 'Carregando o portfólio', en: 'Loading the portfolio' }
 
+export function ThreeBodyLoader() {
+  return <div className="portfolio-three-body" aria-hidden="true">
+    <div className="portfolio-three-body__dot" />
+    <div className="portfolio-three-body__dot" />
+    <div className="portfolio-three-body__dot" />
+  </div>
+}
+
 export function LoadingScreen({ locale }: { locale: Locale }) {
   const screen = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -28,11 +36,7 @@ export function LoadingScreen({ locale }: { locale: Locale }) {
   return (
     <div className="portfolio-loading-screen" role="status" ref={screen}>
       <span className="visually-hidden">{loadingLabel[locale]}</span>
-      <div className="portfolio-three-body" aria-hidden="true">
-        <div className="portfolio-three-body__dot" />
-        <div className="portfolio-three-body__dot" />
-        <div className="portfolio-three-body__dot" />
-      </div>
+      <ThreeBodyLoader />
     </div>
   )
 }

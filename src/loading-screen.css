@@ -73,17 +73,17 @@ html[data-portfolio-loading='reload']:not(:has(.site :focus-visible)) .portfolio
 .portfolio-three-body__dot:nth-child(3)::after { top: 0; left: 0; }
 
 @media (prefers-reduced-motion: no-preference) {
-  html[data-portfolio-loading] .portfolio-three-body {
+  :is(html[data-portfolio-loading] .portfolio-loading-screen, .project-window-loader) .portfolio-three-body {
     animation: portfolio-loader-spin calc(var(--uib-speed) * 2.5) infinite linear;
   }
-  html[data-portfolio-loading] .portfolio-three-body__dot:nth-child(1)::after {
+  :is(html[data-portfolio-loading] .portfolio-loading-screen, .project-window-loader) .portfolio-three-body__dot:nth-child(1)::after {
     animation: portfolio-loader-wobble-up var(--uib-speed) infinite ease-in-out;
     animation-delay: calc(var(--uib-speed) * -.3);
   }
-  html[data-portfolio-loading] .portfolio-three-body__dot:nth-child(2)::after {
+  :is(html[data-portfolio-loading] .portfolio-loading-screen, .project-window-loader) .portfolio-three-body__dot:nth-child(2)::after {
     animation: portfolio-loader-wobble-up var(--uib-speed) infinite calc(var(--uib-speed) * -.15) ease-in-out;
   }
-  html[data-portfolio-loading] .portfolio-three-body__dot:nth-child(3)::after {
+  :is(html[data-portfolio-loading] .portfolio-loading-screen, .project-window-loader) .portfolio-three-body__dot:nth-child(3)::after {
     animation: portfolio-loader-wobble-down var(--uib-speed) infinite ease-in-out;
   }
 }

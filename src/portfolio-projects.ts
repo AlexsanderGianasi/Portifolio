@@ -52,6 +52,14 @@ export type Project = {
   description: Localized
   fullDescription: Localized
   image?: ProjectImage
+  showcase?: {
+    image?: ProjectImage
+    summary?: Localized
+    tint?: string
+    position?: string
+    glass?: { primary: string; secondary: string; highlight: string }
+    interactiveMobile?: boolean
+  }
   category: Localized
   technologies: readonly string[]
   features?: Record<Locale, readonly string[]>
@@ -63,6 +71,7 @@ export type Project = {
   commercial?: readonly ProjectSection[]
   technical?: readonly ProjectSection[]
   stack?: readonly TechnologyGroup[]
+  architecture?: readonly Localized[]
   group: readonly ProjectGroup[]
   featuredOrder?: number
   published: boolean
@@ -86,6 +95,13 @@ export const publishedEntries: readonly Project[] = [
   {
     id: 'hs-imas',
     slug: 'hs-imas',
+    showcase: {
+      tint: '#5585ff',
+      interactiveMobile: true,
+      glass: { primary: '#2563eb', secondary: '#4338ca', highlight: '#93c5fd' },
+      position: '76% center',
+      summary: local('Vitrine de soluções magnéticas industriais com canais de contato.', 'Industrial magnetic products and services with integrated contact channels.'),
+    },
     title: 'HS Imãs',
     description: local('Site institucional que apresenta produtos e serviços de uma empresa de soluções magnéticas industriais e facilita o contato comercial.', 'Company website that showcases industrial magnetic products and services and helps buyers get in touch.'),
     fullDescription: local('Uma vitrine institucional para compradores que precisam conhecer aplicações magnéticas industriais e encontrar os canais de contato da empresa.', 'A company showcase for buyers looking to learn about industrial magnetic applications and find the company’s contact channels.'),
@@ -94,6 +110,7 @@ export const publishedEntries: readonly Project[] = [
       local('Consulte a vitrine de produtos.', 'Browse the product showcase.'), local('Conheça os serviços da empresa.', 'Explore the company’s services.'), local('Use um dos canais de contato para tirar dúvidas.', 'Use a contact channel to ask a question.'),
     ] }],
     relatedServices: ['sites-institucionais'],
+    architecture: [local('Páginas institucionais em HTML', 'Company pages in HTML'), local('Apresentação responsiva em CSS', 'Responsive CSS layout'), local('Interações em JavaScript', 'JavaScript interactions')],
     stack: [{ title: local('Interface Web', 'Web interface'), tools: [
       { name: 'HTML', usage: local('Estrutura a apresentação de produtos e serviços.', 'Structures the product and service showcase.') },
       { name: 'CSS', usage: local('Define o layout e adapta a vitrine a telas menores.', 'Styles the layout and adapts the showcase to smaller screens.') },
@@ -120,6 +137,14 @@ export const publishedEntries: readonly Project[] = [
   {
     id: 'bella-massa',
     slug: 'bella-massa',
+    showcase: {
+      tint: '#efab64',
+      interactiveMobile: true,
+      glass: { primary: '#c47732', secondary: '#a16207', highlight: '#fcd6a5' },
+      position: 'center top',
+      summary: local('Vitrine de padaria artesanal com cardápio e pedidos simulados.', 'Artisan bakery showcase with a menu and simulated orders.'),
+      image: { src: './images/projects/bella-mobile.webp', width: 420, height: 800, alt: local('Página da Bella Massa com apresentação da padaria e acesso ao cardápio', 'Bella Massa homepage introducing the bakery and linking to its menu') },
+    },
     title: 'Bella Massa',
     description: local('Vitrine de uma padaria artesanal com produtos em destaque, promoções ilustrativas, galeria e formulário de contato simulado.', 'An artisan bakery showcase with featured products, sample promotions, a gallery, and a simulated contact form.'),
     fullDescription: local('Uma página apresenta a marca, reúne fotos e preços do cardápio e demonstra o caminho do visitante até o contato com a padaria.', 'A single page introduces the brand, brings menu photos and prices together, and demonstrates how visitors can contact the bakery.'),
@@ -135,6 +160,7 @@ export const publishedEntries: readonly Project[] = [
       { title: local('Escopo da demonstração', 'Demo scope'), text: local('O formulário confirma a simulação no navegador. A demonstração não envia dados, não processa pagamentos e não registra pedidos.', 'The form confirms the simulation in the browser. The demo does not send data, process payments, or register orders.') },
     ],
     relatedServices: ['landing-pages'],
+    architecture: [local('Seções e dados locais', 'Sections and local data'), local('Exportação estática Next.js', 'Next.js static export'), local('Galeria e formulário no navegador', 'Browser gallery and form')],
     stack: [{ title: local('Front-end', 'Front end'), tools: [
       { name: 'Next.js', usage: local('Organiza a rota, o layout, as imagens e a exportação estática.', 'Organizes the route, layout, images, and static export.') },
       { name: 'React', usage: local('Compõe a vitrine e controla a galeria e o formulário.', 'Composes the storefront and controls the gallery and form.') },
@@ -163,6 +189,13 @@ export const publishedEntries: readonly Project[] = [
   {
     id: 'odontoflow',
     slug: 'odontoflow',
+    showcase: {
+      tint: '#8bdcf8',
+      interactiveMobile: true,
+      glass: { primary: '#0891b2', secondary: '#0284c7', highlight: '#67e8f9' },
+      position: '72% center',
+      summary: local('Demonstração de um site para clínicas com agendamento simulado.', 'Clinic website demo with a simulated booking flow.'),
+    },
     title: 'OdontoFlow',
     description: local('Demonstração para clínicas odontológicas com apresentação de tratamentos, perguntas frequentes e fluxo simulado de agendamento.', 'A demo for dental clinics with treatments, frequently asked questions, and a simulated booking flow.'),
     fullDescription: local('Uma demonstração para clínicas que querem organizar informações sobre seus tratamentos e mostrar ao paciente como seria o agendamento online.', 'A demo for clinics looking to organize treatment information and show patients how online booking could work.'),
@@ -172,6 +205,7 @@ export const publishedEntries: readonly Project[] = [
     ] }],
     technical: [{ title: local('Configuração da clínica', 'Clinic configuration'), text: local('A configuração tipada reúne textos, tratamentos e horários de exemplo. O diálogo nativo controla a interação e devolve o foco ao fechar.', 'A typed configuration brings together copy, treatments, and sample time slots. The native dialog handles interaction and restores focus on close.') }],
     relatedServices: ['odontoflow'],
+    architecture: [local('Configuração tipada da clínica', 'Typed clinic configuration'), local('Página e tratamentos em React', 'React page and treatments'), local('Diálogo de agendamento simulado', 'Simulated booking dialog')],
     stack: [{ title: local('Front-end', 'Front end'), tools: [
       { name: 'React', usage: local('Organiza tratamentos, FAQ e o fluxo de agendamento.', 'Organizes treatments, FAQ, and the booking flow.') },
       { name: 'TypeScript', usage: local('Tipa os dados da clínica e a seleção de horários.', 'Types clinic data and time selection.') },

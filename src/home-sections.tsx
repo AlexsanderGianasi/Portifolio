@@ -1,23 +1,19 @@
-import { CalendarDays, CodeXml, Database, Layers3, Monitor, Sparkles, Target, Zap } from 'lucide-react'
+import { ArrowRight, CalendarDays, CodeXml, Database, Layers3, Monitor, Sparkles, Target, Zap } from 'lucide-react'
+import { local } from './commercial'
 import { technologies } from './content'
 import type { Locale } from './content'
-import { homeContent as text, indicators, pillars, skillGroups } from './home-content'
+import { homeContent as text, indicators, pillars, skillGroups, technologyIcons } from './home-content'
 import { LogoLoop } from './logo-loop'
+import { portfolioHref } from './site-metadata'
 
 const skillIcons = [Monitor, Database, Zap, Layers3]
 const pillarIcons = [CodeXml, Layers3, Target]
 const indicatorIcons = [CalendarDays, CodeXml, Layers3, Target]
 const loopTools = [...technologies, { name: 'Next.js', icon: CodeXml }, { name: 'Node.js', icon: Layers3 }, { name: 'PostgreSQL', icon: Database }, { name: 'Docker', icon: Layers3 }, { name: 'Tailwind CSS', icon: CodeXml }, { name: 'C', icon: CodeXml }]
-const brandIcons: Record<string, string> = {
-  HTML: 'html5', CSS: 'css', JavaScript: 'javascript', TypeScript: 'typescript', React: 'react',
-  'Next.js': 'nextdotjs', 'Node.js': 'nodedotjs', 'Tailwind CSS': 'tailwindcss', Python: 'python',
-  C: 'c', PostgreSQL: 'postgresql', Git: 'git', GitHub: 'github', Docker: 'docker', Figma: 'figma',
-}
-
 const technologyLogos = loopTools.map(({ name, icon: Icon }) => ({
   title: name,
-  node: brandIcons[name]
-    ? <img src={`./icons/technologies/${brandIcons[name]}.svg`} data-brand={brandIcons[name]} width={24} height={24} alt="" decoding="async" draggable={false} />
+  node: technologyIcons[name]
+    ? <img src={`./icons/technologies/${technologyIcons[name]}.svg`} data-brand={technologyIcons[name]} width={24} height={24} alt="" decoding="async" draggable={false} />
     : <Icon size={24} />,
 }))
 
@@ -38,7 +34,7 @@ export function AboutHighlights({ locale }: { locale: Locale }) {
   </ul>
 }
 
-export function Skills({ locale }: { locale: Locale }) {
+export function Skills({ locale, links = false }: { locale: Locale; links?: boolean }) {
   return <section className="wrap skills-section" id="skills" aria-labelledby="skills-title" tabIndex={-1}>
     <div className="section-heading" data-scroll-reveal="quiet">
       <h2 id="skills-title">{text.skillsTitle[locale]}<Sparkles className="heading-sparkle" size={22} aria-hidden="true" /></h2>
@@ -55,6 +51,13 @@ export function Skills({ locale }: { locale: Locale }) {
         </article>
       })}
     </div>
+    {links && <div className="home-skills-more" data-scroll-reveal="quiet">
+      <p>{text.skillsMore[locale]}</p>
+      <div className="actions">
+        <a className="button button-primary" href={portfolioHref('skills', locale)}>{local('Explorar minhas Hard Skills', 'Explore my Hard Skills')[locale]}<ArrowRight size={16} aria-hidden="true" /></a>
+        <a className="button" href={portfolioHref('skills-soft', locale)}>{local('Conhecer minhas Soft Skills', 'Discover my Soft Skills')[locale]}<ArrowRight size={16} aria-hidden="true" /></a>
+      </div>
+    </div>}
   </section>
 }
 
