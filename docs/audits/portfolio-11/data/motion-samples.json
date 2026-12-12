@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "hs-imas",
+    "samples": [
+      {
+        "percent": 0,
+        "width": 358,
+        "top": 470,
+        "right": 511,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 25,
+        "width": 942,
+        "top": 177,
+        "right": 1083,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 50,
+        "width": 1131,
+        "top": 82,
+        "right": 1268,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 75,
+        "width": 1152,
+        "top": 72,
+        "right": 1289,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 100,
+        "width": 1152,
+        "top": 72,
+        "right": 1289,
+        "hero": "hidden",
+        "clips": "clip"
+      }
+    ]
+  },
+  {
+    "slug": "odontoflow",
+    "samples": [
+      {
+        "percent": 0,
+        "width": 358,
+        "top": 470,
+        "right": 892,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 25,
+        "width": 942,
+        "top": 177,
+        "right": 1184,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 50,
+        "width": 1131,
+        "top": 82,
+        "right": 1278,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 75,
+        "width": 1152,
+        "top": 72,
+        "right": 1289,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 100,
+        "width": 1152,
+        "top": 72,
+        "right": 1289,
+        "hero": "hidden",
+        "clips": "clip"
+      }
+    ]
+  },
+  {
+    "slug": "bella-massa",
+    "samples": [
+      {
+        "percent": 0,
+        "width": 358,
+        "top": 470,
+        "right": 1273,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 25,
+        "width": 942,
+        "top": 177,
+        "right": 1284,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 50,
+        "width": 1131,
+        "top": 82,
+        "right": 1288,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 75,
+        "width": 1152,
+        "top": 72,
+        "right": 1289,
+        "hero": "hidden",
+        "clips": "clip"
+      },
+      {
+        "percent": 100,
+        "width": 1152,
+        "top": 72,
+        "right": 1289,
+        "hero": "hidden",
+        "clips": "clip"
+      }
+    ]
+  }
+]

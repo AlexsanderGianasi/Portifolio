@@ -69,6 +69,13 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
   const metadata = siteMetadata[locale]
   if (page === 'home') return metadata
   if (page === 'services') return { ...metadata, ...serviceMetadata[locale] }
+  if (page === 'contact') return {
+    ...metadata,
+    title: locale === 'pt' ? 'Contato e orçamentos | Alexsander Gianasi' : 'Contact and Project Inquiries | Alexsander Gianasi',
+    description: locale === 'pt'
+      ? 'Fale com Alexsander Gianasi sobre projetos web, automações, orçamentos e oportunidades profissionais por formulário, WhatsApp ou e-mail.'
+      : 'Contact Alexsander Gianasi about web projects, automation, quotes, and job opportunities by form, WhatsApp, or email.',
+  }
   if (page === 'skills' || page === 'skills-soft') {
     const perspective = page === 'skills' ? 'Hard Skills' : 'Soft Skills'
     return { ...metadata, title: `${perspective} | Alexsander Gianasi`, description: locale === 'pt'
@@ -100,7 +107,6 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
   const labels = {
     about: { pt: 'Sobre mim', en: 'About me' },
     projects: { pt: 'Projetos', en: 'Projects' },
-    contact: { pt: 'Contato', en: 'Contact' },
     'not-found': { pt: 'Página não encontrada', en: 'Page not found' },
   }
   return { ...metadata, title: `${labels[page][locale]} | Alex Gianasi` }

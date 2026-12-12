@@ -1,3 +1,4 @@
+/* global document, window */
 import { expect, test } from '@playwright/test'
 
 async function expectHomeSection(page, id) {

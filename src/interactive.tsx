@@ -8,28 +8,20 @@ import { contactFields, contactReasons, isContactReason } from './contact-intent
 
 type FormStatus = 'idle' | 'sending' | 'sent' | 'error' | 'required'
 
-export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
+export function useContactSubmission(locale: Locale, submitted?: () => void) {
   const [status, setStatus] = useState<FormStatus>('idle')
   const pending = useRef(false)
-  const reasonField = useRef<HTMLSelectElement>(null)
-  const subjectField = useRef<HTMLInputElement>(null)
-
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search)
-    const reason = params.get('reason') ?? ''
-    if (reasonField.current && isContactReason(reason)) reasonField.current.value = reason
-    if (subjectField.current) subjectField.current.value = (params.get('subject') ?? '').replace(/[\r\n]+/g, ' ').trim().slice(0, 120)
-  }, [])
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (pending.current) return
     const form = event.currentTarget
     const fields = new FormData(form)
-    const emptyField = ['name', 'email', 'message'].find((key) => !String(fields.get(key) ?? '').trim())
+    const emptyField = Array.from(form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>('[required]'))
+      .find(field => !field.disabled && !field.value.trim())
     if (emptyField) {
       setStatus('required')
-      form.querySelector<HTMLElement>(`[name="${emptyField}"]`)?.focus()
+      emptyField.focus()
       return
     }
 
@@ -40,15 +32,20 @@ export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
       const reason = String(fields.get('reason') ?? '')
       const reasonLabel = isContactReason(reason) ? contactReasons[reason][locale] : ''
       const subject = String(fields.get('subject') ?? '').trim()
+      const company = String(fields.get('company') ?? '').trim()
+      const opportunity = String(fields.get('opportunityType') ?? '').trim()
       const message = [
         reasonLabel && `${contactFields.reason[locale]}: ${reasonLabel}`,
         subject && `${contactFields.subject[locale]}: ${subject}`,
+        company && `${locale === 'pt' ? 'Empresa' : 'Company'}: ${company}`,
+        opportunity && `${locale === 'pt' ? 'Tipo de oportunidade' : 'Opportunity type'}: ${opportunity}`,
         String(fields.get('message')).trim(),
       ].filter(Boolean).join('\n\n')
       await send('service_rk54nfk', 'template_oa9mpf3', {
         name: String(fields.get('name')).trim(), email: String(fields.get('email')).trim(), reason: reasonLabel, subject, message,
       }, { publicKey: '7OMytcdtO0Or0HZEn' })
       form.reset()
+      submitted?.()
       setStatus('sent')
     } catch {
       setStatus('error')
@@ -56,6 +53,25 @@ export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
       pending.current = false
     }
   }
+
+  return { status, submit, clearFeedback: () => setStatus('idle') }
+}
+
+export function ContactFeedback({ status, t }: { status: FormStatus; t: Copy }) {
+  return <p className="feedback" data-status={status} role="status"><span key={status}>{status !== 'idle' && t[status]}</span></p>
+}
+
+export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
+  const { status, submit } = useContactSubmission(locale)
+  const reasonField = useRef<HTMLSelectElement>(null)
+  const subjectField = useRef<HTMLInputElement>(null)
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const reason = params.get('reason') ?? ''
+    if (reasonField.current && isContactReason(reason)) reasonField.current.value = reason
+    if (subjectField.current) subjectField.current.value = (params.get('subject') ?? '').replace(/[\r\n]+/g, ' ').trim().slice(0, 120)
+  }, [])
 
   return (
     <form id="contact-form" className="contact-form" action={`mailto:${links.email}`} method="post" encType="text/plain" onSubmit={submit} aria-labelledby="form-title">
@@ -76,7 +92,7 @@ export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
       <button type="submit" className="button" disabled={status === 'sending'}>
         {t.submit}{status === 'sending' ? <LoaderCircle className="form-spinner" size={16} aria-hidden="true" /> : <Send size={16} />}
       </button>
-      <p className="feedback" data-status={status} role="status"><span key={status}>{status !== 'idle' && t[status]}</span></p>
+      <ContactFeedback status={status} t={t} />
     </form>
   )
 }

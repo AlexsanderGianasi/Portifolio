@@ -16,6 +16,7 @@ import './project-presentation.css'
 import './project-case.css'
 import './services-store.css'
 import './skills-page.css'
+import './contact-page.css'
 import './journey.css'
 import './portfolio-mascot.css'
 
@@ -24,6 +25,8 @@ const locale = document.documentElement.lang === 'en' ? 'en' : 'pt'
 const page = (document.body.dataset.page ?? 'home') as PortfolioPage
 const fragment = window.location.hash
 const movedSections = ['#services', '#plans', '#process', '#faq']
+
+if (page === 'services') document.documentElement.removeAttribute('data-portfolio-loading')
 
 if (page === 'home' && !fragment) {
   try {

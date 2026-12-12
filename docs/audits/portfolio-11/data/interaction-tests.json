@@ -1,0 +1,2795 @@
+{
+  "results": [
+    {
+      "name": "navigate /",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /sobre/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /sobre/trajetoria/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /projetos/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /projetos/hs-imas/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /projetos/hs-imas/tecnica/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /habilidades/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /habilidades/soft-skills/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /servicos/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /servicos/landing-pages/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /contato/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /endereco-ausente/",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "status": 404,
+        "version": "159.0.4402.55",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "catalog, active focus and shared drafts",
+      "engine": "edge",
+      "status": "fail",
+      "error": "Expected values to be strictly equal:\n\n0 !== 1\n",
+      "evidence": "scenario-edge-catalog-active-focus-and-shared-drafts.png"
+    },
+    {
+      "name": "launch",
+      "engine": "chromium",
+      "status": "unavailable",
+      "error": "browserType.launch: Executable doesn't exist at C:\\Users\\alexs\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝"
+    },
+    {
+      "name": "navigate /",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /sobre/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /sobre/trajetoria/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /projetos/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /projetos/hs-imas/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /projetos/hs-imas/tecnica/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /habilidades/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /habilidades/soft-skills/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /servicos/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /servicos/landing-pages/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /contato/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "navigate /endereco-ausente/",
+      "engine": "firefox",
+      "status": "pass",
+      "details": {
+        "status": 404,
+        "version": "159.0",
+        "emulation": "desktop Windows"
+      }
+    },
+    {
+      "name": "catalog, active focus and shared drafts",
+      "engine": "firefox",
+      "status": "fail",
+      "error": "Expected values to be strictly equal:\n\n0 !== 1\n",
+      "evidence": "scenario-firefox-catalog-active-focus-and-shared-drafts.png"
+    },
+    {
+      "name": "navigate /",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-.png"
+    },
+    {
+      "name": "navigate /sobre/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-sobre-.png"
+    },
+    {
+      "name": "navigate /sobre/trajetoria/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-sobre-trajetoria-.png"
+    },
+    {
+      "name": "navigate /projetos/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-projetos-.png"
+    },
+    {
+      "name": "navigate /projetos/hs-imas/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-projetos-hs-imas-.png"
+    },
+    {
+      "name": "navigate /projetos/hs-imas/tecnica/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-projetos-hs-imas-tecnica-.png"
+    },
+    {
+      "name": "navigate /habilidades/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-habilidades-.png"
+    },
+    {
+      "name": "navigate /habilidades/soft-skills/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-habilidades-soft-skills-.png"
+    },
+    {
+      "name": "navigate /servicos/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-servicos-.png"
+    },
+    {
+      "name": "navigate /servicos/landing-pages/",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "page.waitForURL: Timeout 4500ms exceeded.\n=========================== logs ===========================\nwaiting for navigation to \"**/contato/\" until \"load\"\n============================================================",
+      "evidence": "scenario-webkit-navigate-servicos-landing-pages-.png"
+    },
+    {
+      "name": "navigate /contato/",
+      "engine": "webkit",
+      "status": "pass",
+      "details": {
+        "status": 200,
+        "version": "27.2",
+        "emulation": "iPhone 13"
+      }
+    },
+    {
+      "name": "navigate /endereco-ausente/",
+      "engine": "webkit",
+      "status": "pass",
+      "details": {
+        "status": 404,
+        "version": "27.2",
+        "emulation": "iPhone 13"
+      }
+    },
+    {
+      "name": "catalog, active focus and shared drafts",
+      "engine": "webkit",
+      "status": "fail",
+      "error": "Expected values to be strictly equal:\n\n0 !== 1\n",
+      "evidence": "scenario-webkit-catalog-active-focus-and-shared-drafts.png"
+    },
+    {
+      "name": "launch",
+      "engine": "chrome",
+      "status": "unavailable",
+      "error": "browserType.launch: Chromium distribution 'chrome' is not found at C:\\Users\\alexs\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe\nRun \"npx playwright install chrome\""
+    },
+    {
+      "name": "axe and keyboard / dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /sobre/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /sobre/trajetoria/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projetos/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projetos/hs-imas/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projetos/hs-imas/tecnica/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /habilidades/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /habilidades/soft-skills/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /servicos/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /servicos/landing-pages/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /contato/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /endereco-ausente/ dark",
+      "engine": "edge",
+      "status": "fail",
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "evidence": "scenario-edge-axe-and-keyboard-endereco-ausente-dark.png"
+    },
+    {
+      "name": "axe and keyboard /en/contact/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /en/services/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projects/odontoflow/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "skipLink": "demo independent"
+      }
+    },
+    {
+      "name": "axe and keyboard /projects/padaria/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "skipLink": "demo independent"
+      }
+    },
+    {
+      "name": "faces of all 11 services /servicos/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "name": "Landing Pages",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sites Institucionais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catálogos Digitais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Portfólios Profissionais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lojas Virtuais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sistemas de Agendamento",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agentes de Inteligência Artificial",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Automações Empresariais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sistemas Personalizados",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Manutenção de Sites",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OdontoFlow",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "faces of all 11 services /en/services/ dark",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "name": "Landing Pages",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Company Websites",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Digital Catalogs",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Professional Portfolios",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Online Stores",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Booking Systems",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI Agents",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Business Automation",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Custom Systems",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Website Maintenance",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OdontoFlow",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 184,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "axe and keyboard / light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /sobre/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /sobre/trajetoria/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projetos/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projetos/hs-imas/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projetos/hs-imas/tecnica/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /habilidades/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /habilidades/soft-skills/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /servicos/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /servicos/landing-pages/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /contato/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /endereco-ausente/ light",
+      "engine": "edge",
+      "status": "fail",
+      "error": "page.evaluate: Execution context was destroyed, most likely because of a navigation",
+      "evidence": "scenario-edge-axe-and-keyboard-endereco-ausente-light.png"
+    },
+    {
+      "name": "axe and keyboard /en/contact/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /en/services/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "focus": {
+          "id": "main",
+          "y": 0
+        }
+      }
+    },
+    {
+      "name": "axe and keyboard /projects/odontoflow/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "skipLink": "demo independent"
+      }
+    },
+    {
+      "name": "axe and keyboard /projects/padaria/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "skipLink": "demo independent"
+      }
+    },
+    {
+      "name": "faces of all 11 services /servicos/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "name": "Landing Pages",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sites Institucionais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Catálogos Digitais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Portfólios Profissionais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lojas Virtuais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sistemas de Agendamento",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Agentes de Inteligência Artificial",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Automações Empresariais",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sistemas Personalizados",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Manutenção de Sites",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OdontoFlow",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "faces of all 11 services /en/services/ light",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "name": "Landing Pages",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Company Websites",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Digital Catalogs",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Professional Portfolios",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Online Stores",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Booking Systems",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "AI Agents",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Business Automation",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Custom Systems",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Website Maintenance",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "OdontoFlow",
+          "faces": [
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            },
+            {
+              "excess": [
+                0,
+                0
+              ],
+              "overflow": "visible",
+              "controls": [
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                },
+                {
+                  "width": 154,
+                  "height": 44,
+                  "outside": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "flip and expansion phases hs-imas",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "percent": 0,
+          "width": 358,
+          "top": 470,
+          "right": 511,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 25,
+          "width": 942,
+          "top": 177,
+          "right": 1083,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 50,
+          "width": 1131,
+          "top": 82,
+          "right": 1268,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 75,
+          "width": 1152,
+          "top": 72,
+          "right": 1289,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 100,
+          "width": 1152,
+          "top": 72,
+          "right": 1289,
+          "hero": "hidden",
+          "clips": "clip"
+        }
+      ]
+    },
+    {
+      "name": "flip and expansion phases odontoflow",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "percent": 0,
+          "width": 358,
+          "top": 470,
+          "right": 892,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 25,
+          "width": 942,
+          "top": 177,
+          "right": 1184,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 50,
+          "width": 1131,
+          "top": 82,
+          "right": 1278,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 75,
+          "width": 1152,
+          "top": 72,
+          "right": 1289,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 100,
+          "width": 1152,
+          "top": 72,
+          "right": 1289,
+          "hero": "hidden",
+          "clips": "clip"
+        }
+      ]
+    },
+    {
+      "name": "flip and expansion phases bella-massa",
+      "engine": "edge",
+      "status": "pass",
+      "details": [
+        {
+          "percent": 0,
+          "width": 358,
+          "top": 470,
+          "right": 1273,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 25,
+          "width": 942,
+          "top": 177,
+          "right": 1284,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 50,
+          "width": 1131,
+          "top": 82,
+          "right": 1288,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 75,
+          "width": 1152,
+          "top": 72,
+          "right": 1289,
+          "hero": "hidden",
+          "clips": "clip"
+        },
+        {
+          "percent": 100,
+          "width": 1152,
+          "top": 72,
+          "right": 1289,
+          "hero": "hidden",
+          "clips": "clip"
+        }
+      ]
+    },
+    {
+      "name": "filter variants and no results",
+      "engine": "edge",
+      "status": "fail",
+      "error": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    1,\n+   0,\n+   0,\n    1,\n    1,\n-   1,\n-   1,\n    0\n  ]\n",
+      "evidence": "scenario-edge-filter-variants-and-no-results.png"
+    },
+    {
+      "name": "ten journey chapters and wheel duration",
+      "engine": "edge",
+      "status": "pass",
+      "details": {
+        "chapters": [
+          "curiosidade",
+          "minecraft",
+          "descoberta",
+          "rotina",
+          "proposito",
+          "primeiro-projeto",
+          "evolucao",
+          "inteligencia-artificial",
+          "valores",
+          "futuro"
+        ],
+        "elapsed": 2591
+      }
+    },
+    {
+      "name": "theme, language, contact states and header dropdown",
+      "engine": "edge",
+      "status": "fail",
+      "error": "locator.hover: Error: strict mode violation: locator('.about-nav-toggle summary') resolved to 3 elements:\n    1) <summary>…</summary> aka getByRole('navigation', { name: 'Navegação principal' }).getByText('Sobre', { exact: true })\n    2) <summary aria-label=\"Opções de projetos\">…</summary> aka getByLabel('Opções de projetos')\n    3) <summary aria-label=\"Opções de habilidades\">…</summary> aka getByLabel('Opções de habilidades')\n\nCall log:\n\u001b[2m  - waiting for locator('.about-nav-toggle summary')\u001b[22m\n",
+      "evidence": "scenario-edge-theme-language-contact-states-and-header-dropdown.png"
+    }
+  ],
+  "engineErrors": []
+}

@@ -6,7 +6,7 @@ import {
 } from 'lucide-react'
 import { copy, heroPortrait, links, portrait } from './content'
 import type { Copy, Locale } from './content'
-import { ContactForm } from './interactive'
+import { ContactPage } from './contact-page'
 import { commercialCopy, local, services, whatsapp } from './commercial'
 import { featuredProjects, projects, projectGroups, projectKinds, projectStages, projectStatus } from './portfolio-projects'
 import type { Project, ProjectGroup } from './portfolio-projects'
@@ -181,7 +181,7 @@ function Header({ locale, page, slug, t }: { locale: Locale; page: PortfolioPage
               aria-current={onHome && active === id ? 'location' : undefined} onClick={follow}>{t.nav[id]}</a>
           })}
           <a href={portfolioHref('services', locale)} aria-current={page === 'services' || page === 'service' ? 'page' : page === 'home' && active === 'featured-services' ? 'location' : undefined}>{t.nav.services}</a>
-          <a href={onHome ? homeSectionHref(locale, 'contact', true) : portfolioHref('contact', locale)} aria-current={page === 'contact' ? 'page' : active === 'contact' ? 'location' : undefined} onClick={follow}>{t.nav.contact}</a>
+          <a href={portfolioHref('contact', locale)} aria-current={page === 'contact' ? 'page' : undefined} onClick={follow}>{t.nav.contact}</a>
         </nav>
         <div className="header-actions">
           <ThemeSwitcher labels={t.theme} />
@@ -496,7 +496,7 @@ function ProjectDetail({ locale, t, slug, technical, onPerspectiveChange, embedd
       {project.documentationUrl && <ExternalLink className="button" href={project.documentationUrl}>{local('Documentação pública', 'Public documentation')[locale]}<ArrowUpRight size={17} /></ExternalLink>}
       <a className="button" href={links.resume} download>{t.download}<Download size={17} /></a>
       <ExternalLink className="button" href={links.linkedin}>LinkedIn<Linkedin size={17} /></ExternalLink>
-      <a className="button" href={portfolioHref('contact', locale)}>{local('Contato profissional', 'Professional contact')[locale]}</a>
+      <a className="button" href={contactHref(locale, 'opportunity')}>{local('Contato profissional', 'Professional contact')[locale]}</a>
     </div>}
     {!embedded && related.length > 0 && <section><SectionHeading id="related-projects" title={local('Projetos relacionados', 'Related projects')[locale]} /><div className="projects">{related.map((item) => <ProjectCard key={item.id} project={item} locale={locale} t={t} />)}</div></section>}
   </article>
@@ -541,24 +541,6 @@ function HomeContact({ locale, t }: { locale: Locale; t: Copy }) {
   </section>
 }
 
-function Contact({ t, locale, standalone = false }: { t: Copy; locale: Locale; standalone?: boolean }) {
-  return (
-    <section className="wrap section contact" id="contact" aria-labelledby="contact-title" tabIndex={-1}>
-      <div className="contact-layout">
-        <div className="contact-info"><Send size={30} aria-hidden="true" />{standalone ? <div className="section-heading" data-scroll-reveal="quiet"><h1 id="contact-title">{t.contactTitle}</h1><p>{t.contactIntro}</p></div> : <SectionHeading id="contact-title" title={t.contactTitle} description={t.contactIntro} />}</div>
-        <div className="contact-actions">
-          <ExternalLink href={links.whatsapp} className="button button-primary" label={`${t.whatsapp} (${t.newTab})`}><MessageCircle size={18} />{t.whatsapp}<ArrowUpRight size={17} /></ExternalLink>
-          <a href={`mailto:${links.email}`} className="email-link"><Mail size={18} />{links.email}</a>
-        </div>
-      </div>
-      {standalone ? <div className="form-disclosure"><ContactForm t={t} locale={locale} /></div> : <details className="form-disclosure">
-        <summary>{t.formDisclosure}<ChevronDown size={17} /></summary>
-        <ContactForm t={t} locale={locale} />
-      </details>}
-    </section>
-  )
-}
-
 export function App({ locale, page: initialPage, slug }: { locale: Locale; page: PortfolioPage; slug?: string }) {
   const [page, setPage] = useState(initialPage)
   const projectPage = initialPage === 'project' || initialPage === 'project-technical'
@@ -592,7 +574,7 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
   const servicesPage = portfolioHref('services', locale)
   return (
     <div className={`site site-${page}`}>
-      <LoadingScreen locale={locale} />
+      {page !== 'services' && <LoadingScreen locale={locale} />}
       <a className="skip-link" href={page === 'home' ? '#main' : `${portfolioHref(page, locale, slug)}#main`}>{t.skip}</a>
       <Header locale={locale} page={page} slug={slug} t={t} />
       <main id="main" tabIndex={-1}>
@@ -615,7 +597,7 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
           page === 'project' || page === 'project-technical' ? <ProjectDetail locale={locale} t={t} slug={slug} technical={page === 'project-technical'} onPerspectiveChange={(technical, href) => changePerspective(technical ? 'project-technical' : 'project', href)} /> :
           page === 'skills' || page === 'skills-soft' ? <SkillsPage locale={locale} t={t} view={page} onViewChange={changePerspective} /> :
           page === 'service' ? <ServiceDetail locale={locale} t={t} slug={slug} /> :
-          page === 'contact' ? <Contact t={t} locale={locale} standalone /> : <NotFound locale={locale} />}
+          page === 'contact' ? <ContactPage t={t} locale={locale} /> : <NotFound locale={locale} />}
       </main>
       <footer className="site-footer" data-ambient data-scroll-reveal="footer">
         <div className="wrap footer-inner">

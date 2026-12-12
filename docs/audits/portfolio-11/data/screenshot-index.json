@@ -1,0 +1,408 @@
+[
+  {
+    "path": "/",
+    "files": [
+      "evidences/screenshots/home-1440x900-dark-viewport.png",
+      "evidences/screenshots/home-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/404.html",
+    "files": [
+      "evidences/screenshots/404-html-1440x900-dark-viewport.png",
+      "evidences/screenshots/404-html-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/contato/",
+    "files": [
+      "evidences/screenshots/contato-1440x900-dark-viewport.png",
+      "evidences/screenshots/contato-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en.html",
+    "files": [
+      "evidences/screenshots/en-html-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-html-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/404.html",
+    "files": [
+      "evidences/screenshots/en-404-html-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-404-html-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/about/",
+    "files": [
+      "evidences/screenshots/en-about-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-about-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/about/journey/",
+    "files": [
+      "evidences/screenshots/en-about-journey-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-about-journey-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/contact/",
+    "files": [
+      "evidences/screenshots/en-contact-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-contact-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/",
+    "files": [
+      "evidences/screenshots/en-projects-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/bella-massa/",
+    "files": [
+      "evidences/screenshots/en-projects-bella-massa-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-bella-massa-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/bella-massa/technical/",
+    "files": [
+      "evidences/screenshots/en-projects-bella-massa-technical-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-bella-massa-technical-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/hs-imas/",
+    "files": [
+      "evidences/screenshots/en-projects-hs-imas-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-hs-imas-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/hs-imas/technical/",
+    "files": [
+      "evidences/screenshots/en-projects-hs-imas-technical-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-hs-imas-technical-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/odontoflow/",
+    "files": [
+      "evidences/screenshots/en-projects-odontoflow-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-odontoflow-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/projects/odontoflow/technical/",
+    "files": [
+      "evidences/screenshots/en-projects-odontoflow-technical-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-projects-odontoflow-technical-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/",
+    "files": [
+      "evidences/screenshots/en-services-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/agendamento/",
+    "files": [
+      "evidences/screenshots/en-services-agendamento-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-agendamento-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/agentes-ia/",
+    "files": [
+      "evidences/screenshots/en-services-agentes-ia-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-agentes-ia-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/automacoes/",
+    "files": [
+      "evidences/screenshots/en-services-automacoes-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-automacoes-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/catalogos-digitais/",
+    "files": [
+      "evidences/screenshots/en-services-catalogos-digitais-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-catalogos-digitais-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/landing-pages/",
+    "files": [
+      "evidences/screenshots/en-services-landing-pages-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-landing-pages-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/lojas-virtuais/",
+    "files": [
+      "evidences/screenshots/en-services-lojas-virtuais-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-lojas-virtuais-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/manutencao/",
+    "files": [
+      "evidences/screenshots/en-services-manutencao-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-manutencao-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/odontoflow/",
+    "files": [
+      "evidences/screenshots/en-services-odontoflow-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-odontoflow-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/portfolios/",
+    "files": [
+      "evidences/screenshots/en-services-portfolios-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-portfolios-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/sistemas-personalizados/",
+    "files": [
+      "evidences/screenshots/en-services-sistemas-personalizados-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-sistemas-personalizados-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/services/sites-institucionais/",
+    "files": [
+      "evidences/screenshots/en-services-sites-institucionais-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-services-sites-institucionais-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/skills/",
+    "files": [
+      "evidences/screenshots/en-skills-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-skills-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/skills/soft-skills/",
+    "files": [
+      "evidences/screenshots/en-skills-soft-skills-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-skills-soft-skills-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/habilidades/",
+    "files": [
+      "evidences/screenshots/habilidades-1440x900-dark-viewport.png",
+      "evidences/screenshots/habilidades-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/habilidades/soft-skills/",
+    "files": [
+      "evidences/screenshots/habilidades-soft-skills-1440x900-dark-viewport.png",
+      "evidences/screenshots/habilidades-soft-skills-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projects/odontoflow/",
+    "files": [
+      "evidences/screenshots/projects-odontoflow-1440x900-dark-viewport.png",
+      "evidences/screenshots/projects-odontoflow-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projects/padaria/",
+    "files": [
+      "evidences/screenshots/projects-padaria-1440x900-dark-viewport.png",
+      "evidences/screenshots/projects-padaria-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/",
+    "files": [
+      "evidences/screenshots/projetos-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/bella-massa/",
+    "files": [
+      "evidences/screenshots/projetos-bella-massa-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-bella-massa-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/bella-massa/tecnica/",
+    "files": [
+      "evidences/screenshots/projetos-bella-massa-tecnica-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-bella-massa-tecnica-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/hs-imas/",
+    "files": [
+      "evidences/screenshots/projetos-hs-imas-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-hs-imas-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/hs-imas/tecnica/",
+    "files": [
+      "evidences/screenshots/projetos-hs-imas-tecnica-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-hs-imas-tecnica-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/odontoflow/",
+    "files": [
+      "evidences/screenshots/projetos-odontoflow-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-odontoflow-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/projetos/odontoflow/tecnica/",
+    "files": [
+      "evidences/screenshots/projetos-odontoflow-tecnica-1440x900-dark-viewport.png",
+      "evidences/screenshots/projetos-odontoflow-tecnica-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/services.html",
+    "files": [
+      "evidences/screenshots/services-html-1440x900-dark-viewport.png",
+      "evidences/screenshots/services-html-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos.html",
+    "files": [
+      "evidences/screenshots/servicos-html-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-html-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/",
+    "files": [
+      "evidences/screenshots/servicos-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/agendamento/",
+    "files": [
+      "evidences/screenshots/servicos-agendamento-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-agendamento-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/agentes-ia/",
+    "files": [
+      "evidences/screenshots/servicos-agentes-ia-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-agentes-ia-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/automacoes/",
+    "files": [
+      "evidences/screenshots/servicos-automacoes-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-automacoes-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/catalogos-digitais/",
+    "files": [
+      "evidences/screenshots/servicos-catalogos-digitais-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-catalogos-digitais-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/landing-pages/",
+    "files": [
+      "evidences/screenshots/servicos-landing-pages-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-landing-pages-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/lojas-virtuais/",
+    "files": [
+      "evidences/screenshots/servicos-lojas-virtuais-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-lojas-virtuais-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/manutencao/",
+    "files": [
+      "evidences/screenshots/servicos-manutencao-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-manutencao-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/odontoflow/",
+    "files": [
+      "evidences/screenshots/servicos-odontoflow-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-odontoflow-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/portfolios/",
+    "files": [
+      "evidences/screenshots/servicos-portfolios-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-portfolios-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/sistemas-personalizados/",
+    "files": [
+      "evidences/screenshots/servicos-sistemas-personalizados-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-sistemas-personalizados-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/servicos/sites-institucionais/",
+    "files": [
+      "evidences/screenshots/servicos-sites-institucionais-1440x900-dark-viewport.png",
+      "evidences/screenshots/servicos-sites-institucionais-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/sobre/",
+    "files": [
+      "evidences/screenshots/sobre-1440x900-dark-viewport.png",
+      "evidences/screenshots/sobre-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/sobre/trajetoria/",
+    "files": [
+      "evidences/screenshots/sobre-trajetoria-1440x900-dark-viewport.png",
+      "evidences/screenshots/sobre-trajetoria-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/rota-inexistente/",
+    "files": [
+      "evidences/screenshots/rota-inexistente-1440x900-dark-viewport.png",
+      "evidences/screenshots/rota-inexistente-1440x900-dark-full.png"
+    ]
+  },
+  {
+    "path": "/en/unknown-audit/",
+    "files": [
+      "evidences/screenshots/en-unknown-audit-1440x900-dark-viewport.png",
+      "evidences/screenshots/en-unknown-audit-1440x900-dark-full.png"
+    ]
+  }
+]

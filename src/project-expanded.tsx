@@ -17,18 +17,14 @@ function inViewport(box?: DOMRect) {
   return Boolean(box && box.bottom > 0 && box.top < innerHeight && box.width > 0)
 }
 
-const expansion = {
-  duration: 420,
-  collapse: 300,
-  isolate: 24,
-  shellStart: 36,
-  shellEnd: 300,
-  revealStart: 180,
-  revealEnd: 365,
+const expansions = {
+  project: { duration: 420, collapse: 300, isolate: 24, backdropEnd: 225, shellStart: 36, shellEnd: 300, revealStart: 180, revealEnd: 365 },
+  service: { duration: 1200, collapse: 560, isolate: 65, backdropEnd: 350, shellStart: 125, shellEnd: 610, revealStart: 675, revealEnd: 1060 },
 }
 
-export function animateWindow(dialog: HTMLDialogElement, card: HTMLElement | null, opening: boolean, revealAfterExpansion = false) {
+export function animateWindow(dialog: HTMLDialogElement, card: HTMLElement | null, opening: boolean, variant: keyof typeof expansions = 'project') {
   if (reduced()) return null
+  const expansion = expansions[variant]
   const surface = dialog.querySelector<HTMLElement>('.project-window')!
   const inner = dialog.querySelector<HTMLElement>('.project-window-inner')!
   const backdrop = dialog.querySelector<HTMLElement>('.project-window-backdrop')!
@@ -37,8 +33,6 @@ export function animateWindow(dialog: HTMLDialogElement, card: HTMLElement | nul
   const face = card?.querySelector<HTMLElement>('.showcase-face:not([inert])')
   const morph = !!(origin && face && inViewport(origin))
   const duration = morph ? expansion.duration : 150
-  const revealStart = revealAfterExpansion ? expansion.shellEnd : expansion.revealStart
-  const revealEnd = revealAfterExpansion ? expansion.duration : expansion.revealEnd
   const offset = (ms: number) => ms / expansion.duration
   const tracks: Animation[] = []
   let snapshot: HTMLElement | undefined
@@ -84,16 +78,19 @@ export function animateWindow(dialog: HTMLDialogElement, card: HTMLElement | nul
     ])
     track(backdrop, [
       { opacity: 0 }, { opacity: 0, offset: offset(expansion.isolate), easing: ease },
-      { opacity: 1, offset: offset(225) }, { opacity: 1 },
+      { opacity: 1, offset: offset(expansion.backdropEnd) }, { opacity: 1 },
     ])
     track(snapshot, [
-      { opacity: 1 }, { opacity: 1, offset: offset(revealStart), easing: ease },
-      { opacity: 0, offset: offset(revealEnd) }, { opacity: 0 },
+      { opacity: 1 }, { opacity: 1, offset: offset(expansion.revealStart), easing: ease },
+      { opacity: 0, offset: offset(expansion.revealEnd) }, { opacity: 0 },
     ])
     track(inner, [
-      { opacity: 0 }, { opacity: 0, offset: offset(revealStart), easing: ease },
-      { opacity: 1, offset: offset(revealEnd) }, { opacity: 1 },
+      { opacity: 0 }, { opacity: 0, offset: offset(expansion.revealStart), easing: ease },
+      { opacity: 1, offset: offset(expansion.revealEnd) }, { opacity: 1 },
     ])
+    if (variant === 'service') inner.querySelectorAll('[data-service-facts]').forEach(element => track(element, [
+      { opacity: 0 }, { opacity: 0, offset: offset(820), easing: ease }, { opacity: 1 },
+    ]))
     const fillImage = preview.querySelector('.showcase-front .showcase-cover-fill')
     if (fillImage) track(fillImage, [
       { opacity: .8 }, { opacity: .8, offset: offset(expansion.shellStart), easing: ease },

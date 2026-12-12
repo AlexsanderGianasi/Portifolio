@@ -1,0 +1,50 @@
+{
+  "browser": "159.0.4402.55",
+  "cycles": 9,
+  "before": {
+    "dom": {
+      "documents": 4,
+      "nodes": 921,
+      "jsEventListeners": 259
+    },
+    "jsHeap": 2094608,
+    "layoutCount": 0,
+    "recalcStyleCount": 1,
+    "taskDuration": 0.022542
+  },
+  "intermediate": [
+    {
+      "dom": {
+        "documents": 2,
+        "nodes": 2005,
+        "jsEventListeners": 275
+      },
+      "jsHeap": 4173612,
+      "layoutCount": 117,
+      "recalcStyleCount": 297,
+      "taskDuration": 2.934303
+    },
+    {
+      "dom": {
+        "documents": 2,
+        "nodes": 2005,
+        "jsEventListeners": 275
+      },
+      "jsHeap": 4386712,
+      "layoutCount": 261,
+      "recalcStyleCount": 645,
+      "taskDuration": 3.994207
+    }
+  ],
+  "after": {
+    "dom": {
+      "documents": 2,
+      "nodes": 2005,
+      "jsEventListeners": 275
+    },
+    "jsHeap": 4455640,
+    "layoutCount": 406,
+    "recalcStyleCount": 994,
+    "taskDuration": 5.064617
+  }
+}

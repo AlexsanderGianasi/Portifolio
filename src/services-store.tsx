@@ -1,17 +1,20 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { Fragment, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
-import { ArrowDown, ArrowRight, ArrowUpRight, Bot, Check, ChevronDown, ClipboardList, CodeXml, Layers3, LayoutTemplate, MessageCircle, Send, Workflow, X } from 'lucide-react'
+import { flushSync } from 'react-dom'
+import { ArrowDown, ArrowRight, ArrowUpRight, Check, ChevronDown, ClipboardList, CodeXml, Layers3, MessageCircle, MonitorSmartphone, Send, ShieldCheck, SlidersHorizontal, Sparkles, Workflow, X } from 'lucide-react'
 import { CampaignBanner } from './campaigns'
 import { brl, commercialCopy, local, planGroups, serviceCategories, services, serviceTints, whatsapp } from './commercial'
 import type { Plan, Service } from './commercial'
-import { heroPortrait, links, portrait } from './content'
+import { links, portrait } from './content'
 import type { Copy, Locale } from './content'
 import { contactFields, contactHref } from './contact-intent'
 import { ContactForm } from './interactive'
 import { transitionResults } from './motion-interactions'
 import { animateWindow } from './project-expanded'
+import { ServiceGuide } from './service-guide'
 import { GlassFlipCard, reflectOnControl } from './project-showcase'
 import { projects, projectStages, projectStatus } from './portfolio-projects'
+import { aiIllustration } from './profile'
 import { portfolioHref } from './site-metadata'
 
 const sections = ['services', 'plans', 'process', 'faq'] as const
@@ -68,57 +71,82 @@ function StoreNav({ locale, t }: StoreProps) {
   </nav>
 }
 
+const storeTrust = [
+  { icon: SlidersHorizontal, label: local('Soluções personalizadas', 'Tailored solutions') },
+  { icon: MonitorSmartphone, label: local('Desenvolvimento responsivo', 'Responsive development') },
+  { icon: ShieldCheck, label: local('Transparência em cada etapa', 'Clarity at every stage') },
+]
+
 function StoreHero({ locale }: { locale: Locale }) {
   const text = commercialCopy[locale]
+  const lead = local('Seu negócio merece', 'Your business deserves')[locale].split(' ')
+  const emphasis = local('mais do que apenas um site.', 'more than just a website.')[locale].split(' ')
+  const words = (parts: string[], start = 0) => parts.map((word, index) => <Fragment key={index}>{index > 0 && ' '}
+    <span className="store-hero-word" style={{ '--word-order': start + index } as CSSProperties}>{word}</span>
+  </Fragment>)
+  const catalog = storeAnchor(locale, 'services')
   return <section className="store-hero wrap" aria-labelledby="services-page-title" data-motion-pointer="hero">
-    <div className="store-hero-copy">
+    <div className="store-hero-copy" data-scroll-reveal="hero">
       <p className="store-badge"><Workflow size={16} aria-hidden="true" />{local('Soluções digitais personalizadas', 'Custom digital solutions')[locale]}</p>
-      <h1 id="services-page-title">{local('Transforme seu negócio.', 'Transform your business.')[locale]}<br /> <span>{local('Eleve suas possibilidades.', 'Expand what’s possible.')[locale]}</span></h1>
-      <p>{local('Desenvolvimento de websites, sistemas personalizados, automações e soluções inteligentes para empresas que desejam melhorar sua presença digital e simplificar seus processos.', 'Websites, custom systems, and intelligent automation for companies that want to improve their digital presence and simplify their operations.')[locale]}</p>
-      <div className="actions">
-        <a className="button button-primary" href={storeAnchor(locale, 'services')}>{local('Explorar serviços', 'Explore services')[locale]}<ArrowDown size={17} /></a>
-        <a className="button" href={storeAnchor(locale, 'contact')}>{text.quote}<ArrowRight size={17} /></a>
+      <h1 id="services-page-title">{words(lead)}{' '}<span className="store-hero-emphasis">{words(emphasis, lead.length)}</span></h1>
+      <div className="store-hero-intro">
+        <p>{local('Desenvolvo websites, sistemas personalizados, automações e soluções com inteligência artificial para ajudar seu negócio a crescer, simplificar processos e oferecer melhores experiências aos seus clientes.', 'I build websites, custom systems, automations, and AI solutions to help your business grow, simplify processes, and improve the customer experience.')[locale]}</p>
+        <p>{local('Da presença digital à automação de processos, cada solução é pensada para atender às necessidades reais do seu negócio.', 'From building your online presence to automating workflows, each solution is shaped around what your business needs.')[locale]}</p>
       </div>
-      <a className="text-link" href={portfolioHref('projects', locale)}>{local('Ver projetos realizados', 'See completed projects')[locale]}<ArrowUpRight size={16} /></a>
+      <div className="actions store-hero-actions">
+        <a className="button liquid-glass-button" data-glass-primary href={catalog} onPointerMove={reflectOnControl}>{local('Encontrar minha solução', 'Find my solution')[locale]}<ArrowDown size={17} aria-hidden="true" /></a>
+        <a className="button liquid-glass-button" href={contactHref(locale, 'quote')} onPointerMove={reflectOnControl}>{text.quote}<ArrowRight size={17} aria-hidden="true" /></a>
+      </div>
+      <a className="text-link store-hero-projects" href={portfolioHref('projects', locale)}>{local('Conheça meus projetos', 'Explore my projects')[locale]}<ArrowUpRight size={16} aria-hidden="true" /></a>
+      <ul className="store-hero-trust" role="list">{storeTrust.map(({ icon: Icon, label }) => <li key={label.pt}><Icon size={16} aria-hidden="true" />{label[locale]}</li>)}</ul>
     </div>
-    <figure className="store-hero-visual" aria-hidden="true">
-      <span className="store-hero-orbit" />
-      <span className="store-hero-element store-hero-element-web"><LayoutTemplate size={30} /></span>
-      <span className="store-hero-element store-hero-element-ai"><Bot size={34} /></span>
-      <span className="store-hero-element store-hero-element-flow"><Workflow size={24} /></span>
-      <img src={heroPortrait.src} srcSet={heroPortrait.srcSet} sizes="(max-width: 650px) 80vw, 40vw" width={heroPortrait.width} height={heroPortrait.height} alt="" fetchPriority="high" decoding="async" />
+    <figure className="store-hero-visual" data-scroll-reveal="hero" data-scroll-depth data-ambient>
+      <span className="store-hero-orbit" aria-hidden="true" />
+      <picture>
+        <source type="image/webp" srcSet={aiIllustration.srcSet} sizes="(min-width: 48rem) min(50vw, 704px), min(90vw, 520px)" />
+        <img src={aiIllustration.original} width={aiIllustration.width} height={aiIllustration.height}
+          alt={local('Alex com um notebook e um robô, ao lado dos painéis de ChatGPT, Claude, Codex e código.', 'Alex with a laptop and a robot, beside panels for ChatGPT, Claude, Codex, and code.')[locale]}
+          fetchPriority="high" decoding="async" />
+      </picture>
     </figure>
+    <a className="store-hero-cue text-link" href={catalog} data-ambient>{local('Explore as soluções disponíveis', 'Explore the available solutions')[locale]}<ArrowDown size={16} aria-hidden="true" /></a>
   </section>
 }
 
 function ServiceCard({ service, locale, open }: { service: Service; locale: Locale; open: (entry: ServiceOpening) => void }) {
   const title = service.title[locale]
   const category = serviceCategories[service.category][locale]
-  const quote = <a className="button liquid-glass-button" href={contactHref(locale, 'quote', title)} onPointerMove={reflectOnControl}>
-    {commercialCopy[locale].quote}<ArrowUpRight size={15} aria-hidden="true" />
-  </a>
-  const details = <a className="button liquid-glass-button" data-glass-primary href={portfolioHref('service', locale, service.slug)}
-    aria-haspopup="dialog" onPointerMove={reflectOnControl} onClick={event => {
-      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
-      event.preventDefault()
-      open({ service, opener: event.currentTarget })
-    }}>{local('Ver detalhes', 'View details')[locale]}<ArrowRight size={15} aria-hidden="true" /></a>
+  const actions = <div className="showcase-actions store-card-actions">
+    <a className="button liquid-glass-button" data-glass-primary href={portfolioHref('service', locale, service.slug)}
+      aria-haspopup="dialog" onPointerMove={reflectOnControl} onClick={event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
+        event.preventDefault()
+        open({ service, opener: event.currentTarget })
+      }}>{local('Ver detalhes', 'View details')[locale]}<ArrowRight size={15} aria-hidden="true" /></a>
+    <a className="button liquid-glass-button" href={contactHref(locale, 'quote', title)} onPointerMove={reflectOnControl}>
+      {commercialCopy[locale].quote}<ArrowUpRight size={15} aria-hidden="true" />
+    </a>
+  </div>
   return <GlassFlipCard title={title} locale={locale} frontLabel={local('Virar card', 'Flip card')[locale]} className="service-card store-card" style={glassStyle(service)}
-    front={<>
-      <span className="store-card-category">{category}</span>
+    front={<div className="store-card-face store-card-front">
+      <p className="store-card-category">{category}</p>
       <ServiceArt service={service} />
-      <div className="showcase-copy store-card-copy">
+      <div className="store-card-heading">
         <h3>{title}</h3><ServicePrice service={service} locale={locale} />
-        <div className="showcase-actions">{details}{quote}</div>
       </div>
-    </>}
-    back={<div className="showcase-copy store-card-copy">
-      <p className="store-card-category-back">{category}</p>
-      <h3>{title}</h3>
-      <p>{service.description[locale]}</p>
-      <p className="store-card-benefit"><Check size={16} aria-hidden="true" />{service.benefit[locale]}</p>
+      {actions}
+    </div>}
+    back={<div className="store-card-face">
+      <div className="store-card-heading">
+        <p className="store-card-category">{category}</p>
+        <h3>{title}</h3>
+      </div>
+      <div className="store-card-summary">
+        <p>{service.description[locale]}</p>
+        <p className="store-card-benefit"><Check size={16} aria-hidden="true" />{service.benefit[locale]}</p>
+      </div>
       <ServicePrice service={service} locale={locale} />
-      <div className="showcase-actions">{details}{quote}</div>
+      {actions}
     </div>}
   />
 }
@@ -131,18 +159,22 @@ function ServiceExpanded({ entry, locale, dismiss }: { entry: ServiceOpening; lo
   const outside = useRef(false)
   const card = opener.closest<HTMLElement>('.showcase-card')
   const title = service.title[locale]
+  const category = serviceCategories[service.category][locale]
   const text = commercialCopy[locale]
+  const quote = contactHref(locale, 'quote', title)
   const examples = projects.filter(project => project.published && project.relatedServices?.includes(service.slug))
   const related = services.filter(other => other.slug !== service.slug && other.category === service.category)
   useLayoutEffect(() => {
     const element = dialog.current!
+    const detail = element.querySelector<HTMLElement>('.store-dialog-scroll')!
+    card?.setAttribute('data-project-origin', '')
     element.showModal()
     element.querySelector<HTMLButtonElement>('.store-dialog-close')?.focus({ preventScroll: true })
-    const animation = animateWindow(element, card, true, true)
+    const animation = animateWindow(element, card, true, 'service')
     motion.current = animation
-    card?.setAttribute('data-project-origin', '')
+    detail.inert = Boolean(animation)
     void animation?.finished.then(() => {
-      if (!closing.current) { animation.cleanup(); motion.current = null }
+      if (!closing.current) { animation.cleanup(); motion.current = null; detail.inert = false }
     }, () => {})
     return () => {
       motion.current?.cleanup()
@@ -155,7 +187,10 @@ function ServiceExpanded({ entry, locale, dismiss }: { entry: ServiceOpening; lo
     const element = dialog.current
     if (!element || closing.current) return
     closing.current = true
-    const animation = motion.current ?? animateWindow(element, card, false, true)
+    element.setAttribute('data-service-closing', '')
+    const detail = element.querySelector<HTMLElement>('.store-dialog-scroll')
+    if (detail) detail.inert = true
+    const animation = motion.current ?? animateWindow(element, card, false, 'service')
     if (motion.current) motion.current.reverse()
     motion.current = animation
     const finish = () => {
@@ -174,40 +209,56 @@ function ServiceExpanded({ entry, locale, dismiss }: { entry: ServiceOpening; lo
     <div className="project-window-backdrop" aria-hidden="true" />
     <div className="project-window"><div className="project-window-clip"><div className="project-window-inner">
       <header className="project-window-toolbar">
-        <strong id="store-dialog-title">{title}</strong>
+        <p className="store-dialog-context">{category}</p>
         <button type="button" className="icon-button liquid-glass-button store-dialog-close" onClick={close}
           aria-label={local('Fechar detalhes do serviço', 'Close service details')[locale]}><X size={22} /></button>
       </header>
       <div className="project-window-scroll store-dialog-scroll">
-        <div className="store-dialog-hero">
-          <div>
-            <p className="store-badge">{serviceCategories[service.category][locale]}</p>
-            <h2>{title}</h2>
+        <section className="store-dialog-hero" data-motion-pointer="hero" aria-labelledby="store-dialog-title">
+          <div className="store-dialog-intro">
+            <h2 id="store-dialog-title">{title}</h2>
             <p>{service.description[locale]}</p>
-            <ServicePrice service={service} locale={locale} />
+            <div className="store-dialog-pricing">
+              <ServicePrice service={service} locale={locale} />
+              <a className="button liquid-glass-button" data-glass-primary href={quote} onPointerMove={reflectOnControl}
+                aria-label={`${text.quote} · ${title}`}>{text.quote}<ArrowRight size={16} aria-hidden="true" /></a>
+            </div>
+            <p className="store-dialog-terms">{text.serviceNote}</p>
           </div>
           <ServiceArt service={service} />
-        </div>
-        <section className="store-dialog-section">
-          <h3>{local('Como o serviço ajuda', 'How the service helps')[locale]}</h3>
-          <p>{service.benefit[locale]}</p>
-          <p>{text.serviceNote}</p>
-          <div className="actions">
-            <a className="button liquid-glass-button" data-glass-primary href={contactHref(locale, 'quote', title)}>{text.quote}<ArrowRight size={17} /></a>
-            <a className="button liquid-glass-button" href={whatsapp(text.message(title))} target="_blank" rel="noopener noreferrer">WhatsApp<ArrowUpRight size={17} /></a>
-          </div>
         </section>
-        {examples.length > 0 && <section className="store-dialog-section">
-          <h3>{local('Veja um projeto relacionado', 'See a related project')[locale]}</h3>
-          <ul>{examples.map(example => <li key={example.slug}>
-            <a className="text-link" href={portfolioHref('project', locale, example.slug)}>{example.title}<ArrowUpRight size={16} /></a>
-            <span className="store-example-status">{example.stage === 'demo' ? projectStages.demo[locale] : projectStatus[example.status][locale]}</span>
-          </li>)}</ul>
-        </section>}
-        {!!related.length && <section className="store-dialog-section">
-          <h3>{local('Serviços relacionados', 'Related services')[locale]}</h3>
-          <div className="actions">{related.map(other => <a key={other.slug} className="button" href={portfolioHref('service', locale, other.slug)}>{other.title[locale]}</a>)}</div>
-        </section>}
+        <div className="store-dialog-facts" data-service-facts>
+          <ServiceGuide service={service} locale={locale} />
+          {examples.length > 0 && <section className="store-dialog-examples">
+            <h3>{local('Conheça exemplos do meu trabalho', 'See examples of my work')[locale]}</h3>
+            <ul>{examples.map(example => {
+              const image = example.showcase?.image ?? example.image
+              return <li key={example.slug} className="store-example">
+                {image && <img src={image.src} alt={image.alt[locale]} width={image.width} height={image.height} loading="lazy" decoding="async" />}
+                <div>
+                  <p className="store-example-status">{example.stage === 'demo' ? projectStages.demo[locale] : projectStatus[example.status][locale]}</p>
+                  <h4>{example.title}</h4><p>{(example.showcase?.summary ?? example.description)[locale]}</p>
+                </div>
+                <a className="button liquid-glass-button" href={portfolioHref('project', locale, example.slug)}
+                  aria-label={`${local('Conhecer projeto', 'Explore project')[locale]} · ${example.title}`}>
+                  {local('Conhecer projeto', 'Explore project')[locale]}<ArrowUpRight size={15} aria-hidden="true" />
+                </a>
+              </li>
+            })}</ul>
+          </section>}
+          <section className="store-dialog-contact">
+            <h3>{local('Vamos desenvolver uma solução para o seu negócio?', 'Let’s build a solution for your business')[locale]}</h3>
+            <div className="actions">
+              <a className="button liquid-glass-button" data-glass-primary href={quote} onPointerMove={reflectOnControl}>{text.quote}<ArrowRight size={17} aria-hidden="true" /></a>
+              <a className="button liquid-glass-button" href={whatsapp(text.message(title))} target="_blank" rel="noopener noreferrer"
+                onPointerMove={reflectOnControl}>{local('Conversar pelo WhatsApp', 'Chat on WhatsApp')[locale]}<ArrowUpRight size={17} aria-hidden="true" /></a>
+            </div>
+          </section>
+          {!!related.length && <details className="store-dialog-related">
+            <summary>{local('Serviços relacionados', 'Related services')[locale]}<ChevronDown size={16} aria-hidden="true" /></summary>
+            <ul>{related.map(other => <li key={other.slug}><a className="text-link" href={portfolioHref('service', locale, other.slug)}>{other.title[locale]}<ArrowUpRight size={14} aria-hidden="true" /></a></li>)}</ul>
+          </details>}
+        </div>
       </div>
     </div></div></div>
   </dialog>
@@ -216,11 +267,106 @@ function ServiceExpanded({ entry, locale, dismiss }: { entry: ServiceOpening; lo
 function StoreCatalog({ locale, t }: StoreProps) {
   const [category, setCategory] = useState('all')
   const [expanded, setExpanded] = useState(false)
+  const [collapsing, setCollapsing] = useState(false)
   const [opening, setOpening] = useState<ServiceOpening>()
+  const frame = useRef<HTMLDivElement>(null)
+  const grid = useRef<HTMLDivElement>(null)
+  const activeMotion = useRef<Animation[]>([])
   const all = category === 'all'
-  const visible = all ? (expanded ? services : services.slice(0, initialCount)) : services.filter(service => service.category === category)
+  const matches = all ? services : services.filter(service => service.category === category)
+  const total = matches.length
+  const count = expanded ? total : Math.min(initialCount, total)
+  const visible = collapsing ? matches : matches.slice(0, count)
+
+  useEffect(() => {
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+    const animations = activeMotion
+    const viewport = frame.current
+    const cancel = () => {
+      if (!animations.current.length) return
+      animations.current.forEach(animation => animation.cancel())
+      animations.current = []
+      viewport?.removeAttribute('data-resizing')
+      setCollapsing(false)
+    }
+    reduced.addEventListener('change', cancel)
+    window.addEventListener('resize', cancel)
+    return () => {
+      reduced.removeEventListener('change', cancel)
+      window.removeEventListener('resize', cancel)
+      animations.current.forEach(animation => animation.cancel())
+    }
+  }, [])
+
+  function stopMotion() {
+    activeMotion.current.forEach(animation => animation.cancel())
+    activeMotion.current = []
+    frame.current?.removeAttribute('data-resizing')
+  }
+
   function select(next: string) {
-    if (next !== category) transitionResults(() => { setCategory(next); setExpanded(false) })
+    if (next === category) return
+    transitionResults(() => {
+      stopMotion()
+      setCategory(next)
+      setExpanded(false)
+      setCollapsing(false)
+    })
+  }
+
+  function toggle(button: HTMLButtonElement) {
+    const viewport = frame.current
+    const list = grid.current
+    if (!viewport || !list) return
+    const revealing = !expanded
+    const animate = typeof viewport.animate === 'function' && !matchMedia('(prefers-reduced-motion: reduce)').matches
+    const start = viewport.getBoundingClientRect().height
+    const previous = Array.from(list.children).slice(initialCount).map(card => {
+      const { opacity, filter, translate } = getComputedStyle(card)
+      return { opacity, filter, translate }
+    })
+    stopMotion()
+    const listTop = list.getBoundingClientRect().top
+    const preview = Math.max(...Array.from(list.children).slice(0, initialCount).map(card => card.getBoundingClientRect().bottom - listTop))
+    const buttonTop = button.getBoundingClientRect().top
+    const navigationBottom = document.querySelector('.store-nav')?.getBoundingClientRect().bottom ?? 0
+    const closingTop = buttonTop + preview - start
+    const returnTo = window.scrollY + closingTop - Math.max(navigationBottom + 16, window.innerHeight * .38)
+
+    // Measure both layouts before painting so the unfinished grid keeps its current height.
+    viewport.setAttribute('data-resizing', '')
+    flushSync(() => { setExpanded(revealing); setCollapsing(!revealing && animate) })
+    const end = revealing ? list.getBoundingClientRect().height : preview
+    if (animate) {
+      const resize = viewport.animate([{ height: `${start}px` }, { height: `${end}px` }], {
+        duration: 700, easing: 'cubic-bezier(.22,.75,.2,1)', fill: 'both',
+      })
+      const cards = Array.from(list.children).slice(initialCount) as HTMLElement[]
+      const sharp = { opacity: 1, filter: 'none', translate: '0 0' }
+      const blurred = { opacity: 0, filter: 'blur(8px)', translate: '0 24px' }
+      activeMotion.current = [resize, ...cards.map((card, index) => {
+        card.inert = !revealing
+        const from = previous[index] ?? blurred
+        return card.animate([from, revealing ? sharp : blurred], {
+          duration: revealing ? 600 : 350,
+          delay: revealing ? index * 100 : (cards.length - index - 1) * Math.min(55, 200 / cards.length),
+          easing: 'cubic-bezier(.22,.75,.2,1)', fill: 'both',
+        })
+      })]
+      void Promise.all(activeMotion.current.map(animation => animation.finished)).then(() => {
+        if (activeMotion.current[0] !== resize) return
+        if (!revealing) flushSync(() => setCollapsing(false))
+        stopMotion()
+      }, () => {})
+    }
+    if (!revealing && closingTop < navigationBottom + 16) {
+      window.scrollTo({ top: returnTo, behavior: animate ? 'smooth' : 'instant' })
+    }
+    if (!animate) {
+      // Commit the new layout with anchoring disabled before restoring the browser default.
+      viewport.getBoundingClientRect()
+      viewport.removeAttribute('data-resizing')
+    }
   }
   return <section className="wrap store-section" id="services" aria-labelledby="services-title" tabIndex={-1}>
     <header className="store-heading">
@@ -231,18 +377,27 @@ function StoreCatalog({ locale, t }: StoreProps) {
       <button type="button" aria-pressed={all} onClick={() => select('all')}>{t.allProjects}</button>
       {Object.entries(serviceCategories).map(([id, name]) => <button key={id} type="button" aria-pressed={category === id} onClick={() => select(id)}>{name[locale]}</button>)}
     </div>
-    <p className="visually-hidden" role="status">{visible.length === 1
-      ? local('1 serviço exibido', '1 service shown')[locale]
-      : local(`${visible.length} serviços exibidos`, `${visible.length} services shown`)[locale]}</p>
-    <div className="store-grid" id="store-results">
-      {visible.map(service => <ServiceCard key={service.slug} service={service} locale={locale} open={setOpening} />)}
+    <div className="store-grid-frame" ref={frame} data-scroll-reveal="quiet">
+      <div className="store-grid" id="store-results" ref={grid}>
+        {visible.map(service => <ServiceCard key={service.slug} service={service} locale={locale} open={setOpening} />)}
+      </div>
     </div>
     <div className="store-catalog-footer">
+      {total > initialCount && <>
+        <div className="store-expand-divider" aria-hidden="true"><Sparkles size={18} /></div>
+        <h3>{local('Explore mais possibilidades', 'Explore more possibilities')[locale]}</h3>
+        <p>{local('Conheça todas as soluções disponíveis para o seu negócio.', 'Discover all the solutions available for your business.')[locale]}</p>
+        <button type="button" className="button liquid-glass-button store-expand-button" data-glass-primary aria-expanded={expanded} aria-controls="store-results"
+          onPointerMove={reflectOnControl} onClick={event => toggle(event.currentTarget)}>
+          {expanded ? local('Mostrar menos serviços', 'Show fewer services')[locale] : local(`Ver todos os ${total} serviços`, `View all ${total} services`)[locale]}
+          <ArrowDown size={19} aria-hidden="true" />
+        </button>
+      </>}
+      <p className="store-result-count" role="status">{local(
+        `Exibindo ${count} de ${total} ${total === 1 ? 'serviço' : 'serviços'}`,
+        `Showing ${count} of ${total} ${total === 1 ? 'service' : 'services'}`,
+      )[locale]}</p>
       <p>{commercialCopy[locale].serviceNote}</p>
-      {all && services.length > initialCount && <button type="button" className="button" aria-expanded={expanded} aria-controls="store-results"
-        onClick={() => transitionResults(() => setExpanded(value => !value))}>
-        {expanded ? local('Mostrar menos', 'Show fewer')[locale] : local('Ver todos os serviços', 'Show all services')[locale]}<ChevronDown size={17} aria-hidden="true" />
-      </button>}
     </div>
     {opening && <ServiceExpanded entry={opening} locale={locale} dismiss={() => setOpening(undefined)} />}
   </section>
@@ -321,7 +476,7 @@ function StoreFAQ({ locale, t }: StoreProps) {
   return <section className="wrap store-section faq store-faq" id="faq" aria-labelledby="faq-title" tabIndex={-1}>
     <div>
       <header className="store-heading"><h2 id="faq-title">{t.faqTitle}</h2><p>{local('Consulte as dúvidas mais comuns antes de começar um projeto.', 'Find answers to common questions before starting a project.')[locale]}</p></header>
-      <a className="text-link" href={storeAnchor(locale, 'contact')}>{local('Falar comigo', 'Get in touch')[locale]}<ArrowRight size={17} /></a>
+      <a className="text-link" href={portfolioHref('contact', locale)}>{local('Falar comigo', 'Get in touch')[locale]}<ArrowRight size={17} /></a>
       <img src={portrait.src} srcSet={portrait.srcSet} sizes="240px" width={portrait.width} height={portrait.height} loading="lazy" decoding="async" alt="" />
     </div>
     <div className="faq-list">
@@ -335,7 +490,6 @@ function StoreFAQ({ locale, t }: StoreProps) {
 
 function StoreContact({ locale, t }: StoreProps) {
   const text = commercialCopy[locale]
-  const form = useRef<HTMLDetailsElement>(null)
   return <section className="wrap store-section store-contact" id="contact" tabIndex={-1} aria-labelledby="store-contact-title">
     <div className="store-contact-band">
       <Send size={40} aria-hidden="true" />
@@ -344,14 +498,12 @@ function StoreContact({ locale, t }: StoreProps) {
         <p>{local('Vamos conversar sobre seu negócio e encontrar uma solução digital adequada às suas necessidades.', 'Let’s talk about your business and find a digital solution that fits.')[locale]}</p>
       </div>
       <div className="actions">
-        <a className="button button-primary" href={storeAnchor(locale, 'store-quote-form')} onClick={() => {
-          if (form.current) form.current.open = true
-        }}>{text.quote}<ArrowRight size={17} /></a>
+        <a className="button button-primary" href={contactHref(locale, 'quote')}>{text.quote}<ArrowRight size={17} /></a>
         <a className="button" href={links.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp<ArrowUpRight size={17} /></a>
         <a className="text-link" href={portfolioHref('projects', locale)}>{local('Conhecer meus projetos', 'Explore my projects')[locale]}<ArrowUpRight size={15} /></a>
       </div>
     </div>
-    <details className="form-disclosure store-form" id="store-quote-form" ref={form}>
+    <details className="form-disclosure store-form" id="store-quote-form">
       <summary>{t.formDisclosure}<ChevronDown size={17} aria-hidden="true" /></summary>
       <ContactForm locale={locale} t={t} />
     </details>

@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-12",
+  "target": "local production build (Vite preview), baseline 3a81272 plus pre-existing working-tree changes",
+  "readiness": "READY WITH MAJOR IMPROVEMENTS",
+  "scores": {
+    "overall": 7.74,
+    "desktop": 8.5,
+    "mobile": 7,
+    "tablet": 7.5,
+    "motion": 7.5,
+    "technical": 7.43,
+    "commercial": 8,
+    "recruitment": 8,
+    "impeccableOutOf20": 13
+  },
+  "inventory": {
+    "htmlFiles": 56,
+    "htmlFilesOpened": 56,
+    "expected404Controls": 2,
+    "indexableConfiguredSitemap": 50,
+    "localLinkDestinations": 58,
+    "brokenLocalLinkDestinations": 0,
+    "missingStaticFragments": 0
+  },
+  "projectChecks": {
+    "build": "pass",
+    "typecheck": "pass",
+    "lint": "pass",
+    "existingPlaywright": {
+      "run": 47,
+      "pass": 47,
+      "fail": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "path": "playwright.json"
+    },
+    "existingImport": {
+      "run": 4,
+      "pass": 4,
+      "fail": 0,
+      "path": "project-tests.txt"
+    }
+  },
+  "supplemental": {
+    "initialAttempts": 81,
+    "initialPass": 64,
+    "initialFlags": 17,
+    "initialBrowserLaunchUnavailable": 2,
+    "initialFlagsResolved": [
+      {
+        "count": 10,
+        "class": "confirmed",
+        "id": "AUD-NAV-001",
+        "note": "WebKit click, later repeated with touch and in EN"
+      },
+      {
+        "count": 4,
+        "class": "confirmed",
+        "id": "AUD-FUN-001",
+        "note": "Accent-insensitive title search cases isolated from other witnesses"
+      },
+      {
+        "count": 2,
+        "class": "confirmed",
+        "id": "AUD-NAV-002",
+        "note": "Skip link navigation destroyed the previous evaluation context; followed on retest"
+      },
+      {
+        "count": 1,
+        "class": "test selector",
+        "note": "Ambiguous dropdown locator; language/theme/form states covered with targeted selectors"
+      }
+    ],
+    "retestFiles": [
+      "reproductions.json",
+      "targeted-retests.json"
+    ]
+  },
+  "responsive": {
+    "requiredResolutions": 26,
+    "requiredMeasurements": 1508,
+    "widthSweepMeasurements": 480,
+    "reflowMeasurements": 60,
+    "totalMeasurements": 2048,
+    "engines": {
+      "primary": "Microsoft Edge 159",
+      "smoke": [
+        "Chromium 159",
+        "Firefox 159",
+        "WebKit 27.2",
+        "Google Chrome Dev 161"
+      ]
+    },
+    "supportedAs": "Windows browser and profiles of emulated devices",
+    "physicalDevices": 0
+  },
+  "accessibility": {
+    "axeRuns": 39,
+    "runsWithFindings": 7,
+    "runsWithoutFindings": 32,
+    "incompleteRuleEntries": 38,
+    "wcagReference": "https://www.w3.org/TR/WCAG22/"
+  },
+  "performance": {
+    "lighthouseRuns": 6,
+    "lighthousePerformanceBelow90": 2,
+    "cdpNavigations": 40,
+    "cdpNavigationErrors": 0,
+    "cacheColdAndWarm": true,
+    "fieldINP": "not measured"
+  },
+  "commerce": {
+    "servicesInspectedPerLocale": 11,
+    "priceComparisons": 22,
+    "priceMismatches": 0,
+    "planTiers": 3,
+    "promoConfigured": 0,
+    "emailDelivery": "mocked success and failure, production delivery not attempted"
+  },
+  "backlog": {
+    "P0": 0,
+    "P1": 3,
+    "P2": 7,
+    "P3": 2,
+    "P4": 3,
+    "total": 15
+  },
+  "evidence": {
+    "screenshots": 202,
+    "pathsWithViewportAndFullDesktopCapture": 58,
+    "video": 1,
+    "playwrightTrace": 1,
+    "index": "screenshot-index.json"
+  },
+  "pendingFamilies": [
+    "physical mobile browsers and devices",
+    "real assistive technology",
+    "native zoom and gestures",
+    "field metrics / CPU GPU / frame pacing",
+    "production hosting policies and localized HTTP routing",
+    "provider configuration and actual receipt",
+    "real indexing, social preview and formal mark review"
+  ],
+  "scope": {
+    "productionSourceChanges": 0,
+    "uploadsChanges": 0,
+    "deploy": false,
+    "commit": false,
+    "push": false
+  }
+}

@@ -110,7 +110,7 @@
 .home-contact .button + .button { background: transparent; color: #fff; }
 .home-contact .button:hover { background: #eae1ff; color: #361481; }
 .contact-direct { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.75rem; width: fit-content; padding-inline: .3rem; font-size: .82rem; text-decoration: underline; text-underline-offset: .2rem; }
-.home-contact :focus-visible, .contact-layout :focus-visible { outline-color: #fff; }
+.home-contact :focus-visible { outline-color: #fff; }
 .site-footer { background: radial-gradient(ellipse at -4% 112%, #4924ba 0, transparent 29%), radial-gradient(ellipse at 104% 118%, #4924ba 0, transparent 28%), var(--footer); }
 .footer-inner { gap: .85rem 1.4rem; padding-block: 1.25rem; }
 .footer-brand .wordmark { min-height: 2rem; }
@@ -186,7 +186,6 @@
 .case-contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-top: 1rem; padding: clamp(1rem, 3vw, 1.7rem); border-radius: var(--radius); background: var(--raised); }
 .case-contact h2 { margin: 0; }
 .project-gallery img { width: min(100%, 24rem); }
-.site-contact .contact { padding-top: var(--space); }
 .service-category { margin-top: 1.4rem; }
 .service-category > h3 { margin-bottom: .55rem; }
 .service-category h4 { margin: 0; }

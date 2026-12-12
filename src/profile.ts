@@ -8,6 +8,14 @@ const portrait = (name: string, sizes: string, height = 1320): Portrait => ({
   height,
 })
 
+export const aiIllustration = {
+  src: './images/journey/ai.webp',
+  srcSet: './images/services/ai-640.webp 640w, ./images/journey/ai.webp 1152w',
+  original: './images/services/ai-original.png',
+  width: 1152,
+  height: 649,
+} as const
+
 export const profile = {
   fullName: 'Alexsander Gianasi',
   brandName: 'Alex Gianasi',

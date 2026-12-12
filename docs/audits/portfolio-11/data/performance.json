@@ -1,0 +1,1940 @@
+[
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 39,
+    "domReady": 511,
+    "load": 589,
+    "fcp": 2984,
+    "lcp": null,
+    "cls": 0.0002,
+    "longTasks": 2,
+    "blockingObserved": 0,
+    "eventMaxObserved": 0,
+    "docBytes": 10121,
+    "docTransfer": 10421,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1662483,
+        "transferBytes": 1668271,
+        "count": 22
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3348495
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/sobre/trajetoria/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 10,
+    "domReady": 351,
+    "load": 410,
+    "fcp": 960,
+    "lcp": null,
+    "cls": 0.003,
+    "longTasks": 4,
+    "blockingObserved": 0,
+    "eventMaxObserved": 0,
+    "docBytes": 9858,
+    "docTransfer": 10158,
+    "resource": {
+      "js": {
+        "bytes": 166235,
+        "transferBytes": 167135,
+        "count": 3
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 254780,
+        "transferBytes": 255468,
+        "count": 5
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 4060622
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/projetos/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 11,
+    "domReady": 291,
+    "load": 344,
+    "fcp": 1192,
+    "lcp": 1192,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/about-transparent-480.webp",
+    "cls": 0.0003,
+    "longTasks": 2,
+    "blockingObserved": 0,
+    "eventMaxObserved": 0,
+    "docBytes": 6786,
+    "docTransfer": 7086,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 183498,
+        "transferBytes": 184486,
+        "count": 6
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3250890
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/habilidades/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 9,
+    "domReady": 295,
+    "load": 382,
+    "fcp": 976,
+    "lcp": 976,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/about-transparent-640.webp",
+    "cls": 0.0007,
+    "longTasks": 2,
+    "blockingObserved": 0,
+    "eventMaxObserved": 0,
+    "docBytes": 8549,
+    "docTransfer": 8849,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1635837,
+        "transferBytes": 1641325,
+        "count": 21
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3302319
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/servicos/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 12,
+    "domReady": 435,
+    "load": 450,
+    "fcp": 468,
+    "lcp": 468,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/journey/ai.webp",
+    "cls": 0.0004,
+    "longTasks": 3,
+    "blockingObserved": 2,
+    "eventMaxObserved": 0,
+    "docBytes": 11593,
+    "docTransfer": 11893,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 133348,
+        "transferBytes": 133436,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3816703
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/contato/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 8,
+    "domReady": 284,
+    "load": 331,
+    "fcp": 232,
+    "lcp": 1004,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/contact/hero-1152.webp",
+    "cls": 0.0001,
+    "longTasks": 2,
+    "blockingObserved": 35,
+    "eventMaxObserved": 0,
+    "docBytes": 6777,
+    "docTransfer": 7077,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 181916,
+        "transferBytes": 182004,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3317892
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/projetos/hs-imas/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 9,
+    "domReady": 269,
+    "load": 315,
+    "fcp": 280,
+    "lcp": 280,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0.0017,
+    "longTasks": 2,
+    "blockingObserved": 6,
+    "eventMaxObserved": 0,
+    "docBytes": 6460,
+    "docTransfer": 6760,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1615184,
+        "transferBytes": 1616172,
+        "count": 6
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2730816
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/projects/odontoflow/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 9,
+    "domReady": 295,
+    "load": 324,
+    "fcp": 324,
+    "lcp": 324,
+    "lcpElement": "IMG",
+    "lcpSource": "/demo-media/odontoflow/consultorio-1280.webp",
+    "cls": 0.0002,
+    "longTasks": 1,
+    "blockingObserved": 0,
+    "eventMaxObserved": 0,
+    "docBytes": 4413,
+    "docTransfer": 4713,
+    "resource": {
+      "js": {
+        "bytes": 75458,
+        "transferBytes": 76058,
+        "count": 2
+      },
+      "css": {
+        "bytes": 4384,
+        "transferBytes": 4684,
+        "count": 1
+      },
+      "image": {
+        "bytes": 71928,
+        "transferBytes": 72757,
+        "count": 4
+      },
+      "font": {
+        "bytes": 48256,
+        "transferBytes": 48556,
+        "count": 1
+      }
+    },
+    "heapUsed": 2759134
+  },
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "cpu": 1,
+    "path": "/projects/padaria/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 11,
+    "domReady": 472,
+    "load": 511,
+    "fcp": 348,
+    "lcp": 640,
+    "lcpElement": "DIV",
+    "lcpSource": "",
+    "cls": 0,
+    "longTasks": 2,
+    "blockingObserved": 34,
+    "eventMaxObserved": 0,
+    "docBytes": 8307,
+    "docTransfer": 8607,
+    "resource": {
+      "font": {
+        "bytes": 80520,
+        "transferBytes": 81720,
+        "count": 4
+      },
+      "image": {
+        "bytes": 11901689,
+        "transferBytes": 11904689,
+        "count": 10
+      },
+      "css": {
+        "bytes": 23610,
+        "transferBytes": 24510,
+        "count": 3
+      },
+      "js": {
+        "bytes": 211784,
+        "transferBytes": 214484,
+        "count": 9
+      }
+    },
+    "heapUsed": 7177017
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 3836,
+    "load": 10721,
+    "fcp": 1360,
+    "lcp": 1908,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/hero-transparent-480.webp",
+    "cls": 0.0164,
+    "longTasks": 5,
+    "blockingObserved": 781,
+    "eventMaxObserved": 0,
+    "docBytes": 10121,
+    "docTransfer": 10421,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1623167,
+        "transferBytes": 1628655,
+        "count": 21
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3069194
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 1277,
+    "load": 1335,
+    "fcp": 728,
+    "lcp": 728,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/hero-transparent-480.webp",
+    "cls": 0,
+    "longTasks": 3,
+    "blockingObserved": 170,
+    "eventMaxObserved": 0,
+    "docBytes": 10121,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 6300,
+        "count": 21
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 3950848
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 3932,
+    "load": 10907,
+    "fcp": 1676,
+    "lcp": 1676,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/hero-transparent-480.webp",
+    "cls": 0.0164,
+    "longTasks": 5,
+    "blockingObserved": 1321,
+    "eventMaxObserved": 0,
+    "docBytes": 10121,
+    "docTransfer": 10421,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1623167,
+        "transferBytes": 1628655,
+        "count": 21
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3065665
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/sobre/trajetoria/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 156,
+    "domReady": 3359,
+    "load": 3416,
+    "fcp": 1520,
+    "lcp": 2588,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/journey/curiosity.webp",
+    "cls": 0.0101,
+    "longTasks": 4,
+    "blockingObserved": 782,
+    "eventMaxObserved": 0,
+    "docBytes": 9858,
+    "docTransfer": 10158,
+    "resource": {
+      "js": {
+        "bytes": 166235,
+        "transferBytes": 167135,
+        "count": 3
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 173184,
+        "transferBytes": 174084,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3574096
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/sobre/trajetoria/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 185,
+    "domReady": 769,
+    "load": 928,
+    "fcp": 660,
+    "lcp": 660,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/journey/curiosity.webp",
+    "cls": 0,
+    "longTasks": 2,
+    "blockingObserved": 279,
+    "eventMaxObserved": 0,
+    "docBytes": 9858,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 900,
+        "count": 3
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 1200,
+        "count": 4
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 4759450
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/sobre/trajetoria/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 3356,
+    "load": 3414,
+    "fcp": 1444,
+    "lcp": 2460,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/journey/curiosity.webp",
+    "cls": 0.0113,
+    "longTasks": 4,
+    "blockingObserved": 891,
+    "eventMaxObserved": 0,
+    "docBytes": 9858,
+    "docTransfer": 10158,
+    "resource": {
+      "js": {
+        "bytes": 166235,
+        "transferBytes": 167135,
+        "count": 3
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 173184,
+        "transferBytes": 174084,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3020925
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projetos/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 155,
+    "domReady": 3167,
+    "load": 3446,
+    "fcp": 1372,
+    "lcp": 3292,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0,
+    "longTasks": 4,
+    "blockingObserved": 601,
+    "eventMaxObserved": 0,
+    "docBytes": 6786,
+    "docTransfer": 7086,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 183498,
+        "transferBytes": 184486,
+        "count": 6
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2789259
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projetos/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 1250,
+    "load": 1278,
+    "fcp": 716,
+    "lcp": 1248,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0,
+    "longTasks": 4,
+    "blockingObserved": 86,
+    "eventMaxObserved": 0,
+    "docBytes": 6786,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 1800,
+        "count": 6
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 4065428
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projetos/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 3343,
+    "load": 3477,
+    "fcp": 1440,
+    "lcp": 3496,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0,
+    "longTasks": 4,
+    "blockingObserved": 706,
+    "eventMaxObserved": 0,
+    "docBytes": 6786,
+    "docTransfer": 7086,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 183498,
+        "transferBytes": 184486,
+        "count": 6
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2789239
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/habilidades/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 3596,
+    "load": 3653,
+    "fcp": 1368,
+    "lcp": 1660,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/about-transparent-480.webp",
+    "cls": 0.0006,
+    "longTasks": 3,
+    "blockingObserved": 649,
+    "eventMaxObserved": 0,
+    "docBytes": 8549,
+    "docTransfer": 8849,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 36912,
+        "transferBytes": 39700,
+        "count": 12
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2858467
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/habilidades/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 976,
+    "load": 1097,
+    "fcp": 584,
+    "lcp": 584,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/about-transparent-480.webp",
+    "cls": 0,
+    "longTasks": 2,
+    "blockingObserved": 111,
+    "eventMaxObserved": 0,
+    "docBytes": 8549,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 3600,
+        "count": 12
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 4260300
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/habilidades/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 3764,
+    "load": 3784,
+    "fcp": 1420,
+    "lcp": 1672,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/profile/about-transparent-480.webp",
+    "cls": 0.0006,
+    "longTasks": 3,
+    "blockingObserved": 704,
+    "eventMaxObserved": 0,
+    "docBytes": 8549,
+    "docTransfer": 8849,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 36912,
+        "transferBytes": 39700,
+        "count": 12
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2859824
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/servicos/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 155,
+    "domReady": 4199,
+    "load": 4282,
+    "fcp": 1468,
+    "lcp": 2252,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/services/ai-640.webp",
+    "cls": 0.0158,
+    "longTasks": 3,
+    "blockingObserved": 847,
+    "eventMaxObserved": 0,
+    "docBytes": 11593,
+    "docTransfer": 11893,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 60244,
+        "transferBytes": 60332,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3798677
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/servicos/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 1344,
+    "load": 1378,
+    "fcp": 604,
+    "lcp": 604,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/services/ai-640.webp",
+    "cls": 0,
+    "longTasks": 4,
+    "blockingObserved": 227,
+    "eventMaxObserved": 0,
+    "docBytes": 11593,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 0,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 900,
+        "count": 3
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 5136884
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/servicos/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 3824,
+    "load": 3896,
+    "fcp": 1448,
+    "lcp": 2088,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/services/ai-640.webp",
+    "cls": 0.0158,
+    "longTasks": 3,
+    "blockingObserved": 708,
+    "eventMaxObserved": 0,
+    "docBytes": 11593,
+    "docTransfer": 11893,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 60244,
+        "transferBytes": 60332,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3813097
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/contato/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 3024,
+    "load": 3053,
+    "fcp": 1420,
+    "lcp": 2180,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/contact/hero-640.webp",
+    "cls": 0.0155,
+    "longTasks": 3,
+    "blockingObserved": 409,
+    "eventMaxObserved": 0,
+    "docBytes": 6777,
+    "docTransfer": 7077,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 78572,
+        "transferBytes": 78660,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2851943
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/contato/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 709,
+    "load": 880,
+    "fcp": 616,
+    "lcp": 924,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/contact/hero-640.webp",
+    "cls": 0,
+    "longTasks": 2,
+    "blockingObserved": 125,
+    "eventMaxObserved": 0,
+    "docBytes": 6777,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 900,
+        "count": 3
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 4110752
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/contato/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 155,
+    "domReady": 3305,
+    "load": 3346,
+    "fcp": 1432,
+    "lcp": 2204,
+    "lcpElement": "IMG",
+    "lcpSource": "/images/contact/hero-640.webp",
+    "cls": 0.0155,
+    "longTasks": 3,
+    "blockingObserved": 512,
+    "eventMaxObserved": 0,
+    "docBytes": 6777,
+    "docTransfer": 7077,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 78572,
+        "transferBytes": 78660,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2852875
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projetos/hs-imas/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 2506,
+    "load": 2978,
+    "fcp": 1416,
+    "lcp": 2000,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0.0006,
+    "longTasks": 3,
+    "blockingObserved": 346,
+    "eventMaxObserved": 0,
+    "docBytes": 6460,
+    "docTransfer": 6760,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 96548,
+        "transferBytes": 96936,
+        "count": 4
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3185859
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projetos/hs-imas/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 155,
+    "domReady": 530,
+    "load": 684,
+    "fcp": 520,
+    "lcp": 520,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0,
+    "longTasks": 1,
+    "blockingObserved": 16,
+    "eventMaxObserved": 0,
+    "docBytes": 6460,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 0,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 1624,
+        "transferBytes": 1200,
+        "count": 4
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      }
+    },
+    "heapUsed": 4315335
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projetos/hs-imas/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 2580,
+    "load": 3117,
+    "fcp": 1420,
+    "lcp": 2048,
+    "lcpElement": "IMG",
+    "lcpSource": "/assets/img/hs.webp",
+    "cls": 0.0006,
+    "longTasks": 3,
+    "blockingObserved": 432,
+    "eventMaxObserved": 0,
+    "docBytes": 6460,
+    "docTransfer": 6760,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 96548,
+        "transferBytes": 96936,
+        "count": 4
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 2735684
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projects/odontoflow/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 1333,
+    "load": 1643,
+    "fcp": 1244,
+    "lcp": 1260,
+    "lcpElement": "IMG",
+    "lcpSource": "/demo-media/odontoflow/consultorio-640.webp",
+    "cls": 0,
+    "longTasks": 3,
+    "blockingObserved": 400,
+    "eventMaxObserved": 0,
+    "docBytes": 4413,
+    "docTransfer": 4713,
+    "resource": {
+      "js": {
+        "bytes": 75458,
+        "transferBytes": 76058,
+        "count": 2
+      },
+      "css": {
+        "bytes": 4384,
+        "transferBytes": 4684,
+        "count": 1
+      },
+      "image": {
+        "bytes": 35952,
+        "transferBytes": 36781,
+        "count": 4
+      },
+      "font": {
+        "bytes": 48256,
+        "transferBytes": 48556,
+        "count": 1
+      }
+    },
+    "heapUsed": 2789596
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projects/odontoflow/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 544,
+    "load": 647,
+    "fcp": 552,
+    "lcp": 552,
+    "lcpElement": "IMG",
+    "lcpSource": "/demo-media/odontoflow/consultorio-640.webp",
+    "cls": 0,
+    "longTasks": 1,
+    "blockingObserved": 15,
+    "eventMaxObserved": 0,
+    "docBytes": 4413,
+    "docTransfer": 300,
+    "resource": {
+      "js": {
+        "bytes": 0,
+        "transferBytes": 600,
+        "count": 2
+      },
+      "css": {
+        "bytes": 0,
+        "transferBytes": 300,
+        "count": 1
+      },
+      "image": {
+        "bytes": 742,
+        "transferBytes": 1200,
+        "count": 4
+      },
+      "font": {
+        "bytes": 0,
+        "transferBytes": 300,
+        "count": 1
+      }
+    },
+    "heapUsed": 3451647
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projects/odontoflow/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 154,
+    "domReady": 1278,
+    "load": 1596,
+    "fcp": 1132,
+    "lcp": 1160,
+    "lcpElement": "IMG",
+    "lcpSource": "/demo-media/odontoflow/consultorio-640.webp",
+    "cls": 0,
+    "longTasks": 3,
+    "blockingObserved": 454,
+    "eventMaxObserved": 0,
+    "docBytes": 4413,
+    "docTransfer": 4713,
+    "resource": {
+      "js": {
+        "bytes": 75458,
+        "transferBytes": 76058,
+        "count": 2
+      },
+      "css": {
+        "bytes": 4384,
+        "transferBytes": 4684,
+        "count": 1
+      },
+      "image": {
+        "bytes": 35952,
+        "transferBytes": 36781,
+        "count": 4
+      },
+      "font": {
+        "bytes": 48256,
+        "transferBytes": 48556,
+        "count": 1
+      }
+    },
+    "heapUsed": 2789596
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projects/padaria/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 153,
+    "domReady": 1795,
+    "load": 24682,
+    "fcp": 1780,
+    "lcp": 5124,
+    "lcpElement": "H1",
+    "lcpSource": "",
+    "cls": 0,
+    "longTasks": 24,
+    "blockingObserved": 1128,
+    "eventMaxObserved": 0,
+    "docBytes": 8307,
+    "docTransfer": 8607,
+    "resource": {
+      "font": {
+        "bytes": 80520,
+        "transferBytes": 81720,
+        "count": 4
+      },
+      "image": {
+        "bytes": 4497026,
+        "transferBytes": 4498526,
+        "count": 5
+      },
+      "css": {
+        "bytes": 23610,
+        "transferBytes": 24510,
+        "count": 3
+      },
+      "js": {
+        "bytes": 211784,
+        "transferBytes": 214484,
+        "count": 9
+      }
+    },
+    "heapUsed": 7429968
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projects/padaria/",
+    "cache": "warm",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 156,
+    "domReady": 886,
+    "load": 988,
+    "fcp": 804,
+    "lcp": 948,
+    "lcpElement": "DIV",
+    "lcpSource": "",
+    "cls": 0,
+    "longTasks": 3,
+    "blockingObserved": 277,
+    "eventMaxObserved": 0,
+    "docBytes": 8307,
+    "docTransfer": 300,
+    "resource": {
+      "font": {
+        "bytes": 0,
+        "transferBytes": 1200,
+        "count": 4
+      },
+      "image": {
+        "bytes": 1213,
+        "transferBytes": 1500,
+        "count": 5
+      },
+      "css": {
+        "bytes": 23610,
+        "transferBytes": 900,
+        "count": 3
+      },
+      "js": {
+        "bytes": 210145,
+        "transferBytes": 2700,
+        "count": 9
+      }
+    },
+    "heapUsed": 10194670
+  },
+  {
+    "name": "mobile-4x",
+    "width": 390,
+    "height": 844,
+    "cpu": 4,
+    "down": 200000,
+    "latency": 150,
+    "path": "/projects/padaria/",
+    "cache": "cold",
+    "run": 2,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 155,
+    "domReady": 1857,
+    "load": 24747,
+    "fcp": 1828,
+    "lcp": 5244,
+    "lcpElement": "H1",
+    "lcpSource": "",
+    "cls": 0,
+    "longTasks": 168,
+    "blockingObserved": 3898,
+    "eventMaxObserved": 0,
+    "docBytes": 8307,
+    "docTransfer": 8607,
+    "resource": {
+      "font": {
+        "bytes": 80520,
+        "transferBytes": 81720,
+        "count": 4
+      },
+      "image": {
+        "bytes": 4497026,
+        "transferBytes": 4498526,
+        "count": 5
+      },
+      "css": {
+        "bytes": 23610,
+        "transferBytes": 24510,
+        "count": 3
+      },
+      "js": {
+        "bytes": 211784,
+        "transferBytes": 214484,
+        "count": 9
+      }
+    },
+    "heapUsed": 6756724
+  },
+  {
+    "name": "mobile-6x",
+    "width": 360,
+    "height": 640,
+    "cpu": 6,
+    "down": 87500,
+    "latency": 250,
+    "path": "/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 256,
+    "domReady": 6444,
+    "load": 9054,
+    "fcp": 3892,
+    "lcp": 3892,
+    "lcpElement": "P",
+    "lcpSource": "",
+    "cls": 0,
+    "longTasks": 7,
+    "blockingObserved": 3371,
+    "eventMaxObserved": 0,
+    "docBytes": 10121,
+    "docTransfer": 10421,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 153035,
+        "transferBytes": 158223,
+        "count": 20
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3449337
+  },
+  {
+    "name": "mobile-6x",
+    "width": 360,
+    "height": 640,
+    "cpu": 6,
+    "down": 87500,
+    "latency": 250,
+    "path": "/sobre/trajetoria/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 254,
+    "domReady": 5600,
+    "load": 6718,
+    "fcp": 2896,
+    "lcp": 4228,
+    "lcpElement": "P",
+    "lcpSource": "",
+    "cls": 0.0004,
+    "longTasks": 6,
+    "blockingObserved": 2511,
+    "eventMaxObserved": 0,
+    "docBytes": 9858,
+    "docTransfer": 10158,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 173184,
+        "transferBytes": 174084,
+        "count": 3
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3503398
+  },
+  {
+    "name": "mobile-6x",
+    "width": 360,
+    "height": 640,
+    "cpu": 6,
+    "down": 87500,
+    "latency": 250,
+    "path": "/servicos/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 253,
+    "domReady": 7625,
+    "load": 7775,
+    "fcp": 2728,
+    "lcp": 3488,
+    "lcpElement": "P",
+    "lcpSource": "",
+    "cls": 0.0003,
+    "longTasks": 6,
+    "blockingObserved": 1618,
+    "eventMaxObserved": 0,
+    "docBytes": 11593,
+    "docTransfer": 11893,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 59432,
+        "transferBytes": 60032,
+        "count": 2
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3809657
+  },
+  {
+    "name": "mobile-6x",
+    "width": 360,
+    "height": 640,
+    "cpu": 6,
+    "down": 87500,
+    "latency": 250,
+    "path": "/contato/",
+    "cache": "cold",
+    "run": 1,
+    "version": "159.0.4402.55",
+    "status": 200,
+    "ttfb": 253,
+    "domReady": 5273,
+    "load": 5331,
+    "fcp": 2756,
+    "lcp": 4732,
+    "lcpElement": "P",
+    "lcpSource": "",
+    "cls": 0.0084,
+    "longTasks": 4,
+    "blockingObserved": 1300,
+    "eventMaxObserved": 0,
+    "docBytes": 6777,
+    "docTransfer": 7077,
+    "resource": {
+      "js": {
+        "bytes": 159574,
+        "transferBytes": 160174,
+        "count": 2
+      },
+      "css": {
+        "bytes": 37563,
+        "transferBytes": 37863,
+        "count": 1
+      },
+      "image": {
+        "bytes": 77760,
+        "transferBytes": 78360,
+        "count": 2
+      },
+      "font": {
+        "bytes": 75604,
+        "transferBytes": 76204,
+        "count": 2
+      }
+    },
+    "heapUsed": 3712971
+  }
+]

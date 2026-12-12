@@ -1,4 +1,5 @@
 import { local } from './commercial.ts'
+import { aiIllustration } from './profile.ts'
 
 type Localized = ReturnType<typeof local>
 type Scene = 'curiosity' | 'minecraft' | 'study' | 'routine-cinematic' | 'fatherhood' | 'development' | 'hs-imas' | 'ai' | 'future'
@@ -31,7 +32,7 @@ export const journeyScenes: Record<Scene, { width?: number; height: number; alt:
     alt: local('Ilustração de Alex apresentando o site da HS Imãs em um notebook', 'Illustration of Alex presenting the HS Imãs website on a laptop'),
     caption: local('Ilustração do projeto HS Imãs', 'Illustration of the HS Imãs project'),
   },
-  ai: { width: 1152, height: 648, alt: local('Ilustração de Alex com óculos, um notebook, um robô e painéis de ferramentas de IA', 'Illustration of Alex with glasses, a laptop, a robot, and AI tool panels') },
+  ai: { width: aiIllustration.width, height: aiIllustration.height, alt: local('Ilustração de Alex com óculos, um notebook, um robô e painéis de ferramentas de IA', 'Illustration of Alex with glasses, a laptop, a robot, and AI tool panels') },
   future: { width: 1152, height: 648, alt: local('Ilustração de Alex olhando para um horizonte de montanhas enquanto um foguete decola', 'Illustration of Alex looking toward a mountain horizon as a rocket takes off') },
 }
 

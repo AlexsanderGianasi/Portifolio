@@ -1,0 +1,287 @@
+{
+  "origin": "https://example.invalid/portfolio/",
+  "headers": [
+    {
+      "path": "index.html",
+      "lang": "pt-BR",
+      "canonical": "https://example.invalid/portfolio/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en.html"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "en.html",
+      "lang": "en",
+      "canonical": "https://example.invalid/portfolio/en.html",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en.html"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "sobre/trajetoria/index.html",
+      "lang": "pt-BR",
+      "canonical": "https://example.invalid/portfolio/sobre/trajetoria/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/sobre/trajetoria/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/about/journey/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/sobre/trajetoria/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/journey/hero.webp",
+      "noindex": false
+    },
+    {
+      "path": "contato/index.html",
+      "lang": "pt-BR",
+      "canonical": "https://example.invalid/portfolio/contato/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/contato/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/contact/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/contato/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "en/contact/index.html",
+      "lang": "en",
+      "canonical": "https://example.invalid/portfolio/en/contact/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/contato/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/contact/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/contato/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "servicos.html",
+      "lang": "pt-BR",
+      "canonical": "https://example.invalid/portfolio/servicos/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/servicos/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/services/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/servicos/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "servicos/index.html",
+      "lang": "pt-BR",
+      "canonical": "https://example.invalid/portfolio/servicos/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/servicos/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/services/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/servicos/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "services.html",
+      "lang": "en",
+      "canonical": "https://example.invalid/portfolio/en/services/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/servicos/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/services/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/servicos/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "en/services/index.html",
+      "lang": "en",
+      "canonical": "https://example.invalid/portfolio/en/services/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/servicos/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/services/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/servicos/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/images/profile/about-transparent-880.webp",
+      "noindex": false
+    },
+    {
+      "path": "projetos/hs-imas/tecnica/index.html",
+      "lang": "pt-BR",
+      "canonical": "https://example.invalid/portfolio/projetos/hs-imas/tecnica/",
+      "alternates": [
+        [
+          "pt-BR",
+          "https://example.invalid/portfolio/projetos/hs-imas/tecnica/"
+        ],
+        [
+          "en",
+          "https://example.invalid/portfolio/en/projects/hs-imas/technical/"
+        ],
+        [
+          "x-default",
+          "https://example.invalid/portfolio/projetos/hs-imas/tecnica/"
+        ]
+      ],
+      "ogImage": "https://example.invalid/portfolio/assets/img/hs.webp",
+      "noindex": false
+    },
+    {
+      "path": "404.html",
+      "lang": "pt-BR",
+      "alternates": [],
+      "noindex": true
+    },
+    {
+      "path": "projects/odontoflow/index.html",
+      "lang": "pt-BR",
+      "alternates": [],
+      "noindex": false
+    },
+    {
+      "path": "projects/padaria/index.html",
+      "lang": "pt-BR",
+      "alternates": [],
+      "noindex": false
+    }
+  ],
+  "sitemapEntries": [
+    "https://example.invalid/portfolio/",
+    "https://example.invalid/portfolio/en.html",
+    "https://example.invalid/portfolio/sobre/",
+    "https://example.invalid/portfolio/sobre/trajetoria/",
+    "https://example.invalid/portfolio/projetos/",
+    "https://example.invalid/portfolio/servicos/",
+    "https://example.invalid/portfolio/habilidades/",
+    "https://example.invalid/portfolio/habilidades/soft-skills/",
+    "https://example.invalid/portfolio/contato/",
+    "https://example.invalid/portfolio/projetos/hs-imas/",
+    "https://example.invalid/portfolio/projetos/hs-imas/tecnica/",
+    "https://example.invalid/portfolio/projetos/bella-massa/",
+    "https://example.invalid/portfolio/projetos/bella-massa/tecnica/",
+    "https://example.invalid/portfolio/projetos/odontoflow/",
+    "https://example.invalid/portfolio/projetos/odontoflow/tecnica/",
+    "https://example.invalid/portfolio/servicos/landing-pages/",
+    "https://example.invalid/portfolio/servicos/sites-institucionais/",
+    "https://example.invalid/portfolio/servicos/catalogos-digitais/",
+    "https://example.invalid/portfolio/servicos/portfolios/",
+    "https://example.invalid/portfolio/servicos/lojas-virtuais/",
+    "https://example.invalid/portfolio/servicos/agendamento/",
+    "https://example.invalid/portfolio/servicos/agentes-ia/",
+    "https://example.invalid/portfolio/servicos/automacoes/",
+    "https://example.invalid/portfolio/servicos/sistemas-personalizados/",
+    "https://example.invalid/portfolio/servicos/manutencao/",
+    "https://example.invalid/portfolio/servicos/odontoflow/",
+    "https://example.invalid/portfolio/en/about/",
+    "https://example.invalid/portfolio/en/about/journey/",
+    "https://example.invalid/portfolio/en/projects/",
+    "https://example.invalid/portfolio/en/services/",
+    "https://example.invalid/portfolio/en/skills/",
+    "https://example.invalid/portfolio/en/skills/soft-skills/",
+    "https://example.invalid/portfolio/en/contact/",
+    "https://example.invalid/portfolio/en/projects/hs-imas/",
+    "https://example.invalid/portfolio/en/projects/hs-imas/technical/",
+    "https://example.invalid/portfolio/en/projects/bella-massa/",
+    "https://example.invalid/portfolio/en/projects/bella-massa/technical/",
+    "https://example.invalid/portfolio/en/projects/odontoflow/",
+    "https://example.invalid/portfolio/en/projects/odontoflow/technical/",
+    "https://example.invalid/portfolio/en/services/landing-pages/",
+    "https://example.invalid/portfolio/en/services/sites-institucionais/",
+    "https://example.invalid/portfolio/en/services/catalogos-digitais/",
+    "https://example.invalid/portfolio/en/services/portfolios/",
+    "https://example.invalid/portfolio/en/services/lojas-virtuais/",
+    "https://example.invalid/portfolio/en/services/agendamento/",
+    "https://example.invalid/portfolio/en/services/agentes-ia/",
+    "https://example.invalid/portfolio/en/services/automacoes/",
+    "https://example.invalid/portfolio/en/services/sistemas-personalizados/",
+    "https://example.invalid/portfolio/en/services/manutencao/",
+    "https://example.invalid/portfolio/en/services/odontoflow/"
+  ],
+  "robots": "User-agent: *\nAllow: /\nSitemap: https://example.invalid/portfolio/sitemap.xml\n",
+  "bakeryPrefix": true
+}

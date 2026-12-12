@@ -26,5 +26,5 @@ export function isContactReason(value: string): value is keyof typeof contactRea
 export function contactHref(locale: Locale, reason: keyof typeof contactReasons, subject?: string) {
   const params = new URLSearchParams({ reason })
   if (subject) params.set('subject', subject)
-  return `${portfolioHref('contact', locale)}?${params}`
+  return `${portfolioHref('contact', locale)}?${params}#contact-form`
 }

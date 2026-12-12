@@ -8,6 +8,7 @@ import type { Copy, Locale } from './content'
 import { technologyIcons } from './home-content'
 import { journeySteps, journeyValues } from './journey-content'
 import { projectStages, projectStatus } from './portfolio-projects'
+import { aiIllustration } from './profile'
 import { portfolioHref } from './site-metadata'
 import { aiChapter, learningRoadmap, skillLevel, softSkills, technicalEvidence, technologyGroups, valuesQuote } from './skills-content'
 import type { Technology } from './skills-content'
@@ -158,7 +159,8 @@ function HardSkills({ locale }: { locale: Locale }) {
           {aiChapter.paragraphs.map(paragraph => <p key={paragraph.pt}>{paragraph[locale]}</p>)}
           <a className="text-link" href={journeyHref(locale, aiChapter.id)}>{local('Ler este capítulo', 'Read this chapter')[locale]}<ArrowRight size={16} aria-hidden="true" /></a>
         </div>
-        <img src="./images/journey/ai.webp" alt="" width={1152} height={648} loading="lazy" decoding="async" />
+        <img src={aiIllustration.src} srcSet={aiIllustration.srcSet} sizes="(max-width: 47rem) 90vw, min(45vw, 560px)"
+          alt="" width={aiIllustration.width} height={aiIllustration.height} loading="lazy" decoding="async" />
       </div>
       <ol className="skills-ai-flow">{journeySteps.ai.map(step => <li key={step.pt}>{step[locale]}</li>)}</ol>
     </section>}
