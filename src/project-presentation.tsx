@@ -35,15 +35,16 @@ function MobileProjectPreview({ image, locale, title, url }: { image?: ProjectIm
   const [open, setOpen] = useState(false)
   const [loading, setLoading] = useState(true)
   const label = local('Versão mobile interativa', 'Interactive mobile preview')[locale]
+  const action = local('Interagir', 'Try it')[locale]
   return <>
     <button type="button" ref={trigger} className={image ? 'case-phone case-phone-trigger' : 'button liquid-glass-button case-gallery-live'} aria-haspopup="dialog"
-      aria-label={`${local('Testar versão mobile', 'Try mobile preview')[locale]} · ${title}`} onClick={() => {
+      aria-label={`${action} · ${label} · ${title}`} onClick={() => {
         dialog.current?.showModal()
         setLoading(true)
         setOpen(true)
       }}>
       {image && <ProjectIllustration image={image} locale={locale} />}
-      <span className={image ? 'case-phone-action' : 'case-gallery-live-label'} aria-hidden="true"><Smartphone size={13} />{local('Interagir', 'Try it')[locale]}</span>
+      <span className={image ? 'case-phone-action' : 'case-gallery-live-label'}><Smartphone size={13} aria-hidden="true" />{action}</span>
     </button>
     <dialog ref={dialog} className="case-mobile-preview" aria-label={`${label} · ${title}`} onClose={() => {
       frameKeys.current?.abort()

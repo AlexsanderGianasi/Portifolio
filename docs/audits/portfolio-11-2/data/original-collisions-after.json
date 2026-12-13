@@ -1,0 +1,56 @@
+[
+  {
+    "path": "/en/projects/",
+    "width": 360,
+    "height": 640,
+    "label": "Technical details · HS Imãs",
+    "point": {
+      "x": 295.8125,
+      "y": 603.21875,
+      "hit": true,
+      "top": null
+    },
+    "baseline": {
+      "locale": "en",
+      "theme": "dark",
+      "width": 360,
+      "scrollWidth": 345,
+      "extra": 0,
+      "far": [],
+      "collisions": [],
+      "controls": 12,
+      "smallTargets": [],
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "assistantOpened": false,
+    "flipped": "true"
+  },
+  {
+    "path": "/servicos/",
+    "width": 820,
+    "height": 1180,
+    "label": "Virar card · Sites Institucionais",
+    "point": {
+      "x": 743.921875,
+      "y": 1141.5625,
+      "hit": true,
+      "top": null
+    },
+    "baseline": {
+      "locale": "pt-BR",
+      "theme": "dark",
+      "width": 820,
+      "scrollWidth": 805,
+      "extra": 0,
+      "far": [],
+      "collisions": [],
+      "controls": 21,
+      "smallTargets": [],
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "assistantOpened": false,
+    "flipped": "true"
+  }
+]

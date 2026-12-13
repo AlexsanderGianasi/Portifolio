@@ -1,0 +1,11 @@
+$ node --test tests/project-search.test.mjs
+✔ AUD-FUN-001 · normaliza caixa, diacríticos e composições Unicode (2.4285ms)
+✔ AUD-FUN-001 · compacta espaços e preserva a pontuação da tecnologia (0.3369ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 256.2969

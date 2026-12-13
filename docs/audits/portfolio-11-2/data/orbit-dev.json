@@ -1,0 +1,291 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "P:\\Portifolio\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "docs/audits/portfolio-11-2/scripts/playwright.config.mjs",
+      "tests/responsive-stability.spec.mjs",
+      "--grep",
+      "AUD-MOB-001",
+      "--workers",
+      "2",
+      "--reporter=line,json"
+    ],
+    "configFile": "P:\\Portifolio\\docs\\audits\\portfolio-11-2\\scripts\\playwright.config.mjs",
+    "rootDir": "P:/Portifolio/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-2/directed",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-2\\directed",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4601",
+          "channel": "msedge",
+          "colorScheme": "light",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 2,
+    "webServer": {
+      "command": "pnpm dev --host 127.0.0.1 --port 4601 --strictPort --bypass-lock",
+      "cwd": "P:\\Portifolio\\",
+      "url": "http://127.0.0.1:4601"
+    }
+  },
+  "suites": [
+    {
+      "title": "responsive-stability.spec.mjs",
+      "file": "responsive-stability.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /habilidades/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8495,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T01:40:14.454Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-b52997af2f6fc63ff49b",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /habilidades/soft-skills/",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6772,
+                  "error": {
+                    "message": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation",
+                    "stack": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation\n    at geometry (P:\\Portifolio\\tests\\responsive-stability.spec.mjs:7:15)\n    at P:\\Portifolio\\tests\\responsive-stability.spec.mjs:24:28",
+                    "location": {
+                      "file": "P:\\Portifolio\\tests\\responsive-stability.spec.mjs",
+                      "column": 15,
+                      "line": 7
+                    },
+                    "snippet": " \u001b[90m  5 |\u001b[39m\n \u001b[90m  6 |\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m geometry(page) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m  7 |\u001b[39m   \u001b[36mreturn\u001b[39m page\u001b[33m.\u001b[39mevaluate(() \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m               \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m  8 |\u001b[39m     \u001b[36mconst\u001b[39m html \u001b[33m=\u001b[39m document\u001b[33m.\u001b[39mdocumentElement\n \u001b[90m  9 |\u001b[39m     window\u001b[33m.\u001b[39mscrollTo({ left\u001b[33m:\u001b[39m \u001b[35m10000\u001b[39m\u001b[33m,\u001b[39m behavior\u001b[33m:\u001b[39m \u001b[32m'instant'\u001b[39m })\n \u001b[90m 10 |\u001b[39m     \u001b[36mreturn\u001b[39m { width\u001b[33m:\u001b[39m html\u001b[33m.\u001b[39mclientWidth\u001b[33m,\u001b[39m documentWidth\u001b[33m:\u001b[39m html\u001b[33m.\u001b[39mscrollWidth\u001b[33m,\u001b[39m scrollX\u001b[33m:\u001b[39m window\u001b[33m.\u001b[39mscrollX }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "P:\\Portifolio\\tests\\responsive-stability.spec.mjs",
+                        "column": 15,
+                        "line": 7
+                      },
+                      "message": "Error: page.evaluate: Execution context was destroyed, most likely because of a navigation\n\n   5 |\n   6 | async function geometry(page) {\n>  7 |   return page.evaluate(() => {\n     |               ^\n   8 |     const html = document.documentElement\n   9 |     window.scrollTo({ left: 10000, behavior: 'instant' })\n  10 |     return { width: html.clientWidth, documentWidth: html.scrollWidth, scrollX: window.scrollX }\n    at geometry (P:\\Portifolio\\tests\\responsive-stability.spec.mjs:7:15)\n    at P:\\Portifolio\\tests\\responsive-stability.spec.mjs:24:28"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T01:40:24.615Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "P:\\Portifolio\\test-results\\portfolio-11-2\\directed\\responsive-stability-AUD-M-0975a-em-habilidades-soft-skills-\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "P:\\Portifolio\\test-results\\portfolio-11-2\\directed\\responsive-stability-AUD-M-0975a-em-habilidades-soft-skills-\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "P:\\Portifolio\\tests\\responsive-stability.spec.mjs",
+                    "column": 15,
+                    "line": 7
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-d280ece3191135259021",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /en/skills/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7472,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T01:40:35.715Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-0345fa2f946f0023de72",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /en/skills/soft-skills/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6103,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T01:40:44.284Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-c33bf8c2c519c82ed6c5",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T01:40:04.886Z",
+    "duration": 48000.888999999996,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

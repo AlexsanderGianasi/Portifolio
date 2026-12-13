@@ -249,6 +249,11 @@ html:has(.journey-stage[data-journey-passing]) .portfolio-proximity-ink { visibi
   [data-journey-frame="valores"] > *, .journey-quote, .journey-study, .journey-project, .journey-chapter[data-layout="sticky"] > .journey-steps { grid-column: 1 / -1; }
 }
 @media (max-width: 56.99rem) {
+  .main-nav {
+    max-block-size: calc(100dvh - var(--header-height) - 1px);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+  }
   .about-menu { position: static; min-width: 0; padding: .16rem .35rem; border: 0; box-shadow: none; }
   .header-dropdown[data-split='true'] { display: block; }
   .header-dropdown[data-split='true'] > a { display: flex; padding-inline-end: 3rem; }

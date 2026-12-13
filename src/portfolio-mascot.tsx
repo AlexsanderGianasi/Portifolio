@@ -5,6 +5,8 @@ import { copy, links } from './content'
 import type { Locale } from './content'
 import { portfolioHref } from './site-metadata'
 
+const panelId = 'portfolio-assistant'
+
 // The two capsule eyes, pointer-led gaze and blink come from the supplied Live Orb.
 function LiveOrb() {
   const face = useRef<HTMLSpanElement>(null)
@@ -48,11 +50,19 @@ function LiveOrb() {
       idle = window.setTimeout(reset, 3000)
     }
 
-    window.addEventListener('pointermove', onMove, { passive: true })
+    const visibility = new ResizeObserver(([entry]) => {
+      if (entry.contentRect.width > 0) window.addEventListener('pointermove', onMove, { passive: true })
+      else {
+        window.removeEventListener('pointermove', onMove)
+        reset()
+      }
+    })
+    visibility.observe(orb)
     window.addEventListener('blur', reset)
     document.addEventListener('visibilitychange', reset)
     motion.addEventListener('change', reset)
     return () => {
+      visibility.disconnect()
       reset()
       window.removeEventListener('pointermove', onMove)
       window.removeEventListener('blur', reset)
@@ -70,17 +80,23 @@ function LiveOrb() {
   )
 }
 
+export function PortfolioMascotLauncher({ locale, docked = false }: { locale: Locale; docked?: boolean }) {
+  return <button className={`portfolio-mascot__launcher${docked ? ' portfolio-mascot__launcher--docked' : ''}`} type="button" popoverTarget={panelId}
+    aria-haspopup="dialog" aria-label={local('Assistente do portfólio', 'Portfolio assistant')[locale]}>
+    <LiveOrb />
+  </button>
+}
+
 export function PortfolioMascot({ locale }: { locale: Locale }) {
-  const panelId = 'portfolio-assistant'
   const titleId = 'portfolio-assistant-title'
   const t = copy[locale]
   return (
     <div className="portfolio-mascot">
-      <button className="portfolio-mascot__launcher" type="button" popoverTarget={panelId}
-        aria-haspopup="dialog" aria-label={local('Assistente do portfólio', 'Portfolio assistant')[locale]}>
-        <LiveOrb />
-      </button>
-      <section className="portfolio-mascot__panel" id={panelId} popover="auto" role="dialog" aria-labelledby={titleId}>
+      <PortfolioMascotLauncher locale={locale} />
+      <section className="portfolio-mascot__panel" id={panelId} popover="auto" role="dialog" aria-labelledby={titleId}
+        onToggle={event => {
+          if (event.newState === 'open') event.currentTarget.querySelector<HTMLButtonElement>('[popovertargetaction="hide"]')?.focus()
+        }}>
         <div className="portfolio-mascot__header">
           <h2 id={titleId}>{local('Atendimento por IA em breve', 'AI assistance coming soon')[locale]}</h2>
           <button className="icon-button" type="button" popoverTarget={panelId} popoverTargetAction="hide"

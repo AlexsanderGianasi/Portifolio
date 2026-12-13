@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-12",
+  "baseline": {
+    "commit": "2d698d41e07e6446946ab21a8c53afa2acc33229",
+    "workingTree": "clean",
+    "lint": "passed",
+    "typecheck": "passed",
+    "build": "passed",
+    "projectIntegration": {
+      "passed": 4,
+      "failed": 0
+    },
+    "browser": {
+      "title": "Regressão inicial Edge",
+      "report": "playwright-before.json",
+      "passed": 47,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 115532
+    }
+  },
+  "environment": {
+    "os": "Windows",
+    "node": "24.13.1",
+    "pnpm": "12.23.0",
+    "axe": "4.14.1",
+    "browsers": {
+      "webkit": "27.2",
+      "chromium": "159.0.8154.6",
+      "firefox": "159.0",
+      "edge": "159.0.4402.55"
+    }
+  },
+  "checks": {
+    "lint": {
+      "status": "passed",
+      "report": "lint.txt"
+    },
+    "typecheck": {
+      "status": "passed",
+      "report": "typecheck.txt"
+    },
+    "build": {
+      "status": "passed",
+      "report": "build.txt"
+    },
+    "gitDiffCheck": "passed",
+    "importStatus": "Bella Massa pronta",
+    "impeccable": {
+      "findings": 0,
+      "report": "impeccable.json"
+    }
+  },
+  "browserRuns": [
+    {
+      "title": "Regressão global Edge no preview",
+      "report": "playwright-after.json",
+      "passed": 68,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 205841
+    },
+    {
+      "title": "Menu e recuperação no preview em Chromium, Firefox e WebKit",
+      "report": "playwright-cross-browser.json",
+      "passed": 21,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 90203
+    },
+    {
+      "title": "Recuperação Edge após a asserção de visibilidade",
+      "report": "playwright-recovery-edge.json",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 19128
+    },
+    {
+      "title": "Recuperação Edge em desenvolvimento",
+      "report": "playwright-recovery-dev.json",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "durationMs": 19536
+    }
+  ],
+  "nodeRuns": [
+    {
+      "command": "pnpm test:unit",
+      "report": "unit-tests.txt",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "pnpm test:projects",
+      "report": "project-tests.txt",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "axe": {
+    "scans": 7,
+    "before": 7,
+    "after": 0
+  },
+  "processNotes": [
+    "Os números por navegador contam execuções dos mesmos casos em motores diferentes.",
+    "A primeira matriz teve 18 aprovações e 3 reprovações no passo Tab do WebKit no Windows. O HTML mínimo reproduziu a preferência do navegador. A matriz final usa foco programático nesse perfil e mantém Enter na navegação real.",
+    "O envio no teste de regressão EmailJS foi interceptado."
+  ],
+  "pending": [
+    "Safari em iPhone físico",
+    "Fallback localizado e status HTTP na hospedagem definitiva",
+    "Envio real de formulário e validação física com tecnologia assistiva"
+  ]
+}

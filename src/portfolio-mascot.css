@@ -1,8 +1,13 @@
-.portfolio-mascot {
+.portfolio-mascot,
+.portfolio-mascot__launcher {
   --mascot-size: clamp(3.25rem, 5vw, 3.6rem);
   --mascot-edge: clamp(.8rem, 2vw, 1.4rem);
   --mascot-right: calc(var(--mascot-edge) + env(safe-area-inset-right, 0px));
   --mascot-bottom: calc(var(--mascot-edge) + env(safe-area-inset-bottom, 0px));
+}
+
+.portfolio-mascot,
+.portfolio-mascot__launcher--docked {
   display: none;
 }
 
@@ -25,7 +30,7 @@
 }
 
 .portfolio-mascot__launcher:hover,
-.portfolio-mascot:has(:popover-open) .portfolio-mascot__launcher {
+.site:has(.portfolio-mascot__panel:popover-open) .portfolio-mascot__launcher {
   border-color: var(--accent);
   box-shadow: var(--shadow-overlay), 0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent);
 }
@@ -112,8 +117,26 @@
 
 .portfolio-mascot__actions .text-link { min-height: 2.75rem; }
 
+/* Keep the launcher in the header until the page has room for a floating control. */
 @media (max-width: 86rem) {
-  .site:has(.portfolio-mascot) .footer-bottom { padding-inline-end: 3.65rem; }
+  @supports selector(:popover-open) {
+    .portfolio-mascot > .portfolio-mascot__launcher { display: none; }
+
+    .portfolio-mascot__launcher--docked {
+      --mascot-size: 2.75rem;
+      position: relative;
+      display: block;
+      flex: none;
+      z-index: auto;
+      inset: auto;
+    }
+
+    .portfolio-mascot__panel {
+      --mascot-panel-top: calc(var(--header-height) + .7rem + env(safe-area-inset-top, 0px));
+      inset: var(--mascot-panel-top) var(--mascot-right) auto auto;
+      max-block-size: calc(100dvh - var(--mascot-panel-top) - .7rem - env(safe-area-inset-bottom, 0px));
+    }
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

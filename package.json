@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
     "test:e2e": "playwright test",
+    "test:unit": "node --test tests/project-search.test.mjs",
     "projects:scan": "node scripts/projects.mjs scan",
     "projects:status": "node scripts/projects.mjs status",
     "projects:validate": "node scripts/projects.mjs validate",

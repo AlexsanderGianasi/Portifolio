@@ -56,7 +56,7 @@ function SkillsHero({ locale, onViewChange }: ViewLinksProps) {
       </div>
     </div>
     <figure className="skills-hero-art" aria-hidden="true" data-scroll-reveal="hero">
-      <span className="skills-hero-orbit" />
+      <span className="skills-hero-decoration"><span className="skills-hero-orbit" /></span>
       <span className="skills-hero-tile skills-hero-tile-code"><CodeXml size={32} /></span>
       <span className="skills-hero-tile skills-hero-tile-flow"><Workflow size={24} /></span>
       <img src={portrait.src} srcSet={portrait.srcSet} sizes="(max-width: 42rem) 80vw, 41vw" alt="" width={portrait.width} height={portrait.height} fetchPriority="high" decoding="async" />

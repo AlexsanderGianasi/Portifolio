@@ -37,8 +37,9 @@
 .skills-hero .actions { margin-top: .23rem; }
 .skills-hero-art { position: relative; isolation: isolate; width: min(100%, 29rem); align-self: center; margin-inline: auto; }
 .skills-hero-art img { position: relative; width: 100%; object-fit: contain; }
+.skills-hero-decoration { position: absolute; inset: 0; z-index: -1; overflow: clip; pointer-events: none; }
 .skills-hero-orbit {
-  position: absolute; z-index: -1; inset: 8% 9% 12%;
+  position: absolute; inset: 8% 9% 12%;
   border: 1px solid color-mix(in srgb, var(--skill-light) 52%, var(--line));
   border-radius: 48%; rotate: -16deg;
   background: radial-gradient(ellipse at 51% 58%, var(--skill-wash), transparent 68%);

@@ -1,0 +1,1072 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "P:\\Portifolio\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "test-results/portfolio-11-1/cross.config.mjs",
+      "tests/stability-menu.spec.mjs",
+      "tests/stability-recovery.spec.mjs",
+      "--browser=all",
+      "--workers",
+      "3",
+      "--output",
+      "test-results/portfolio-11-1/after/cross-final-traces",
+      "--reporter=line,json"
+    ],
+    "configFile": "P:\\Portifolio\\test-results\\portfolio-11-1\\cross.config.mjs",
+    "rootDir": "P:/Portifolio/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-1/after/cross-final-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-1/after/cross-final-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-1/after/cross-final-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-1\\after\\cross-final-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "chromium",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4598",
+          "colorScheme": "light",
+          "trace": "retain-on-failure",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-1\\after\\cross-final-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "firefox",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4598",
+          "colorScheme": "light",
+          "trace": "retain-on-failure",
+          "browserName": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-1\\after\\cross-final-traces",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "name": "webkit",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4598",
+          "colorScheme": "light",
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 3,
+    "webServer": {
+      "command": "pnpm preview --host 127.0.0.1 --port 4598 --strictPort --bypass-lock",
+      "cwd": "P:\\Portifolio\\",
+      "url": "http://127.0.0.1:4598"
+    }
+  },
+  "suites": [
+    {
+      "title": "stability-menu.spec.mjs",
+      "file": "stability-menu.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-NAV-001 · toque ativa links e dropdowns do menu em PT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18872,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Início · 320×568",
+                      "duration": 2101
+                    },
+                    {
+                      "title": "Sobre mim · 360×640",
+                      "duration": 1007
+                    },
+                    {
+                      "title": "Minha trajetória · 390×844",
+                      "duration": 1662
+                    },
+                    {
+                      "title": "Projetos · 430×932",
+                      "duration": 1260
+                    },
+                    {
+                      "title": "Portfólio · 768×1024",
+                      "duration": 1080
+                    },
+                    {
+                      "title": "Habilidades · 844×390",
+                      "duration": 1554
+                    },
+                    {
+                      "title": "Visão geral · 320×568",
+                      "duration": 1009
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1155
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1111
+                    },
+                    {
+                      "title": "Serviços · 430×932",
+                      "duration": 1230
+                    },
+                    {
+                      "title": "Contato · 768×1024",
+                      "duration": 1110
+                    },
+                    {
+                      "title": "Contato · 844×390",
+                      "duration": 1080
+                    }
+                  ],
+                  "startTime": "2026-12-13T00:05:58.450Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 33459,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Início · 320×568",
+                      "duration": 4920
+                    },
+                    {
+                      "title": "Sobre mim · 360×640",
+                      "duration": 1860
+                    },
+                    {
+                      "title": "Minha trajetória · 390×844",
+                      "duration": 1580
+                    },
+                    {
+                      "title": "Projetos · 430×932",
+                      "duration": 2052
+                    },
+                    {
+                      "title": "Portfólio · 768×1024",
+                      "duration": 1393
+                    },
+                    {
+                      "title": "Habilidades · 844×390",
+                      "duration": 1719
+                    },
+                    {
+                      "title": "Visão geral · 320×568",
+                      "duration": 1439
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1646
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1917
+                    },
+                    {
+                      "title": "Serviços · 430×932",
+                      "duration": 1817
+                    },
+                    {
+                      "title": "Contato · 768×1024",
+                      "duration": 1910
+                    },
+                    {
+                      "title": "Contato · 844×390",
+                      "duration": 1995
+                    }
+                  ],
+                  "startTime": "2026-12-13T00:05:58.485Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 26186,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Início · 320×568",
+                      "duration": 2144
+                    },
+                    {
+                      "title": "Sobre mim · 360×640",
+                      "duration": 1656
+                    },
+                    {
+                      "title": "Minha trajetória · 390×844",
+                      "duration": 2414
+                    },
+                    {
+                      "title": "Projetos · 430×932",
+                      "duration": 2873
+                    },
+                    {
+                      "title": "Portfólio · 768×1024",
+                      "duration": 3267
+                    },
+                    {
+                      "title": "Habilidades · 844×390",
+                      "duration": 1999
+                    },
+                    {
+                      "title": "Visão geral · 320×568",
+                      "duration": 1444
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1704
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1659
+                    },
+                    {
+                      "title": "Serviços · 430×932",
+                      "duration": 1281
+                    },
+                    {
+                      "title": "Contato · 768×1024",
+                      "duration": 1824
+                    },
+                    {
+                      "title": "Contato · 844×390",
+                      "duration": 1491
+                    }
+                  ],
+                  "startTime": "2026-12-13T00:06:37.282Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-a40fc50576ff5f27ea69",
+          "file": "stability-menu.spec.mjs",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-001 · toque ativa links e dropdowns do menu em EN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16743,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Home · 320×568",
+                      "duration": 1594
+                    },
+                    {
+                      "title": "About me · 360×640",
+                      "duration": 808
+                    },
+                    {
+                      "title": "My journey · 390×844",
+                      "duration": 1360
+                    },
+                    {
+                      "title": "Projects · 430×932",
+                      "duration": 1089
+                    },
+                    {
+                      "title": "Portfolio · 768×1024",
+                      "duration": 1467
+                    },
+                    {
+                      "title": "Skills · 844×390",
+                      "duration": 1518
+                    },
+                    {
+                      "title": "Overview · 320×568",
+                      "duration": 922
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1170
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1306
+                    },
+                    {
+                      "title": "Services · 430×932",
+                      "duration": 1146
+                    },
+                    {
+                      "title": "Contact · 768×1024",
+                      "duration": 998
+                    },
+                    {
+                      "title": "Contact · 844×390",
+                      "duration": 1011
+                    }
+                  ],
+                  "startTime": "2026-12-13T00:06:17.672Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 18949,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Home · 320×568",
+                      "duration": 1658
+                    },
+                    {
+                      "title": "About me · 360×640",
+                      "duration": 1228
+                    },
+                    {
+                      "title": "My journey · 390×844",
+                      "duration": 1405
+                    },
+                    {
+                      "title": "Projects · 430×932",
+                      "duration": 1456
+                    },
+                    {
+                      "title": "Portfolio · 768×1024",
+                      "duration": 1365
+                    },
+                    {
+                      "title": "Skills · 844×390",
+                      "duration": 1729
+                    },
+                    {
+                      "title": "Overview · 320×568",
+                      "duration": 1127
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1183
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1135
+                    },
+                    {
+                      "title": "Services · 430×932",
+                      "duration": 1026
+                    },
+                    {
+                      "title": "Contact · 768×1024",
+                      "duration": 1120
+                    },
+                    {
+                      "title": "Contact · 844×390",
+                      "duration": 993
+                    }
+                  ],
+                  "startTime": "2026-12-13T00:06:34.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 19948,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Home · 320×568",
+                      "duration": 1148
+                    },
+                    {
+                      "title": "About me · 360×640",
+                      "duration": 988
+                    },
+                    {
+                      "title": "My journey · 390×844",
+                      "duration": 1315
+                    },
+                    {
+                      "title": "Projects · 430×932",
+                      "duration": 1976
+                    },
+                    {
+                      "title": "Portfolio · 768×1024",
+                      "duration": 2016
+                    },
+                    {
+                      "title": "Skills · 844×390",
+                      "duration": 1740
+                    },
+                    {
+                      "title": "Overview · 320×568",
+                      "duration": 1107
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1203
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1203
+                    },
+                    {
+                      "title": "Services · 430×932",
+                      "duration": 1426
+                    },
+                    {
+                      "title": "Contact · 768×1024",
+                      "duration": 2080
+                    },
+                    {
+                      "title": "Contact · 844×390",
+                      "duration": 1652
+                    }
+                  ],
+                  "startTime": "2026-12-13T00:07:03.751Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-618ef56f743617b757d7",
+          "file": "stability-menu.spec.mjs",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-001 · Escape, clique fora, mouse e teclado mantêm foco e navegação",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2728,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:34.443Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2738,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:53.634Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2586,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:07:23.720Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-8ce4fa269989ff4fb07f",
+          "file": "stability-menu.spec.mjs",
+          "line": 90,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "stability-recovery.spec.mjs",
+      "file": "stability-recovery.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-NAV-002 · erro localizado, reload e skip link na mesma URL · /endereco-ausente/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2968,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:05:58.451Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7492,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:14.263Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2541,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:38.754Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-04dc2a5d0d395c23ec9f",
+          "file": "stability-recovery.spec.mjs",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-002 · erro localizado, reload e skip link na mesma URL · /en/unknown-audit/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:01.763Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3881,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:23.481Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2564,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:41.501Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-56c99cdff2e237bdcd75",
+          "file": "stability-recovery.spec.mjs",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-002 · erro localizado, reload e skip link na mesma URL · /en/unknown-audit/deeper/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2143,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:04.127Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3211,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:27.397Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2269,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:44.096Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-8ffd98ff015c1727a573",
+          "file": "stability-recovery.spec.mjs",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-002 · idioma e tema na recuperação com caminhos pelo header e footer",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3394,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:06.308Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3920,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:30.641Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3468,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T00:06:46.406Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-d8091f47c92303f96c30",
+          "file": "stability-recovery.spec.mjs",
+          "line": 37,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T00:05:56.452Z",
+    "duration": 90203.425,
+    "expected": 21,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

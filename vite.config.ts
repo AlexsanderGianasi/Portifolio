@@ -1,9 +1,10 @@
 import { fileURLToPath } from 'node:url'
 import { realpathSync } from 'node:fs'
 import { readFile, readdir } from 'node:fs/promises'
+import type { IncomingMessage } from 'node:http'
 import { join, resolve } from 'node:path'
 import { defineConfig } from 'vite'
-import { escapeHtml, getExpandedRoutes, getSiteMetadata, portfolioPages } from './src/site-metadata.ts'
+import { escapeHtml, getExpandedRoutes, getSiteMetadata, portfolioHref, portfolioPages } from './src/site-metadata.ts'
 import { clinic } from './projects/odontoflow/clinic.ts'
 import { themeInitScript } from './src/theme.ts'
 
@@ -34,6 +35,10 @@ const normalizePath = (path: string) => path.replaceAll('\\', '/')
 const privateImportPath = /(?:^|\/)uploads(?:\/|$)|(?:^|\/)docs\/(?:project-imports(?:\/|\.json(?:\.|$))|PROJECT_IMPORT_(?:WORKFLOW|PROMPT)\.md$)/i
 const draftModule = '\0portfolio-empty-drafts'
 
+const isDocumentRequest = (request: IncomingMessage) => (request.method === 'GET' || request.method === 'HEAD') && request.headers.accept?.includes('text/html')
+const errorLocale = (path: string) => path === '/en' || path.startsWith('/en/') ? 'en' : 'pt'
+const absoluteBase = (base: string) => base.startsWith('/') ? base : '/'
+
 async function checkPublic(folder: string) {
   for (const file of await readdir(folder, { withFileTypes: true })) {
     const path = join(folder, file.name)
@@ -49,6 +54,7 @@ export default defineConfig(({ mode, command }) => {
   if (mode === 'review' && command === 'build') throw new Error('O modo de revisão pode ser usado somente no servidor local.')
   const expandedRoutes = getExpandedRoutes(review)
   const htmlPaths = new Set([
+    '/',
     ...Object.values(portfolioPages).flatMap((pages) => Object.values(pages).map((file) => `/${file}`)),
     ...expandedRoutes.map(({ file }) => `/${file}`),
     '/projects/odontoflow/index.html', '/projects/padaria/index.html',
@@ -84,12 +90,15 @@ export default defineConfig(({ mode, command }) => {
       configurePreviewServer(server) {
         return () => {
           server.middlewares.use(async (request, response, next) => {
-            if (request.method !== 'GET' || !request.headers.accept?.includes('text/html')) return next()
+            if (!isDocumentRequest(request)) return next()
             const path = new URL(request.url ?? '/', 'http://localhost').pathname
             if (htmlPaths.has(path)) return next()
             try {
-              const page = await readFile(resolve(server.config.root, server.config.build.outDir, '404.html'))
-              response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end(page)
+              const file = portfolioHref('not-found', errorLocale(path))
+              const page = await readFile(resolve(server.config.root, server.config.build.outDir, file), 'utf8')
+              const base = escapeHtml(absoluteBase(server.config.base))
+              response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' })
+                .end(page.replace(/<base href="[^"]*">/, () => `<base href="${base}">`))
             } catch {
               next()
             }
@@ -97,6 +106,19 @@ export default defineConfig(({ mode, command }) => {
         }
       },
       configureServer(server) {
+        async function renderRoute(route: typeof expandedRoutes[number], base: string) {
+          const file = portfolioPages.home[route.locale]
+          const template = await readFile(new URL(`./${file}`, import.meta.url), 'utf8')
+          const metadata = getSiteMetadata(route.page, route.locale, route.slug, review)
+          const html = await server.transformIndexHtml(`/${file}`, template)
+          const robots = route.page === 'not-found' ? '<meta name="robots" content="noindex">' : ''
+          return html
+            .replace('<head>', () => `<head><base href="${escapeHtml(base)}">${robots}`)
+            .replace('<body>', () => `<body data-page="${route.page}"${route.slug ? ` data-slug="${escapeHtml(route.slug)}"` : ''}>`)
+            .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(metadata.title)}</title>`)
+            .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeHtml(metadata.description)}">`)
+        }
+
         server.middlewares.use(async (request, response, next) => {
           if (review) {
             if (!['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(request.socket.remoteAddress ?? '')) {
@@ -132,20 +154,30 @@ export default defineConfig(({ mode, command }) => {
             return
           }
           try {
-            const file = portfolioPages.home[route.locale]
-            const template = await readFile(new URL(`./${file}`, import.meta.url), 'utf8')
-            const metadata = getSiteMetadata(route.page, route.locale, route.slug, review)
-            const html = await server.transformIndexHtml(`/${file}`, template)
-            response.writeHead(route.page === 'not-found' ? 404 : 200, { 'Content-Type': 'text/html; charset=utf-8' })
-            response.end(html
-              .replace('<head>', `<head><base href="${route.base}">`)
-              .replace('<body>', `<body data-page="${route.page}"${route.slug ? ` data-slug="${escapeHtml(route.slug)}"` : ''}>`)
-              .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(metadata.title)}</title>`)
-              .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeHtml(metadata.description)}">`))
+            const missing = route.page === 'not-found'
+            const html = await renderRoute(route, missing ? absoluteBase(server.config.base) : route.base)
+            response.writeHead(missing ? 404 : 200, { 'Content-Type': 'text/html; charset=utf-8' }).end(html)
           } catch (error) {
             next(error)
           }
         })
+
+        return () => {
+          server.middlewares.use(async (request, response, next) => {
+            if (!isDocumentRequest(request)) return next()
+            const path = new URL(request.url ?? '/', 'http://localhost').pathname
+            if (htmlPaths.has(path)) return next()
+            const locale = errorLocale(path)
+            const route = expandedRoutes.find(item => item.page === 'not-found' && item.locale === locale)
+            if (!route) return next()
+            try {
+              const html = await renderRoute(route, absoluteBase(server.config.base))
+              response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }).end(html)
+            } catch (error) {
+              next(error)
+            }
+          })
+        }
       },
       transformIndexHtml(html, { filename }) {
         const path = normalizePath(filename)

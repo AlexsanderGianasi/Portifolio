@@ -260,7 +260,7 @@ test('prévia mobile carrega sob demanda e permite interagir com a demonstraçã
   await page.goto('/projetos/')
   await page.locator('[data-showcase-slug="odontoflow"] .showcase-front [aria-haspopup="dialog"]').press('Enter')
   const project = page.getByRole('dialog', { name: 'OdontoFlow', exact: true })
-  const open = project.locator('.case-gallery').getByRole('button', { name: 'Testar versão mobile · OdontoFlow' })
+  const open = project.locator('.case-gallery').getByRole('button', { name: 'Interagir · Versão mobile interativa · OdontoFlow' })
   await expect(project.locator('iframe')).toHaveCount(0)
   await open.click()
   const preview = page.getByRole('dialog', { name: 'Versão mobile interativa · OdontoFlow' })

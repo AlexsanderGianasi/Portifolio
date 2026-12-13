@@ -1,0 +1,63 @@
+[
+  {
+    "id": "AUD-NAV-001",
+    "priority": "P1",
+    "previousStatus": "Confirmado",
+    "status": "Correção implementada, validação física pendente",
+    "before": "../evidence/before/menu-mobile-after-tap.png",
+    "after": "../evidence/after/menu-mobile-after-tap.png",
+    "test": "../../../../tests/stability-menu.spec.mjs",
+    "pending": ["Safari em iPhone físico"]
+  },
+  {
+    "id": "AUD-A11Y-001",
+    "priority": "P1",
+    "previousStatus": "Confirmado",
+    "status": "Corrigido e validado",
+    "before": "before.json",
+    "after": "after.json",
+    "test": "../../../../tests/stability-projects.spec.mjs",
+    "pending": []
+  },
+  {
+    "id": "AUD-FUN-001",
+    "priority": "P2",
+    "previousStatus": "Confirmado",
+    "status": "Corrigido e validado",
+    "before": "../evidence/before/catalog-search.png",
+    "after": "../evidence/after/catalog-search.png",
+    "test": "../../../../tests/stability-search.spec.mjs",
+    "pending": []
+  },
+  {
+    "id": "AUD-I18N-001",
+    "priority": "P2",
+    "previousStatus": "Confirmado",
+    "status": "Corrigido e validado",
+    "before": "../evidence/before/contact-en.png",
+    "after": "../evidence/after/contact-en.png",
+    "test": "../../../../tests/stability-contact.spec.mjs",
+    "pending": []
+  },
+  {
+    "id": "AUD-NAV-002",
+    "priority": "P2",
+    "previousStatus": "Confirmado",
+    "status": "Corrigido e validado",
+    "scope": "Vite dev e Vite preview",
+    "before": "../evidence/before/error-en.png",
+    "after": "../evidence/after/error-en.png",
+    "test": "../../../../tests/stability-recovery.spec.mjs",
+    "pending": ["Regra localizada e resposta HTTP 404 na hospedagem definitiva"]
+  },
+  {
+    "id": "AUD-A11Y-002",
+    "priority": "P3",
+    "previousStatus": "Confirmado",
+    "status": "Corrigido e validado",
+    "before": "before.json",
+    "after": "after.json",
+    "test": "../../../../tests/stability-projects.spec.mjs",
+    "pending": []
+  }
+]

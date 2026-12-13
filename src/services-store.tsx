@@ -123,7 +123,7 @@ function ServiceCard({ service, locale, open }: { service: Service; locale: Loca
         event.preventDefault()
         open({ service, opener: event.currentTarget })
       }}>{local('Ver detalhes', 'View details')[locale]}<ArrowRight size={15} aria-hidden="true" /></a>
-    <a className="button liquid-glass-button" href={contactHref(locale, 'quote', title)} onPointerMove={reflectOnControl}>
+    <a className="button liquid-glass-button" href={contactHref(locale, 'quote', { kind: 'service', slug: service.slug })} onPointerMove={reflectOnControl}>
       {commercialCopy[locale].quote}<ArrowUpRight size={15} aria-hidden="true" />
     </a>
   </div>
@@ -161,7 +161,7 @@ function ServiceExpanded({ entry, locale, dismiss }: { entry: ServiceOpening; lo
   const title = service.title[locale]
   const category = serviceCategories[service.category][locale]
   const text = commercialCopy[locale]
-  const quote = contactHref(locale, 'quote', title)
+  const quote = contactHref(locale, 'quote', { kind: 'service', slug: service.slug })
   const examples = projects.filter(project => project.published && project.relatedServices?.includes(service.slug))
   const related = services.filter(other => other.slug !== service.slug && other.category === service.category)
   useLayoutEffect(() => {
@@ -434,7 +434,7 @@ function StorePlans({ locale }: { locale: Locale }) {
         <div className="store-plan-actions">
           <a href={plan.quoteUrl ?? whatsapp(text.message(plan.name[locale]))} target="_blank" rel="noopener noreferrer"
             className={plan.recommended ? 'button button-primary' : 'button'}>{text.quote}<ArrowUpRight size={16} /></a>
-          <a className="text-link" href={contactHref(locale, 'quote', plan.name[locale])}>{contactFields.plan[locale]}</a>
+          <a className="text-link" href={contactHref(locale, 'quote', { kind: 'plan', slug: plan.slug })}>{contactFields.plan[locale]}</a>
         </div>
       </article>)}</div>
       <p className="store-plan-note">{text.planNote}</p>

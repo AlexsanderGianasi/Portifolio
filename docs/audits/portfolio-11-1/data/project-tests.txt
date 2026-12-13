@@ -1,0 +1,13 @@
+$ node --test tests/project-import.test.mjs tests/project-publish.test.mjs
+✔ detecta pasta sem README, imagem ou demo e não executa a origem (73.4092ms)
+✔ distingue cópia incompleta, colisão, material sensível e conteúdo gerado (64.8226ms)
+✔ inventaria documentação extensa e divergente e distingue revisão repetida de atualização (63.7775ms)
+✔ rascunho revisável, registro idempotente e build público sem dados privados (19158.1045ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19765.5774

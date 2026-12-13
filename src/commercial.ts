@@ -53,6 +53,7 @@ export const serviceCategories = {
 }
 
 export type Plan = {
+  slug: string
   name: Localized
   description: Localized
   audience: Localized
@@ -84,7 +85,7 @@ export const serviceTints: Readonly<Record<string, string>> = {
 
 const assistantPlans: readonly Plan[] = [
   {
-    name: local('Essencial', 'Essential'), setup: 1290, monthly: 199,
+    slug: 'essential', name: local('Essencial', 'Essential'), setup: 1290, monthly: 199,
     description: local('Uma página comercial e um primeiro fluxo de atendimento.', 'A commercial page and an initial customer support flow.'),
     audience: local('Para quem recebe perguntas recorrentes no WhatsApp.', 'For businesses that receive recurring questions on WhatsApp.'),
     features: [
@@ -94,7 +95,7 @@ const assistantPlans: readonly Plan[] = [
     ],
   },
   {
-    name: local('Profissional', 'Professional'), setup: 1690, monthly: 300, recommended: true,
+    slug: 'professional', name: local('Profissional', 'Professional'), setup: 1690, monthly: 300, recommended: true,
     description: local('Atendimento automatizado com organização de horários.', 'Automated support with appointment scheduling.'),
     audience: local('Para equipes que trabalham com agendamento.', 'For teams that work by appointment.'),
     features: [
@@ -104,7 +105,7 @@ const assistantPlans: readonly Plan[] = [
     ],
   },
   {
-    name: local('Personalizado', 'Custom'), setup: 2990, monthly: 599,
+    slug: 'custom', name: local('Personalizado', 'Custom'), setup: 2990, monthly: 599,
     description: local('Fluxos de atendimento e integrações para rotinas mais complexas.', 'Support flows and integrations for more complex workflows.'),
     audience: local('Para operações que precisam conectar várias ferramentas.', 'For operations that need to connect multiple tools.'),
     features: [

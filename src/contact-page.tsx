@@ -7,12 +7,14 @@ import { planGroups, services } from './commercial'
 import { links } from './content'
 import type { Copy, Locale } from './content'
 import { contactCopy as text } from './contact-content'
-import { contactFields, contactReasons, isContactReason } from './contact-intent'
+import { contactFields, contactSubject, contactTopicForSubject, readContactContext } from './contact-intent'
+import type { ContactContext } from './contact-intent'
 import { ContactFeedback, useContactSubmission } from './interactive'
 import { reflectOnControl } from './project-showcase'
 import { portfolioHref } from './site-metadata'
 
 type Props = { t: Copy; locale: Locale }
+type ContactPageProps = Props & { onContextChange: (context: ContactContext) => void }
 const intents = ['project', 'work', 'other'] as const
 type Intent = typeof intents[number]
 const reasons = { project: 'quote', work: 'opportunity', other: 'other' } as const
@@ -23,7 +25,7 @@ const emptyDrafts = { project: emptyDraft, work: emptyDraft, other: emptyDraft }
 const intentIcons = { project: Sparkles, work: BriefcaseBusiness, other: MessageCircle }
 const trustIcons = [MessageCircle, SlidersHorizontal, CircleCheck]
 
-export function ContactPage({ t, locale }: Props) {
+export function ContactPage({ t, locale, onContextChange }: ContactPageProps) {
   return <div className="contact-page">
     <section className="wrap contact-hero" aria-labelledby="contact-title" data-motion-pointer="hero">
       <div className="contact-hero-copy">
@@ -59,7 +61,7 @@ export function ContactPage({ t, locale }: Props) {
         <p id="contact-options-intro">{text.chooseIntro[locale]}</p>
       </header>
       <div className="contact-workspace-grid">
-        <IntentForm t={t} locale={locale} />
+        <IntentForm t={t} locale={locale} onContextChange={onContextChange} />
         <DirectContact t={t} locale={locale} />
       </div>
     </section>
@@ -78,32 +80,40 @@ export function ContactPage({ t, locale }: Props) {
   </div>
 }
 
-function IntentForm({ t, locale }: Props) {
+function IntentForm({ t, locale, onContextChange }: ContactPageProps) {
   const [intent, setIntent] = useState<Intent>('project')
   const [selectedIntent, setSelectedIntent] = useState<Intent>('project')
   const [drafts, setDrafts] = useState(emptyDrafts)
-  const [context, setContext] = useState<{ reason: keyof typeof contactReasons; subject: string }>()
+  const [context, setContext] = useState<ContactContext>()
   const form = useRef<HTMLFormElement>(null)
   const previousHeight = useRef(0)
   const formAnimation = useRef<Animation>(null)
   const fieldExit = useRef<Animation[]>([])
-  const { status, submit, clearFeedback } = useContactSubmission(locale, () => setDrafts(emptyDrafts))
+  const contextualSubject = intent === 'project' ? contactSubject(locale, context?.topic) : ''
+  const knownSubject = [...serviceOptions, ...planOptions].some(option => option[locale] === contextualSubject)
+
+  function reasonFor(next: Intent) {
+    if (context?.reason === 'freelance' && next === 'project') return 'freelance'
+    if (context?.reason === 'partnership' && next === 'work') return 'partnership'
+    return reasons[next]
+  }
+
+  const reason = reasonFor(intent)
+  const { status, submit, clearFeedback } = useContactSubmission(locale, () => {
+    setDrafts(emptyDrafts)
+    onContextChange({ reason })
+  })
   const sending = status === 'sending'
   const draft = drafts[intent]
-  const contextualSubject = intent === 'project' ? context?.subject : undefined
-  const knownSubject = [...serviceOptions, ...planOptions].some(option => option[locale] === contextualSubject)
-  const reason = context && (context.reason === 'freelance' && intent === 'project' || context.reason === 'partnership' && intent === 'work')
-    ? context.reason : reasons[intent]
 
   useEffect(() => {
-    const params = new URLSearchParams(location.search)
-    const reason = params.get('reason') ?? ''
-    if (!isContactReason(reason)) return
+    const incoming = readContactContext(location.search)
+    if (!incoming) return
+    const { reason } = incoming
     const initialIntent = reason === 'quote' || reason === 'freelance' ? 'project' : reason === 'other' ? 'other' : 'work'
-    const rawSubject = (params.get('subject') ?? '').replace(/[\r\n]+/g, ' ').trim().slice(0, 120)
-    const subject = [...serviceOptions, ...planOptions].find(option => option.pt === rawSubject || option.en === rawSubject)?.[locale] ?? rawSubject
+    const subject = contactSubject(locale, incoming.topic)
     const frame = requestAnimationFrame(() => {
-      setContext({ reason, subject: initialIntent === 'project' ? subject : '' })
+      setContext(incoming)
       setIntent(initialIntent)
       setSelectedIntent(initialIntent)
       setDrafts(current => ({ ...current, [initialIntent]: { ...current[initialIntent], subject } }))
@@ -131,6 +141,9 @@ function IntentForm({ t, locale }: Props) {
 
   function choose(next: Intent) {
     if (next === selectedIntent || sending) return
+    const subject = drafts.project.subject
+    const topic = subject === contactSubject(locale, context?.topic) ? context?.topic : contactTopicForSubject(subject)
+    onContextChange({ reason: reasonFor(next), topic: next === 'project' ? topic : undefined })
     fieldExit.current.forEach(animation => animation.cancel())
     fieldExit.current = []
     setSelectedIntent(next)
@@ -186,7 +199,11 @@ function IntentForm({ t, locale }: Props) {
         </label>
         {intent === 'project' && <div className="contact-select" key="service">
           <label htmlFor="contact-service">{text.service[locale]}</label>
-          <select id="contact-service" name="subject" value={draft.subject} onChange={event => change('subject', event.target.value)}>
+          <select id="contact-service" name="subject" value={draft.subject} onChange={event => {
+            const subject = event.target.value
+            change('subject', subject)
+            onContextChange({ reason, topic: contactTopicForSubject(subject) })
+          }}>
             <option value="">{text.undecided[locale]}</option>
             {contextualSubject && !knownSubject && <option value={contextualSubject}>{contextualSubject}</option>}
             <optgroup label={text.catalog[locale]}>{serviceOptions.map(option => <option key={option.pt}>{option[locale]}</option>)}</optgroup>

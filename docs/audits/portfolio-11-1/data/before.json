@@ -1,0 +1,593 @@
+{
+  "browser": {
+    "webkit": {
+      "version": "27.2",
+      "path": "/",
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchstart",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "pointerup",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchend",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "click",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focus",
+          "target": "Início",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "pointerdown",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchstart",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "pointerup",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchend",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Início",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "Início",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "click",
+          "target": "Carregando o portfólioPular pa",
+          "related": null,
+          "open": "false"
+        }
+      ]
+    },
+    "chromium": {
+      "version": "159.0.8154.6",
+      "path": "/contato/",
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchstart",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "pointerup",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchend",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focus",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "click",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "blur",
+          "target": "",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "focus",
+          "target": "Início",
+          "related": "",
+          "open": "true"
+        },
+        {
+          "type": "pointerdown",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchstart",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "pointerup",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchend",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Início",
+          "related": "Contato",
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "Início",
+          "related": "Contato",
+          "open": "true"
+        },
+        {
+          "type": "focus",
+          "target": "Contato",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "click",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Contato",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focusout",
+          "target": "Contato",
+          "related": null,
+          "open": "false"
+        }
+      ]
+    },
+    "firefox": {
+      "version": "159.0",
+      "path": "/contato/",
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchstart",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "pointerup",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchend",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focus",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "click",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "blur",
+          "target": "",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "focus",
+          "target": "Início",
+          "related": "",
+          "open": "true"
+        },
+        {
+          "type": "pointerdown",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchstart",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "pointerup",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchend",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Início",
+          "related": "Contato",
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "Início",
+          "related": "Contato",
+          "open": "true"
+        },
+        {
+          "type": "focus",
+          "target": "Contato",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "click",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Contato",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focusout",
+          "target": "Contato",
+          "related": null,
+          "open": "false"
+        }
+      ]
+    },
+    "edge": {
+      "version": "159.0.4402.55",
+      "path": "/contato/",
+      "events": [
+        {
+          "type": "pointerdown",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchstart",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "pointerup",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "touchend",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focus",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "click",
+          "target": "",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "blur",
+          "target": "",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "focus",
+          "target": "Início",
+          "related": "",
+          "open": "true"
+        },
+        {
+          "type": "pointerdown",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchstart",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "pointerup",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "touchend",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Início",
+          "related": "Contato",
+          "open": "true"
+        },
+        {
+          "type": "focusout",
+          "target": "Início",
+          "related": "Contato",
+          "open": "true"
+        },
+        {
+          "type": "focus",
+          "target": "Contato",
+          "related": "Início",
+          "open": "true"
+        },
+        {
+          "type": "click",
+          "target": "Contato",
+          "related": null,
+          "open": "true"
+        },
+        {
+          "type": "blur",
+          "target": "Contato",
+          "related": null,
+          "open": "false"
+        },
+        {
+          "type": "focusout",
+          "target": "Contato",
+          "related": null,
+          "open": "false"
+        }
+      ]
+    }
+  },
+  "axe": [
+    {
+      "name": "catalog-light",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "heading-order",
+          "targets": [
+            [
+              "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pt-hs-imas",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "targets": [
+            [
+              ".case-phone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pt-odontoflow",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "targets": [
+            [
+              ".case-phone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pt-bella-massa",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "targets": [
+            [
+              ".case-phone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "en-hs-imas",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "targets": [
+            [
+              ".case-phone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "en-odontoflow",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "targets": [
+            [
+              ".case-phone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "en-bella-massa",
+      "version": "4.14.1",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "targets": [
+            [
+              ".case-phone"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "states": {
+    "search": 0,
+    "pt-hs-imas": {
+      "label": "Testar versão mobile · HS Imãs",
+      "text": "Interagir"
+    },
+    "pt-odontoflow": {
+      "label": "Testar versão mobile · OdontoFlow",
+      "text": "Interagir"
+    },
+    "pt-bella-massa": {
+      "label": "Testar versão mobile · Bella Massa",
+      "text": "Interagir"
+    },
+    "en-hs-imas": {
+      "label": "Try mobile preview · HS Imãs",
+      "text": "Try it"
+    },
+    "en-odontoflow": {
+      "label": "Try mobile preview · OdontoFlow",
+      "text": "Try it"
+    },
+    "en-bella-massa": {
+      "label": "Try mobile preview · Bella Massa",
+      "text": "Try it"
+    },
+    "contact": {
+      "url": "/en/contact/",
+      "selected": ""
+    },
+    "error-pt": {
+      "code": 404,
+      "lang": "pt-BR",
+      "path": "/404.html#main",
+      "skip": "./404.html#main",
+      "focus": "main"
+    },
+    "error-en": {
+      "code": 404,
+      "lang": "pt-BR",
+      "path": "/404.html#main",
+      "skip": "./404.html#main",
+      "focus": "main"
+    }
+  }
+}

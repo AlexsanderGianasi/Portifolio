@@ -70,7 +70,7 @@ for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...r
   }
   await mkdir(new URL('.', page), { recursive: true })
   await writeFile(page, template
-    .replace('<head>', () => `<head>${base ? `\n    <base href="${kind === 'not-found' && locale === 'pt' ? site?.pathname ?? '/' : base}">` : ''}${kind === 'not-found' ? '\n    <meta name="robots" content="noindex">' : ''}`)
+    .replace('<head>', () => `<head>${base ? `\n    <base href="${kind === 'not-found' ? escapeHtml(site?.pathname ?? '/') : base}">` : ''}${kind === 'not-found' ? '\n    <meta name="robots" content="noindex">' : ''}`)
     .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeHtml(title)}</title>`)
     .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeHtml(description)}">`)
     .replace(/<body[^>]*>/, () => `<body data-page="${kind}"${slug ? ` data-slug="${escapeHtml(slug)}"` : ''}>`)
