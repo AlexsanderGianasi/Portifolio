@@ -1,0 +1,60 @@
+[
+  {
+    "repetition": 1,
+    "open": "true",
+    "target": "/en.html#portfolio",
+    "url": "http://127.0.0.1:4593/en.html#portfolio",
+    "active": "portfolio",
+    "events": [],
+    "longTasks": [
+      [
+        1939,
+        75
+      ]
+    ]
+  },
+  {
+    "repetition": 2,
+    "open": "true",
+    "target": "/en.html#portfolio",
+    "url": "http://127.0.0.1:4593/en.html#portfolio",
+    "active": "portfolio",
+    "events": [],
+    "longTasks": [
+      [
+        1411,
+        433
+      ],
+      [
+        1846,
+        60
+      ],
+      [
+        1915.699999999255,
+        99
+      ],
+      [
+        2045.4000000003725,
+        64
+      ],
+      [
+        2121.199999999255,
+        104
+      ]
+    ]
+  },
+  {
+    "repetition": 3,
+    "open": "true",
+    "target": "/en.html#portfolio",
+    "url": "http://127.0.0.1:4593/en.html#portfolio",
+    "active": "portfolio",
+    "events": [],
+    "longTasks": [
+      [
+        2090.5,
+        54
+      ]
+    ]
+  }
+]

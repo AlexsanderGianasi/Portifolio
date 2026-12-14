@@ -1,12 +1,37 @@
-import { cp, mkdir, readFile, readdir, writeFile } from 'node:fs/promises'
-import { escapeHtml, expandedRoutes, getSiteMetadata, person, portfolioHref, portfolioPages, projects, render, renderDemos, shareImage, siteMetadata, staticAssets } from '../.prerender/prerender.js'
+import { cp, mkdir, readFile, unlink, writeFile } from 'node:fs/promises'
+import { escapeHtml, expandedRoutes, getSiteMetadata, person, portfolioHref, portfolioPages, projects, render, renderDemos, routeScreenEntry, shareImage, siteMetadata, staticAssets } from '../.prerender/prerender.js'
+import { prepareBakery } from './prepare-bakery.mjs'
 
 const dist = new URL('../dist/', import.meta.url)
 const source = new URL('../', import.meta.url)
 const site = process.env.SITE_URL ? new URL(process.env.SITE_URL.replace(/\/?$/, '/')) : null
+const manifestPath = new URL('.vite/manifest.json', dist)
+const manifest = JSON.parse(await readFile(manifestPath, 'utf8'))
 const entries = Object.entries(portfolioPages).flatMap(([kind, pages]) => Object.entries(pages).map(([locale, file]) => ({ kind, locale, file })))
 const templates = Object.fromEntries(await Promise.all(entries.map(async ({ file }) => [file, await readFile(new URL(file, dist), 'utf8')])))
 const routes = expandedRoutes.map(({ page, locale, file, slug, base }) => ({ kind: page, locale, file, slug, base, templateFile: portfolioPages.home[locale] }))
+
+function routeAssets(kind, template) {
+  const entry = routeScreenEntry(kind)
+  if (!entry) return ''
+  const visited = new Set()
+  const hints = []
+  const add = (href, relation) => {
+    if (!template.includes(`href="./${href}"`)) hints.push(`<link rel="${relation}" crossorigin href="./${href}">`)
+  }
+  const walk = (key) => {
+    if (visited.has(key)) return
+    visited.add(key)
+    const chunk = manifest[key]
+    if (!chunk) throw new Error(`Missing Vite manifest entry "${key}" for portfolio route "${kind}"`)
+    for (const imported of chunk.imports ?? []) walk(imported)
+    add(chunk.file, 'modulepreload')
+    for (const stylesheet of chunk.css ?? []) add(stylesheet, 'stylesheet')
+  }
+  walk(entry)
+  return [...new Set(hints)].join('\n    ')
+}
+
 for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...routes]) {
   const page = new URL(file, dist)
   const template = templates[templateFile ?? file]
@@ -41,7 +66,7 @@ for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...r
       ] }] : []),
     ],
   } : { ...person, ...(site && { url: site.href }) }
-  const html = render(locale, kind, slug)
+  const html = await render(locale, kind, slug)
   const canonical = site && new URL(portfolioHref(kind, locale, slug), site).href
   const alternates = site && kind !== 'not-found' ? [
     `<link rel="canonical" href="${escapeHtml(canonical)}">`,
@@ -75,6 +100,7 @@ for (const { kind, locale, file, slug, base, templateFile } of [...entries, ...r
     .replace(/<meta name="description" content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeHtml(description)}">`)
     .replace(/<body[^>]*>/, () => `<body data-page="${kind}"${slug ? ` data-slug="${escapeHtml(slug)}"` : ''}>`)
     .replace('<!-- metadata -->', () => metadata)
+    .replace('</head>', () => `${routeAssets(kind, template)}\n  </head>`)
     .replace('<div id="root"></div>', () => `<div id="root" data-prerendered="true">${html}</div>`))
 }
 
@@ -98,16 +124,5 @@ for (const { path, html } of renderDemos()) {
   await writeFile(page, template.replace('<div id="root"></div>', () => `<div id="root" data-prerendered="true">${html}</div>`))
 }
 
-// The imported Next.js export already targets /projects/padaria at the domain root.
-if (site && site.pathname !== '/') {
-  const relativePath = 'projects/padaria'
-  const demo = new URL(relativePath + '/', dist)
-  const mount = new URL(relativePath, site).pathname
-  for (const file of await readdir(demo, { recursive: true })) {
-    if (!/\.(?:html|js|txt|css)$/.test(file)) continue
-    const path = new URL(file.replaceAll('\\', '/'), demo)
-    const content = await readFile(path, 'utf8')
-    const rebased = content.replaceAll('/' + relativePath, () => mount)
-    if (content !== rebased) await writeFile(path, rebased)
-  }
-}
+await prepareBakery(dist, site)
+await unlink(manifestPath)

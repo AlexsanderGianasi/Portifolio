@@ -238,10 +238,13 @@
 }
 @media (min-width: 57rem) and (max-width: 68rem) {
   .main-nav a, .header-actions .button { font-size: .75rem; }
-  .header-inner { gap: .25rem; }
+  .header-inner { --gutter: 1rem; gap: .25rem; }
+  .main-nav { flex: none; }
   .language svg { display: none; }
   .language { min-width: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .project-card:hover, .capability:hover { transform: none; }
 }
+.home-skills-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.4rem; margin-block-start: 1rem; }
+.home-skills-more p { max-width: 46ch; }

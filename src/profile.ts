@@ -10,7 +10,7 @@ const portrait = (name: string, sizes: string, height = 1320): Portrait => ({
 
 export const aiIllustration = {
   src: './images/journey/ai.webp',
-  srcSet: './images/services/ai-640.webp 640w, ./images/journey/ai.webp 1152w',
+  srcSet: './images/services/ai-640.webp 640w, ./images/services/ai-800.webp 800w, ./images/journey/ai.webp 1152w',
   original: './images/services/ai-original.png',
   width: 1152,
   height: 649,

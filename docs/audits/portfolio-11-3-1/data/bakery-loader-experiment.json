@@ -1,0 +1,2218 @@
+{
+  "cases": {
+    "keys": [
+      "bella"
+    ],
+    "variants": [
+      "control",
+      "ready-dismissal"
+    ]
+  },
+  "startupMs": 8000,
+  "samples": [
+    {
+      "index": 1,
+      "key": "bella",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1238.9000000003725,
+          "duration": 764,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2611.60000000149,
+          "duration": 351,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3095.60000000149,
+          "duration": 68,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3478.7000000011176,
+          "duration": 113,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3598.2000000011176,
+          "duration": 74,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3672.9000000003725,
+          "duration": 262,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3958.7000000011176,
+          "duration": 65,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4388.4000000003725,
+          "duration": 55,
+          "navigationId": 5652,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5652,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2760,
+          "duration": 0,
+          "navigationId": 5652,
+          "paintTime": 2262.4000000003725,
+          "presentationTime": 2760,
+          "size": 9996,
+          "renderTime": 2760,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 5000,
+          "duration": 0,
+          "navigationId": 5652,
+          "paintTime": 4961.5,
+          "presentationTime": 5000,
+          "size": 33396,
+          "renderTime": 5000,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        }
+      ],
+      "draws": 0,
+      "bakeryReady": 3621.2000000011176,
+      "elapsed": 8054.200000001118,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+          "start": 300.5,
+          "end": 1343.7000000011176,
+          "bytes": 38460
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+          "start": 304.7000000011176,
+          "end": 886,
+          "bytes": 14168
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+          "start": 306.2000000011176,
+          "end": 886.2000000011176,
+          "bytes": 13980
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+          "start": 307.40000000037253,
+          "end": 902,
+          "bytes": 13912
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/hero-bread.webp",
+          "start": 308.6000000014901,
+          "end": 2410.300000000745,
+          "bytes": 92654
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+          "start": 309.5,
+          "end": 539.2000000011176,
+          "bytes": 909
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+          "start": 310.7000000011176,
+          "end": 1200.9000000003725,
+          "bytes": 21336
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+          "start": 311.80000000074506,
+          "end": 1262.300000000745,
+          "bytes": 7513
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+          "start": 312.7000000011176,
+          "end": 1342,
+          "bytes": 10812
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+          "start": 313.5,
+          "end": 2097.4000000003725,
+          "bytes": 38816
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+          "start": 314.1000000014901,
+          "end": 2599,
+          "bytes": 70981
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+          "start": 315,
+          "end": 1497.7000000011176,
+          "bytes": 4161
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+          "start": 315.6000000014901,
+          "end": 1560.800000000745,
+          "bytes": 1456
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+          "start": 316.5,
+          "end": 1844.1000000014901,
+          "bytes": 13814
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+          "start": 317.1000000014901,
+          "end": 2723,
+          "bytes": 62592
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.css",
+          "start": 318.1000000014901,
+          "end": 1105.6000000014901,
+          "bytes": 1365
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.js",
+          "start": 320.2000000011176,
+          "end": 362.5,
+          "bytes": 4021
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/bakery-interior.webp",
+          "start": 2316,
+          "end": 3551.60000000149,
+          "bytes": 102874
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/baker-hands.webp",
+          "start": 2317.10000000149,
+          "end": 3461.9000000003725,
+          "bytes": 84486
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon.svg",
+          "start": 4032.800000000745,
+          "end": 4212.300000000745,
+          "bytes": 628
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon-dark-32x32.png",
+          "start": 4238.5,
+          "end": 4416.10000000149,
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "bella",
+      "variant": "ready-dismissal",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1188.7000000011176,
+          "duration": 711,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2655.10000000149,
+          "duration": 346,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3114.2000000011176,
+          "duration": 73,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3468.4000000003725,
+          "duration": 103,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3592,
+          "duration": 71,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3663.7000000011176,
+          "duration": 94,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3759,
+          "duration": 182,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4791.10000000149,
+          "duration": 52,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 7148.60000000149,
+          "duration": 50,
+          "navigationId": 2156,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2156,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2248,
+          "duration": 0,
+          "navigationId": 2156,
+          "paintTime": 2157.800000000745,
+          "presentationTime": 2248,
+          "size": 9996,
+          "renderTime": 2248,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 5048,
+          "duration": 0,
+          "navigationId": 2156,
+          "paintTime": 5017.200000001118,
+          "presentationTime": 5048,
+          "size": 33396,
+          "renderTime": 5048,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        }
+      ],
+      "draws": 0,
+      "bakeryReady": 3613.2000000011176,
+      "elapsed": 8047.9000000003725,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+          "start": 271.40000000037253,
+          "end": 1297.800000000745,
+          "bytes": 38460
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+          "start": 274.80000000074506,
+          "end": 839.7000000011176,
+          "bytes": 14168
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+          "start": 275.80000000074506,
+          "end": 854.9000000003725,
+          "bytes": 13980
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+          "start": 276.90000000037253,
+          "end": 855.1000000014901,
+          "bytes": 13912
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/hero-bread.webp",
+          "start": 277.7000000011176,
+          "end": 2372.800000000745,
+          "bytes": 92654
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+          "start": 278.80000000074506,
+          "end": 495.40000000037253,
+          "bytes": 909
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+          "start": 279.80000000074506,
+          "end": 1153.300000000745,
+          "bytes": 21336
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+          "start": 280.90000000037253,
+          "end": 1216,
+          "bytes": 7513
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+          "start": 281.80000000074506,
+          "end": 1293.2000000011176,
+          "bytes": 10812
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+          "start": 282.40000000037253,
+          "end": 2057.9000000003725,
+          "bytes": 38816
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+          "start": 283.2000000011176,
+          "end": 2640.800000000745,
+          "bytes": 70981
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+          "start": 283.80000000074506,
+          "end": 1449.2000000011176,
+          "bytes": 4161
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+          "start": 284.40000000037253,
+          "end": 1527.9000000003725,
+          "bytes": 1456
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+          "start": 285.30000000074506,
+          "end": 1808.800000000745,
+          "bytes": 13814
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+          "start": 286.40000000037253,
+          "end": 2751.9000000003725,
+          "bytes": 62592
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.css",
+          "start": 287,
+          "end": 1059,
+          "bytes": 1365
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.js",
+          "start": 288.30000000074506,
+          "end": 322,
+          "bytes": 4144
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/bakery-interior.webp",
+          "start": 2210.800000000745,
+          "end": 3503.300000000745,
+          "bytes": 102874
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/baker-hands.webp",
+          "start": 2211.9000000003725,
+          "end": 3412.10000000149,
+          "bytes": 84486
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon.svg",
+          "start": 4004.4000000003725,
+          "end": 4176.700000001118,
+          "bytes": 628
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon-dark-32x32.png",
+          "start": 4256.9000000003725,
+          "end": 4427.700000001118,
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "bella",
+      "variant": "ready-dismissal",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 994.2000000011176,
+          "duration": 696,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2646.9000000003725,
+          "duration": 329,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3100.5,
+          "duration": 69,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3479.4000000003725,
+          "duration": 111,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3614,
+          "duration": 71,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3686,
+          "duration": 97,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3783.5,
+          "duration": 183,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4360.300000000745,
+          "duration": 76,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4440.800000000745,
+          "duration": 51,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4550.60000000149,
+          "duration": 59,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4610.200000001118,
+          "duration": 55,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4845.800000000745,
+          "duration": 51,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 6395.200000001118,
+          "duration": 51,
+          "navigationId": 5164,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 5164,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2056,
+          "duration": 0,
+          "navigationId": 5164,
+          "paintTime": 1945.5,
+          "presentationTime": 2056,
+          "size": 9996,
+          "renderTime": 2056,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 5056,
+          "duration": 0,
+          "navigationId": 5164,
+          "paintTime": 5023.10000000149,
+          "presentationTime": 5056,
+          "size": 33396,
+          "renderTime": 5056,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        }
+      ],
+      "draws": 0,
+      "bakeryReady": 3636.4000000003725,
+      "elapsed": 8063.800000000745,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+          "start": 285.80000000074506,
+          "end": 1272.800000000745,
+          "bytes": 38460
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+          "start": 289.6000000014901,
+          "end": 849.4000000003725,
+          "bytes": 14168
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+          "start": 290.5,
+          "end": 849.6000000014901,
+          "bytes": 13980
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+          "start": 291.5,
+          "end": 865.1000000014901,
+          "bytes": 13912
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/hero-bread.webp",
+          "start": 292.5,
+          "end": 2807.10000000149,
+          "bytes": 92654
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+          "start": 293.40000000037253,
+          "end": 506.7000000011176,
+          "bytes": 909
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+          "start": 294.5,
+          "end": 959.9000000003725,
+          "bytes": 21336
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+          "start": 295.80000000074506,
+          "end": 1210.5,
+          "bytes": 7513
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+          "start": 296.90000000037253,
+          "end": 1303.9000000003725,
+          "bytes": 10812
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+          "start": 297.5,
+          "end": 1946.5,
+          "bytes": 38816
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+          "start": 298.30000000074506,
+          "end": 2635.9000000003725,
+          "bytes": 70981
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+          "start": 299.2000000011176,
+          "end": 1445.5,
+          "bytes": 4161
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+          "start": 299.6000000014901,
+          "end": 1476.9000000003725,
+          "bytes": 1456
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+          "start": 300.40000000037253,
+          "end": 1805.800000000745,
+          "bytes": 13814
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+          "start": 301.1000000014901,
+          "end": 2886.9000000003725,
+          "bytes": 62592
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.css",
+          "start": 301.90000000037253,
+          "end": 741.2000000011176,
+          "bytes": 1365
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.js",
+          "start": 303.2000000011176,
+          "end": 334.2000000011176,
+          "bytes": 4144
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/bakery-interior.webp",
+          "start": 2002.300000000745,
+          "end": 3517.5,
+          "bytes": 102874
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/baker-hands.webp",
+          "start": 2003.7000000011176,
+          "end": 3428.9000000003725,
+          "bytes": 84486
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon.svg",
+          "start": 4038.60000000149,
+          "end": 4220.300000000745,
+          "bytes": 628
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon-dark-32x32.png",
+          "start": 4311.5,
+          "end": 4487.800000000745,
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "bella",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1216.699999999255,
+          "duration": 783,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2550.39999999851,
+          "duration": 343,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3040.7999999988824,
+          "duration": 79,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3413.5999999996275,
+          "duration": 102,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3538.699999999255,
+          "duration": 73,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3615.0999999996275,
+          "duration": 94,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3709.89999999851,
+          "duration": 181,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4746.5999999996275,
+          "duration": 50,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 5240.39999999851,
+          "duration": 52,
+          "navigationId": 8424,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8424,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2392,
+          "duration": 0,
+          "navigationId": 8424,
+          "paintTime": 2263.5999999996275,
+          "presentationTime": 2392,
+          "size": 9996,
+          "renderTime": 2392,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 4992,
+          "duration": 0,
+          "navigationId": 8424,
+          "paintTime": 4967.699999999255,
+          "presentationTime": 4992,
+          "size": 33396,
+          "renderTime": 4992,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        }
+      ],
+      "draws": 0,
+      "bakeryReady": 3560.199999999255,
+      "elapsed": 8068.5,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+          "start": 276.09999999962747,
+          "end": 1265.699999999255,
+          "bytes": 38460
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+          "start": 279.5,
+          "end": 858.5,
+          "bytes": 14168
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+          "start": 280.5,
+          "end": 858.7999999988824,
+          "bytes": 13980
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+          "start": 281.59999999962747,
+          "end": 864.0999999996275,
+          "bytes": 13912
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/hero-bread.webp",
+          "start": 282.3999999985099,
+          "end": 2356.5999999996275,
+          "bytes": 92654
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+          "start": 283.5,
+          "end": 514.6999999992549,
+          "bytes": 909
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+          "start": 284.59999999962747,
+          "end": 1172.8999999985099,
+          "bytes": 21336
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+          "start": 285.7999999988824,
+          "end": 1234.5999999996275,
+          "bytes": 7513
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+          "start": 287.09999999962747,
+          "end": 1297.2999999988824,
+          "bytes": 10812
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+          "start": 287.69999999925494,
+          "end": 2049.89999999851,
+          "bytes": 38816
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+          "start": 288.69999999925494,
+          "end": 2537.39999999851,
+          "bytes": 70981
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+          "start": 289.5,
+          "end": 1471.5999999996275,
+          "bytes": 4161
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+          "start": 290.09999999962747,
+          "end": 1502.2999999988824,
+          "bytes": 1456
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+          "start": 290.8999999985099,
+          "end": 1800.699999999255,
+          "bytes": 13814
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+          "start": 291.59999999962747,
+          "end": 2646.699999999255,
+          "bytes": 62592
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.css",
+          "start": 292.3999999985099,
+          "end": 1078.3999999985099,
+          "bytes": 1365
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.js",
+          "start": 293.8999999985099,
+          "end": 326.59999999962747,
+          "bytes": 4021
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/bakery-interior.webp",
+          "start": 2319.0999999996275,
+          "end": 3510.5,
+          "bytes": 102874
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/baker-hands.webp",
+          "start": 2319.89999999851,
+          "end": 3416.5,
+          "bytes": 84486
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon.svg",
+          "start": 3950.199999999255,
+          "end": 4125.199999999255,
+          "bytes": 628
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon-dark-32x32.png",
+          "start": 4213.799999998882,
+          "end": 4390.0999999996275,
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "bella",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1192.300000000745,
+          "duration": 727,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2607.4000000003725,
+          "duration": 339,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3064,
+          "duration": 72,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3417.4000000003725,
+          "duration": 104,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3545.300000000745,
+          "duration": 79,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3625.5999999996275,
+          "duration": 99,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3725.0999999996275,
+          "duration": 171,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4749.800000000745,
+          "duration": 50,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 5373,
+          "duration": 50,
+          "navigationId": 1989,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1989,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2312,
+          "duration": 0,
+          "navigationId": 1989,
+          "paintTime": 2202,
+          "presentationTime": 2312,
+          "size": 9996,
+          "renderTime": 2312,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 5044,
+          "duration": 0,
+          "navigationId": 1989,
+          "paintTime": 5013.700000001118,
+          "presentationTime": 5044,
+          "size": 33396,
+          "renderTime": 5044,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        }
+      ],
+      "draws": 0,
+      "bakeryReady": 3568.0999999996275,
+      "elapsed": 8063.700000001118,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+          "start": 277.7000000011176,
+          "end": 1265.5,
+          "bytes": 38460
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+          "start": 281.09999999962747,
+          "end": 859.5999999996275,
+          "bytes": 14168
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+          "start": 282.09999999962747,
+          "end": 859.8000000007451,
+          "bytes": 13980
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+          "start": 283,
+          "end": 875.5999999996275,
+          "bytes": 13912
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/hero-bread.webp",
+          "start": 284.09999999962747,
+          "end": 2349.0999999996275,
+          "bytes": 92654
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+          "start": 284.90000000037253,
+          "end": 498.59999999962747,
+          "bytes": 909
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+          "start": 286.2000000011176,
+          "end": 1156.4000000003725,
+          "bytes": 21336
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+          "start": 287.40000000037253,
+          "end": 1234.2000000011176,
+          "bytes": 7513
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+          "start": 288.30000000074506,
+          "end": 1297.4000000003725,
+          "bytes": 10812
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+          "start": 289,
+          "end": 2048.4000000003725,
+          "bytes": 38816
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+          "start": 289.80000000074506,
+          "end": 2598.9000000003725,
+          "bytes": 70981
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+          "start": 290.59999999962747,
+          "end": 1484.7000000011176,
+          "bytes": 4161
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+          "start": 291.2000000011176,
+          "end": 1499.5999999996275,
+          "bytes": 1456
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+          "start": 292,
+          "end": 1796.800000000745,
+          "bytes": 13814
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+          "start": 292.7000000011176,
+          "end": 2724.800000000745,
+          "bytes": 62592
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.css",
+          "start": 293.5,
+          "end": 1079,
+          "bytes": 1365
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.js",
+          "start": 294.59999999962747,
+          "end": 330.80000000074506,
+          "bytes": 4021
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/bakery-interior.webp",
+          "start": 2259,
+          "end": 3506.5999999996275,
+          "bytes": 102874
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/baker-hands.webp",
+          "start": 2260.300000000745,
+          "end": 3414.0999999996275,
+          "bytes": 84486
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon.svg",
+          "start": 3955.5999999996275,
+          "end": 4133.700000001118,
+          "bytes": 628
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon-dark-32x32.png",
+          "start": 4207.0999999996275,
+          "end": 4383.200000001118,
+          "bytes": 585
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "bella",
+      "variant": "ready-dismissal",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1212.6000000014901,
+          "duration": 720,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2654.800000000745,
+          "duration": 340,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3116.800000000745,
+          "duration": 74,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3453.300000000745,
+          "duration": 146,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3619.5,
+          "duration": 70,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3690.60000000149,
+          "duration": 96,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3787.7000000011176,
+          "duration": 166,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 4837.800000000745,
+          "duration": 52,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 7441.10000000149,
+          "duration": 51,
+          "navigationId": 9725,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9725,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2312,
+          "duration": 0,
+          "navigationId": 9725,
+          "paintTime": 2198.9000000003725,
+          "presentationTime": 2312,
+          "size": 9996,
+          "renderTime": 2312,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 5084,
+          "duration": 0,
+          "navigationId": 9725,
+          "paintTime": 5052,
+          "presentationTime": 5084,
+          "size": 33396,
+          "renderTime": 5084,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        }
+      ],
+      "draws": 0,
+      "bakeryReady": 3640.60000000149,
+      "elapsed": 8056.700000001118,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+          "start": 273.40000000037253,
+          "end": 1336.2000000011176,
+          "bytes": 38460
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+          "start": 276.90000000037253,
+          "end": 850.3000000007451,
+          "bytes": 14168
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+          "start": 278,
+          "end": 866.3000000007451,
+          "bytes": 13980
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+          "start": 278.90000000037253,
+          "end": 882.1000000014901,
+          "bytes": 13912
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/hero-bread.webp",
+          "start": 280,
+          "end": 2390.7000000011176,
+          "bytes": 92654
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+          "start": 280.80000000074506,
+          "end": 508.30000000074506,
+          "bytes": 909
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+          "start": 281.90000000037253,
+          "end": 1165,
+          "bytes": 21336
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+          "start": 282.90000000037253,
+          "end": 1231.4000000003725,
+          "bytes": 7513
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+          "start": 284.1000000014901,
+          "end": 1304,
+          "bytes": 10812
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+          "start": 284.90000000037253,
+          "end": 2090.4000000003725,
+          "bytes": 38816
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+          "start": 285.80000000074506,
+          "end": 2642.60000000149,
+          "bytes": 70981
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+          "start": 286.7000000011176,
+          "end": 1462.4000000003725,
+          "bytes": 4161
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+          "start": 287.1000000014901,
+          "end": 1509.7000000011176,
+          "bytes": 1456
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+          "start": 287.90000000037253,
+          "end": 1838.800000000745,
+          "bytes": 13814
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+          "start": 288.90000000037253,
+          "end": 2752.60000000149,
+          "bytes": 62592
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.css",
+          "start": 289.80000000074506,
+          "end": 1069.9000000003725,
+          "bytes": 1365
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/portfolio-extras.js",
+          "start": 291.1000000014901,
+          "end": 325,
+          "bytes": 4144
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/bakery-interior.webp",
+          "start": 2253.7000000011176,
+          "end": 3523,
+          "bytes": 102874
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/images/baker-hands.webp",
+          "start": 2254.800000000745,
+          "end": 3428.2000000011176,
+          "bytes": 84486
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon.svg",
+          "start": 4009.60000000149,
+          "end": 4185.800000000745,
+          "bytes": 628
+        },
+        {
+          "url": "http://127.0.0.1:4594/projects/padaria/icon-dark-32x32.png",
+          "start": 4260.200000001118,
+          "end": 4434.300000000745,
+          "bytes": 585
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "bella/control": {
+      "lcp": {
+        "count": 3,
+        "min": 4992,
+        "max": 5044,
+        "median": 5000
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 1241,
+        "max": 1352,
+        "median": 1307
+      },
+      "draws": {
+        "count": 3,
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "bakeryReady": {
+        "count": 3,
+        "min": 3560.199999999255,
+        "max": 3621.2000000011176,
+        "median": 3568.0999999996275
+      }
+    },
+    "bella/ready-dismissal": {
+      "lcp": {
+        "count": 3,
+        "min": 5048,
+        "max": 5084,
+        "median": 5056
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 1232,
+        "max": 1265,
+        "median": 1249
+      },
+      "draws": {
+        "count": 3,
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "bakeryReady": {
+        "count": 3,
+        "min": 3613.2000000011176,
+        "max": 3640.60000000149,
+        "median": 3636.4000000003725
+      }
+    }
+  },
+  "noProductionFlags": true,
+  "limitation": "Intercepta o JS auxiliar nas duas variantes. A variável isolada é a dispensa do overlay pelo evento real de prontidão."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "key": "home",
+    "profile": "11.0",
+    "index": 1,
+    "identity": {
+      "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+      "html": {
+        "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915",
+        "contact": "95e2dbda7c9af806cef0eeb1b9402bda0cb5d4dc36d1f056930227b3fc465280"
+      }
+    },
+    "score": 67,
+    "first-contentful-paint": 930.2973,
+    "largest-contentful-paint": 1680.2973000000002,
+    "total-blocking-time": 4428.85135,
+    "cumulative-layout-shift": 0,
+    "speed-index": 4698.9217917099595,
+    "report": "before-extra-home-11.0-1.json.gz",
+    "chromeFlags": [
+      "--headless=new",
+      "--no-first-run",
+      "--disable-extensions"
+    ]
+  },
+  {
+    "key": "contact",
+    "profile": "11.0",
+    "index": 1,
+    "identity": {
+      "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+      "html": {
+        "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915",
+        "contact": "95e2dbda7c9af806cef0eeb1b9402bda0cb5d4dc36d1f056930227b3fc465280"
+      }
+    },
+    "score": 99,
+    "first-contentful-paint": 1061.0663,
+    "largest-contentful-paint": 1061.0663,
+    "total-blocking-time": 114.96685000000002,
+    "cumulative-layout-shift": 0,
+    "speed-index": 2933.736677683948,
+    "report": "before-extra-contact-11.0-1.json.gz",
+    "chromeFlags": [
+      "--headless=new",
+      "--no-first-run",
+      "--disable-extensions"
+    ]
+  },
+  {
+    "key": "home",
+    "profile": "11.0",
+    "index": 2,
+    "identity": {
+      "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+      "html": {
+        "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915",
+        "contact": "95e2dbda7c9af806cef0eeb1b9402bda0cb5d4dc36d1f056930227b3fc465280"
+      }
+    },
+    "score": 66,
+    "first-contentful-paint": 1102.34825,
+    "largest-contentful-paint": 1668.6965,
+    "total-blocking-time": 5100,
+    "cumulative-layout-shift": 0,
+    "speed-index": 5216.561283087007,
+    "report": "before-extra-home-11.0-2.json.gz",
+    "chromeFlags": [
+      "--headless=new",
+      "--no-first-run",
+      "--disable-extensions"
+    ]
+  },
+  {
+    "key": "contact",
+    "profile": "11.0",
+    "index": 2,
+    "identity": {
+      "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+      "html": {
+        "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915",
+        "contact": "95e2dbda7c9af806cef0eeb1b9402bda0cb5d4dc36d1f056930227b3fc465280"
+      }
+    },
+    "score": 80,
+    "first-contentful-paint": 1220.2975,
+    "largest-contentful-paint": 1220.2975,
+    "total-blocking-time": 788.3512500000002,
+    "cumulative-layout-shift": 0,
+    "speed-index": 3495.140419677593,
+    "report": "before-extra-contact-11.0-2.json.gz",
+    "chromeFlags": [
+      "--headless=new",
+      "--no-first-run",
+      "--disable-extensions"
+    ]
+  }
+]

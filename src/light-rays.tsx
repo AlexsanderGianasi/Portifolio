@@ -31,6 +31,7 @@ SOFTWARE.
 */
 
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { markStartup } from './startup-timing';
 
 export type RaysOrigin =
   | 'top-center'
@@ -400,6 +401,7 @@ const LightRays = ({
     const canvas = canvasRef.current;
     if (!container || !canvas) return;
 
+    markStartup?.('webgl-context-start');
     const gl = canvas.getContext('webgl2', {
       alpha: true,
       premultipliedAlpha: true,
@@ -409,11 +411,16 @@ const LightRays = ({
       powerPreference: 'low-power'
     });
     const shader = gl ? link(gl) : null;
+    markStartup?.(shader ? 'webgl-program-ready' : 'webgl-unavailable');
     if (!gl || !shader) return;
 
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const coarsePointer = window.matchMedia('(pointer: coarse)');
     let reduced = motion.matches;
     const vao = gl.createVertexArray();
+    const u = shader.uniforms;
+    gl.useProgram(shader.program);
+    gl.bindVertexArray(vao);
     const size = { width: 1, height: 1, ratio: 1 };
     const pointer = { x: 0.5, y: 0.5, inside: false, seen: false };
     const aim = { x: 0.5, y: 0.5 };
@@ -428,6 +435,7 @@ const LightRays = ({
     let pageVisible = document.visibilityState !== 'hidden';
     let lost = false;
     let painted = false;
+    let currentUniforms: Settings | undefined;
 
     let resizePending = false;
     const applyResize = () => {
@@ -452,6 +460,7 @@ const LightRays = ({
       size.width = cssWidth;
       size.height = cssHeight;
       size.ratio = width / cssWidth;
+      currentUniforms = undefined;
     };
 
     const resize = () => {
@@ -461,11 +470,16 @@ const LightRays = ({
 
     const frame = (now: number) => {
       raf = 0;
+      if (lost || !visible || !pageVisible) return;
+      // The shader cadence is independent of the chapter transition clock.
+      if (coarsePointer.matches && painted && !resizePending && !reduced && now - last < 32.5) {
+        raf = requestAnimationFrame(frame);
+        return;
+      }
       if (resizePending) {
         resizePending = false;
         applyResize();
       }
-      if (lost) return;
       const s = settingsRef.current;
       const dt = clamp((now - last) / 1000 || 0, 0, 0.05);
       last = Math.max(last, now);
@@ -515,39 +529,38 @@ const LightRays = ({
       }
       const eased = 1 - Math.pow(1 - opening, 3);
 
-      gl.viewport(0, 0, canvas.width, canvas.height);
-      gl.clearColor(0, 0, 0, 0);
-      gl.clear(gl.COLOR_BUFFER_BIT);
-      gl.useProgram(shader.program);
-      gl.bindVertexArray(vao);
-      const u = shader.uniforms;
-      gl.uniform2f(u.uResolution, canvas.width, canvas.height);
-      gl.uniform1f(u.uScale, size.ratio);
+      if (currentUniforms !== s) {
+        gl.viewport(0, 0, canvas.width, canvas.height);
+        gl.uniform2f(u.uResolution, canvas.width, canvas.height);
+        gl.uniform1f(u.uScale, size.ratio);
+        gl.uniform2f(u.uSource, sourceX, sourceY);
+        gl.uniform1f(u.uReach, Math.max(width, height));
+        gl.uniform3f(u.uColor, s.color[0], s.color[1], s.color[2]);
+        gl.uniform1f(u.uSpread, s.spread);
+        gl.uniform1f(u.uLength, s.length);
+        gl.uniform1f(u.uFade, s.fade);
+        gl.uniform1f(u.uSaturation, s.saturation);
+        gl.uniform1f(u.uPulsating, s.pulsating ? 1 : 0);
+        gl.uniform1f(u.uNoise, s.noise);
+        gl.uniform1f(u.uDistortion, s.distortion);
+        gl.uniform1f(u.uDensity, s.density);
+        gl.uniform1f(u.uSharpness, s.sharpness);
+        gl.uniform1f(u.uGlow, s.glow);
+        gl.uniform1f(u.uHaze, s.haze);
+        gl.uniform1f(u.uAtmosphere, s.atmosphere);
+        gl.uniform1f(u.uIntensity, s.intensity);
+        gl.uniform1f(u.uLight, s.light ? 1 : 0);
+        gl.uniform1f(u.uOpacity, s.opacity);
+        currentUniforms = s;
+      }
       gl.uniform1f(u.uTime, time);
-      gl.uniform2f(u.uSource, sourceX, sourceY);
       gl.uniform2f(u.uAim, dirX, dirY);
-      gl.uniform1f(u.uReach, Math.max(width, height));
-      gl.uniform3f(u.uColor, s.color[0], s.color[1], s.color[2]);
-      gl.uniform1f(u.uSpread, s.spread);
-      gl.uniform1f(u.uLength, s.length);
-      gl.uniform1f(u.uFade, s.fade);
-      gl.uniform1f(u.uSaturation, s.saturation);
-      gl.uniform1f(u.uPulsating, s.pulsating ? 1 : 0);
-      gl.uniform1f(u.uNoise, s.noise);
-      gl.uniform1f(u.uDistortion, s.distortion);
-      gl.uniform1f(u.uDensity, s.density);
-      gl.uniform1f(u.uSharpness, s.sharpness);
-      gl.uniform1f(u.uGlow, s.glow);
-      gl.uniform1f(u.uHaze, s.haze);
-      gl.uniform1f(u.uAtmosphere, s.atmosphere);
-      gl.uniform1f(u.uIntensity, s.intensity);
       gl.uniform4f(u.uShadow, shade.x * width, shade.y * height, shade.presence, 16);
       gl.uniform4fv(u.uPulses, pulseData);
       gl.uniform2f(u.uIntro, eased * 2.6, smoother(opening / 0.5));
-      gl.uniform1f(u.uLight, s.light ? 1 : 0);
-      gl.uniform1f(u.uOpacity, s.opacity);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
       if (!painted) {
+        markStartup?.('webgl-first-draw');
         container.setAttribute('data-light-rays-ready', '');
         painted = true;
       }
@@ -566,6 +579,10 @@ const LightRays = ({
       if (raf || lost || !visible || !pageVisible) return;
       last = performance.now();
       raf = requestAnimationFrame(frame);
+    };
+    const pause = () => {
+      cancelAnimationFrame(raf);
+      raf = 0;
     };
     wakeRef.current = () => {
       resize();
@@ -595,7 +612,8 @@ const LightRays = ({
     };
 
     const onPointerMove = (event: PointerEvent) => {
-      if (reduced || event.pointerType === 'touch') return;
+      const s = settingsRef.current;
+      if (reduced || !visible || !pageVisible || event.pointerType === 'touch' || (!s.follow && !s.cursorShadow)) return;
       const spot = locate(event);
       if (!spot.inside) {
         if (pointer.inside) onLeave();
@@ -613,8 +631,9 @@ const LightRays = ({
     };
     const onPointerDown = (event: PointerEvent) => {
       const s = settingsRef.current;
+      if (!s.clickPulse || reduced || !visible || !pageVisible) return;
       const spot = locate(event);
-      if (!spot.inside || !s.clickPulse || reduced) return;
+      if (!spot.inside) return;
       pulses.push({ age: 0 });
       if (pulses.length > MAX_PULSES) pulses.shift();
       wake();
@@ -637,8 +656,7 @@ const LightRays = ({
       event.preventDefault();
       lost = true;
       container.removeAttribute('data-light-rays-ready');
-      cancelAnimationFrame(raf);
-      raf = 0;
+      pause();
     };
     const onRestored = () => setGeneration(value => value + 1);
     canvas.addEventListener('webglcontextlost', onLost);
@@ -649,20 +667,22 @@ const LightRays = ({
 
     const intersection = new IntersectionObserver(entries => {
       visible = entries.some(entry => entry.isIntersecting);
-      wake();
+      if (visible) wake();
+      else pause();
     });
     intersection.observe(container);
 
     const onVisibility = () => {
       pageVisible = document.visibilityState !== 'hidden';
-      wake();
+      if (pageVisible) wake();
+      else pause();
     };
     document.addEventListener('visibilitychange', onVisibility);
 
     resize();
 
     return () => {
-      cancelAnimationFrame(raf);
+      pause();
       wakeRef.current = null;
       container.removeAttribute('data-light-rays-ready');
       motion.removeEventListener('change', onMotionChange);

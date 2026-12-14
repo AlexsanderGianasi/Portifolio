@@ -2,6 +2,7 @@
 // MIT License, Copyright (c) dovatgabriel (Gabriel)
 import { useEffect, useRef } from 'react'
 import type { Locale } from './content'
+import { markStartup } from './startup-timing'
 
 const loadingLabel = { pt: 'Carregando o portfólio', en: 'Loading the portfolio' }
 
@@ -17,7 +18,10 @@ export function LoadingScreen({ locale }: { locale: Locale }) {
   const screen = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const root = document.documentElement
-    const dismiss = () => root.removeAttribute('data-portfolio-loading')
+    const dismiss = () => {
+      root.removeAttribute('data-portfolio-loading')
+      markStartup?.('loader-dismissed')
+    }
     const hold = root.dataset.portfolioLoading === 'reload'
       ? screen.current?.getAnimations().find((animation) => animation instanceof CSSAnimation && animation.animationName === 'portfolio-loader-reload')
       : undefined

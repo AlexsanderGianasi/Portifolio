@@ -2,6 +2,7 @@
   --heading: 'Plus Jakarta Sans Variable', sans-serif;
   --body: 'Inter Variable', sans-serif;
   --radius: 16px;
+  --focus-ring-width: 2px;
   --gutter: clamp(1rem, 3.4vw, 3.4rem);
   --space: clamp(3rem, 6.5vw, 6rem);
   --duration-ui: 180ms;

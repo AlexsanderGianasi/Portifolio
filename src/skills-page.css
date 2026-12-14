@@ -1,6 +1,3 @@
-.home-skills-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.4rem; margin-block-start: 1rem; }
-.home-skills-more p { max-width: 46ch; }
-
 .skills-page {
   --skill-light: #5364ed;
   --skill-wash: color-mix(in srgb, var(--skill-light) 12%, transparent);

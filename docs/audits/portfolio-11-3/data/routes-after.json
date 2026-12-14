@@ -1,0 +1,350 @@
+[
+  {
+    "path": "/404.html",
+    "status": 200,
+    "type": "text/html;charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/en.html",
+    "status": 200,
+    "type": "text/html;charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/services.html",
+    "status": 200,
+    "type": "text/html;charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/servicos.html",
+    "status": 200,
+    "type": "text/html;charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/sobre/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/sobre/trajetoria/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/sites-institucionais/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/sistemas-personalizados/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/portfolios/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/odontoflow/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/manutencao/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/lojas-virtuais/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/landing-pages/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/catalogos-digitais/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/automacoes/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/agentes-ia/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/servicos/agendamento/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/odontoflow/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/odontoflow/tecnica/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/hs-imas/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/hs-imas/tecnica/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/bella-massa/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projetos/bella-massa/tecnica/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projects/padaria/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/projects/odontoflow/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/habilidades/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/habilidades/soft-skills/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/404.html",
+    "status": 200,
+    "type": "text/html;charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/en/skills/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/skills/soft-skills/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/sites-institucionais/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/sistemas-personalizados/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/portfolios/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/odontoflow/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/manutencao/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/lojas-virtuais/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/landing-pages/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/catalogos-digitais/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/automacoes/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/agentes-ia/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/services/agendamento/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/odontoflow/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/odontoflow/technical/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/hs-imas/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/hs-imas/technical/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/bella-massa/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/projects/bella-massa/technical/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/contact/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/about/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/en/about/journey/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/contato/",
+    "status": 200,
+    "type": "text/html",
+    "passed": true
+  },
+  {
+    "path": "/auditoria-11-3-ausente/",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "passed": true
+  },
+  {
+    "path": "/en/audit-11-3-missing/",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "passed": true
+  }
+]

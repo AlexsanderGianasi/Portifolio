@@ -1,0 +1,43 @@
+﻿ M docs/audits/portfolio-11-2/data/build.txt
+ M docs/audits/portfolio-11-2/data/project-tests.txt
+ M docs/audits/portfolio-11-2/data/unit-tests.txt
+ M docs/audits/portfolio-11-2/evidence/after/assistant-open.png
+ M docs/audits/portfolio-11-2/evidence/after/home-390.png
+ M docs/audits/portfolio-11-2/evidence/after/project-dialog.png
+ M docs/audits/portfolio-11-2/evidence/after/projects-en-360.png
+ M docs/audits/portfolio-11-2/evidence/after/services-desktop.png
+ M docs/audits/portfolio-11-2/evidence/after/skills-1024.png
+ M docs/audits/portfolio-11-2/evidence/after/skills-768.png
+ M docs/audits/portfolio-11-2/evidence/after/skills-desktop.png
+ M docs/audits/portfolio-11-2/evidence/after/skills-en-soft-820.png
+ M docs/audits/portfolio-11-2/evidence/after/skills-soft-1201.png
+ M docs/audits/portfolio-11-2/evidence/recordings/mascote.webm
+ M docs/audits/portfolio-11-2/scripts/measure.mjs
+ M src/App.tsx
+ M src/premium.css
+ M src/project-showcase.tsx
+ M tests/responsive-stability.spec.mjs
+?? docs/audits/portfolio-11-2/00-LEIA-ME.md
+?? docs/audits/portfolio-11-2/data/collision-results.json
+?? docs/audits/portfolio-11-2/data/continuous-width-scan-after.csv
+?? docs/audits/portfolio-11-2/data/continuous-width-scan-after.json
+?? docs/audits/portfolio-11-2/data/continuous-width-scan.csv
+?? docs/audits/portfolio-11-2/data/flip-resize-after.json
+?? docs/audits/portfolio-11-2/data/flip-resize-before.json
+?? docs/audits/portfolio-11-2/data/issues-status.json
+?? docs/audits/portfolio-11-2/data/landscape-after.json
+?? docs/audits/portfolio-11-2/data/overflow-results.json
+?? docs/audits/portfolio-11-2/data/playwright-after.json
+?? docs/audits/portfolio-11-2/data/playwright-cross-browser.json
+?? docs/audits/portfolio-11-2/data/playwright-firefox-retest.json
+?? docs/audits/portfolio-11-2/data/playwright-targeted.json
+?? docs/audits/portfolio-11-2/data/playwright-webkit-retest.json
+?? docs/audits/portfolio-11-2/data/playwright-webkit-service.json
+?? docs/audits/portfolio-11-2/data/responsive-matrix-after.csv
+?? docs/audits/portfolio-11-2/data/responsive-matrix-after.json
+?? docs/audits/portfolio-11-2/data/responsive-matrix.csv
+?? docs/audits/portfolio-11-2/data/scroll-collisions-after.json
+?? docs/audits/portfolio-11-2/data/target-spacing.json
+?? docs/audits/portfolio-11-2/data/test-results.json
+?? docs/audits/portfolio-11-2/data/visual-comparison.json
+?? docs/audits/portfolio-11-2/scripts/consolidate.mjs

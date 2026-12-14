@@ -1,0 +1,1808 @@
+{
+  "home/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1304,
+      "median": 1316,
+      "max": 1488
+    },
+    "lcp": {
+      "n": 3,
+      "min": 1808,
+      "median": 1864,
+      "max": 2780
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 1808,
+      "median": 1864,
+      "max": 2780
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 515,
+      "median": 1237,
+      "max": 1597
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 515,
+      "median": 1237,
+      "max": 1597
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 3544.89,
+      "median": 3609.433,
+      "max": 3773.026
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0117,
+      "median": 0.0164,
+      "max": 0.0929
+    },
+    "requests": {
+      "n": 3,
+      "min": 27,
+      "median": 27,
+      "max": 27
+    },
+    "transfer": {
+      "n": 3,
+      "min": 529727,
+      "median": 529727,
+      "max": 529727
+    },
+    "js": {
+      "n": 3,
+      "min": 122771,
+      "median": 122771,
+      "max": 122771
+    },
+    "images": {
+      "n": 3,
+      "min": 286799,
+      "median": 286799,
+      "max": 286799
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 216,
+      "median": 224,
+      "max": 360
+    }
+  },
+  "home/unlimited": {
+    "fcp": {
+      "n": 3,
+      "min": 284,
+      "median": 288,
+      "max": 500
+    },
+    "lcp": {
+      "n": 3,
+      "min": 284,
+      "median": 288,
+      "max": 500
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 284,
+      "median": 288,
+      "max": 500
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 0,
+      "median": 56,
+      "max": 105
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 0,
+      "median": 56,
+      "max": 105
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 609.891,
+      "median": 616.981,
+      "max": 639.252
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 27,
+      "median": 27,
+      "max": 27
+    },
+    "transfer": {
+      "n": 3,
+      "min": 529727,
+      "median": 529727,
+      "max": 529727
+    },
+    "js": {
+      "n": 3,
+      "min": 122771,
+      "median": 122771,
+      "max": 122771
+    },
+    "images": {
+      "n": 3,
+      "min": 286799,
+      "median": 286799,
+      "max": 286799
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 72,
+      "median": 72,
+      "max": 88
+    }
+  },
+  "journey/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1336,
+      "median": 1340,
+      "max": 1640
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2840,
+      "median": 2848,
+      "max": 2856
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 2840,
+      "median": 2848,
+      "max": 2856
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 665,
+      "median": 679,
+      "max": 843
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 665,
+      "median": 679,
+      "max": 707
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 136
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 2599.814,
+      "median": 2604.685,
+      "max": 2920.43
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0.0113,
+      "max": 0.0113
+    },
+    "requests": {
+      "n": 3,
+      "min": 13,
+      "median": 13,
+      "max": 13
+    },
+    "transfer": {
+      "n": 3,
+      "min": 428899,
+      "median": 428899,
+      "max": 428899
+    },
+    "js": {
+      "n": 3,
+      "min": 133756,
+      "median": 133756,
+      "max": 133756
+    },
+    "images": {
+      "n": 3,
+      "min": 175196,
+      "median": 175196,
+      "max": 175196
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 176,
+      "median": 176,
+      "max": 264
+    }
+  },
+  "journey/unlimited": {
+    "fcp": {
+      "n": 3,
+      "min": 228,
+      "median": 240,
+      "max": 368
+    },
+    "lcp": {
+      "n": 3,
+      "min": 228,
+      "median": 240,
+      "max": 368
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 228,
+      "median": 240,
+      "max": 368
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 10,
+      "median": 29,
+      "max": 41
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 10,
+      "median": 29,
+      "max": 41
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 496.198,
+      "median": 517.356,
+      "max": 587.034
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 21,
+      "median": 21,
+      "max": 21
+    },
+    "transfer": {
+      "n": 3,
+      "min": 1247790,
+      "median": 1247790,
+      "max": 1247790
+    },
+    "js": {
+      "n": 3,
+      "min": 140779,
+      "median": 140779,
+      "max": 140779
+    },
+    "images": {
+      "n": 3,
+      "min": 987064,
+      "median": 987064,
+      "max": 987064
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 56,
+      "median": 64,
+      "max": 64
+    }
+  },
+  "services/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1356,
+      "median": 1408,
+      "max": 1424
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2464,
+      "median": 2500,
+      "max": 3292
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 2464,
+      "median": 2500,
+      "max": 3292
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 587,
+      "median": 610,
+      "max": 624
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 587,
+      "median": 610,
+      "max": 624
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 3442.741,
+      "median": 3515.453,
+      "max": 3737.162
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0158,
+      "median": 0.0158,
+      "max": 0.0158
+    },
+    "requests": {
+      "n": 3,
+      "min": 13,
+      "median": 13,
+      "max": 13
+    },
+    "transfer": {
+      "n": 3,
+      "min": 346690,
+      "median": 346690,
+      "max": 346690
+    },
+    "js": {
+      "n": 3,
+      "min": 146956,
+      "median": 146956,
+      "max": 146956
+    },
+    "images": {
+      "n": 3,
+      "min": 77964,
+      "median": 77964,
+      "max": 77964
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 176,
+      "median": 192,
+      "max": 264
+    }
+  },
+  "services/unlimited": {
+    "fcp": {
+      "n": 3,
+      "min": 328,
+      "median": 340,
+      "max": 340
+    },
+    "lcp": {
+      "n": 3,
+      "min": 328,
+      "median": 340,
+      "max": 340
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 328,
+      "median": 340,
+      "max": 340
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 50,
+      "median": 51,
+      "max": 54
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 50,
+      "median": 51,
+      "max": 54
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 713.239,
+      "median": 718.029,
+      "max": 729.651
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 13,
+      "median": 13,
+      "max": 13
+    },
+    "transfer": {
+      "n": 3,
+      "min": 346690,
+      "median": 346690,
+      "max": 346690
+    },
+    "js": {
+      "n": 3,
+      "min": 146956,
+      "median": 146956,
+      "max": 146956
+    },
+    "images": {
+      "n": 3,
+      "min": 77964,
+      "median": 77964,
+      "max": 77964
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 64,
+      "median": 72,
+      "max": 72
+    }
+  },
+  "contact/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1332,
+      "median": 1332,
+      "max": 1336
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2456,
+      "median": 2880,
+      "max": 2908
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 2456,
+      "median": 2880,
+      "max": 2908
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 508,
+      "median": 513,
+      "max": 764
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 508,
+      "median": 513,
+      "max": 764
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 2222.843,
+      "median": 2236.79,
+      "max": 2260.309
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0099,
+      "median": 0.0099,
+      "max": 0.0099
+    },
+    "requests": {
+      "n": 3,
+      "min": 13,
+      "median": 13,
+      "max": 13
+    },
+    "transfer": {
+      "n": 3,
+      "min": 356676,
+      "median": 356676,
+      "max": 356676
+    },
+    "js": {
+      "n": 3,
+      "min": 131496,
+      "median": 131496,
+      "max": 131496
+    },
+    "images": {
+      "n": 3,
+      "min": 104740,
+      "median": 104740,
+      "max": 104740
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 176,
+      "median": 176,
+      "max": 184
+    }
+  },
+  "contact/unlimited": {
+    "fcp": {
+      "n": 3,
+      "min": 196,
+      "median": 208,
+      "max": 228
+    },
+    "lcp": {
+      "n": 3,
+      "min": 304,
+      "median": 304,
+      "max": 536
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 304,
+      "median": 304,
+      "max": 536
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 5
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 5
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 406.059,
+      "median": 426.402,
+      "max": 429.079
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 13,
+      "median": 13,
+      "max": 13
+    },
+    "transfer": {
+      "n": 3,
+      "min": 356676,
+      "median": 356676,
+      "max": 356676
+    },
+    "js": {
+      "n": 3,
+      "min": 131496,
+      "median": 131496,
+      "max": 131496
+    },
+    "images": {
+      "n": 3,
+      "min": 104740,
+      "median": 104740,
+      "max": 104740
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 56,
+      "median": 56,
+      "max": 64
+    }
+  },
+  "projects/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1136,
+      "median": 1156,
+      "max": 1156
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2836,
+      "median": 3068,
+      "max": 3224
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 2836,
+      "median": 3068,
+      "max": 3224
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 807,
+      "median": 889,
+      "max": 925
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 807,
+      "median": 889,
+      "max": 925
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 2424.141,
+      "median": 2426.236,
+      "max": 2752.793
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 11,
+      "median": 11,
+      "max": 11
+    },
+    "transfer": {
+      "n": 3,
+      "min": 397644,
+      "median": 397644,
+      "max": 397644
+    },
+    "js": {
+      "n": 3,
+      "min": 122771,
+      "median": 122771,
+      "max": 122771
+    },
+    "images": {
+      "n": 3,
+      "min": 158134,
+      "median": 158134,
+      "max": 158134
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "hard/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1296,
+      "median": 1300,
+      "max": 1352
+    },
+    "lcp": {
+      "n": 3,
+      "min": 1872,
+      "median": 2152,
+      "max": 2248
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 1872,
+      "median": 2152,
+      "max": 2248
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 451,
+      "median": 478,
+      "max": 887
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 451,
+      "median": 478,
+      "max": 887
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 2381.666,
+      "median": 2691.413,
+      "max": 2933.153
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0006,
+      "median": 0.0006,
+      "max": 0.0006
+    },
+    "requests": {
+      "n": 3,
+      "min": 24,
+      "median": 24,
+      "max": 24
+    },
+    "transfer": {
+      "n": 3,
+      "min": 307784,
+      "median": 307784,
+      "max": 307784
+    },
+    "js": {
+      "n": 3,
+      "min": 133400,
+      "median": 133400,
+      "max": 133400
+    },
+    "images": {
+      "n": 3,
+      "min": 52260,
+      "median": 52260,
+      "max": 52260
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "soft/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1300,
+      "median": 1316,
+      "max": 1368
+    },
+    "lcp": {
+      "n": 3,
+      "min": 1836,
+      "median": 2020,
+      "max": 2076
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 1836,
+      "median": 2020,
+      "max": 2076
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 357,
+      "median": 366,
+      "max": 670
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 357,
+      "median": 366,
+      "max": 670
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 2070.687,
+      "median": 2157.069,
+      "max": 2307.413
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0006,
+      "median": 0.0006,
+      "max": 0.0006
+    },
+    "requests": {
+      "n": 3,
+      "min": 16,
+      "median": 16,
+      "max": 16
+    },
+    "transfer": {
+      "n": 3,
+      "min": 388223,
+      "median": 388223,
+      "max": 388223
+    },
+    "js": {
+      "n": 3,
+      "min": 133400,
+      "median": 133400,
+      "max": 133400
+    },
+    "images": {
+      "n": 3,
+      "min": 133858,
+      "median": 133858,
+      "max": 133858
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "hs/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1308,
+      "median": 1308,
+      "max": 1312
+    },
+    "lcp": {
+      "n": 3,
+      "min": 1900,
+      "median": 1908,
+      "max": 1920
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 1900,
+      "median": 1908,
+      "max": 1920
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 661,
+      "median": 692,
+      "max": 694
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 661,
+      "median": 692,
+      "max": 694
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 1901.902,
+      "median": 1934.921,
+      "max": 1945.074
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0013,
+      "median": 0.0013,
+      "max": 0.0013
+    },
+    "requests": {
+      "n": 3,
+      "min": 10,
+      "median": 10,
+      "max": 10
+    },
+    "transfer": {
+      "n": 3,
+      "min": 336944,
+      "median": 336944,
+      "max": 336944
+    },
+    "js": {
+      "n": 3,
+      "min": 122771,
+      "median": 122771,
+      "max": 122771
+    },
+    "images": {
+      "n": 3,
+      "min": 97748,
+      "median": 97748,
+      "max": 97748
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "odonto/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1104,
+      "median": 1116,
+      "max": 1252
+    },
+    "lcp": {
+      "n": 3,
+      "min": 1532,
+      "median": 1556,
+      "max": 1556
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 1532,
+      "median": 1556,
+      "max": 1556
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 118,
+      "median": 434,
+      "max": 438
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 118,
+      "median": 434,
+      "max": 438
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 1556.637,
+      "median": 1559.684,
+      "max": 1660.8
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 12,
+      "median": 12,
+      "max": 12
+    },
+    "transfer": {
+      "n": 3,
+      "min": 209354,
+      "median": 209354,
+      "max": 209354
+    },
+    "js": {
+      "n": 3,
+      "min": 78231,
+      "median": 78231,
+      "max": 78231
+    },
+    "images": {
+      "n": 3,
+      "min": 73128,
+      "median": 73128,
+      "max": 73128
+    },
+    "fonts": {
+      "n": 3,
+      "min": 48556,
+      "median": 48556,
+      "max": 48556
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "bella/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1760,
+      "median": 1780,
+      "max": 1828
+    },
+    "lcp": {
+      "n": 3,
+      "min": 5152,
+      "median": 5216,
+      "max": 5468
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 2148,
+      "median": 2180,
+      "max": 2200
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 838,
+      "median": 885,
+      "max": 1096
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 836,
+      "median": 862,
+      "max": 950
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 2,
+      "median": 23,
+      "max": 146
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 3077.024,
+      "median": 3110.797,
+      "max": 3156.977
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "requests": {
+      "n": 3,
+      "min": 22,
+      "median": 22,
+      "max": 22
+    },
+    "transfer": {
+      "n": 3,
+      "min": 612052,
+      "median": 612052,
+      "max": 612052
+    },
+    "js": {
+      "n": 3,
+      "min": 214484,
+      "median": 214484,
+      "max": 214484
+    },
+    "images": {
+      "n": 3,
+      "min": 282727,
+      "median": 282727,
+      "max": 282727
+    },
+    "fonts": {
+      "n": 3,
+      "min": 81720,
+      "median": 81720,
+      "max": 81720
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "journeyEN/direct": {
+    "fcp": {
+      "n": 3,
+      "min": 1312,
+      "median": 1332,
+      "max": 1340
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2140,
+      "median": 2764,
+      "max": 2812
+    },
+    "historicalLcp": {
+      "n": 3,
+      "min": 2140,
+      "median": 2764,
+      "max": 2812
+    },
+    "blocking8s": {
+      "n": 3,
+      "min": 639,
+      "median": 646,
+      "max": 669
+    },
+    "blockingHistorical": {
+      "n": 3,
+      "min": 639,
+      "median": 646,
+      "max": 669
+    },
+    "lateBlocking": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "taskHistorical": {
+      "n": 3,
+      "min": 2514.79,
+      "median": 2561.349,
+      "max": 2607.565
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0174,
+      "median": 0.0174,
+      "max": 0.0174
+    },
+    "requests": {
+      "n": 3,
+      "min": 13,
+      "median": 13,
+      "max": 13
+    },
+    "transfer": {
+      "n": 3,
+      "min": 428660,
+      "median": 428660,
+      "max": 428660
+    },
+    "js": {
+      "n": 3,
+      "min": 133756,
+      "median": 133756,
+      "max": 133756
+    },
+    "images": {
+      "n": 3,
+      "min": 175196,
+      "median": 175196,
+      "max": 175196
+    },
+    "fonts": {
+      "n": 3,
+      "min": 76204,
+      "median": 76204,
+      "max": 76204
+    },
+    "routePreparation": null,
+    "hydrateCall": null,
+    "firstCommit": null,
+    "motion": null,
+    "eventDuration": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    }
+  },
+  "home/lh-simulate": {
+    "score": {
+      "n": 3,
+      "min": 60,
+      "median": 61,
+      "max": 63
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2342.5233,
+      "median": 2363.5184,
+      "max": 2364.8802
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1519.5233,
+      "median": 1557.0184,
+      "max": 1559.3802
+    },
+    "tbt": {
+      "n": 3,
+      "min": 4668.9908,
+      "median": 6531.2384,
+      "max": 7742.3099
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0.0113
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 5608.9,
+      "median": 6642.3567,
+      "max": 7500.0574
+    }
+  },
+  "home/lh-devtools": {
+    "score": {
+      "n": 3,
+      "min": 58,
+      "median": 63,
+      "max": 65
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2706.088,
+      "median": 3310.592,
+      "max": 3951.304
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1412.712,
+      "median": 1484.574,
+      "max": 2097.259
+    },
+    "tbt": {
+      "n": 3,
+      "min": 1275.269,
+      "median": 1717.383,
+      "max": 2177.294
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.007,
+      "median": 0.0162,
+      "max": 0.0162
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 4209,
+      "median": 4416,
+      "max": 4629
+    }
+  },
+  "home/lh-11.0": {
+    "score": {
+      "n": 5,
+      "min": 66,
+      "median": 66,
+      "max": 67
+    },
+    "lcp": {
+      "n": 5,
+      "min": 1663.0164,
+      "median": 1665.0043,
+      "max": 1680.2973
+    },
+    "fcp": {
+      "n": 5,
+      "min": 930.2973,
+      "median": 980.5082,
+      "max": 1102.3483
+    },
+    "tbt": {
+      "n": 5,
+      "min": 4000.5,
+      "median": 4490,
+      "max": 5100
+    },
+    "cls": {
+      "n": 5,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "speedIndex": {
+      "n": 5,
+      "min": 4494.99,
+      "median": 4783.906,
+      "max": 5216.5613
+    }
+  },
+  "journey/lh-simulate": {
+    "score": {
+      "n": 3,
+      "min": 60,
+      "median": 61,
+      "max": 62
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2822.9223,
+      "median": 2854.8084,
+      "max": 2866.6259
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1730.9223,
+      "median": 1793.3084,
+      "max": 1795.6259
+    },
+    "tbt": {
+      "n": 3,
+      "min": 4095.0777,
+      "median": 4282.8458,
+      "max": 4637.6871
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 4782.213,
+      "median": 4896.1862,
+      "max": 5135.6431
+    }
+  },
+  "journey/lh-devtools": {
+    "score": {
+      "n": 3,
+      "min": 63,
+      "median": 66,
+      "max": 66
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2671.671,
+      "median": 2952.398,
+      "max": 3152.551
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1684.942,
+      "median": 1752.56,
+      "max": 1779.079
+    },
+    "tbt": {
+      "n": 3,
+      "min": 1406.581,
+      "median": 1607.488,
+      "max": 1631.141
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0.0113
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 4550,
+      "median": 4660,
+      "max": 4660
+    }
+  },
+  "journey/lh-11.0": {
+    "score": {
+      "n": 3,
+      "min": 65,
+      "median": 65,
+      "max": 65
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2565.4475,
+      "median": 2567.2983,
+      "max": 2568.9838
+    },
+    "fcp": {
+      "n": 3,
+      "min": 918.7238,
+      "median": 918.9838,
+      "max": 947.6492
+    },
+    "tbt": {
+      "n": 3,
+      "min": 4543.1754,
+      "median": 4662.1381,
+      "max": 5035.2622
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0.0002,
+      "max": 0.0002
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 3969.4606,
+      "median": 4068.5081,
+      "max": 4076.229
+    }
+  },
+  "services/lh-simulate": {
+    "score": {
+      "n": 3,
+      "min": 61,
+      "median": 62,
+      "max": 63
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2338.5552,
+      "median": 2339.7273,
+      "max": 2343.3803
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1348.5552,
+      "median": 1348.7273,
+      "max": 1368.3803
+    },
+    "tbt": {
+      "n": 3,
+      "min": 6504.1363,
+      "median": 6820.7224,
+      "max": 8055.3099
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 5963.4734,
+      "median": 6006.1694,
+      "max": 7033.7014
+    }
+  },
+  "services/lh-devtools": {
+    "score": {
+      "n": 3,
+      "min": 54,
+      "median": 54,
+      "max": 56
+    },
+    "lcp": {
+      "n": 3,
+      "min": 4112.186,
+      "median": 4499.197,
+      "max": 4549.77
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1405.819,
+      "median": 1429.716,
+      "max": 1445.498
+    },
+    "tbt": {
+      "n": 3,
+      "min": 2354.477,
+      "median": 2415.853,
+      "max": 2710.998
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0136,
+      "median": 0.0136,
+      "max": 0.0163
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 3074,
+      "median": 3546,
+      "max": 3564
+    }
+  },
+  "services/lh-11.0": {
+    "score": {
+      "n": 3,
+      "min": 63,
+      "median": 63,
+      "max": 64
+    },
+    "lcp": {
+      "n": 3,
+      "min": 2262.9209,
+      "median": 2337.0743,
+      "max": 2340.1458
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1322.0743,
+      "median": 1328.1458,
+      "max": 1344.9209
+    },
+    "tbt": {
+      "n": 3,
+      "min": 5613.4271,
+      "median": 5655.4629,
+      "max": 5716
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0.0137,
+      "max": 0.0137
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 5154.7535,
+      "median": 5507.6372,
+      "max": 5799.6022
+    }
+  },
+  "contact/lh-simulate": {
+    "score": {
+      "n": 3,
+      "min": 66,
+      "median": 71,
+      "max": 72
+    },
+    "lcp": {
+      "n": 3,
+      "min": 1064.2615,
+      "median": 1065.1581,
+      "max": 2337.3352
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1062.3352,
+      "median": 1064.2615,
+      "max": 1065.1581
+    },
+    "tbt": {
+      "n": 3,
+      "min": 1886.8692,
+      "median": 2314.9209,
+      "max": 4680.3324
+    },
+    "cls": {
+      "n": 3,
+      "min": 0,
+      "median": 0.0026,
+      "max": 0.0026
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 3209.0925,
+      "median": 3360.3022,
+      "max": 4078.7813
+    }
+  },
+  "contact/lh-devtools": {
+    "score": {
+      "n": 3,
+      "min": 63,
+      "median": 63,
+      "max": 64
+    },
+    "lcp": {
+      "n": 3,
+      "min": 3348.496,
+      "median": 3455.516,
+      "max": 3471.887
+    },
+    "fcp": {
+      "n": 3,
+      "min": 1441.807,
+      "median": 1482.129,
+      "max": 1485.221
+    },
+    "tbt": {
+      "n": 3,
+      "min": 1521.756,
+      "median": 1586.336,
+      "max": 1595.854
+    },
+    "cls": {
+      "n": 3,
+      "min": 0.0025,
+      "median": 0.0026,
+      "max": 0.0026
+    },
+    "speedIndex": {
+      "n": 3,
+      "min": 3835,
+      "median": 3927,
+      "max": 3952
+    }
+  },
+  "contact/lh-11.0": {
+    "score": {
+      "n": 5,
+      "min": 66,
+      "median": 80,
+      "max": 99
+    },
+    "lcp": {
+      "n": 5,
+      "min": 1061.0663,
+      "median": 1092.7318,
+      "max": 3013.1991
+    },
+    "fcp": {
+      "n": 5,
+      "min": 1061.0663,
+      "median": 1064.498,
+      "max": 1220.2975
+    },
+    "tbt": {
+      "n": 5,
+      "min": 114.9669,
+      "median": 788.3513,
+      "max": 2190.9005
+    },
+    "cls": {
+      "n": 5,
+      "min": 0,
+      "median": 0,
+      "max": 0
+    },
+    "speedIndex": {
+      "n": 5,
+      "min": 2363.1962,
+      "median": 2837.838,
+      "max": 3495.1404
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Implementação da experiência premium
 
+Registro histórico da implementação visual. As entradas ativas, a operação de desenvolvimento e os resultados atuais estão na [arquitetura](ARCHITECTURE.md) e na [auditoria 11.4](audits/portfolio-11-4/RELATORIO-CONSOLIDADO-11-4.md).
+
 A referência é uma página completa. A Home mantém sua ordem visual e acrescenta a faixa de tecnologias, as ações para abrir o catálogo e os estados acessíveis dos filtros. A página usa dois recortes originais, duas fontes locais, temas claro e escuro e a marca A em SVG. As capturas dos projetos foram feitas a partir das páginas reais.
 
 ## Alterações no projeto

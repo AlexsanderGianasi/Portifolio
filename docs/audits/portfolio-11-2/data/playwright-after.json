@@ -1,0 +1,3033 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "P:\\Portifolio\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--workers",
+      "2",
+      "--retries",
+      "1",
+      "--output",
+      "test-results/portfolio-11-2/final-product-edge",
+      "--reporter=line,json"
+    ],
+    "configFile": "P:\\Portifolio\\playwright.config.mjs",
+    "rootDir": "P:/Portifolio/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-2/final-product-edge",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-2\\final-product-edge",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4587",
+          "channel": "msedge",
+          "colorScheme": "light",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 2,
+    "webServer": {
+      "command": "pnpm preview --host 127.0.0.1 --port 4587 --strictPort --bypass-lock",
+      "url": "http://127.0.0.1:4587",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "contact.spec.mjs",
+      "file": "contact.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Contato converge para a mesma rota a partir do menu, do rodapé e do CTA da Home",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25539,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:03.992Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4cc1daf0773452b8279a-aa21f2649e215a49504f",
+          "file": "contact.spec.mjs",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "menu mobile em inglês abre Contato e preserva o tema escolhido após reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5166,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:31.350Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4cc1daf0773452b8279a-71c02348acc93dcdb5f9",
+          "file": "contact.spec.mjs",
+          "line": 31,
+          "column": 1
+        },
+        {
+          "title": "alternar intenção preserva rascunhos e envia os campos profissionais ao EmailJS",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3239,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:36.603Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4cc1daf0773452b8279a-38d4f2f0a068caa67e92",
+          "file": "contact.spec.mjs",
+          "line": 48,
+          "column": 1
+        },
+        {
+          "title": "canais diretos usam os destinos cadastrados e copiam o endereço de e-mail",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3455,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:39.935Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4cc1daf0773452b8279a-e4ac1aa581928b4834ec",
+          "file": "contact.spec.mjs",
+          "line": 102,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "journey.spec.mjs",
+      "file": "journey.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "um gesto percorre o capítulo em dois segundos sem acumular a inércia",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 22895,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:03.978Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "835b4e486c4cab3746fe-4427fcb0a3569fea06b7",
+          "file": "journey.spec.mjs",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "capítulos diretos, histórico e modo leitura preservam o ponto da história",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8832,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:28.307Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "835b4e486c4cab3746fe-5c9ed05cd21096950679",
+          "file": "journey.spec.mjs",
+          "line": 66,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "trajetória por toque",
+          "file": "journey.spec.mjs",
+          "line": 93,
+          "column": 6,
+          "specs": [
+            {
+              "title": "permite ler um capítulo longo e só avança no gesto seguinte ao limite",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5089,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T13:06:37.190Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "835b4e486c4cab3746fe-81250d36aa1b1f04cba1",
+              "file": "journey.spec.mjs",
+              "line": 96,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "portfolio.spec.mjs",
+      "file": "portfolio.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Home apresenta três destaques e permite explorar o catálogo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 13853,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:42.409Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-5af93030680547a5f049",
+          "file": "portfolio.spec.mjs",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "janela de projetos navega pelo catálogo e volta ao card atual",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3949,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:56.377Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-809a2fe0b3a2e7dae815",
+          "file": "portfolio.spec.mjs",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "o botão acompanha a face do card durante a rotação e mantém o foco",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2338,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:00.362Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-578dd3e90b83eedf46b9",
+          "file": "portfolio.spec.mjs",
+          "line": 72,
+          "column": 1
+        },
+        {
+          "title": "estrutura do card se expande antes de revelar a apresentação",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3567,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:02.755Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-e30f640d0f32da8d9ea8",
+          "file": "portfolio.spec.mjs",
+          "line": 97,
+          "column": 1
+        },
+        {
+          "title": "o carregador acompanha cada projeto e aguarda a capa antes de abrir o conteúdo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3538,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:06.371Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-1253e6d8076ae1be1175",
+          "file": "portfolio.spec.mjs",
+          "line": 133,
+          "column": 1
+        },
+        {
+          "title": "perspectivas alternam sem recarregar e mantêm URLs próprias e conteúdo estático",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7036,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:09.939Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-e7b24941ec5866d869ab",
+          "file": "portfolio.spec.mjs",
+          "line": 168,
+          "column": 1
+        },
+        {
+          "title": "a demonstração da Bella Massa mostra o carregamento e navega pelas avaliações ilustrativas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6275,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:17.014Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-12e19b7a0ba3a1880fed",
+          "file": "portfolio.spec.mjs",
+          "line": 204,
+          "column": 1
+        },
+        {
+          "title": "galeria abre imagem em diálogo e devolve o foco ao fechar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2660,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:23.317Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-06a48e4a8c79ad619aeb",
+          "file": "portfolio.spec.mjs",
+          "line": 223,
+          "column": 1
+        },
+        {
+          "title": "galeria editorial troca e amplia imagens sem fechar o projeto",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3905,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:26.013Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-a120566d4d9f6e8eb432",
+          "file": "portfolio.spec.mjs",
+          "line": 233,
+          "column": 1
+        },
+        {
+          "title": "prévia mobile carrega sob demanda e permite interagir com a demonstração",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4275,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:30.003Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-d3741e25475741f1fd6f",
+          "file": "portfolio.spec.mjs",
+          "line": 258,
+          "column": 1
+        },
+        {
+          "title": "tema segue o sistema por padrão e preserva a seleção manual entre páginas e recargas",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 10488,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:34.304Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-c1e96e23559752546bad",
+          "file": "portfolio.spec.mjs",
+          "line": 281,
+          "column": 1
+        },
+        {
+          "title": "menu Sobre abre com mouse ou teclado e leva à trajetória com capítulos compartilháveis",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 10288,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:44.821Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-f9f14d713fb6066731e7",
+          "file": "portfolio.spec.mjs",
+          "line": 327,
+          "column": 1
+        },
+        {
+          "title": "menu Projetos distingue o destaque da Home do catálogo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6093,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:55.141Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-3d1b60faca401be0f564",
+          "file": "portfolio.spec.mjs",
+          "line": 369,
+          "column": 1
+        },
+        {
+          "title": "menu mobile e formulário respondem ao teclado e aos estados de erro",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6358,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:01.267Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-e806243f03bb618de75c",
+          "file": "portfolio.spec.mjs",
+          "line": 388,
+          "column": 1
+        },
+        {
+          "title": "404 tem retorno e o FAQ é acessível na rota de serviços",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5012,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:07.652Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-e28b283ba623a1c49086",
+          "file": "portfolio.spec.mjs",
+          "line": 410,
+          "column": 1
+        },
+        {
+          "title": "primeira tela desktop termina no carrossel e a navegação marca uma seção por vez",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2943,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:12.694Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-88fd7d8e64a119f66fe9",
+          "file": "portfolio.spec.mjs",
+          "line": 421,
+          "column": 1
+        },
+        {
+          "title": "projeto, serviço e plano encaminham para contato com assunto preenchido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5027,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:15.666Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-86d8fa601d5ef7b2fe63",
+          "file": "portfolio.spec.mjs",
+          "line": 441,
+          "column": 1
+        },
+        {
+          "title": "efeitos de ponteiro e animações fora da tela respeitam movimento reduzido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4270,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:20.723Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-55c9a1f2bd54ad06793c",
+          "file": "portfolio.spec.mjs",
+          "line": 457,
+          "column": 1
+        },
+        {
+          "title": "filtro de serviços mantém categorias acessíveis e permite voltar ao catálogo completo",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6184,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:25.021Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-7553817904febc016125",
+          "file": "portfolio.spec.mjs",
+          "line": 487,
+          "column": 1
+        },
+        {
+          "title": "expansão do catálogo no celular respeita o movimento reduzido e traduz a contagem",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4352,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:31.235Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-ac2434c7d150b14c769f",
+          "file": "portfolio.spec.mjs",
+          "line": 519,
+          "column": 1
+        },
+        {
+          "title": "vitrine abre detalhes do serviço e compara os preços cadastrados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4097,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:35.616Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-1416f3a8d0893dc53a0c",
+          "file": "portfolio.spec.mjs",
+          "line": 538,
+          "column": 1
+        },
+        {
+          "title": "mascote acompanha o cursor e abre um painel de contato acessível pelo teclado",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3363,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:39.746Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-32776147a1e5e572d3e7",
+          "file": "portfolio.spec.mjs",
+          "line": 565,
+          "column": 1
+        },
+        {
+          "title": "texto próximo ao mouse ganha peso sem deslocar o título e respeita movimento reduzido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:43.161Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-feb42daa76d740d19a40",
+          "file": "portfolio.spec.mjs",
+          "line": 592,
+          "column": 1
+        },
+        {
+          "title": "loader aparece durante uma inicialização lenta e sai quando a página hidrata",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2755,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:46.390Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-ac8a0f5089e64f6eb40d",
+          "file": "portfolio.spec.mjs",
+          "line": 615,
+          "column": 1
+        },
+        {
+          "title": "loader volta em cada reload com a duração de 800 ms",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4419,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:49.174Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-ddac09112387022167d4",
+          "file": "portfolio.spec.mjs",
+          "line": 636,
+          "column": 1
+        },
+        {
+          "title": "LogoLoop pausa no hover, responde ao arrasto e mantém a pausa pelo teclado",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4144,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:53.627Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-947988e213627f16c74f",
+          "file": "portfolio.spec.mjs",
+          "line": 650,
+          "column": 1
+        },
+        {
+          "title": "revelação acompanha as duas direções e cede ao foco e ao movimento reduzido",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6226,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:09:03.435Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-bb759056a620c41e37f1",
+          "file": "portfolio.spec.mjs",
+          "line": 695,
+          "column": 1
+        },
+        {
+          "title": "a roda percorre posições intermediárias e pode inverter a rolagem",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6047,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:09:09.690Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ba739f9f37d620dd5241-1ac2f7d49be701859461",
+          "file": "portfolio.spec.mjs",
+          "line": 753,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "LogoLoop por toque",
+          "file": "portfolio.spec.mjs",
+          "line": 679,
+          "column": 6,
+          "specs": [
+            {
+              "title": "um toque na faixa alterna a pausa",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5599,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T13:08:57.804Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ba739f9f37d620dd5241-ef1ba84cac99523fb53e",
+              "file": "portfolio.spec.mjs",
+              "line": 682,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "responsive-stability.spec.mjs",
+      "file": "responsive-stability.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /habilidades/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4765,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:43.488Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-b52997af2f6fc63ff49b",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /habilidades/soft-skills/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7266,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:48.310Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-d280ece3191135259021",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /en/skills/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4939,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:06:55.643Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-0345fa2f946f0023de72",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-001 · órbita e reflow em /en/skills/soft-skills/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3904,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:00.622Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-c33bf8c2c519c82ed6c5",
+          "file": "responsive-stability.spec.mjs",
+          "line": 15,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-002 · toque real no controle visível · Technical details · HS Imãs",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5097,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:04.570Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-479b235ff0bd4d6782a5",
+          "file": "responsive-stability.spec.mjs",
+          "line": 53,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-002 · toque real no controle visível · Virar card · Sites Institucionais",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5129,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:09.724Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-b1404092edb528d6824e",
+          "file": "responsive-stability.spec.mjs",
+          "line": 53,
+          "column": 3
+        },
+        {
+          "title": "AUD-MOB-002 · dock em fluxo, modo flutuante e hierarquia de diálogos",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9826,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:14.933Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-005e883c31425afe19ab",
+          "file": "responsive-stability.spec.mjs",
+          "line": 98,
+          "column": 1
+        },
+        {
+          "title": "AUD-MOB-003 · menu em paisagem mantém o último link alcançável com submenu aberto",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2983,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:24.799Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "44a8751a4f976b8374e0-2244e05fe0b6e1eb0125",
+          "file": "responsive-stability.spec.mjs",
+          "line": 157,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "services.spec.mjs",
+      "file": "services.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "a Hero de Serviços usa a ilustração responsiva e leva ao catálogo em um clique",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4101,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:27.893Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-2419d21e86256f18ddb7",
+          "file": "services.spec.mjs",
+          "line": 3,
+          "column": 1
+        },
+        {
+          "title": "as duas faces dos 11 serviços cabem nos cards a 320px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7890,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:32.025Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-5d95c68616c2feb0bcc5",
+          "file": "services.spec.mjs",
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "as duas faces dos 11 serviços cabem nos cards a 820px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5942,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:39.944Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-d9004ebed79ea2307431",
+          "file": "services.spec.mjs",
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "as duas faces dos 11 serviços cabem nos cards a 1440px",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6475,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:45.918Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-9a5925c8391aef8eb91d",
+          "file": "services.spec.mjs",
+          "line": 19,
+          "column": 3
+        },
+        {
+          "title": "a janela compacta se transforma a partir do verso e devolve o foco ao fechar",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8280,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:07:52.431Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-7a86a375cad303fdb3fe",
+          "file": "services.spec.mjs",
+          "line": 64,
+          "column": 1
+        },
+        {
+          "title": "o guia comercial de cada serviço está completo em pt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 28000,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:00.738Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-430643f253eb63285996",
+          "file": "services.spec.mjs",
+          "line": 112,
+          "column": 3
+        },
+        {
+          "title": "o guia comercial de cada serviço está completo em en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26744,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:29.134Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "95d4aadaf4293761050c-a89abd02ab2875dd5394",
+          "file": "services.spec.mjs",
+          "line": 112,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "skills.spec.mjs",
+      "file": "skills.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "âncoras do header e footer abrem na seção da Home com um clique",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 19213,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:08:55.962Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69b89d2a2d0e5cfa0a8b-6986fb1b10ab6e372715",
+          "file": "skills.spec.mjs",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "acesso direto, reload, Voltar e Avançar preservam as âncoras da Home",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4474,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:09:15.211Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69b89d2a2d0e5cfa0a8b-d1323dbf0b24468ecf0e",
+          "file": "skills.spec.mjs",
+          "line": 36,
+          "column": 1
+        },
+        {
+          "title": "dropdown, teclado e histórico preservam a perspectiva das competências",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13014,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:09:19.712Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "69b89d2a2d0e5cfa0a8b-307f8699eaf5d629cd86",
+          "file": "skills.spec.mjs",
+          "line": 51,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "navegação por toque",
+          "file": "skills.spec.mjs",
+          "line": 96,
+          "column": 6,
+          "specs": [
+            {
+              "title": "menu móvel abre a Home e as Soft Skills",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4458,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-13T13:09:32.757Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "69b89d2a2d0e5cfa0a8b-91192c52bea6ce5e974b",
+              "file": "skills.spec.mjs",
+              "line": 99,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "stability-contact.spec.mjs",
+      "file": "stability-contact.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-I18N-001 · orçamentos dos 11 serviços via links reais · pt → en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 19921,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "landing-pages",
+                      "duration": 2241
+                    },
+                    {
+                      "title": "sites-institucionais",
+                      "duration": 1417
+                    },
+                    {
+                      "title": "catalogos-digitais",
+                      "duration": 1893
+                    },
+                    {
+                      "title": "portfolios",
+                      "duration": 1845
+                    },
+                    {
+                      "title": "lojas-virtuais",
+                      "duration": 1665
+                    },
+                    {
+                      "title": "agendamento",
+                      "duration": 1930
+                    },
+                    {
+                      "title": "agentes-ia",
+                      "duration": 1520
+                    },
+                    {
+                      "title": "automacoes",
+                      "duration": 1708
+                    },
+                    {
+                      "title": "sistemas-personalizados",
+                      "duration": 1653
+                    },
+                    {
+                      "title": "manutencao",
+                      "duration": 1567
+                    },
+                    {
+                      "title": "odontoflow",
+                      "duration": 1664
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:09:15.824Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bc0d39dbf05c4d4fb3dc-ac4fead2e8543886538a",
+          "file": "stability-contact.spec.mjs",
+          "line": 38,
+          "column": 3
+        },
+        {
+          "title": "AUD-I18N-001 · os três planos preservam assunto e histórico · pt → en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 12589,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "essential",
+                      "duration": 4376
+                    },
+                    {
+                      "title": "professional",
+                      "duration": 3835
+                    },
+                    {
+                      "title": "custom",
+                      "duration": 3081
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:09:35.781Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bc0d39dbf05c4d4fb3dc-b1783c4daa1336857b71",
+          "file": "stability-contact.spec.mjs",
+          "line": 54,
+          "column": 3
+        },
+        {
+          "title": "AUD-I18N-001 · orçamentos dos 11 serviços via links reais · en → pt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 16690,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "landing-pages",
+                      "duration": 1996
+                    },
+                    {
+                      "title": "sites-institucionais",
+                      "duration": 1576
+                    },
+                    {
+                      "title": "catalogos-digitais",
+                      "duration": 1849
+                    },
+                    {
+                      "title": "portfolios",
+                      "duration": 1666
+                    },
+                    {
+                      "title": "lojas-virtuais",
+                      "duration": 1325
+                    },
+                    {
+                      "title": "agendamento",
+                      "duration": 1310
+                    },
+                    {
+                      "title": "agentes-ia",
+                      "duration": 1299
+                    },
+                    {
+                      "title": "automacoes",
+                      "duration": 1478
+                    },
+                    {
+                      "title": "sistemas-personalizados",
+                      "duration": 1305
+                    },
+                    {
+                      "title": "manutencao",
+                      "duration": 1231
+                    },
+                    {
+                      "title": "odontoflow",
+                      "duration": 1045
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:09:48.405Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bc0d39dbf05c4d4fb3dc-d8e492183228019ba2d0",
+          "file": "stability-contact.spec.mjs",
+          "line": 38,
+          "column": 3
+        },
+        {
+          "title": "AUD-I18N-001 · os três planos preservam assunto e histórico · en → pt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8840,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "essential",
+                      "duration": 3269
+                    },
+                    {
+                      "title": "professional",
+                      "duration": 2719
+                    },
+                    {
+                      "title": "custom",
+                      "duration": 2460
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:10:05.135Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bc0d39dbf05c4d4fb3dc-f18028404d5284c32583",
+          "file": "stability-contact.spec.mjs",
+          "line": 54,
+          "column": 3
+        },
+        {
+          "title": "AUD-I18N-001 · links legados, referências de projeto e validação de parâmetros",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4242,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:14.000Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bc0d39dbf05c4d4fb3dc-3de25d31f42e46c12c7e",
+          "file": "stability-contact.spec.mjs",
+          "line": 77,
+          "column": 1
+        },
+        {
+          "title": "AUD-I18N-001 · intenção profissional e outros assuntos sem copiar dados digitados",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3981,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:18.273Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "bc0d39dbf05c4d4fb3dc-c6952edd7010387b6d3d",
+          "file": "stability-contact.spec.mjs",
+          "line": 103,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "stability-menu.spec.mjs",
+      "file": "stability-menu.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-NAV-001 · toque ativa links e dropdowns do menu em PT",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 28275,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Início · 320×568",
+                      "duration": 2310
+                    },
+                    {
+                      "title": "Sobre mim · 360×640",
+                      "duration": 1393
+                    },
+                    {
+                      "title": "Minha trajetória · 390×844",
+                      "duration": 2722
+                    },
+                    {
+                      "title": "Projetos · 430×932",
+                      "duration": 1648
+                    },
+                    {
+                      "title": "Portfólio · 768×1024",
+                      "duration": 1698
+                    },
+                    {
+                      "title": "Habilidades · 844×390",
+                      "duration": 2016
+                    },
+                    {
+                      "title": "Visão geral · 320×568",
+                      "duration": 1529
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 2105
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1718
+                    },
+                    {
+                      "title": "Serviços · 430×932",
+                      "duration": 1654
+                    },
+                    {
+                      "title": "Contato · 768×1024",
+                      "duration": 1845
+                    },
+                    {
+                      "title": "Contato · 844×390",
+                      "duration": 1496
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:09:37.277Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-e2fac34a61dde818cb1d",
+          "file": "stability-menu.spec.mjs",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-001 · toque ativa links e dropdowns do menu em EN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23303,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Home · 320×568",
+                      "duration": 1964
+                    },
+                    {
+                      "title": "About me · 360×640",
+                      "duration": 1035
+                    },
+                    {
+                      "title": "My journey · 390×844",
+                      "duration": 1606
+                    },
+                    {
+                      "title": "Projects · 430×932",
+                      "duration": 1067
+                    },
+                    {
+                      "title": "Portfolio · 768×1024",
+                      "duration": 1448
+                    },
+                    {
+                      "title": "Skills · 844×390",
+                      "duration": 1555
+                    },
+                    {
+                      "title": "Overview · 320×568",
+                      "duration": 1337
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 1490
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 1272
+                    },
+                    {
+                      "title": "Services · 430×932",
+                      "duration": 1501
+                    },
+                    {
+                      "title": "Contact · 768×1024",
+                      "duration": 1739
+                    },
+                    {
+                      "title": "Contact · 844×390",
+                      "duration": 1171
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:10:05.610Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-a9d63e03e8eaba55644a",
+          "file": "stability-menu.spec.mjs",
+          "line": 26,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-001 · Escape, clique fora, mouse e teclado mantêm foco e navegação",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4669,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:28.955Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-f0c786cae064bc90a43d",
+          "file": "stability-menu.spec.mjs",
+          "line": 90,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "stability-projects.spec.mjs",
+      "file": "stability-projects.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-A11Y-001 · prévias com rótulo, teclado e foco · pt/light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 6550,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:22.318Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-80a1f6e5af7b0925e8ba",
+          "file": "stability-projects.spec.mjs",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "AUD-A11Y-001 · prévias com rótulo, teclado e foco · pt/dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7525,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:28.897Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-c1efe4bba9650fa9acb7",
+          "file": "stability-projects.spec.mjs",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "AUD-A11Y-002 · títulos do catálogo e dos destaques seguem a hierarquia · pt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3159,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:36.462Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-4715cdebf8eb19337772",
+          "file": "stability-projects.spec.mjs",
+          "line": 50,
+          "column": 3
+        },
+        {
+          "title": "AUD-A11Y-001 · prévias com rótulo, teclado e foco · en/light",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7479,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:39.683Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-f77af070d0ab21e3c441",
+          "file": "stability-projects.spec.mjs",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "AUD-A11Y-001 · prévias com rótulo, teclado e foco · en/dark",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 8365,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:47.215Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-dd26b2549bdcd984c890",
+          "file": "stability-projects.spec.mjs",
+          "line": 11,
+          "column": 5
+        },
+        {
+          "title": "AUD-A11Y-002 · títulos do catálogo e dos destaques seguem a hierarquia · en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2411,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:55.610Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-8109b3b0b6b2c0ccdce0",
+          "file": "stability-projects.spec.mjs",
+          "line": 50,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "stability-recovery.spec.mjs",
+      "file": "stability-recovery.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-NAV-002 · erro localizado, reload e skip link na mesma URL · /endereco-ausente/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3377,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:33.685Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-6dfc71b26255d68a6065",
+          "file": "stability-recovery.spec.mjs",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-002 · erro localizado, reload e skip link na mesma URL · /en/unknown-audit/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3719,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:37.098Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-923132ce44cef46887ed",
+          "file": "stability-recovery.spec.mjs",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-002 · erro localizado, reload e skip link na mesma URL · /en/unknown-audit/deeper/",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3372,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:40.863Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-13b02809e824e8540aba",
+          "file": "stability-recovery.spec.mjs",
+          "line": 10,
+          "column": 3
+        },
+        {
+          "title": "AUD-NAV-002 · idioma e tema na recuperação com caminhos pelo header e footer",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3611,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:44.264Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef4ff626d71b2967dac7-20da4c486b08cafad03c",
+          "file": "stability-recovery.spec.mjs",
+          "line": 37,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "stability-search.spec.mjs",
+      "file": "stability-search.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-FUN-001 · catálogo normaliza consultas e mantém filtros e ordenação · pt",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2891,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:47.931Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52309e0180e0ae853f43-91488d61c9f4528aca0d",
+          "file": "stability-search.spec.mjs",
+          "line": 4,
+          "column": 3
+        },
+        {
+          "title": "AUD-FUN-001 · catálogo normaliza consultas e mantém filtros e ordenação · en",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3185,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-13T13:10:50.852Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52309e0180e0ae853f43-47346095c9b48c050528",
+          "file": "stability-search.spec.mjs",
+          "line": 4,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T13:05:59.657Z",
+    "duration": 300206.43899999995,
+    "expected": 76,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

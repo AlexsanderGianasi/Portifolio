@@ -1,214 +1,37 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
+import { useEffect, useState, useSyncExternalStore } from 'react'
 import type { ReactNode } from 'react'
 import {
-  ArrowDown, ArrowRight, ArrowUp, ArrowUpRight, BriefcaseBusiness, ChevronDown, CodeXml, Download,
-  Github, Globe2, Instagram, Linkedin, Mail, Menu, MessageCircle, Mouse, Search, Send, Sparkles, X,
+  ArrowDown, ArrowRight, ArrowUpRight, BriefcaseBusiness, CodeXml, Download,
+  Github, Linkedin, Mail, MessageCircle, Mouse, Search, Send, Sparkles,
 } from 'lucide-react'
 import { copy, heroPortrait, links, portrait } from './content'
 import type { Copy, Locale } from './content'
-import { ContactPage } from './contact-page'
 import { commercialCopy, local, services, whatsapp } from './commercial'
 import { featuredProjects, projects, projectGroups, projectKinds, projectStages, projectStatus } from './portfolio-projects'
 import type { Project, ProjectGroup } from './portfolio-projects'
 import { getSiteMetadata, portfolioHref } from './site-metadata'
 import type { PortfolioPage } from './site-metadata'
 import { profile } from './profile'
-import { ThemeSwitcher, ThemeSystemReset } from './theme-switcher'
 import { homeContent as homeText, serviceHighlights } from './home-content'
 import { AboutHighlights, Indicators, Skills, TechnologyLoop } from './home-sections'
-import { useMotionMarker, usePortfolioMotion } from './motion'
 import { transitionResults } from './motion-interactions'
-import { ServicePrice, ServicesStore } from './services-store'
+import { ServicePrice } from './service-price'
 import { contactFields, contactHref, localizedContactHref } from './contact-intent'
 import type { ContactContext } from './contact-intent'
 import { LoadingScreen } from './loading-screen'
-import { PortfolioMascot, PortfolioMascotLauncher } from './portfolio-mascot'
-import { Journey } from './journey'
-import { journeyInfo } from './journey-content'
+import { PortfolioMascot } from './portfolio-mascot'
 import { learnAboutProject, missingDemo, openProject, ProjectCaseMedia, ProjectIllustration, ProjectPerspective } from './project-presentation'
 import { LiquidGlassProjectCard, projectTransitionNames, reflectOnControl } from './project-showcase'
 import { ProjectExpandedDialog } from './project-expanded'
 import type { ProjectOpening } from './project-expanded'
-import { homeSectionHref, useHomeNavigation } from './home-navigation'
-import { SkillsPage } from './skills-page'
-import { normalizeProjectSearch } from './project-search'
-
-const name = profile.brandName
-const socials = [
-  { name: 'GitHub', href: links.github, icon: Github },
-  { name: 'LinkedIn', href: links.linkedin, icon: Linkedin },
-  { name: 'Instagram', href: links.instagram, icon: Instagram },
-  { name: 'WhatsApp', href: links.whatsapp, icon: MessageCircle },
-]
-const homeNav = ['home', 'about', 'portfolio', 'skills'] as const
-
-function ExternalLink({ href, className, children, label, magnetic }: { href: string; className?: string; children: ReactNode; label?: string; magnetic?: boolean }) {
-  return <a href={href} target="_blank" rel="noopener noreferrer" className={className} aria-label={label} data-motion-pointer={magnetic ? 'magnetic' : undefined}>
-    {magnetic ? <span className="magnetic-content">{children}</span> : children}
-  </a>
-}
+import { useHomeNavigation } from './home-navigation'
+import { ExternalLink, Footer, Header, SocialLinks } from './site-shell'
+import { startupCommitRef } from './startup-timing'
+import type { RouteScreens } from './route-screens'
+import { emptyProjectFilters, normalizeProjectSearch, readProjectFilters } from './project-search'
 
 function MagneticLink({ href, className, children }: { href: string; className: string; children: ReactNode }) {
   return <a href={href} className={className} data-motion-pointer="magnetic"><span className="magnetic-content">{children}</span></a>
-}
-
-function SocialLinks({ t }: { t: Copy }) {
-  return (
-    <ul className="socials" role="list">
-      {socials.map(({ name, href, icon: Icon }) => (
-        <li key={name}><ExternalLink href={href} label={`${name} (${t.newTab})`} className="icon-button"><Icon size={18} /><span className="social-tooltip" aria-hidden="true">{name}</span></ExternalLink></li>
-      ))}
-    </ul>
-  )
-}
-
-function Wordmark() {
-  return <><img className="brand-mark" src="./brand/alex-a.svg" alt="" width={36} height={36} /><span>{name}</span></>
-}
-
-function HeaderDropdown({ label, active, href, toggleLabel, follow, children }: {
-  label: string; active?: 'page' | 'location'; href?: string; toggleLabel?: string;
-  follow?: () => void; children: ReactNode
-}) {
-  const wrapper = useRef<HTMLDivElement>(null)
-  const menu = useRef<HTMLDetailsElement>(null)
-  const openedByHover = useRef(false)
-  const close = () => {
-    openedByHover.current = false
-    if (menu.current) menu.current.open = false
-  }
-
-  useEffect(() => {
-    const outside = (event: PointerEvent) => {
-      if (menu.current?.open && event.target instanceof Node && !wrapper.current?.contains(event.target)) close()
-    }
-    const escape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && openedByHover.current) close()
-    }
-    document.addEventListener('pointerdown', outside)
-    document.addEventListener('keydown', escape)
-    return () => {
-      document.removeEventListener('pointerdown', outside)
-      document.removeEventListener('keydown', escape)
-    }
-  }, [])
-
-  return <div ref={wrapper} className="header-dropdown" data-split={Boolean(href)} onPointerEnter={event => {
-    if (event.pointerType !== 'mouse' || !menu.current || menu.current.open) return
-    openedByHover.current = true
-    menu.current.open = true
-  }} onPointerLeave={event => {
-    if (openedByHover.current && !event.currentTarget.contains(document.activeElement)) close()
-  }} onBlur={event => {
-    if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) close()
-  }} onKeyDown={event => {
-    if (event.key !== 'Escape' || !menu.current?.open) return
-    event.stopPropagation()
-    menu.current.querySelector('summary')?.focus()
-    close()
-  }}>
-    {href && <a href={href} aria-current={active === 'location' ? active : undefined} data-nav-current={active === 'page' || undefined}
-      onClick={() => { close(); follow?.() }}>{label}</a>}
-    <details ref={menu} className="about-nav-toggle" data-active={active ? true : undefined}>
-      <summary aria-label={toggleLabel} aria-current={href ? undefined : active} onClick={event => {
-        if (!openedByHover.current) return
-        openedByHover.current = false
-        event.preventDefault()
-      }}>{!href && label}<ChevronDown size={15} aria-hidden="true" /></summary>
-      <div className="about-menu" onClick={event => {
-        if (!(event.target instanceof Element) || !event.target.closest('a')) return
-        close()
-        follow?.()
-      }}>{children}</div>
-    </details>
-  </div>
-}
-
-function Header({ locale, page, languageHref, t }: { locale: Locale; page: PortfolioPage; languageHref: string; t: Copy }) {
-  const [open, setOpen] = useState(false)
-  const [active, setActive] = useState('home')
-  const toggle = useRef<HTMLButtonElement>(null)
-  const nav = useRef<HTMLElement>(null)
-  const header = useRef<HTMLElement>(null)
-  const home = portfolioHref('home', locale)
-  const onHome = page === 'home'
-  const aboutHref = homeSectionHref(locale, 'about', onHome)
-  const featuredHref = homeSectionHref(locale, 'portfolio', onHome)
-  const skillsHref = homeSectionHref(locale, 'skills', onHome)
-  const catalogActive = page === 'projects' || page === 'project' || page === 'project-technical'
-  const featuredActive = onHome && active === 'portfolio'
-  const skillsActive = onHome && active === 'skills'
-  const skillsPage = page === 'skills' || page === 'skills-soft'
-  usePortfolioMotion(header, onHome ? setActive : undefined, page === 'journey')
-  useMotionMarker(nav, `${active}:${open}`, ':scope > a[aria-current], .about-nav-toggle > summary[aria-current], .header-dropdown > a:is([aria-current], [data-nav-current])')
-
-  useEffect(() => {
-    if (!open) return
-    nav.current?.querySelector('a')?.focus()
-    const closeOutside = (event: PointerEvent) => {
-      if (event.target instanceof Node && !header.current?.contains(event.target)) setOpen(false)
-    }
-    document.addEventListener('pointerdown', closeOutside)
-    return () => document.removeEventListener('pointerdown', closeOutside)
-  }, [open])
-
-  function follow() {
-    setOpen(false)
-  }
-
-  return (
-    <header ref={header} className="site-header" onBlur={(event) => {
-      // A touch may blur the focused link before WebKit activates the new one.
-      if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setOpen(false)
-    }} onKeyDown={(event) => {
-      if (event.key === 'Escape' && open) {
-        setOpen(false)
-        toggle.current?.focus()
-      }
-    }}>
-      <div className="wrap header-inner">
-        <a href={onHome ? homeSectionHref(locale, 'home', true) : home} className="wordmark" onClick={follow}><Wordmark /></a>
-        <nav ref={nav} id="main-nav" className="main-nav" aria-label={t.navigation} data-open={open}>
-          {homeNav.map(id => {
-            if (id === 'about') return <HeaderDropdown key={id} label={t.nav[id]} follow={follow}
-              active={page === 'journey' ? 'page' : page === 'home' && active === id ? 'location' : undefined}>
-              <a href={aboutHref}>{t.aboutTitle}</a>
-              <a href={portfolioHref('journey', locale)} aria-current={page === 'journey' ? 'page' : undefined}>{journeyInfo.label[locale]}</a>
-            </HeaderDropdown>
-            if (id === 'portfolio') return <HeaderDropdown key={id} label={t.nav[id]} href={featuredHref}
-              toggleLabel={local('Opções de projetos', 'Project options')[locale]} follow={follow}
-              active={featuredActive ? 'location' : catalogActive ? 'page' : undefined}>
-              <a href={featuredHref} aria-current={featuredActive ? 'location' : undefined}>{t.nav[id]}</a>
-              <a href={portfolioHref('projects', locale)} aria-current={catalogActive ? 'page' : undefined}>{local('Portfólio', 'Portfolio')[locale]}</a>
-            </HeaderDropdown>
-            if (id === 'skills') return <HeaderDropdown key={id} label={t.nav[id]} href={skillsHref}
-              toggleLabel={local('Opções de habilidades', 'Skill options')[locale]} follow={follow}
-              active={skillsActive ? 'location' : skillsPage ? 'page' : undefined}>
-              <a href={skillsHref} aria-current={skillsActive ? 'location' : undefined}>{local('Visão geral', 'Overview')[locale]}</a>
-              <a href={portfolioHref('skills', locale)} aria-current={page === 'skills' ? 'page' : undefined}>Hard Skills</a>
-              <a href={portfolioHref('skills-soft', locale)} aria-current={page === 'skills-soft' ? 'page' : undefined}>Soft Skills</a>
-            </HeaderDropdown>
-            return <a href={homeSectionHref(locale, id, onHome)} key={id}
-              aria-current={onHome && active === id ? 'location' : undefined} onClick={follow}>{t.nav[id]}</a>
-          })}
-          <a href={portfolioHref('services', locale)} aria-current={page === 'services' || page === 'service' ? 'page' : page === 'home' && active === 'featured-services' ? 'location' : undefined} onClick={follow}>{t.nav.services}</a>
-          <a href={portfolioHref('contact', locale)} aria-current={page === 'contact' ? 'page' : undefined} onClick={follow}>{t.nav.contact}</a>
-        </nav>
-        <div className="header-actions">
-          <ThemeSwitcher labels={t.theme} />
-          <a className="language icon-button" href={languageHref} hrefLang={locale === 'pt' ? 'en' : 'pt-BR'} aria-label={t.language}>
-            <Globe2 size={16} /><span>{locale === 'pt' ? 'EN' : 'PT'}</span>
-          </a>
-          <a className="button button-primary header-contact" href={links.resume} download><Download size={16} />{t.download}</a>
-          <button type="button" ref={toggle} className="icon-button menu-toggle" aria-expanded={open} aria-controls="main-nav" aria-label={open ? t.closeMenu : t.openMenu} onClick={() => setOpen(current => !current)}>
-            {open ? <X size={22} /> : <Menu size={22} />}
-          </button>
-          <PortfolioMascotLauncher locale={locale} docked />
-        </div>
-      </div>
-      <span className="scroll-progress" aria-hidden="true" />
-    </header>
-  )
 }
 
 function Hero({ locale, t }: { locale: Locale; t: Copy }) {
@@ -334,10 +157,8 @@ function About({ locale, t, long = false }: { locale: Locale; t: Copy; long?: bo
   )
 }
 
-const emptyFilters = { search: '', category: '', technology: '', status: '', kind: '', sort: 'relevance', group: '' }
-
 function ProjectCatalog({ locale, t }: { locale: Locale; t: Copy }) {
-  const [filters, setFilters] = useState(emptyFilters)
+  const [filters, setFilters] = useState(emptyProjectFilters)
   const [opening, setOpening] = useState<ProjectOpening>()
   const filterKey = 'portfolio-project-filters-' + locale
   useEffect(() => {
@@ -345,7 +166,7 @@ function ProjectCatalog({ locale, t }: { locale: Locale; t: Copy }) {
     const read = requestAnimationFrame(() => {
       try {
         const saved = sessionStorage.getItem(filterKey)
-        if (saved) setFilters({ ...emptyFilters, ...JSON.parse(saved) })
+        if (saved) setFilters(readProjectFilters(saved))
         const positionKey = 'portfolio-project-position-' + locale
         const position = sessionStorage.getItem(positionKey)
         if (position !== null) {
@@ -356,7 +177,7 @@ function ProjectCatalog({ locale, t }: { locale: Locale; t: Copy }) {
     })
     return () => { cancelAnimationFrame(read); cancelAnimationFrame(restore) }
   }, [filterKey, locale])
-  function updateFilters(next: typeof emptyFilters, animate = true) {
+  function updateFilters(next: typeof emptyProjectFilters, animate = true) {
     try { sessionStorage.setItem(filterKey, JSON.stringify(next)) } catch { /* Keep filters in this page. */ }
     if (animate) transitionResults(() => setFilters(next))
     else setFilters(next)
@@ -390,7 +211,7 @@ function ProjectCatalog({ locale, t }: { locale: Locale; t: Copy }) {
         <p>{local('Explore os projetos, experiências e soluções digitais que representam minha evolução como desenvolvedor e minha forma de transformar conhecimento em aplicações reais.', 'Explore the projects, experiences, and digital solutions that reflect my growth as a developer and how I turn what I learn into real applications.')[locale]}</p>
       </div>
       <div className="showcase-hero-art" aria-hidden="true" data-scroll-depth>
-        <img src={portrait.src} srcSet={portrait.srcSet} sizes="352px" width={portrait.width} height={portrait.height} alt="" />
+        <img src={portrait.src} srcSet={portrait.srcSet} sizes="352px" width={portrait.width} height={portrait.height} alt="" loading="lazy" decoding="async" />
         <CodeXml size={29} />
       </div>
     </div>
@@ -411,7 +232,7 @@ function ProjectCatalog({ locale, t }: { locale: Locale; t: Copy }) {
           <label>{local('Tecnologia', 'Technology')[locale]}<select value={filters.technology} onChange={(event) => updateFilters({ ...filters, technology: event.target.value })}><option value="">{t.allProjects}</option>{tools.map((tool) => <option key={tool}>{tool}</option>)}</select></label>
           <label>Status<select value={filters.status} onChange={(event) => updateFilters({ ...filters, status: event.target.value })}><option value="">{t.allProjects}</option>{Object.entries(projectStages).filter(([key]) => projects.some((item) => item.stage === key)).map(([key, value]) => <option key={key} value={key}>{value[locale]}</option>)}</select></label>
           <label>{local('Tipo', 'Type')[locale]}<select value={filters.kind} onChange={(event) => updateFilters({ ...filters, kind: event.target.value })}><option value="">{t.allProjects}</option>{Object.entries(projectKinds).filter(([key]) => projects.some((item) => item.kind === key)).map(([key, value]) => <option key={key} value={key}>{value[locale]}</option>)}</select></label>
-          <button className="button" type="button" onClick={() => updateFilters(emptyFilters)}>{local('Limpar filtros', 'Clear filters')[locale]}</button>
+          <button className="button" type="button" onClick={() => updateFilters(emptyProjectFilters)}>{local('Limpar filtros', 'Clear filters')[locale]}</button>
         </div>
       </details>
     </form>
@@ -574,10 +395,16 @@ function localizedErrorHref(address: URL, locale: Locale) {
   return target.href
 }
 
-export function App({ locale, page: initialPage, slug }: { locale: Locale; page: PortfolioPage; slug?: string }) {
+export function App({ locale, page: initialPage, slug, screens }: {
+  locale: Locale; page: PortfolioPage; slug?: string; screens: RouteScreens
+}) {
+  const { journey, services: store, skills, contact } = screens
   const [page, setPage] = useState(initialPage)
   const [contactSelection, setContactSelection] = useState<ContactContext>()
-  const href = useSyncExternalStore(subscribeToAddress, () => page === 'contact' || page === 'not-found' ? location.href : '', () => '')
+  const href = useSyncExternalStore(subscribeToAddress, () => {
+    if (page === 'not-found' || (page === 'contact' && (location.search || location.hash))) return location.href
+    return ''
+  }, () => '')
   const projectPage = initialPage === 'project' || initialPage === 'project-technical'
   const skillsPage = initialPage === 'skills' || initialPage === 'skills-soft'
   useHomeNavigation(page === 'home')
@@ -605,8 +432,6 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
   }
 
   const t = copy[locale]
-  const home = portfolioHref('home', locale)
-  const servicesPage = portfolioHref('services', locale)
   const otherLocale = locale === 'pt' ? 'en' : 'pt'
   const address = href ? new URL(href) : undefined
   const languageHref = page === 'contact' ? localizedContactHref(otherLocale, address, contactSelection)
@@ -615,10 +440,10 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
   const mainHref = page === 'home' ? '#main' : page === 'not-found' && address ? new URL('#main', address).href
     : `${portfolioHref(page, locale, slug)}#main`
   return (
-    <div className={`site site-${page}`}>
+    <div className={`site site-${page}`} ref={startupCommitRef}>
       {page !== 'services' && <LoadingScreen locale={locale} />}
       <a className="skip-link" href={mainHref}>{t.skip}</a>
-      <Header locale={locale} page={page} languageHref={languageHref} t={t} />
+      <Header locale={locale} page={page} languageHref={languageHref} t={t} journeyProgress={journey?.createJourneyProgress} />
       <main id="main" tabIndex={-1}>
         {page === 'home' ? <>
           <div className="first-screen">
@@ -632,36 +457,16 @@ export function App({ locale, page: initialPage, slug }: { locale: Locale; page:
           <FeaturedServices locale={locale} />
           <Indicators locale={locale} />
           <HomeContact locale={locale} t={t} />
-        </> : page === 'services' ? <ServicesStore locale={locale} t={t} /> :
-          page === 'journey' ? <Journey locale={locale} /> :
+        </> : store ? <store.ServicesStore locale={locale} t={t} /> :
+          journey ? <journey.Journey locale={locale} /> :
           page === 'about' ? <><About locale={locale} t={t} long /><Skills locale={locale} /></> :
           page === 'projects' ? <ProjectCatalog locale={locale} t={t} /> :
           page === 'project' || page === 'project-technical' ? <ProjectDetail locale={locale} t={t} slug={slug} technical={page === 'project-technical'} onPerspectiveChange={(technical, href) => changePerspective(technical ? 'project-technical' : 'project', href)} /> :
-          page === 'skills' || page === 'skills-soft' ? <SkillsPage locale={locale} t={t} view={page} onViewChange={changePerspective} /> :
+          skills && (page === 'skills' || page === 'skills-soft') ? <skills.SkillsPage locale={locale} t={t} view={page} onViewChange={changePerspective} /> :
           page === 'service' ? <ServiceDetail locale={locale} t={t} slug={slug} /> :
-          page === 'contact' ? <ContactPage t={t} locale={locale} onContextChange={setContactSelection} /> : <NotFound locale={locale} />}
+          contact ? <contact.ContactPage t={t} locale={locale} onContextChange={setContactSelection} /> : <NotFound locale={locale} />}
       </main>
-      <footer className="site-footer" data-ambient data-scroll-reveal="footer">
-        <div className="wrap footer-inner">
-          <div className="footer-brand"><a className="wordmark" href={page === 'home' ? '#home' : home}><Wordmark /></a><p>{homeText.role[locale]}</p></div>
-          <nav aria-label={t.footerNavigation}>
-            <a href={home}>{t.nav.home}</a>
-            <a href={portfolioHref('about', locale)}>{t.nav.about}</a>
-            <a href={portfolioHref('projects', locale)}>{t.nav.portfolio}</a>
-            <a href={homeSectionHref(locale, 'skills', page === 'home')}>{t.nav.skills}</a>
-            <a href={servicesPage}>{t.nav.services}</a>
-            <a href={`${servicesPage}#faq`}>{t.nav.faq}</a>
-            <a href={portfolioHref('contact', locale)}>{t.nav.contact}</a>
-          </nav>
-          <SocialLinks t={t} />
-        </div>
-        <div className="wrap footer-bottom">
-          <span>© {new Date().getUTCFullYear()} {name}. {homeText.rights[locale]}</span>
-          <span>{homeText.footerNote[locale]}</span>
-          <ThemeSystemReset label={t.theme.reset} />
-          <a className="icon-button" href={mainHref} aria-label={homeText.top[locale]}><ArrowUp size={18} /></a>
-        </div>
-      </footer>
+      <Footer page={page} locale={locale} t={t} mainHref={mainHref} />
       <PortfolioMascot locale={locale} />
     </div>
   )

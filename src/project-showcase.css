@@ -263,7 +263,7 @@
   color: #fff;
 }
 .liquid-glass-button:is(:hover,:focus-visible) { --glass-button-glow: .8; }
-.liquid-glass-button:focus-visible { outline: 2px solid var(--glass-focus); outline-offset: 3px; }
+.liquid-glass-button:focus-visible { outline: var(--focus-ring-width) solid var(--glass-focus); outline-offset: 3px; }
 .liquid-glass-button:active { --glass-button-glow: .32; }
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
   .liquid-glass-button::before { transition: box-shadow 250ms var(--ease); }

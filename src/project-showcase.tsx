@@ -40,12 +40,14 @@ export function GlassFlipCard({ title, locale, frontLabel, className, style, slu
 }) {
   const [flipped, setFlipped] = useState(false)
   const timer = useRef<number | undefined>(undefined)
+  const flippedByHover = useRef(false)
   const faceControl = useRef<HTMLButtonElement>(null)
   const restoreControlFocus = useRef(false)
   const filterId = useId()
   const cancelHover = () => window.clearTimeout(timer.current)
   const toggle = (moveFocus: boolean) => {
     cancelHover()
+    flippedByHover.current = false
     restoreControlFocus.current = moveFocus
     setFlipped(value => !value)
   }
@@ -91,15 +93,22 @@ export function GlassFlipCard({ title, locale, frontLabel, className, style, slu
     onPointerMove={illuminate}
     onPointerEnter={event => {
       const card = event.currentTarget
-      if (card.hasAttribute('data-project-origin') || event.target instanceof Element && event.target.closest(controls)) return
+      if (flipped || card.hasAttribute('data-project-origin') || event.target instanceof Element && event.target.closest(controls)) return
       if (event.pointerType !== 'mouse' || matchMedia('(prefers-reduced-motion: reduce)').matches) return
       timer.current = window.setTimeout(() => {
-        if (!card.querySelector('.showcase-actions:hover, .showcase-flip:hover, :focus-visible')) setFlipped(true)
+        if (!card.querySelector('.showcase-actions:hover, .showcase-flip:hover, :focus-visible')) {
+          flippedByHover.current = true
+          setFlipped(true)
+        }
       }, hoverDelay)
     }}
     onPointerLeave={event => {
       cancelHover()
-      if (event.pointerType === 'mouse' && !event.currentTarget.hasAttribute('data-project-origin') && !event.currentTarget.querySelector(':focus-visible')) setFlipped(false)
+      if (flippedByHover.current && event.pointerType === 'mouse' &&
+        !event.currentTarget.hasAttribute('data-project-origin') && !event.currentTarget.querySelector(':focus-visible')) {
+        flippedByHover.current = false
+        setFlipped(false)
+      }
     }}
     onFocusCapture={cancelHover} onClickCapture={cancelHover}
     onPointerOver={event => {

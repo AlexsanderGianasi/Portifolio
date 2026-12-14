@@ -3,8 +3,8 @@ import { mkdir, readdir, writeFile } from 'node:fs/promises'
 import { chromium } from '@playwright/test'
 
 const [phase, task] = process.argv.slice(2)
-if (!['before', 'after'].includes(phase) || !['matrix', 'sweep', 'diagnostics'].includes(task)) {
-  throw new Error('Uso: node measure.mjs <before|after> <matrix|sweep|diagnostics>')
+if (!['before', 'after'].includes(phase) || !['matrix', 'sweep', 'diagnostics', 'scroll'].includes(task)) {
+  throw new Error('Uso: node measure.mjs <before|after> <matrix|sweep|diagnostics|scroll>')
 }
 const base = process.env.RESPONSIVE_PREVIEW ?? 'http://127.0.0.1:4594'
 const root = 'docs/audits/portfolio-11-2'
@@ -195,13 +195,19 @@ async function diagnostics() {
     const recordings = root + '/evidence/recordings'
     await mkdir(recordings, { recursive: true })
     await video.saveAs(recordings + '/mascote.webm')
-    context = await setup('dark')
-    page = await context.newPage()
-  }
+  } else await context.close()
+  await scrollCollisions()
+}
+
+async function scrollCollisions() {
+  const context = await setup('dark')
+  const page = await context.newPage()
   const scroll = []
   for (const [width, height, theme] of [[360,640,'dark'], [390,844,'light'], [820,1180,'dark'], [1024,768,'light'], [1440,900,'dark']]) {
+    await page.setViewportSize({ width, height })
+    await page.emulateMedia({ colorScheme: theme })
     for (const path of focusRoutes) {
-      await at(path, width, height, theme)
+      await go(page, path)
       for (const step of [0, .6, 1.3, 2, 3, 5, 99]) {
         await page.evaluate(({step,height}) => window.scrollTo({ top: Math.round(step * height), behavior: 'instant' }), {step,height})
         scroll.push({ path, width, height, step, ...await page.evaluate(measure) })
@@ -213,6 +219,7 @@ async function diagnostics() {
 }
 try {
   if (task === 'diagnostics') await diagnostics()
+  if (task === 'scroll') await scrollCollisions()
   if (task === 'matrix') await batches([
     ...routes.map((path,i) => ({ path, theme: i % 2 ? 'light' : 'dark', sizes: dimensions, kind: 'matrix' })),
     ...main.map(path => ({ path, theme: 'dark', sizes: [[1280,900],[1024,720],[853,600],[640,450],[320,225]], kind: 'reflow' })),

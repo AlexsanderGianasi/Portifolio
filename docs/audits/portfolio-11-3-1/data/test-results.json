@@ -1,0 +1,58 @@
+{
+  "expectedGlobal": 79,
+  "commands": {
+    "lint": {
+      "exitCode": 0,
+      "durationMs": 11252
+    },
+    "typecheck": {
+      "exitCode": 0,
+      "durationMs": 7182
+    },
+    "unit": {
+      "exitCode": 0,
+      "durationMs": 436
+    },
+    "projects": {
+      "exitCode": 0,
+      "durationMs": 10717
+    },
+    "e2e": {
+      "exitCode": 0,
+      "durationMs": 165989
+    },
+    "cross-browser": {
+      "exitCode": 0,
+      "durationMs": 116030
+    }
+  },
+  "unit": {
+    "passed": 2,
+    "failed": 0
+  },
+  "projects": {
+    "passed": 4,
+    "failed": 0
+  },
+  "build": {
+    "log": "build-after.txt",
+    "completedClientAndPrerender": true
+  },
+  "endToEnd": {
+    "startTime": "2026-12-13T17:02:14.187Z",
+    "duration": 164654.45,
+    "expected": 79,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "crossBrowser": {
+    "startTime": "2026-12-13T17:05:00.040Z",
+    "duration": 114837.734,
+    "expected": 33,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "uploadsMatch": true
+}

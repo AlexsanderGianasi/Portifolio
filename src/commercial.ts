@@ -10,6 +10,10 @@ export const whatsapp = (message: string) => `${links.whatsapp}?text=${encodeURI
 
 type Localized = Record<Locale, string>
 
+type ServicePricing =
+  | { price: number; monthly?: boolean; quoteOnly?: false }
+  | { price?: never; monthly?: never; quoteOnly?: boolean }
+
 export type Service = {
   slug: string
   category: keyof typeof serviceCategories
@@ -19,10 +23,7 @@ export type Service = {
   benefit: Localized
   deliverables?: readonly Localized[]
   audience?: Localized
-  price?: number
-  monthly?: boolean
-  quoteOnly?: boolean
-}
+} & ServicePricing
 
 export const services: readonly Service[] = [
   { slug: 'landing-pages', category: 'websites' as const, icon: LayoutTemplate, title: local('Landing Pages', 'Landing Pages'), price: 597, description: local('Uma página para apresentar uma oferta e receber contatos.', 'A focused page to present an offer and receive inquiries.'), benefit: local('Guiar visitantes até o orçamento ou a inscrição.', 'Guide visitors to a quote or signup.'), deliverables: [local('Apresentação da oferta', 'Offer presentation'), local('Canal para receber contatos', 'An inquiry channel')] },

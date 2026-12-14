@@ -77,6 +77,7 @@ export default defineConfig(({ mode, command }) => {
       },
       resolveId(id) {
         if (!review && id === './project-drafts.ts') return draftModule
+        return undefined
       },
       load(id) {
         if (id === draftModule) return 'export const projectDrafts = []'
@@ -86,6 +87,7 @@ export default defineConfig(({ mode, command }) => {
           try { real = normalizePath(realpathSync(path)) } catch { /* virtual modules have no file path */ }
         }
         if (privateImportPath.test(path) || privateImportPath.test(real)) this.error('O material privado de importação não pode fazer parte do site.')
+        return undefined
       },
       configurePreviewServer(server) {
         return () => {
@@ -200,6 +202,7 @@ export default defineConfig(({ mode, command }) => {
       },
     }],
     build: {
+      manifest: true,
       rolldownOptions: {
         input: {
           ...Object.fromEntries(mainPages.map(({ page, locale, path }) => [`${page}-${locale}`, path])),

@@ -1,0 +1,870 @@
+{
+  "before": [
+    {
+      "route": "journey",
+      "variant": "normal",
+      "draws": 122,
+      "elapsedMs": 1607.8999999994412,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 1,
+      "taskMs": 7154.978,
+      "scriptMs": 1193.915,
+      "groups": {
+        "RunTask": {
+          "count": 15315,
+          "totalMs": 22086.35200000002
+        },
+        "ParseHTML": {
+          "count": 9,
+          "totalMs": 94.62500000000003
+        },
+        "UpdateLayoutTree": {
+          "count": 180,
+          "totalMs": 2195.503999999999
+        },
+        "Layout": {
+          "count": 21,
+          "totalMs": 1129.0360000000003
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 28.575
+        },
+        "Paint": {
+          "count": 157,
+          "totalMs": 203.2880000000001
+        },
+        "FunctionCall": {
+          "count": 415,
+          "totalMs": 1285.165000000001
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 39.215
+        },
+        "FireAnimationFrame": {
+          "count": 285,
+          "totalMs": 383.88899999999995
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "without-webgl",
+      "draws": 0,
+      "elapsedMs": 1604.699999999255,
+      "callbackIntervalP95Ms": 13.400000000000091,
+      "intervalsAbove25ms": 0,
+      "taskMs": 5482.131,
+      "scriptMs": 743.0120000000001,
+      "groups": {
+        "RunTask": {
+          "count": 14699,
+          "totalMs": 14143.272000000032
+        },
+        "ParseHTML": {
+          "count": 8,
+          "totalMs": 74.41400000000002
+        },
+        "UpdateLayoutTree": {
+          "count": 181,
+          "totalMs": 2217.9120000000003
+        },
+        "Layout": {
+          "count": 20,
+          "totalMs": 969.2279999999998
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 20.683
+        },
+        "Paint": {
+          "count": 166,
+          "totalMs": 193.6210000000001
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 30.976
+        },
+        "FunctionCall": {
+          "count": 264,
+          "totalMs": 828.8410000000002
+        },
+        "FireAnimationFrame": {
+          "count": 142,
+          "totalMs": 237.64000000000007
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "without-filters",
+      "draws": 121,
+      "elapsedMs": 1616.9000000003725,
+      "callbackIntervalP95Ms": 13.5,
+      "intervalsAbove25ms": 2,
+      "taskMs": 6015.871,
+      "scriptMs": 847.569,
+      "groups": {
+        "RunTask": {
+          "count": 16653,
+          "totalMs": 15008.644999999999
+        },
+        "ParseHTML": {
+          "count": 8,
+          "totalMs": 73.52800000000002
+        },
+        "UpdateLayoutTree": {
+          "count": 188,
+          "totalMs": 2296.351000000001
+        },
+        "Layout": {
+          "count": 22,
+          "totalMs": 979.548
+        },
+        "EvaluateScript": {
+          "count": 3,
+          "totalMs": 81.668
+        },
+        "Paint": {
+          "count": 201,
+          "totalMs": 200.33200000000002
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 30.945999999999998
+        },
+        "FunctionCall": {
+          "count": 413,
+          "totalMs": 951.8940000000003
+        },
+        "FireAnimationFrame": {
+          "count": 289,
+          "totalMs": 368.82599999999996
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "reduced",
+      "draws": 0,
+      "elapsedMs": 1613.5999999996275,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 0,
+      "taskMs": 2544.497,
+      "scriptMs": 659.784,
+      "groups": {
+        "RunTask": {
+          "count": 7358,
+          "totalMs": 7462.659000000067
+        },
+        "ParseHTML": {
+          "count": 9,
+          "totalMs": 74.89
+        },
+        "UpdateLayoutTree": {
+          "count": 19,
+          "totalMs": 264.124
+        },
+        "Layout": {
+          "count": 13,
+          "totalMs": 826.9519999999999
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 27.927999999999997
+        },
+        "Paint": {
+          "count": 21,
+          "totalMs": 63.58800000000001
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 37.486999999999995
+        },
+        "FunctionCall": {
+          "count": 188,
+          "totalMs": 480.7219999999998
+        },
+        "FireAnimationFrame": {
+          "count": 128,
+          "totalMs": 120.15400000000001
+        }
+      }
+    },
+    {
+      "route": "services",
+      "variant": "normal",
+      "draws": 0,
+      "elapsedMs": 1606.0999999996275,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 0,
+      "taskMs": 4537.311,
+      "scriptMs": 678.1279999999999,
+      "groups": {
+        "RunTask": {
+          "count": 9783,
+          "totalMs": 14283.84100000016
+        },
+        "ParseHTML": {
+          "count": 12,
+          "totalMs": 107.15700000000001
+        },
+        "UpdateLayoutTree": {
+          "count": 157,
+          "totalMs": 642.6659999999995
+        },
+        "Layout": {
+          "count": 21,
+          "totalMs": 1378.98
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 27.618
+        },
+        "Paint": {
+          "count": 187,
+          "totalMs": 713.5179999999996
+        },
+        "Decode Image": {
+          "count": 1,
+          "totalMs": 23.923
+        },
+        "FunctionCall": {
+          "count": 331,
+          "totalMs": 705.1190000000005
+        },
+        "FireAnimationFrame": {
+          "count": 135,
+          "totalMs": 214.03799999999998
+        }
+      }
+    },
+    {
+      "route": "services",
+      "variant": "without-filters",
+      "draws": 0,
+      "elapsedMs": 1609.3999999994412,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 2,
+      "taskMs": 5441.674,
+      "scriptMs": 702.3660000000001,
+      "groups": {
+        "RunTask": {
+          "count": 12745,
+          "totalMs": 14367.009000000206
+        },
+        "ParseHTML": {
+          "count": 11,
+          "totalMs": 110.1
+        },
+        "UpdateLayoutTree": {
+          "count": 232,
+          "totalMs": 953.0959999999997
+        },
+        "Layout": {
+          "count": 25,
+          "totalMs": 1401.4649999999997
+        },
+        "EvaluateScript": {
+          "count": 3,
+          "totalMs": 77.57400000000001
+        },
+        "Paint": {
+          "count": 272,
+          "totalMs": 833.2149999999997
+        },
+        "Decode Image": {
+          "count": 1,
+          "totalMs": 23.351
+        },
+        "FunctionCall": {
+          "count": 361,
+          "totalMs": 788.7149999999999
+        },
+        "FireAnimationFrame": {
+          "count": 143,
+          "totalMs": 296.464
+        }
+      }
+    },
+    {
+      "route": "home",
+      "variant": "normal",
+      "draws": 0,
+      "elapsedMs": 1608.0999999996275,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 0,
+      "taskMs": 5360.652,
+      "scriptMs": 658.5600000000001,
+      "groups": {
+        "RunTask": {
+          "count": 15511,
+          "totalMs": 14646.466999999973
+        },
+        "ParseHTML": {
+          "count": 26,
+          "totalMs": 103.747
+        },
+        "UpdateLayoutTree": {
+          "count": 249,
+          "totalMs": 860.2860000000003
+        },
+        "Layout": {
+          "count": 57,
+          "totalMs": 1088.5469999999998
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 22.948
+        },
+        "Paint": {
+          "count": 118,
+          "totalMs": 291.82200000000006
+        },
+        "Decode Image": {
+          "count": 4,
+          "totalMs": 42.367
+        },
+        "FunctionCall": {
+          "count": 397,
+          "totalMs": 504.86499999999967
+        },
+        "FireAnimationFrame": {
+          "count": 135,
+          "totalMs": 160.67599999999993
+        }
+      }
+    },
+    {
+      "route": "home",
+      "variant": "without-ambient",
+      "draws": 0,
+      "elapsedMs": 1607.3999999994412,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 1,
+      "taskMs": 4800.964,
+      "scriptMs": 665.6999999999999,
+      "groups": {
+        "RunTask": {
+          "count": 16220,
+          "totalMs": 13652.098000000133
+        },
+        "ParseHTML": {
+          "count": 25,
+          "totalMs": 98.59599999999999
+        },
+        "UpdateLayoutTree": {
+          "count": 198,
+          "totalMs": 781.6050000000001
+        },
+        "Layout": {
+          "count": 56,
+          "totalMs": 1137.2789999999995
+        },
+        "EvaluateScript": {
+          "count": 3,
+          "totalMs": 82.314
+        },
+        "Paint": {
+          "count": 129,
+          "totalMs": 299.1280000000001
+        },
+        "Decode Image": {
+          "count": 4,
+          "totalMs": 56.868
+        },
+        "FunctionCall": {
+          "count": 401,
+          "totalMs": 501.2579999999999
+        },
+        "FireAnimationFrame": {
+          "count": 133,
+          "totalMs": 154.00199999999995
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "coarse",
+      "draws": 122,
+      "elapsedMs": 1604.1000000005588,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 0,
+      "taskMs": 4594.4529999999995,
+      "scriptMs": 1112.238,
+      "groups": {
+        "RunTask": {
+          "count": 11095,
+          "totalMs": 14977.190000000108
+        },
+        "ParseHTML": {
+          "count": 8,
+          "totalMs": 81.35499999999999
+        },
+        "UpdateLayoutTree": {
+          "count": 144,
+          "totalMs": 571.4449999999999
+        },
+        "Layout": {
+          "count": 18,
+          "totalMs": 1023.196
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 26.863
+        },
+        "Paint": {
+          "count": 67,
+          "totalMs": 105.827
+        },
+        "FunctionCall": {
+          "count": 355,
+          "totalMs": 1150.5020000000004
+        },
+        "Decode Image": {
+          "count": 1,
+          "totalMs": 19.168
+        },
+        "FireAnimationFrame": {
+          "count": 250,
+          "totalMs": 243.16899999999998
+        }
+      }
+    }
+  ],
+  "after": [
+    {
+      "route": "journey",
+      "variant": "normal",
+      "draws": 91,
+      "elapsedMs": 1611.2999999998137,
+      "callbackIntervalP95Ms": 13.5,
+      "intervalsAbove25ms": 3,
+      "taskMs": 6290.272,
+      "scriptMs": 927.179,
+      "groups": {
+        "RunTask": {
+          "count": 14170,
+          "totalMs": 19595.706999999922
+        },
+        "ParseHTML": {
+          "count": 9,
+          "totalMs": 82.01399999999998
+        },
+        "UpdateLayoutTree": {
+          "count": 156,
+          "totalMs": 2238.919
+        },
+        "Layout": {
+          "count": 20,
+          "totalMs": 1152.1829999999998
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 24.523
+        },
+        "Paint": {
+          "count": 161,
+          "totalMs": 177.27700000000002
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 31.258000000000003
+        },
+        "FunctionCall": {
+          "count": 338,
+          "totalMs": 1030.832
+        },
+        "FireAnimationFrame": {
+          "count": 231,
+          "totalMs": 308.5130000000001
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "without-webgl",
+      "draws": 0,
+      "elapsedMs": 1610.2000000001863,
+      "callbackIntervalP95Ms": 13.400000000000091,
+      "intervalsAbove25ms": 0,
+      "taskMs": 5449.96,
+      "scriptMs": 717.842,
+      "groups": {
+        "RunTask": {
+          "count": 14683,
+          "totalMs": 14121.589000000113
+        },
+        "ParseHTML": {
+          "count": 8,
+          "totalMs": 72.527
+        },
+        "UpdateLayoutTree": {
+          "count": 183,
+          "totalMs": 2181.482000000001
+        },
+        "Layout": {
+          "count": 20,
+          "totalMs": 935.4349999999998
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 18.322
+        },
+        "Paint": {
+          "count": 168,
+          "totalMs": 189.115
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 36.277
+        },
+        "FunctionCall": {
+          "count": 220,
+          "totalMs": 809.0020000000001
+        },
+        "FireAnimationFrame": {
+          "count": 142,
+          "totalMs": 226.64799999999994
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "without-filters",
+      "draws": 122,
+      "elapsedMs": 1611.7999999998137,
+      "callbackIntervalP95Ms": 13.400000000000091,
+      "intervalsAbove25ms": 0,
+      "taskMs": 6007.926,
+      "scriptMs": 817.535,
+      "groups": {
+        "RunTask": {
+          "count": 16962,
+          "totalMs": 15023.522999999948
+        },
+        "ParseHTML": {
+          "count": 9,
+          "totalMs": 81.10300000000001
+        },
+        "UpdateLayoutTree": {
+          "count": 190,
+          "totalMs": 2295.7580000000003
+        },
+        "Layout": {
+          "count": 22,
+          "totalMs": 933.1749999999998
+        },
+        "EvaluateScript": {
+          "count": 3,
+          "totalMs": 88.753
+        },
+        "Paint": {
+          "count": 195,
+          "totalMs": 205.54900000000006
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 38.733
+        },
+        "FunctionCall": {
+          "count": 371,
+          "totalMs": 977.218
+        },
+        "FireAnimationFrame": {
+          "count": 289,
+          "totalMs": 431.4860000000001
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "reduced",
+      "draws": 0,
+      "elapsedMs": 1612.2999999998137,
+      "callbackIntervalP95Ms": 13.400000000000091,
+      "intervalsAbove25ms": 0,
+      "taskMs": 2416.455,
+      "scriptMs": 540.288,
+      "groups": {
+        "RunTask": {
+          "count": 7246,
+          "totalMs": 7219.281000000043
+        },
+        "ParseHTML": {
+          "count": 8,
+          "totalMs": 78.884
+        },
+        "UpdateLayoutTree": {
+          "count": 16,
+          "totalMs": 254.39600000000002
+        },
+        "Layout": {
+          "count": 11,
+          "totalMs": 818.6370000000001
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 22.061
+        },
+        "Paint": {
+          "count": 16,
+          "totalMs": 62.71400000000001
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 32.771
+        },
+        "FunctionCall": {
+          "count": 144,
+          "totalMs": 375.8340000000002
+        },
+        "FireAnimationFrame": {
+          "count": 125,
+          "totalMs": 102.78500000000005
+        }
+      }
+    },
+    {
+      "route": "services",
+      "variant": "normal",
+      "draws": 0,
+      "elapsedMs": 1612,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 0,
+      "taskMs": 4832.262,
+      "scriptMs": 635.6469999999999,
+      "groups": {
+        "RunTask": {
+          "count": 10544,
+          "totalMs": 15705.241000000156
+        },
+        "ParseHTML": {
+          "count": 11,
+          "totalMs": 110.76299999999999
+        },
+        "UpdateLayoutTree": {
+          "count": 176,
+          "totalMs": 708.3479999999996
+        },
+        "Layout": {
+          "count": 19,
+          "totalMs": 1398.263
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 23.67
+        },
+        "Paint": {
+          "count": 214,
+          "totalMs": 936.8360000000002
+        },
+        "Decode Image": {
+          "count": 1,
+          "totalMs": 13.286
+        },
+        "FunctionCall": {
+          "count": 190,
+          "totalMs": 676.3490000000004
+        },
+        "FireAnimationFrame": {
+          "count": 135,
+          "totalMs": 206.93300000000002
+        }
+      }
+    },
+    {
+      "route": "services",
+      "variant": "without-filters",
+      "draws": 0,
+      "elapsedMs": 1609.7000000001863,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 1,
+      "taskMs": 5471.967000000001,
+      "scriptMs": 638.638,
+      "groups": {
+        "RunTask": {
+          "count": 12778,
+          "totalMs": 15184.649000000174
+        },
+        "ParseHTML": {
+          "count": 11,
+          "totalMs": 108.145
+        },
+        "UpdateLayoutTree": {
+          "count": 235,
+          "totalMs": 996.0309999999997
+        },
+        "EvaluateScript": {
+          "count": 3,
+          "totalMs": 80.906
+        },
+        "Layout": {
+          "count": 24,
+          "totalMs": 1498.2689999999996
+        },
+        "Paint": {
+          "count": 298,
+          "totalMs": 1065.9869999999994
+        },
+        "Decode Image": {
+          "count": 1,
+          "totalMs": 13.301
+        },
+        "FunctionCall": {
+          "count": 218,
+          "totalMs": 776.8759999999992
+        },
+        "FireAnimationFrame": {
+          "count": 144,
+          "totalMs": 310.402
+        }
+      }
+    },
+    {
+      "route": "home",
+      "variant": "normal",
+      "draws": 0,
+      "elapsedMs": 1614.199999999255,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 0,
+      "taskMs": 5326.613,
+      "scriptMs": 628.466,
+      "groups": {
+        "RunTask": {
+          "count": 15271,
+          "totalMs": 14567.092999999999
+        },
+        "ParseHTML": {
+          "count": 26,
+          "totalMs": 102.83199999999998
+        },
+        "UpdateLayoutTree": {
+          "count": 239,
+          "totalMs": 842.7659999999997
+        },
+        "Layout": {
+          "count": 58,
+          "totalMs": 1093.3880000000004
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 23.505000000000003
+        },
+        "Paint": {
+          "count": 126,
+          "totalMs": 294.4570000000001
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 13.075
+        },
+        "FunctionCall": {
+          "count": 395,
+          "totalMs": 501.48600000000005
+        },
+        "FireAnimationFrame": {
+          "count": 134,
+          "totalMs": 161.53100000000006
+        }
+      }
+    },
+    {
+      "route": "home",
+      "variant": "without-ambient",
+      "draws": 0,
+      "elapsedMs": 1602.5,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 1,
+      "taskMs": 4660.004,
+      "scriptMs": 644.293,
+      "groups": {
+        "RunTask": {
+          "count": 15909,
+          "totalMs": 13258.35300000005
+        },
+        "ParseHTML": {
+          "count": 25,
+          "totalMs": 98.05700000000002
+        },
+        "UpdateLayoutTree": {
+          "count": 199,
+          "totalMs": 778.7130000000001
+        },
+        "Layout": {
+          "count": 58,
+          "totalMs": 1051.8
+        },
+        "EvaluateScript": {
+          "count": 3,
+          "totalMs": 81.386
+        },
+        "Paint": {
+          "count": 122,
+          "totalMs": 292.049
+        },
+        "Decode Image": {
+          "count": 2,
+          "totalMs": 12.812000000000001
+        },
+        "FunctionCall": {
+          "count": 403,
+          "totalMs": 521.6200000000002
+        },
+        "FireAnimationFrame": {
+          "count": 135,
+          "totalMs": 161.125
+        }
+      }
+    },
+    {
+      "route": "journey",
+      "variant": "coarse",
+      "draws": 41,
+      "elapsedMs": 1603.5,
+      "callbackIntervalP95Ms": 13.400000000000546,
+      "intervalsAbove25ms": 1,
+      "taskMs": 3424.284,
+      "scriptMs": 711.496,
+      "groups": {
+        "RunTask": {
+          "count": 11415,
+          "totalMs": 9289.824000000111
+        },
+        "ParseHTML": {
+          "count": 9,
+          "totalMs": 77.31800000000001
+        },
+        "UpdateLayoutTree": {
+          "count": 148,
+          "totalMs": 536.7650000000003
+        },
+        "Layout": {
+          "count": 18,
+          "totalMs": 813.709
+        },
+        "EvaluateScript": {
+          "count": 2,
+          "totalMs": 21.939999999999998
+        },
+        "Paint": {
+          "count": 64,
+          "totalMs": 103.49499999999999
+        },
+        "Decode Image": {
+          "count": 1,
+          "totalMs": 18.443
+        },
+        "FunctionCall": {
+          "count": 299,
+          "totalMs": 789.2260000000001
+        },
+        "FireAnimationFrame": {
+          "count": 248,
+          "totalMs": 223.75099999999983
+        }
+      }
+    }
+  ]
+}

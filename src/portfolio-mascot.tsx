@@ -4,6 +4,7 @@ import { local } from './commercial'
 import { copy, links } from './content'
 import type { Locale } from './content'
 import { portfolioHref } from './site-metadata'
+import { markStartup } from './startup-timing'
 
 const panelId = 'portfolio-assistant'
 
@@ -14,6 +15,7 @@ function LiveOrb() {
   useEffect(() => {
     const orb = face.current
     if (!orb) return
+    markStartup?.('mascot-start')
     const motion = matchMedia('(any-hover: hover) and (any-pointer: fine) and (prefers-reduced-motion: no-preference)')
     let frame = 0
     let idle = 0
@@ -61,6 +63,7 @@ function LiveOrb() {
     window.addEventListener('blur', reset)
     document.addEventListener('visibilitychange', reset)
     motion.addEventListener('change', reset)
+    markStartup?.('mascot-end')
     return () => {
       visibility.disconnect()
       reset()

@@ -1,0 +1,18 @@
+[
+  {
+    "route": "bella",
+    "completed": true
+  },
+  {
+    "route": "home",
+    "completed": true
+  },
+  {
+    "route": "projects",
+    "completed": true
+  },
+  {
+    "route": "journey",
+    "completed": true
+  }
+]

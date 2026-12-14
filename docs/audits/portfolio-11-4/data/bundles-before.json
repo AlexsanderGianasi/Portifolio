@@ -1,0 +1,554 @@
+[
+  {
+    "file": "dist/404.html",
+    "bytes": 15973,
+    "gzip": 4173,
+    "sha256": "624df668501bc1850f85b69f7798e965ebb001d2215f65d3b881e0d2b7499cb9"
+  },
+  {
+    "file": "dist/assets/circle-check-2V_PnI10.js",
+    "bytes": 342,
+    "gzip": 273,
+    "sha256": "54bac07a2d3c5f8129c857a90104e5460a7ec0b2064ff97ea9899efeb028cf71"
+  },
+  {
+    "file": "dist/assets/clipboard-list-CG8yUi8X.js",
+    "bytes": 575,
+    "gzip": 361,
+    "sha256": "fbf63c957cc08c1f8a3963076e853ddaa3eeb237a4bd75ce967c26739ef26a98"
+  },
+  {
+    "file": "dist/assets/compass-BkQAAq1-.js",
+    "bytes": 415,
+    "gzip": 311,
+    "sha256": "f51dce7ae91e88250857f98888a0e7a7dfc941cd55a850325f6a9b71c1907f9e"
+  },
+  {
+    "file": "dist/assets/contact-page-CubdmIGW.js",
+    "bytes": 16739,
+    "gzip": 5755,
+    "sha256": "3e81fdf8143180e1b1793613549449c7454afbd93b417eee9c40cb7a1dbc7b26"
+  },
+  {
+    "file": "dist/assets/contact-page-xewHP5rR.css",
+    "bytes": 12912,
+    "gzip": 3317,
+    "sha256": "9f6c73553363d465965e57a43149581d3043775f4ed3f905bc1220e4782d3a55"
+  },
+  {
+    "file": "dist/assets/es-DeWdyiDL.js",
+    "bytes": 2506,
+    "gzip": 1166,
+    "sha256": "8b29f9b27c23894679ac8de806d325781b8334213a021a0f35916ce7c22b67a2"
+  },
+  {
+    "file": "dist/assets/heart-handshake-HsUHnvgI.js",
+    "bytes": 622,
+    "gzip": 401,
+    "sha256": "20b146c0464d4107323696efef63efb920adaa43300d1332e7a6255d43afebd1"
+  },
+  {
+    "file": "dist/assets/interactive-C9RNW5ed.js",
+    "bytes": 3940,
+    "gzip": 1722,
+    "sha256": "c08a53457a7f189dd40d9142a01ac57322f960c08396e8a0904214a00af0548f"
+  },
+  {
+    "file": "dist/assets/journey-DLHCAXyV.js",
+    "bytes": 24698,
+    "gzip": 9227,
+    "sha256": "f7fa29e2473f92e3a155dc2b73b50c24979d762d503443d72e82a11c84151434"
+  },
+  {
+    "file": "dist/assets/jsx-runtime-hBtjmZxa.js",
+    "bytes": 226846,
+    "gzip": 69631,
+    "sha256": "3c705514370df103dd1879e2fc4062a01b090a36562a7ada0a6c3499fddd1793"
+  },
+  {
+    "file": "dist/assets/light-rays-DmIry-kw.js",
+    "bytes": 16330,
+    "gzip": 6800,
+    "sha256": "4b4539fdee6256c37492b7eb1daab4b59612203f4eda01333c71d8b801c36c6f"
+  },
+  {
+    "file": "dist/assets/main-CazSnb3c.css",
+    "bytes": 153757,
+    "gzip": 33119,
+    "sha256": "430bb9ee2fdfdf3382738240b6e75d6f05f8119816a35863c1e84eff6f927b02"
+  },
+  {
+    "file": "dist/assets/main-Lio0RsJS.js",
+    "bytes": 176647,
+    "gzip": 52771,
+    "sha256": "3d1353726b304477c82c927f24fb0288fdffecd84f27942f75a10ca8afbda388"
+  },
+  {
+    "file": "dist/assets/odontoflow-BSGeC7To.js",
+    "bytes": 17188,
+    "gzip": 5419,
+    "sha256": "ea9a8bef3cfbd91c61f5644bbf63e458aac82b0699a7ca60adb34a157e052ebb"
+  },
+  {
+    "file": "dist/assets/odontoflow-kTMFZ7Rw.css",
+    "bytes": 15273,
+    "gzip": 4384,
+    "sha256": "d848e2eda2ec5d4437ee2f3cb11db3ce04bd79995f4acffba8a6dae5bbc45e3f"
+  },
+  {
+    "file": "dist/assets/services-store-DAUZ_4Gi.js",
+    "bytes": 64347,
+    "gzip": 20196,
+    "sha256": "cc89178865888204601cee69fabcbe0a0a31ae9c0d274fdf0db36ecf36e063eb"
+  },
+  {
+    "file": "dist/assets/shield-check-Bfgt2Pm4.js",
+    "bytes": 484,
+    "gzip": 355,
+    "sha256": "c8b297afb00df5660b5fe9777113e451273e3ecb72199028202d17f238d28b2b"
+  },
+  {
+    "file": "dist/assets/skills-page-D-uyDzBv.css",
+    "bytes": 12236,
+    "gzip": 3107,
+    "sha256": "df2882c526518bad9c8dc36c91fa52241edc6c510d84fb424bc929735c5c82d4"
+  },
+  {
+    "file": "dist/assets/skills-page-DYDC3MVb.js",
+    "bytes": 21447,
+    "gzip": 7264,
+    "sha256": "44199f386716defa16e2dc597ab699c2435d846b7a7876a66017a4d338e47466"
+  },
+  {
+    "file": "dist/contato/index.html",
+    "bytes": 33943,
+    "gzip": 6941,
+    "sha256": "80a7bd75b866b27e9468ed74e6df72af994f86a6d9555e51320e95f2c4504b48"
+  },
+  {
+    "file": "dist/en.html",
+    "bytes": 58696,
+    "gzip": 9905,
+    "sha256": "91f47402f2d4cbd2b92faa7f2bc409008cbf40838331b7e83192526f98b9a86c"
+  },
+  {
+    "file": "dist/en/404.html",
+    "bytes": 15913,
+    "gzip": 4059,
+    "sha256": "7c7e4bed6846e656339b5980d77cc30e531b1df16cca9104ef5875d716c8156f"
+  },
+  {
+    "file": "dist/en/about/index.html",
+    "bytes": 23855,
+    "gzip": 5722,
+    "sha256": "307a76589b2dc3e09aaa0f255313cf3dcc087b33cde44554c4b390cb0183cd7e"
+  },
+  {
+    "file": "dist/en/about/journey/index.html",
+    "bytes": 46727,
+    "gzip": 9828,
+    "sha256": "27c7b52ba6ec69fbbf62f675d8eead387d317f78aa76ee2630a064aa1f1613d7"
+  },
+  {
+    "file": "dist/en/contact/index.html",
+    "bytes": 33657,
+    "gzip": 6732,
+    "sha256": "7f2b406f202fef94c0d884b8d68d12732abd4243866ccfaddd96865de6316203"
+  },
+  {
+    "file": "dist/en/projects/bella-massa/index.html",
+    "bytes": 28421,
+    "gzip": 6301,
+    "sha256": "ae5f83649adbc7e40dd9773c0beeef5ea2525a229bcc40d4e3a90f279a365cea"
+  },
+  {
+    "file": "dist/en/projects/bella-massa/technical/index.html",
+    "bytes": 29335,
+    "gzip": 6232,
+    "sha256": "ee77708ef7360a28fc177f6fb5cc59948937636b3687ad3e325f392d903f7e77"
+  },
+  {
+    "file": "dist/en/projects/hs-imas/index.html",
+    "bytes": 28220,
+    "gzip": 6296,
+    "sha256": "527877e313c2f7f0c889d8a65e92aa701403bc17c245c16412abb9660e51a256"
+  },
+  {
+    "file": "dist/en/projects/hs-imas/technical/index.html",
+    "bytes": 27649,
+    "gzip": 5938,
+    "sha256": "e1d55887033c5047f4ce908b4060567424b87bee854a491325f0ec3d79c6542c"
+  },
+  {
+    "file": "dist/en/projects/index.html",
+    "bytes": 36211,
+    "gzip": 6640,
+    "sha256": "f8ea795211ea822d6c3532678fb884bdfa2659cf71c9881830d55b4bfc0a5ea7"
+  },
+  {
+    "file": "dist/en/projects/odontoflow/index.html",
+    "bytes": 27455,
+    "gzip": 6211,
+    "sha256": "2ac07b9abdac074c5122794668fa39dad8cf246c1b5ae13fd0d1bf31a98e7374"
+  },
+  {
+    "file": "dist/en/projects/odontoflow/technical/index.html",
+    "bytes": 27221,
+    "gzip": 5960,
+    "sha256": "898c1afa072a98d03d39441e0f76f96f3d619d469b7cd70e1a6f0a1191cf91b2"
+  },
+  {
+    "file": "dist/en/services/agendamento/index.html",
+    "bytes": 17083,
+    "gzip": 4394,
+    "sha256": "97b64d0606505841f48f691ba466a7cf39d49ef5eacc2c2bc04b35e38562fd5d"
+  },
+  {
+    "file": "dist/en/services/agentes-ia/index.html",
+    "bytes": 16930,
+    "gzip": 4342,
+    "sha256": "5f90358dc956f0bfb7b8aab7f208fbb9dd5825b053e28c5f46e257da1b762b52"
+  },
+  {
+    "file": "dist/en/services/automacoes/index.html",
+    "bytes": 16910,
+    "gzip": 4340,
+    "sha256": "3a372f6cbf971ce46ec25638836ed37d120bad467f7648ca277e8f8f7c6b37f9"
+  },
+  {
+    "file": "dist/en/services/catalogos-digitais/index.html",
+    "bytes": 16979,
+    "gzip": 4379,
+    "sha256": "f02800b0659eb55a77668b39babf4c3724ba5a8afa73282e489bf977353301c0"
+  },
+  {
+    "file": "dist/en/services/index.html",
+    "bytes": 83816,
+    "gzip": 11370,
+    "sha256": "cb4f829c287bb1ab97e6b984dcad80e4a72735817c7ffa7d4b4c0fc38034f9e0"
+  },
+  {
+    "file": "dist/en/services/landing-pages/index.html",
+    "bytes": 16961,
+    "gzip": 4364,
+    "sha256": "25de065592aa2e0d1020a5fa179506b987f51623156e8e508e33ba5268262b65"
+  },
+  {
+    "file": "dist/en/services/lojas-virtuais/index.html",
+    "bytes": 17073,
+    "gzip": 4418,
+    "sha256": "42bdaf688b334263ee88d82a6d574ff35c5bd75e0b141f280ba25dfdf62cf653"
+  },
+  {
+    "file": "dist/en/services/manutencao/index.html",
+    "bytes": 16997,
+    "gzip": 4427,
+    "sha256": "1759dd05957d7a4114b47cbb001c6cf9826a1be486094b4927cf1fcad5cbb3d3"
+  },
+  {
+    "file": "dist/en/services/odontoflow/index.html",
+    "bytes": 17421,
+    "gzip": 4414,
+    "sha256": "8a0103636bfda3e18ecdaf10627c16d69077464e14dd99da5d0d2c47fd34da02"
+  },
+  {
+    "file": "dist/en/services/portfolios/index.html",
+    "bytes": 16975,
+    "gzip": 4352,
+    "sha256": "831cf1e336debb55c86ff3af9eb20f077159877495ce99d89e1187bccabf323a"
+  },
+  {
+    "file": "dist/en/services/sistemas-personalizados/index.html",
+    "bytes": 16929,
+    "gzip": 4351,
+    "sha256": "4ecb5394093317a74fba4c53fb28528174d6b2c3ec710c1c148739c8cbe9fc88"
+  },
+  {
+    "file": "dist/en/services/sites-institucionais/index.html",
+    "bytes": 17119,
+    "gzip": 4399,
+    "sha256": "e4650e83a08065fe8343a897ea0a9b506d27c356bb67be2956307d94dc581dd5"
+  },
+  {
+    "file": "dist/en/skills/index.html",
+    "bytes": 50389,
+    "gzip": 8585,
+    "sha256": "b74c2243cf921abd9c8ab0b8ea90d873752967b50bef17ab3a5f2b2210cef7fb"
+  },
+  {
+    "file": "dist/en/skills/soft-skills/index.html",
+    "bytes": 36619,
+    "gzip": 7421,
+    "sha256": "08fcb674d95c6507f5882614357dc2940cd8dc98a0a4eb86b34fd58338304d80"
+  },
+  {
+    "file": "dist/habilidades/index.html",
+    "bytes": 50694,
+    "gzip": 8838,
+    "sha256": "b001b435230114e0d989f4298b6e3285f3c99701527c0830db8e2739308a1c4b"
+  },
+  {
+    "file": "dist/habilidades/soft-skills/index.html",
+    "bytes": 36994,
+    "gzip": 7681,
+    "sha256": "b4a4e46706bd52957c55f9d5546251660965262775f29e96019e68072a93ca43"
+  },
+  {
+    "file": "dist/index.html",
+    "bytes": 59274,
+    "gzip": 10275,
+    "sha256": "5252ead14b39071f7fe3813319d8092d49b620fb3eb86dfe3eed9f8c8e60ad2b"
+  },
+  {
+    "file": "dist/projects/odontoflow/index.html",
+    "bytes": 22261,
+    "gzip": 4455,
+    "sha256": "3da783430c184f6195d966a0cfe6c2b707ea6167d6cd9dbbc4c36f2bc5b9bea1"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+    "bytes": 202264,
+    "gzip": 62592,
+    "sha256": "453954fcc33736f82aa9b6080c1099ec3eada551c17cbcf22e71adb63ba3f53d"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+    "bytes": 22466,
+    "gzip": 7513,
+    "sha256": "19693612a30296546e9031ed0f285bf2cc373a539a945996df4346f0811818d4"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/03~yq9q893hmn.js",
+    "bytes": 112594,
+    "gzip": 39627,
+    "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+    "bytes": 135353,
+    "gzip": 21336,
+    "sha256": "84ee0ea6cbb8193bd27a3c9b7eab9ab58da3851ee1611b6d0e74b9de3e326b8c"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+    "bytes": 52529,
+    "gzip": 10812,
+    "sha256": "5ec8b4d6ab2f4d165681b2fd5a2a0b6a1df3504d37d569caee0a0707bdba1934"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/0fsi8lw5utejl.js",
+    "bytes": 282,
+    "gzip": 224,
+    "sha256": "e9786b1305894e4119bb9811a816dac9cf576755596dd989ee15b455749fc35e"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+    "bytes": 143314,
+    "gzip": 38816,
+    "sha256": "94e1e01897f3534b8bf7e2f2bffcbc3263c1b2b70cc12fba87282ac6fe6d6daf"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+    "bytes": 3817,
+    "gzip": 909,
+    "sha256": "f3ed451331625a93ce1f278ba0b9c9b5014352d7dfdb2a6ab9ce1713f884238a"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+    "bytes": 3184,
+    "gzip": 1456,
+    "sha256": "e81201c919693c354b3c2f8d036733dc92aa6ad54d67ea946e9a44e3180584e3"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+    "bytes": 227314,
+    "gzip": 70981,
+    "sha256": "96729d17b8a2af53780da369d20c5a17d99f8e8b76282bee3ef314c46fae5830"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+    "bytes": 57741,
+    "gzip": 13814,
+    "sha256": "b4d6c8629d198bfdd45a81d8101c224d12484adb25836d5a7df47615a7c5f449"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+    "bytes": 10597,
+    "gzip": 4161,
+    "sha256": "55ae5f3080383b3a4a05199e44f86546aadb738ae44e811840d6815211a3df1a"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_buildManifest.js",
+    "bytes": 219,
+    "gzip": 154,
+    "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_clientMiddlewareManifest.js",
+    "bytes": 96,
+    "gzip": 66,
+    "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+  },
+  {
+    "file": "dist/projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_ssgManifest.js",
+    "bytes": 80,
+    "gzip": 64,
+    "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+  },
+  {
+    "file": "dist/projects/padaria/index.html",
+    "bytes": 47699,
+    "gzip": 8311,
+    "sha256": "55ca813b43c9640f93c3aba9794759af021f4c77b1733badcf06a841277c693a"
+  },
+  {
+    "file": "dist/projects/padaria/portfolio-extras.css",
+    "bytes": 4400,
+    "gzip": 1365,
+    "sha256": "9a5f73b00218d3f678b23afaf38a266baf64323d3b2441d9347592071f0cdb3d"
+  },
+  {
+    "file": "dist/projects/padaria/portfolio-extras.js",
+    "bytes": 4021,
+    "gzip": 1639,
+    "sha256": "bac3b9171ebf6d6efb99b3ce1f606ebbca7c8de395c4a57cba668e6cb5e7b10f"
+  },
+  {
+    "file": "dist/projetos/bella-massa/index.html",
+    "bytes": 28802,
+    "gzip": 6560,
+    "sha256": "3599fe62709e6042053830b8269603443a0b60ba79d66ab67cc12cc78ac5179e"
+  },
+  {
+    "file": "dist/projetos/bella-massa/tecnica/index.html",
+    "bytes": 29657,
+    "gzip": 6491,
+    "sha256": "d9b8dafd3d5db44bd58cc1f2b017da90a74d5f7e8684a7d654eeb64043346fd1"
+  },
+  {
+    "file": "dist/projetos/hs-imas/index.html",
+    "bytes": 28635,
+    "gzip": 6545,
+    "sha256": "a14efc93aba381e1f1e5afd452d0a43f097648d915913408549b131c5be38ae1"
+  },
+  {
+    "file": "dist/projetos/hs-imas/tecnica/index.html",
+    "bytes": 27836,
+    "gzip": 6160,
+    "sha256": "0e5f499ee5b2aea84f4c9c7d046ed224f96a2ca559b2d820a503546bce0c866b"
+  },
+  {
+    "file": "dist/projetos/index.html",
+    "bytes": 36631,
+    "gzip": 6857,
+    "sha256": "f5e6b482ace7814d887208e5a359b62c83cb10d6750c5228814f61f4b94fa267"
+  },
+  {
+    "file": "dist/projetos/odontoflow/index.html",
+    "bytes": 27912,
+    "gzip": 6491,
+    "sha256": "7da9b1a1fe1690f06399579e058707f19c1c045baf6ce46bddd51f1df43fffbe"
+  },
+  {
+    "file": "dist/projetos/odontoflow/tecnica/index.html",
+    "bytes": 27502,
+    "gzip": 6196,
+    "sha256": "98091d2d57ebb7fb159bc5e655b53eaf22432abe588b5bc1a4b04b002ade2739"
+  },
+  {
+    "file": "dist/services.html",
+    "bytes": 83791,
+    "gzip": 11359,
+    "sha256": "8b83d6ef010261d783a4bdfdbae9694a3d0f371da9df5ab5d50618c6d4311751"
+  },
+  {
+    "file": "dist/servicos.html",
+    "bytes": 84987,
+    "gzip": 11884,
+    "sha256": "a05415aa45b89fc87a5900b31c266975ceaa2538351fc1d1ad707139a0a92761"
+  },
+  {
+    "file": "dist/servicos/agendamento/index.html",
+    "bytes": 17218,
+    "gzip": 4516,
+    "sha256": "1ebc03854c44702a0da929f53099ee8ff1443e8a768721577eb1227f8b30f062"
+  },
+  {
+    "file": "dist/servicos/agentes-ia/index.html",
+    "bytes": 17149,
+    "gzip": 4494,
+    "sha256": "dae02e48c0d8dca1c56d593bd3e3a3786116303717d4a38a10f86dd2d2c34e65"
+  },
+  {
+    "file": "dist/servicos/automacoes/index.html",
+    "bytes": 17031,
+    "gzip": 4468,
+    "sha256": "926c81833e611e3d9cc561abf90aa9b67b32383de062c9a2d38020058065ee7e"
+  },
+  {
+    "file": "dist/servicos/catalogos-digitais/index.html",
+    "bytes": 17048,
+    "gzip": 4499,
+    "sha256": "5e1252ab0b59f49e3b2b9f4a46760ee7830d21d1882c089c8c7853d466d19d5d"
+  },
+  {
+    "file": "dist/servicos/index.html",
+    "bytes": 85009,
+    "gzip": 11893,
+    "sha256": "94678b4f73e35a40885de9ba580c2c657c42037a1dd7ec2494841cc449e2e946"
+  },
+  {
+    "file": "dist/servicos/landing-pages/index.html",
+    "bytes": 17018,
+    "gzip": 4477,
+    "sha256": "e0e98e049603be0f8e9582c214d06a4b471e44e107d3f5fca44256ff09c4ea6e"
+  },
+  {
+    "file": "dist/servicos/lojas-virtuais/index.html",
+    "bytes": 17112,
+    "gzip": 4530,
+    "sha256": "65784e696b40233d32a77752844a0ce05262223870ea1ec9c2760972648ac21a"
+  },
+  {
+    "file": "dist/servicos/manutencao/index.html",
+    "bytes": 17105,
+    "gzip": 4556,
+    "sha256": "7e367ccaf017a3ee13e33be3e5e98bc50b803786caa01a6b817dab1d7384af63"
+  },
+  {
+    "file": "dist/servicos/odontoflow/index.html",
+    "bytes": 17590,
+    "gzip": 4549,
+    "sha256": "dabad3d80ea5e62288c88b498b1872963f2a5da4dabed67a8d402dd6ccc14b30"
+  },
+  {
+    "file": "dist/servicos/portfolios/index.html",
+    "bytes": 17064,
+    "gzip": 4472,
+    "sha256": "56025b586451b2390986741252df77ea070f82e8fa41bc636e71678efee40b5e"
+  },
+  {
+    "file": "dist/servicos/sistemas-personalizados/index.html",
+    "bytes": 17063,
+    "gzip": 4466,
+    "sha256": "fd56b0464faeb16f5ee1421619c6a1c5d63f1defc16826f44fc5f4cf7788779b"
+  },
+  {
+    "file": "dist/servicos/sites-institucionais/index.html",
+    "bytes": 17187,
+    "gzip": 4513,
+    "sha256": "a5c36493d611d21619dd063d3d6f3aaa0cea6d233dac64163d3f7f6b49636e0b"
+  },
+  {
+    "file": "dist/sobre/index.html",
+    "bytes": 24065,
+    "gzip": 5902,
+    "sha256": "572fa27e3a6810b983f1f32612dc7dfe82c69f004c85a2b0a9ccfb122c5385f0"
+  },
+  {
+    "file": "dist/sobre/trajetoria/index.html",
+    "bytes": 46863,
+    "gzip": 10070,
+    "sha256": "75eb4bbd52c4466809f24a83a272c1d026d7698bed7961a9677da017bd9a039e"
+  }
+]

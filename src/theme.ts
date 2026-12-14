@@ -9,12 +9,14 @@ let choice: Theme | undefined
 const listeners = new Set<() => void>()
 
 export const themeInitScript = `{
+  if (window.portfolioStartupTiming === true) performance.mark('portfolio:theme-start')
   let theme
   try { theme = localStorage.getItem('${storageKey}') } catch {}
   if (theme === 'dark' || (theme !== 'light' && matchMedia('${systemThemeQuery}').matches)) {
     document.documentElement.dataset.theme = 'dark'
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '${darkColor}')
   }
+  if (window.portfolioStartupTiming === true) performance.mark('portfolio:theme-end')
 }`
 
 export const defaultTheme = (): Theme => 'system'

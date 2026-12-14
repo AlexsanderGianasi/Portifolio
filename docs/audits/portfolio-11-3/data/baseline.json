@@ -1,0 +1,24 @@
+{
+  "commit": "fa8b1ca",
+  "workingTree": "git-before.txt",
+  "regression": {
+    "startTime": "2026-12-13T13:47:55.297Z",
+    "duration": 169986.86000000002,
+    "expected": 76,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cdp": 89,
+  "lighthouse": 38,
+  "uploads": {
+    "files": 182,
+    "bytes": 44352080,
+    "sha256": "cb55a71f0187752f5c969f69f975e98432e7f834ef5f0c3900c64615088eed4e",
+    "excludedDirectories": [
+      ".git",
+      ".next",
+      "node_modules"
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "imageEvidence": [
+    {
+      "file": "baker-hands.png",
+      "originalSha256": "dd22161965bd017fecd406df8c5e83db4bf19cf2943477562cf9530f2bf114ea",
+      "originalMatches": true,
+      "derivativeSha256": "c30e3398606a74a3d2cf4c1db9550393db014bf1866f02cc72ba69bd50427cb8",
+      "originalBytes": 1519481,
+      "derivativeBytes": 84486
+    },
+    {
+      "file": "bakery-interior.png",
+      "originalSha256": "c504e148e0822c2f088d56f9c47d8afe7329d2ce553dcfe130268135fed280b3",
+      "originalMatches": true,
+      "derivativeSha256": "061df98a991eaed15d418daedf09e20d8e269821060f5029ea3dbc17d2859d83",
+      "originalBytes": 1506200,
+      "derivativeBytes": 102874
+    },
+    {
+      "file": "cake.png",
+      "originalSha256": "3fd6591b7efd15d3d04070408f0789fa1e5b143c13611f6597db6cc055a3b271",
+      "originalMatches": true,
+      "derivativeSha256": "491638b72c8c258f1b6eb06d16abfbdd699d3b88e7d4fe5a0cc806d64d907e0c",
+      "originalBytes": 1493246,
+      "derivativeBytes": 79632
+    },
+    {
+      "file": "coffee.png",
+      "originalSha256": "17373bd4f7ce89ed7e1430c3fa49456f9071514428454b9a67f76e08ff862ab2",
+      "originalMatches": true,
+      "derivativeSha256": "44946fa6c5777f32dce5d38481d7b819efa308645f2087ce4722d3dc7a9f7601",
+      "originalBytes": 1338495,
+      "derivativeBytes": 52874
+    },
+    {
+      "file": "croissant.png",
+      "originalSha256": "5ab074278310e7c72c84dc8f30206baa29f93a3f059931673475eb3d8f1745ed",
+      "originalMatches": true,
+      "derivativeSha256": "1d69c06c3817e5ed36d7a9703202c6a3bcf0d2b2f30cf597fb86745e92d91052",
+      "originalBytes": 1397111,
+      "derivativeBytes": 65044
+    },
+    {
+      "file": "french-bread.png",
+      "originalSha256": "9f00d5512f335a3be803fa598cb2a37045a378431090a2b759c2be0bc3717eaa",
+      "originalMatches": true,
+      "derivativeSha256": "fc939e47baed057104a9e62cc682697cb2f5fe20ae804992b0e0e28e949037cd",
+      "originalBytes": 1603270,
+      "derivativeBytes": 113850
+    },
+    {
+      "file": "gallery-1.png",
+      "originalSha256": "cba12c56dc39ceb83121aed778246fe9f8ac65ac7d3dcd795634ebb89a381536",
+      "originalMatches": true,
+      "derivativeSha256": "fc76704075b05dd3430a6e579b658f3a06a4afd065e0e9f79f59b88d3107256e",
+      "originalBytes": 1506268,
+      "derivativeBytes": 109198
+    },
+    {
+      "file": "gallery-2.png",
+      "originalSha256": "1a81aa8f1f7a694bf20bcbdc6c86cd4d4a596a1bdc473be73c06c753c94c80d1",
+      "originalMatches": true,
+      "derivativeSha256": "bb8b7a37c78efa09893c209e7865c3af13c77a51eb408b4a0a26f142400ef1b0",
+      "originalBytes": 1638233,
+      "derivativeBytes": 126838
+    },
+    {
+      "file": "gallery-3.png",
+      "originalSha256": "bcc99955d7af4d33c84068fbd1ef4d423357d725272f1978aa95bd34f50b1318",
+      "originalMatches": true,
+      "derivativeSha256": "9c6016470cf286443febf6cc1099a8912785aeb5fcde205376a3b843e8804311",
+      "originalBytes": 1458294,
+      "derivativeBytes": 79564
+    },
+    {
+      "file": "gallery-4.png",
+      "originalSha256": "6950f10eaf1a9930f6f691b7ad6f0f1f45d0be4370e8cc4cfdd03cc208231d2a",
+      "originalMatches": true,
+      "derivativeSha256": "5af969852dcfd5ac0c650fba336ea509949cfb8aa8d807a717086111d04ce04f",
+      "originalBytes": 1562715,
+      "derivativeBytes": 119556
+    },
+    {
+      "file": "gallery-5.png",
+      "originalSha256": "f4842abced3c7c90b023ca37c52a6633666c4e01d13c0084400fe8322117852c",
+      "originalMatches": true,
+      "derivativeSha256": "7b4a757e6f611409b37a81220e045260c9c08d0762d58877e85752b99973a1f3",
+      "originalBytes": 1467189,
+      "derivativeBytes": 100740
+    },
+    {
+      "file": "gallery-6.png",
+      "originalSha256": "f999348ac4b3d44f5b06992c133ceb303d4bd15914da04d31a43571426def375",
+      "originalMatches": true,
+      "derivativeSha256": "e78fda528e00c3127b8944f72bdbf1d064721ac974a4db1d22eb97fe4c677f67",
+      "originalBytes": 1605247,
+      "derivativeBytes": 136274
+    },
+    {
+      "file": "hero-bread.png",
+      "originalSha256": "10f9103c6fa742293d7e20806c6d648a03abe367a1e2ab796cd09f84ca431d0e",
+      "originalMatches": true,
+      "derivativeSha256": "bd4de3768d7d581e533f6ab927d7ddfae85062ae9616a84f9a7887379ee7badd",
+      "originalBytes": 1470132,
+      "derivativeBytes": 92654
+    },
+    {
+      "file": "sonho.png",
+      "originalSha256": "86fc07614789d45328293c1b7859d9ccdb5272a72f99bc4303d4633b905faab6",
+      "originalMatches": true,
+      "derivativeSha256": "402aaaec3c743b4de975256fc956791ac0993be06eeff189f64cf901978b59f9",
+      "originalBytes": 1572541,
+      "derivativeBytes": 106708
+    }
+  ],
+  "fallback": true,
+  "mapped": true,
+  "fixture": "cópia temporária isolada, sem execução do export"
+}

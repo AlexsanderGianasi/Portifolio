@@ -1,0 +1,33 @@
+{
+  "webkit": {
+    "version": "27.2",
+    "beforeSecondTap": "true",
+    "afterSecondTap": "false",
+    "events": [
+      {
+        "type": "pointerleave",
+        "pointerType": "touch"
+      },
+      {
+        "type": "flip",
+        "state": "true"
+      },
+      {
+        "type": "pointerleave",
+        "pointerType": "mouse"
+      },
+      {
+        "type": "pointerleave",
+        "pointerType": "touch"
+      },
+      {
+        "type": "flip",
+        "state": "false"
+      }
+    ]
+  },
+  "edge": {
+    "version": "159.0.4402.55",
+    "hoverOpensAndPointerLeaveCloses": true
+  }
+}

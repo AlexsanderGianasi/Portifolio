@@ -9,6 +9,7 @@ import { JourneyCalibration } from './journey-calibration'
 import { JourneyLighting } from './journey-lighting'
 import { projects } from './portfolio-projects'
 import { portfolioHref } from './site-metadata'
+export { createJourneyProgress } from './journey-progress'
 
 const valueIcons = [BookOpen, ShieldCheck, Smile, Compass, Target, Repeat2]
 const firstProject = projects.find(({ slug }) => slug === 'hs-imas')

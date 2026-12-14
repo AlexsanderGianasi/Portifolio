@@ -1,0 +1,283 @@
+{
+  "profiles": {
+    "direct": "CDP mobile 390×844 DPR 2, 4×, 150 ms, 200000/100000 B/s",
+    "unlimited": "CDP mobile 390×844 DPR 2 sem limitação",
+    "lh-11.0": "Lighthouse com tela e throttle do LHR 11.0",
+    "lh-simulate": "Lighthouse simulado 390×844 DPR 2",
+    "lh-devtools": "Lighthouse com throttling direto"
+  },
+  "fixedStartupMs": 8000,
+  "interactionWindowAfterMenuMs": 1200,
+  "historicalWindow": "load + 950ms. Tempo real observado registrado junto ao comando CDP. Sem reaproveitamento.",
+  "blocking8s": "Excesso de 50 ms por Long Task, entre FCP e 8000 ms. Métrica própria, distinta de TBT Lighthouse.",
+  "before": {
+    "environment": {
+      "browser": "159.0.4402.55",
+      "channel": "msedge",
+      "headless": true,
+      "gpu": {
+        "amdSwitchable": false,
+        "bgra8OverlaySupport": "SOFTWARE",
+        "canSupportThreadedTextureMailbox": false,
+        "directComposition": true,
+        "directMLFeatureLevel": "Not supported",
+        "directRenderingVersion": "",
+        "displayType": "ANGLE_D3D11",
+        "dx11FeatureLevel": "Not supported",
+        "dx12FeatureLevel": "Not supported",
+        "glExtensions": "GL_AMD_performance_monitor GL_ANGLE_base_vertex_base_instance_shader_builtin GL_ANGLE_blob_cache GL_ANGLE_client_arrays GL_ANGLE_clip_cull_distance GL_ANGLE_copy_texture_3d GL_ANGLE_depth_texture GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_get_serialized_context_string GL_ANGLE_get_tex_level_parameter GL_ANGLE_instanced_arrays GL_ANGLE_memory_size GL_ANGLE_multiview_multisample GL_ANGLE_pack_reverse_row_order GL_ANGLE_polygon_mode GL_ANGLE_program_binary_readiness_query GL_ANGLE_program_cache_control GL_ANGLE_provoking_vertex GL_ANGLE_renderability_validation GL_ANGLE_request_extension GL_ANGLE_robust_client_memory GL_ANGLE_shader_pixel_local_storage GL_ANGLE_shader_pixel_local_storage_coherent GL_ANGLE_stencil_texturing GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ANGLE_texture_multisample GL_ANGLE_texture_usage GL_ANGLE_translated_shader_source GL_APPLE_clip_distance GL_ARM_rgba8 GL_CHROMIUM_bind_generates_resource GL_CHROMIUM_bind_uniform_location GL_CHROMIUM_copy_compressed_texture GL_CHROMIUM_copy_texture GL_CHROMIUM_lose_context GL_EXT_EGL_image_external_wrap_modes GL_EXT_base_instance GL_EXT_blend_func_extended GL_EXT_blend_minmax GL_EXT_clip_control GL_EXT_clip_cull_distance GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_debug_label GL_EXT_debug_marker GL_EXT_depth_clamp GL_EXT_discard_framebuffer GL_EXT_disjoint_timer_query GL_EXT_draw_buffers GL_EXT_draw_buffers_indexed GL_EXT_draw_elements_base_vertex GL_EXT_float_blend GL_EXT_frag_depth GL_EXT_instanced_arrays GL_EXT_map_buffer_range GL_EXT_occlusion_query_boolean GL_EXT_polygon_offset_clamp GL_EXT_read_format_bgra GL_EXT_render_snorm GL_EXT_robustness GL_EXT_sRGB GL_EXT_shader_texture_lod GL_EXT_texture_border_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc_srgb GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_EXT_texture_rg GL_EXT_texture_storage GL_EXT_texture_type_2_10_10_10_REV GL_EXT_unpack_subimage GL_KHR_debug GL_KHR_parallel_shader_compile GL_KHR_robustness GL_NV_EGL_stream_consumer_external GL_NV_fence GL_NV_framebuffer_blit GL_NV_pack_subimage GL_NV_pixel_buffer_object GL_NV_shader_noperspective_interpolation GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_depth24 GL_OES_depth32 GL_OES_draw_buffers_indexed GL_OES_draw_elements_base_vertex GL_OES_element_index_uint GL_OES_fbo_render_mipmap GL_OES_get_program_binary GL_OES_mapbuffer GL_OES_packed_depth_stencil GL_OES_required_internalformat GL_OES_rgb8_rgba8 GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_border_clamp GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_stencil8 GL_OES_texture_storage_multisample_2d_array GL_OES_vertex_array_object GL_OVR_multiview GL_OVR_multiview2 ",
+        "glImplementationParts": "(gl=egl-angle,angle=d3d11)",
+        "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 960 (0x00001401) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8266)",
+        "glResetNotificationStrategy": 33362,
+        "glVendor": "Google Inc. (NVIDIA)",
+        "glVersion": "OpenGL ES 3.0 (ANGLE 2.1.49389 git hash: 1e8c9947d09b)",
+        "glWsExtensions": "EGL_EXT_create_context_robustness EGL_ANGLE_d3d_share_handle_client_buffer EGL_ANGLE_d3d_texture_client_buffer EGL_ANGLE_surface_d3d_texture_2d_share_handle EGL_ANGLE_query_surface_pointer EGL_ANGLE_window_fixed_size EGL_ANGLE_keyed_mutex EGL_ANGLE_surface_orientation EGL_ANGLE_direct_composition EGL_NV_post_sub_buffer EGL_KHR_create_context EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_get_all_proc_addresses EGL_KHR_stream EGL_KHR_stream_consumer_gltexture EGL_NV_stream_consumer_gltexture_yuv EGL_ANGLE_stream_producer_d3d_texture EGL_ANGLE_create_context_webgl_compatibility EGL_CHROMIUM_create_context_bind_generates_resource EGL_CHROMIUM_sync_control EGL_EXT_pixel_format_float EGL_KHR_surfaceless_context EGL_ANGLE_display_texture_share_group EGL_ANGLE_display_semaphore_share_group EGL_ANGLE_create_context_client_arrays EGL_ANGLE_program_cache_control EGL_ANGLE_robust_resource_initialization EGL_ANGLE_create_context_extensions_enabled EGL_ANDROID_blob_cache EGL_ANDROID_recordable EGL_ANGLE_image_d3d11_texture EGL_ANGLE_create_context_backwards_compatible EGL_KHR_no_config_context EGL_KHR_create_context_no_error EGL_KHR_reusable_sync EGL_ANGLE_memory_usage_report EGL_ANGLE_query_renderer_strings ",
+        "glWsVendor": "Google Inc. (NVIDIA)",
+        "glWsVersion": "1.5 (ANGLE 2.1.49389 git hash: 1e8c9947d09b)",
+        "inProcessGpu": false,
+        "initializationTime": 0.377982,
+        "isAsan": false,
+        "isClangCoverage": false,
+        "jpegDecodeAcceleratorSupported": false,
+        "nv12OverlaySupport": "SOFTWARE",
+        "optimus": false,
+        "p010OverlaySupport": "SOFTWARE",
+        "passthroughCmdDecoder": true,
+        "pixelShaderVersion": "5.0",
+        "playreadyHardwareDrmSupport": false,
+        "processCrashCount": 0,
+        "rgb10a2OverlaySupport": "SOFTWARE",
+        "sandboxed": false,
+        "skiaBackendType": "GraphiteDawnD3D11",
+        "subpixelFontRendering": true,
+        "supportsD3dSharedImages": false,
+        "supportsDirectML": false,
+        "supportsDx12": false,
+        "supportsOverlays": true,
+        "supportsVulkan": false,
+        "targetCpuBits": 64,
+        "vertexShaderVersion": "5.0",
+        "visibilityCallbackCallCount": 0,
+        "vulkanVersion": "Not supported",
+        "yuy2OverlaySupport": "SOFTWARE"
+      },
+      "platform": "win32",
+      "release": "10.0.22631",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz"
+    },
+    "identity": {
+      "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+      "html": {
+        "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915",
+        "journey": "8cd0a9ba65ba107dcf24612def7d6d47bbb94960c41d7d0423e1397a19df757f",
+        "services": "e2483b921a837d914de9844814ec3a43ee12fc9fad3ddc3e0d53470688664370",
+        "contact": "95e2dbda7c9af806cef0eeb1b9402bda0cb5d4dc36d1f056930227b3fc465280",
+        "projects": "fb5a1fbf6eeecde6bbef9214a626363e49248f83ad93b33ec0b10c1206caa744",
+        "hard": "199f58508d9d42f7a427cc36d82ec5e781e1c9af64bfcbfc467090924ad6207d",
+        "soft": "338b3e61b4bcb1f32e2ceb1aa06cb220cd6e48ab0f4216506542bc632c9be20b",
+        "hs": "7a7694d16963bbcbd295c2efaf76007e5f3b3732a8407fdc13733a181daa109b",
+        "odonto": "3da783430c184f6195d966a0cfe6c2b707ea6167d6cd9dbbc4c36f2bc5b9bea1",
+        "bella": "55ca813b43c9640f93c3aba9794759af021f4c77b1733badcf06a841277c693a",
+        "journeyEN": "88bee0d827704ffe0f8db075e1a1fac1bbef7164842b5a279d4fac6334d62770"
+      }
+    },
+    "count": {
+      "home/direct": 3,
+      "home/unlimited": 3,
+      "journey/direct": 3,
+      "journey/unlimited": 3,
+      "services/direct": 3,
+      "services/unlimited": 3,
+      "contact/direct": 3,
+      "contact/unlimited": 3,
+      "projects/direct": 3,
+      "hard/direct": 3,
+      "soft/direct": 3,
+      "hs/direct": 3,
+      "odonto/direct": 3,
+      "bella/direct": 3,
+      "journeyEN/direct": 3,
+      "home/lh-simulate": 3,
+      "home/lh-devtools": 3,
+      "home/lh-11.0": 5,
+      "journey/lh-simulate": 3,
+      "journey/lh-devtools": 3,
+      "journey/lh-11.0": 3,
+      "services/lh-simulate": 3,
+      "services/lh-devtools": 3,
+      "services/lh-11.0": 3,
+      "contact/lh-simulate": 3,
+      "contact/lh-devtools": 3,
+      "contact/lh-11.0": 5
+    },
+    "failures": []
+  },
+  "after": {
+    "environment": {
+      "browser": "159.0.4402.55",
+      "channel": "msedge",
+      "headless": true,
+      "gpu": {
+        "amdSwitchable": false,
+        "bgra8OverlaySupport": "SOFTWARE",
+        "canSupportThreadedTextureMailbox": false,
+        "directComposition": true,
+        "directMLFeatureLevel": "Not supported",
+        "directRenderingVersion": "",
+        "displayType": "ANGLE_D3D11",
+        "dx11FeatureLevel": "Not supported",
+        "dx12FeatureLevel": "Not supported",
+        "glExtensions": "GL_AMD_performance_monitor GL_ANGLE_base_vertex_base_instance_shader_builtin GL_ANGLE_blob_cache GL_ANGLE_client_arrays GL_ANGLE_clip_cull_distance GL_ANGLE_copy_texture_3d GL_ANGLE_depth_texture GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_get_serialized_context_string GL_ANGLE_get_tex_level_parameter GL_ANGLE_instanced_arrays GL_ANGLE_memory_size GL_ANGLE_multiview_multisample GL_ANGLE_pack_reverse_row_order GL_ANGLE_polygon_mode GL_ANGLE_program_binary_readiness_query GL_ANGLE_program_cache_control GL_ANGLE_provoking_vertex GL_ANGLE_renderability_validation GL_ANGLE_request_extension GL_ANGLE_robust_client_memory GL_ANGLE_shader_pixel_local_storage GL_ANGLE_shader_pixel_local_storage_coherent GL_ANGLE_stencil_texturing GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ANGLE_texture_multisample GL_ANGLE_texture_usage GL_ANGLE_translated_shader_source GL_APPLE_clip_distance GL_ARM_rgba8 GL_CHROMIUM_bind_generates_resource GL_CHROMIUM_bind_uniform_location GL_CHROMIUM_copy_compressed_texture GL_CHROMIUM_copy_texture GL_CHROMIUM_lose_context GL_EXT_EGL_image_external_wrap_modes GL_EXT_base_instance GL_EXT_blend_func_extended GL_EXT_blend_minmax GL_EXT_clip_control GL_EXT_clip_cull_distance GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_debug_label GL_EXT_debug_marker GL_EXT_depth_clamp GL_EXT_discard_framebuffer GL_EXT_disjoint_timer_query GL_EXT_draw_buffers GL_EXT_draw_buffers_indexed GL_EXT_draw_elements_base_vertex GL_EXT_float_blend GL_EXT_frag_depth GL_EXT_instanced_arrays GL_EXT_map_buffer_range GL_EXT_occlusion_query_boolean GL_EXT_polygon_offset_clamp GL_EXT_read_format_bgra GL_EXT_render_snorm GL_EXT_robustness GL_EXT_sRGB GL_EXT_shader_texture_lod GL_EXT_texture_border_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc_srgb GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_EXT_texture_rg GL_EXT_texture_storage GL_EXT_texture_type_2_10_10_10_REV GL_EXT_unpack_subimage GL_KHR_debug GL_KHR_parallel_shader_compile GL_KHR_robustness GL_NV_EGL_stream_consumer_external GL_NV_fence GL_NV_framebuffer_blit GL_NV_pack_subimage GL_NV_pixel_buffer_object GL_NV_shader_noperspective_interpolation GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_depth24 GL_OES_depth32 GL_OES_draw_buffers_indexed GL_OES_draw_elements_base_vertex GL_OES_element_index_uint GL_OES_fbo_render_mipmap GL_OES_get_program_binary GL_OES_mapbuffer GL_OES_packed_depth_stencil GL_OES_required_internalformat GL_OES_rgb8_rgba8 GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_border_clamp GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_stencil8 GL_OES_texture_storage_multisample_2d_array GL_OES_vertex_array_object GL_OVR_multiview GL_OVR_multiview2 ",
+        "glImplementationParts": "(gl=egl-angle,angle=d3d11)",
+        "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 960 (0x00001401) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8266)",
+        "glResetNotificationStrategy": 33362,
+        "glVendor": "Google Inc. (NVIDIA)",
+        "glVersion": "OpenGL ES 3.0 (ANGLE 2.1.49389 git hash: 1e8c9947d09b)",
+        "glWsExtensions": "EGL_EXT_create_context_robustness EGL_ANGLE_d3d_share_handle_client_buffer EGL_ANGLE_d3d_texture_client_buffer EGL_ANGLE_surface_d3d_texture_2d_share_handle EGL_ANGLE_query_surface_pointer EGL_ANGLE_window_fixed_size EGL_ANGLE_keyed_mutex EGL_ANGLE_surface_orientation EGL_ANGLE_direct_composition EGL_NV_post_sub_buffer EGL_KHR_create_context EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_get_all_proc_addresses EGL_KHR_stream EGL_KHR_stream_consumer_gltexture EGL_NV_stream_consumer_gltexture_yuv EGL_ANGLE_stream_producer_d3d_texture EGL_ANGLE_create_context_webgl_compatibility EGL_CHROMIUM_create_context_bind_generates_resource EGL_CHROMIUM_sync_control EGL_EXT_pixel_format_float EGL_KHR_surfaceless_context EGL_ANGLE_display_texture_share_group EGL_ANGLE_display_semaphore_share_group EGL_ANGLE_create_context_client_arrays EGL_ANGLE_program_cache_control EGL_ANGLE_robust_resource_initialization EGL_ANGLE_create_context_extensions_enabled EGL_ANDROID_blob_cache EGL_ANDROID_recordable EGL_ANGLE_image_d3d11_texture EGL_ANGLE_create_context_backwards_compatible EGL_KHR_no_config_context EGL_KHR_create_context_no_error EGL_KHR_reusable_sync EGL_ANGLE_memory_usage_report EGL_ANGLE_query_renderer_strings ",
+        "glWsVendor": "Google Inc. (NVIDIA)",
+        "glWsVersion": "1.5 (ANGLE 2.1.49389 git hash: 1e8c9947d09b)",
+        "inProcessGpu": false,
+        "initializationTime": 0.369991,
+        "isAsan": false,
+        "isClangCoverage": false,
+        "jpegDecodeAcceleratorSupported": false,
+        "nv12OverlaySupport": "SOFTWARE",
+        "optimus": false,
+        "p010OverlaySupport": "SOFTWARE",
+        "passthroughCmdDecoder": true,
+        "pixelShaderVersion": "5.0",
+        "playreadyHardwareDrmSupport": false,
+        "processCrashCount": 0,
+        "rgb10a2OverlaySupport": "SOFTWARE",
+        "sandboxed": false,
+        "skiaBackendType": "GraphiteDawnD3D11",
+        "subpixelFontRendering": true,
+        "supportsD3dSharedImages": false,
+        "supportsDirectML": false,
+        "supportsDx12": false,
+        "supportsOverlays": true,
+        "supportsVulkan": false,
+        "targetCpuBits": 64,
+        "vertexShaderVersion": "5.0",
+        "visibilityCallbackCallCount": 0,
+        "vulkanVersion": "Not supported",
+        "yuy2OverlaySupport": "SOFTWARE"
+      },
+      "platform": "win32",
+      "release": "10.0.22631",
+      "cpu": "Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz"
+    },
+    "identity": {
+      "assets": "342e09719b02f690820cf304a82bacbc48a983c5c1eb956ea63f720638e1cbef",
+      "html": {
+        "home": "5252ead14b39071f7fe3813319d8092d49b620fb3eb86dfe3eed9f8c8e60ad2b",
+        "journey": "75eb4bbd52c4466809f24a83a272c1d026d7698bed7961a9677da017bd9a039e",
+        "services": "94678b4f73e35a40885de9ba580c2c657c42037a1dd7ec2494841cc449e2e946",
+        "contact": "80a7bd75b866b27e9468ed74e6df72af994f86a6d9555e51320e95f2c4504b48",
+        "projects": "f5e6b482ace7814d887208e5a359b62c83cb10d6750c5228814f61f4b94fa267",
+        "hard": "b001b435230114e0d989f4298b6e3285f3c99701527c0830db8e2739308a1c4b",
+        "soft": "b4a4e46706bd52957c55f9d5546251660965262775f29e96019e68072a93ca43",
+        "hs": "a14efc93aba381e1f1e5afd452d0a43f097648d915913408549b131c5be38ae1",
+        "odonto": "3da783430c184f6195d966a0cfe6c2b707ea6167d6cd9dbbc4c36f2bc5b9bea1",
+        "bella": "55ca813b43c9640f93c3aba9794759af021f4c77b1733badcf06a841277c693a",
+        "journeyEN": "27c7b52ba6ec69fbbf62f675d8eead387d317f78aa76ee2630a064aa1f1613d7"
+      }
+    },
+    "count": {
+      "home/direct": 3,
+      "home/unlimited": 3,
+      "journey/direct": 3,
+      "journey/unlimited": 3,
+      "services/direct": 3,
+      "services/unlimited": 3,
+      "contact/direct": 3,
+      "contact/unlimited": 3,
+      "projects/direct": 3,
+      "hard/direct": 3,
+      "soft/direct": 3,
+      "hs/direct": 3,
+      "odonto/direct": 3,
+      "bella/direct": 3,
+      "journeyEN/direct": 3,
+      "home/lh-simulate": 3,
+      "journey/lh-simulate": 3,
+      "services/lh-simulate": 3,
+      "contact/lh-simulate": 3
+    },
+    "failures": []
+  },
+  "gpuExperiment": [
+    {
+      "key": "home",
+      "profile": "swiftshader",
+      "index": 1,
+      "identity": {
+        "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+        "html": {
+          "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915"
+        }
+      },
+      "score": 61,
+      "first-contentful-paint": 1580.4847,
+      "largest-contentful-paint": 2372.9847,
+      "total-blocking-time": 7192.7576500000005,
+      "cumulative-layout-shift": 0,
+      "speed-index": 6819.292418591449,
+      "report": "gpu-home-swiftshader-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions",
+        "--use-angle=swiftshader"
+      ]
+    },
+    {
+      "key": "home",
+      "profile": "swiftshader",
+      "index": 2,
+      "identity": {
+        "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+        "html": {
+          "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915"
+        }
+      },
+      "score": 66,
+      "first-contentful-paint": 1151.4105,
+      "largest-contentful-paint": 2116.821,
+      "total-blocking-time": 4917.5,
+      "cumulative-layout-shift": 0,
+      "speed-index": 4854.753013615593,
+      "report": "gpu-home-swiftshader-2.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions",
+        "--use-angle=swiftshader"
+      ]
+    },
+    {
+      "key": "home",
+      "profile": "swiftshader",
+      "index": 3,
+      "identity": {
+        "assets": "d024bc8eed02dc6ca1806760e1302579f1d6fbfe8396e36d050f0521f2e17bcb",
+        "html": {
+          "home": "49e3579591c091d8d3520b1015a9fca0f3408761f0ff446ae390a156f521d915"
+        }
+      },
+      "score": 62,
+      "first-contentful-paint": 1526.9398,
+      "largest-contentful-paint": 2345.4398,
+      "total-blocking-time": 6208.0301,
+      "cumulative-layout-shift": 0,
+      "speed-index": 6157.487051357048,
+      "report": "gpu-home-swiftshader-3.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions",
+        "--use-angle=swiftshader"
+      ]
+    }
+  ]
+}

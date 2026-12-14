@@ -4,7 +4,8 @@ import { bindPointerMotion } from './pointer-motion'
 import { bindVariableProximity } from './variable-proximity'
 import { createScrollReveal, scrollRevealSelector } from './scroll-reveal'
 import { bindSmoothWheel } from './smooth-wheel'
-import { createJourneyProgress } from './journey-progress'
+import type { createJourneyProgress } from './journey-progress'
+import { markStartup } from './startup-timing'
 
 const sectionIds = ['portfolio', 'about', 'skills', 'featured-services', 'contact']
 
@@ -12,6 +13,8 @@ export function useMotionMarker(ref: RefObject<HTMLElement | null>, state: strin
   useEffect(() => {
     const group = ref.current
     if (!group) return
+    const desktop = matchMedia('(min-width: 57rem)')
+    let resize: ResizeObserver | null = null
     const update = () => {
       const selected = group.querySelector<HTMLElement>(selector)
       if (!selected || !selected.offsetWidth) {
@@ -24,17 +27,33 @@ export function useMotionMarker(ref: RefObject<HTMLElement | null>, state: strin
       group.style.setProperty('--marker-scale', String(item.width / 100))
       group.setAttribute('data-marker', state)
     }
-    update()
-    const resize = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(update) : null
-    resize?.observe(group)
-    return () => resize?.disconnect()
+    const syncViewport = () => {
+      if (!desktop.matches) {
+        resize?.disconnect()
+        resize = null
+        group.removeAttribute('data-marker')
+        return
+      }
+      update()
+      if (typeof ResizeObserver !== 'undefined') {
+        resize = new ResizeObserver(update)
+        resize.observe(group)
+      }
+    }
+    syncViewport()
+    desktop.addEventListener('change', syncViewport)
+    return () => {
+      desktop.removeEventListener('change', syncViewport)
+      resize?.disconnect()
+    }
   }, [ref, state, selector])
 }
 
-export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSection?: (id: string) => void, nativeScroll = false) {
+export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSection?: (id: string) => void, journeyProgress?: typeof createJourneyProgress) {
   useEffect(() => {
     const bar = header.current
     if (!bar) return
+    markStartup?.('motion-start')
     const preference = matchMedia('(prefers-reduced-motion: reduce)')
     const hero = onSection ? document.querySelector<HTMLElement>('.hero') : null
     const stableSections = onSection ? sectionIds.flatMap((id) => document.getElementById(id) ?? []).reverse() : []
@@ -43,7 +62,7 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
     const stopPointer = bindPointerMotion(document.body)
     const site = bar.closest<HTMLElement>('.site')
     const proximity = site ? bindVariableProximity(site) : undefined
-    const stopWheel = nativeScroll ? undefined : bindSmoothWheel(preference)
+    const stopWheel = journeyProgress ? undefined : bindSmoothWheel(preference)
     const scrollReveal = createScrollReveal()
     let frame = 0
     let active = ''
@@ -87,7 +106,7 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
       scrollReveal.update(y, viewport, headerHeight, distance - y, allowMotion)
     }
     const schedule = () => { if (!frame) frame = requestAnimationFrame(update) }
-    const journey = createJourneyProgress(schedule)
+    const journey = journeyProgress?.(schedule)
     const layoutChanged = () => {
       proximity?.clear()
       scrollReveal.invalidate()
@@ -151,6 +170,7 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
       layoutChanged()
     }) : null
     additions?.observe(document.querySelector('main') ?? document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['open'] })
+    markStartup?.('motion-end')
     return () => {
       cancelAnimationFrame(frame)
       journey?.dispose()
@@ -169,5 +189,5 @@ export function usePortfolioMotion(header: RefObject<HTMLElement | null>, onSect
       stopWheel?.()
       resize?.disconnect()
     }
-  }, [header, nativeScroll, onSection])
+  }, [header, journeyProgress, onSection])
 }

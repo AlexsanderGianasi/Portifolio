@@ -1,0 +1,26 @@
+﻿{
+    "lint":  {
+                 "exitCode":  0,
+                 "durationMs":  11252
+             },
+    "typecheck":  {
+                      "exitCode":  0,
+                      "durationMs":  7182
+                  },
+    "unit":  {
+                 "exitCode":  0,
+                 "durationMs":  436
+             },
+    "projects":  {
+                     "exitCode":  0,
+                     "durationMs":  10717
+                 },
+    "e2e":  {
+                "exitCode":  0,
+                "durationMs":  165989
+            },
+    "cross-browser":  {
+                          "exitCode":  0,
+                          "durationMs":  116030
+                      }
+}

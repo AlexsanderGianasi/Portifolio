@@ -1,0 +1,92 @@
+{
+  "bella-390.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "bella-loaded-390.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.716,
+    "psnrDb": 45.64
+  },
+  "contact-390.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "gallery-open-820.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.861,
+    "psnrDb": 43.43
+  },
+  "hard-1024.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "home-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "home-390.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "hs-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "journey-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 5.049,
+    "psnrDb": 29.37
+  },
+  "journey-forward-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 2.279,
+    "psnrDb": 27.59
+  },
+  "journey-reverse-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.464,
+    "psnrDb": 40.37
+  },
+  "mascot-open-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "odonto-390.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "project-open-820.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.417,
+    "psnrDb": 46.43
+  },
+  "projects-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "services-1440.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.417,
+    "psnrDb": 42.92
+  },
+  "servicesEN-820.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": null
+  },
+  "soft-820.jpg": {
+    "sameDimensions": true,
+    "meanChannelDelta": 0.0,
+    "psnrDb": 77.21
+  }
+}

@@ -1,0 +1,3902 @@
+{
+  "cases": {
+    "keys": [
+      "journeyEN",
+      "soft",
+      "odonto"
+    ],
+    "variants": [
+      "control",
+      "earlier-hints"
+    ]
+  },
+  "startupMs": 8000,
+  "samples": [
+    {
+      "index": 1,
+      "key": "journeyEN",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2133.4000000003725,
+          "duration": 635,
+          "navigationId": 2800,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2800,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2909,
+          "duration": 152,
+          "navigationId": 2800,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2800,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3067.7999999988824,
+          "duration": 350,
+          "navigationId": 2800,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2800,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3418.4000000003725,
+          "duration": 121,
+          "navigationId": 2800,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2800,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 6251.799999998882,
+          "duration": 176,
+          "navigationId": 2800,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2800,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1528,
+          "duration": 0,
+          "navigationId": 2800,
+          "paintTime": 1277.199999999255,
+          "presentationTime": 1528,
+          "size": 1564,
+          "renderTime": 1528,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2180,
+          "duration": 0,
+          "navigationId": 2800,
+          "paintTime": 2047.7999999988824,
+          "presentationTime": 2180,
+          "size": 31730,
+          "renderTime": 2180,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2900,
+          "duration": 0,
+          "navigationId": 2800,
+          "paintTime": 2800.0999999996275,
+          "presentationTime": 2900,
+          "size": 95349,
+          "renderTime": 2900,
+          "loadTime": 2082.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp"
+        }
+      ],
+      "draws": 41,
+      "elapsed": 8010.799999998882,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 202.09999999962747,
+          "end": 1654,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 207.09999999962747,
+          "end": 1403.699999999255,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 211,
+          "end": 1105.199999999255,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 213.59999999962747,
+          "end": 417.40000000037253,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 215.2999999988824,
+          "end": 419,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/journey-DLHCAXyV.js",
+          "start": 216.90000000037253,
+          "end": 621.0999999996275,
+          "bytes": 9227
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 218,
+          "end": 1326.5,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp",
+          "start": 219.2999999988824,
+          "end": 1969.0999999996275,
+          "bytes": 79950
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1192.699999999255,
+          "end": 2063.2999999988824,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1195,
+          "end": 1920.5,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 2077.7999999988824,
+          "end": 2719.5999999996275,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2907.5999999996275,
+          "end": 3081.4000000003725,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/study.webp",
+          "start": 3532.9000000003725,
+          "end": 6027.199999999255,
+          "bytes": 80784
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/routine-cinematic.webp",
+          "start": 3534.199999999255,
+          "end": 7183.5,
+          "bytes": 136652
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/fatherhood.webp",
+          "start": 3535.2999999988824,
+          "end": 5712.4000000003725,
+          "bytes": 66764
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/img/hs.webp",
+          "start": 3537,
+          "end": 5681.699999999255,
+          "bytes": 64954
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/development.webp",
+          "start": 3537.9000000003725,
+          "end": 5853.699999999255,
+          "bytes": 72978
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/light-rays-DmIry-kw.js",
+          "start": 4048.5999999996275,
+          "end": 6198.0999999996275,
+          "bytes": 6800
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "journeyEN",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2040.4000000003725,
+          "duration": 304,
+          "navigationId": 8140,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8140,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2893.300000000745,
+          "duration": 154,
+          "navigationId": 8140,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8140,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3056,
+          "duration": 369,
+          "navigationId": 8140,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8140,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3425.800000000745,
+          "duration": 125,
+          "navigationId": 8140,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8140,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 6418.700000001118,
+          "duration": 89,
+          "navigationId": 8140,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8140,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 6576.4000000003725,
+          "duration": 93,
+          "navigationId": 8140,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8140,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1232,
+          "duration": 0,
+          "navigationId": 8140,
+          "paintTime": 1194.4000000003725,
+          "presentationTime": 1232,
+          "size": 1564,
+          "renderTime": 1232,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1472,
+          "duration": 0,
+          "navigationId": 8140,
+          "paintTime": 1430.2000000011176,
+          "presentationTime": 1472,
+          "size": 31730,
+          "renderTime": 1472,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2044,
+          "duration": 0,
+          "navigationId": 8140,
+          "paintTime": 1994.7000000011176,
+          "presentationTime": 2044,
+          "size": 95349,
+          "renderTime": 2044,
+          "loadTime": 1880.7000000011176,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp"
+        }
+      ],
+      "draws": 44,
+      "elapsed": 8003.300000000745,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 122.20000000111759,
+          "end": 316.2000000011176,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 125.10000000149012,
+          "end": 316.90000000037253,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/journey-DLHCAXyV.js",
+          "start": 126.30000000074506,
+          "end": 520.4000000003725,
+          "bytes": 9227
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 127.20000000111759,
+          "end": 1593.2000000011176,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 128.2000000011176,
+          "end": 1311.1000000014901,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 129.5,
+          "end": 1011,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 131,
+          "end": 1231.6000000014901,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp",
+          "start": 132.10000000149012,
+          "end": 1875.1000000014901,
+          "bytes": 79950
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1105.300000000745,
+          "end": 1968.9000000003725,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1107,
+          "end": 1843.4000000003725,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1853.6000000014901,
+          "end": 2487.800000000745,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 3054.7000000011176,
+          "end": 3236.4000000003725,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/study.webp",
+          "start": 3543.9000000003725,
+          "end": 6011.200000001118,
+          "bytes": 80784
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/routine-cinematic.webp",
+          "start": 3544.800000000745,
+          "end": 7158,
+          "bytes": 136652
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/fatherhood.webp",
+          "start": 3546.10000000149,
+          "end": 5713.800000000745,
+          "bytes": 66764
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/img/hs.webp",
+          "start": 3548.10000000149,
+          "end": 5683.10000000149,
+          "bytes": 64954
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/development.webp",
+          "start": 3548.9000000003725,
+          "end": 5848.800000000745,
+          "bytes": 72978
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/light-rays-DmIry-kw.js",
+          "start": 3619.2000000011176,
+          "end": 6027,
+          "bytes": 6800
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "soft",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1910.3999999985099,
+          "duration": 645,
+          "navigationId": 8944,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8944,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2678.39999999851,
+          "duration": 138,
+          "navigationId": 8944,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8944,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2924.5,
+          "duration": 79,
+          "navigationId": 8944,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8944,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1216,
+          "duration": 0,
+          "navigationId": 8944,
+          "paintTime": 1193.3999999985099,
+          "presentationTime": 1216,
+          "size": 1564,
+          "renderTime": 1216,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2468,
+          "duration": 0,
+          "navigationId": 8944,
+          "paintTime": 1433.5999999996275,
+          "presentationTime": 2468,
+          "size": 41125,
+          "renderTime": 2468,
+          "loadTime": 0,
+          "id": "competencies-title",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2480,
+          "duration": 0,
+          "navigationId": 8944,
+          "paintTime": 1843.699999999255,
+          "presentationTime": 2480,
+          "size": 61920,
+          "renderTime": 2480,
+          "loadTime": 1452.5,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8014.0999999996275,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 111.5,
+          "end": 1413.3999999985099,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 115.09999999962747,
+          "end": 1273.0999999996275,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 116.29999999888241,
+          "end": 978.5999999996275,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/circle-check-2V_PnI10.js",
+          "start": 117.79999999888241,
+          "end": 305.59999999962747,
+          "bytes": 342
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 118.69999999925494,
+          "end": 320.8999999985099,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 119.79999999888241,
+          "end": 336.3999999985099,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 120.89999999850988,
+          "end": 509.2999999988824,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-DYDC3MVb.js",
+          "start": 122.79999999888241,
+          "end": 696.3999999985099,
+          "bytes": 7264
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-D-uyDzBv.css",
+          "start": 124.29999999888241,
+          "end": 555.8999999985099,
+          "bytes": 3107
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 125.29999999888241,
+          "end": 1207.3999999985099,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp",
+          "start": 126.19999999925494,
+          "end": 1319.2999999988824,
+          "bytes": 38612
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1104,
+          "end": 1775.699999999255,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1106.5,
+          "end": 1665.5,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1871.8999999985099,
+          "end": 2497.2999999988824,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2676.89999999851,
+          "end": 2872.7999999988824,
+          "bytes": 812
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "soft",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2389.0999999996275,
+          "duration": 330,
+          "navigationId": 1081,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1081,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3170.0999999996275,
+          "duration": 115,
+          "navigationId": 1081,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1081,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3324.800000000745,
+          "duration": 75,
+          "navigationId": 1081,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 1081,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1604,
+          "duration": 0,
+          "navigationId": 1081,
+          "paintTime": 1563.0999999996275,
+          "presentationTime": 1604,
+          "size": 1564,
+          "renderTime": 1604,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2032,
+          "duration": 0,
+          "navigationId": 1081,
+          "paintTime": 1974.7000000011176,
+          "presentationTime": 2032,
+          "size": 61920,
+          "renderTime": 2032,
+          "loadTime": 1727.2000000011176,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8003,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/circle-check-2V_PnI10.js",
+          "start": 119.80000000074506,
+          "end": 317.2000000011176,
+          "bytes": 342
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 123.20000000111759,
+          "end": 318,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 125,
+          "end": 332.59999999962747,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 126.30000000074506,
+          "end": 333.5,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-DYDC3MVb.js",
+          "start": 127.80000000074506,
+          "end": 409.5,
+          "bytes": 7264
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-D-uyDzBv.css",
+          "start": 129.5,
+          "end": 379.30000000074506,
+          "bytes": 3107
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 130.80000000074506,
+          "end": 1480,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 132,
+          "end": 1401.7000000011176,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 133.09999999962747,
+          "end": 1147.5,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 134.59999999962747,
+          "end": 1370.5999999996275,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp",
+          "start": 135.40000000037253,
+          "end": 1243.0999999996275,
+          "bytes": 38612
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1455.300000000745,
+          "end": 2153.4000000003725,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1460.5999999996275,
+          "end": 2042.800000000745,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 2001.4000000003725,
+          "end": 2641.0999999996275,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 3402.4000000003725,
+          "end": 3582.2000000011176,
+          "bytes": 812
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "odonto",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1018.1999999992549,
+          "duration": 144,
+          "navigationId": 8465,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8465,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1214.5999999996275,
+          "duration": 87,
+          "navigationId": 8465,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8465,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1451.699999999255,
+          "duration": 426,
+          "navigationId": 8465,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 8465,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1032,
+          "duration": 0,
+          "navigationId": 8465,
+          "paintTime": 936.9000000003725,
+          "presentationTime": 1032,
+          "size": 2544,
+          "renderTime": 1032,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1260,
+          "duration": 0,
+          "navigationId": 8465,
+          "paintTime": 1182,
+          "presentationTime": 1260,
+          "size": 81056,
+          "renderTime": 1260,
+          "loadTime": 1164.699999999255,
+          "id": "",
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8552.299999998882,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-BSGeC7To.js",
+          "start": 99.5,
+          "end": 371.69999999925494,
+          "bytes": 5419
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 102.19999999925494,
+          "end": 983.4000000003725,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/clipboard-list-CG8yUi8X.js",
+          "start": 103.09999999962747,
+          "end": 294.09999999962747,
+          "bytes": 575
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 104.29999999888241,
+          "end": 295.19999999925494,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 105.5,
+          "end": 307.59999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-kTMFZ7Rw.css",
+          "start": 106.59999999962747,
+          "end": 386.69999999925494,
+          "bytes": 4384
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 107.90000000037253,
+          "end": 466.40000000037253,
+          "bytes": 371
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp",
+          "start": 109,
+          "end": 1030.5,
+          "bytes": 60532
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 446.19999999925494,
+          "end": 1436.0999999996275,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/recepcao.webp",
+          "start": 956.7999999988824,
+          "end": 1238.5999999996275,
+          "bytes": 10654
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 1921.199999999255,
+          "end": 2095.5,
+          "bytes": 371
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "key": "odonto",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1022.2999999988824,
+          "duration": 141,
+          "navigationId": 3413,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3413,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1222.199999999255,
+          "duration": 113,
+          "navigationId": 3413,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3413,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1443.5,
+          "duration": 377,
+          "navigationId": 3413,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3413,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 992,
+          "duration": 0,
+          "navigationId": 3413,
+          "paintTime": 946.5,
+          "presentationTime": 992,
+          "size": 2544,
+          "renderTime": 992,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1260,
+          "duration": 0,
+          "navigationId": 3413,
+          "paintTime": 1184.699999999255,
+          "presentationTime": 1260,
+          "size": 81056,
+          "renderTime": 1260,
+          "loadTime": 1166.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 9760.099999999627,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/clipboard-list-CG8yUi8X.js",
+          "start": 108.19999999925494,
+          "end": 305,
+          "bytes": 575
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 111.19999999925494,
+          "end": 305.7999999988824,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 112.29999999888241,
+          "end": 307.09999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-BSGeC7To.js",
+          "start": 113.19999999925494,
+          "end": 380.69999999925494,
+          "bytes": 5419
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 114.19999999925494,
+          "end": 973.5,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-kTMFZ7Rw.css",
+          "start": 115.5,
+          "end": 395.40000000037253,
+          "bytes": 4384
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 116.59999999962747,
+          "end": 488.90000000037253,
+          "bytes": 371
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp",
+          "start": 117.90000000037253,
+          "end": 1032.9000000003725,
+          "bytes": 60532
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 458.69999999925494,
+          "end": 1435.9000000003725,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/recepcao.webp",
+          "start": 967.5,
+          "end": 1249.7999999988824,
+          "bytes": 10654
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 1864.5,
+          "end": 2035.0999999996275,
+          "bytes": 371
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "journeyEN",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2006.5,
+          "duration": 639,
+          "navigationId": 3654,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3654,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2808.5,
+          "duration": 182,
+          "navigationId": 3654,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3654,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3018.89999999851,
+          "duration": 438,
+          "navigationId": 3654,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3654,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3458.5999999996275,
+          "duration": 159,
+          "navigationId": 3654,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 3654,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1192,
+          "duration": 0,
+          "navigationId": 3654,
+          "paintTime": 1162.5,
+          "presentationTime": 1192,
+          "size": 1564,
+          "renderTime": 1192,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1500,
+          "duration": 0,
+          "navigationId": 3654,
+          "paintTime": 1352.5999999996275,
+          "presentationTime": 1500,
+          "size": 31730,
+          "renderTime": 1500,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2020,
+          "duration": 0,
+          "navigationId": 3654,
+          "paintTime": 1958.199999999255,
+          "presentationTime": 2020,
+          "size": 95349,
+          "renderTime": 2020,
+          "loadTime": 1901.699999999255,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp"
+        }
+      ],
+      "draws": 47,
+      "elapsed": 8008.89999999851,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 108.69999999925494,
+          "end": 302.09999999962747,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 111.69999999925494,
+          "end": 302.7999999988824,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/journey-DLHCAXyV.js",
+          "start": 113.09999999962747,
+          "end": 490.09999999962747,
+          "bytes": 9227
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 114.5,
+          "end": 1599.8999999985099,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 115.79999999888241,
+          "end": 1301.699999999255,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 117.09999999962747,
+          "end": 992,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 119,
+          "end": 1209.699999999255,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp",
+          "start": 120.09999999962747,
+          "end": 1866,
+          "bytes": 79950
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1076.5999999996275,
+          "end": 1961.3999999985099,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1078.3999999985099,
+          "end": 1820.0999999996275,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1896.2999999988824,
+          "end": 2539.699999999255,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2807.0999999996275,
+          "end": 2980.89999999851,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/study.webp",
+          "start": 3606.199999999255,
+          "end": 6053.89999999851,
+          "bytes": 80784
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/routine-cinematic.webp",
+          "start": 3611.0999999996275,
+          "end": 7227.39999999851,
+          "bytes": 136652
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/fatherhood.webp",
+          "start": 3613.199999999255,
+          "end": 5802.0999999996275,
+          "bytes": 66764
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/img/hs.webp",
+          "start": 3615.89999999851,
+          "end": 5770.89999999851,
+          "bytes": 64954
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/development.webp",
+          "start": 3616.5999999996275,
+          "end": 5944.799999998882,
+          "bytes": 72978
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/light-rays-DmIry-kw.js",
+          "start": 3705.5,
+          "end": 6084.699999999255,
+          "bytes": 6800
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "journeyEN",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2041.9000000003725,
+          "duration": 315,
+          "navigationId": 6869,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6869,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2816,
+          "duration": 134,
+          "navigationId": 6869,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6869,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2958.800000000745,
+          "duration": 326,
+          "navigationId": 6869,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6869,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3285.10000000149,
+          "duration": 118,
+          "navigationId": 6869,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6869,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1236,
+          "duration": 0,
+          "navigationId": 6869,
+          "paintTime": 1201.9000000003725,
+          "presentationTime": 1236,
+          "size": 1564,
+          "renderTime": 1236,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1836,
+          "duration": 0,
+          "navigationId": 6869,
+          "paintTime": 1773.300000000745,
+          "presentationTime": 1836,
+          "size": 31730,
+          "renderTime": 1836,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2060,
+          "duration": 0,
+          "navigationId": 6869,
+          "paintTime": 2012.9000000003725,
+          "presentationTime": 2060,
+          "size": 95349,
+          "renderTime": 2060,
+          "loadTime": 1987.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp"
+        }
+      ],
+      "draws": 52,
+      "elapsed": 8002.5,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 118.10000000149012,
+          "end": 1589.5,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 122,
+          "end": 1322.5,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 123.30000000074506,
+          "end": 1027.300000000745,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 125,
+          "end": 321.30000000074506,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 126.30000000074506,
+          "end": 336.90000000037253,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/journey-DLHCAXyV.js",
+          "start": 128.40000000037253,
+          "end": 524.6000000014901,
+          "bytes": 9227
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 129.90000000037253,
+          "end": 1245.9000000003725,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp",
+          "start": 131.10000000149012,
+          "end": 1888.7000000011176,
+          "bytes": 79950
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1116.4000000003725,
+          "end": 1983.1000000014901,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1118.9000000003725,
+          "end": 1857.5,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1804.4000000003725,
+          "end": 2454,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2957.800000000745,
+          "end": 3129.7000000011176,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/study.webp",
+          "start": 3397,
+          "end": 5901.9000000003725,
+          "bytes": 80784
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/routine-cinematic.webp",
+          "start": 3398.2000000011176,
+          "end": 7011.4000000003725,
+          "bytes": 136652
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/fatherhood.webp",
+          "start": 3399.10000000149,
+          "end": 5574.5,
+          "bytes": 66764
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/hs-imas.webp",
+          "start": 3399.7000000011176,
+          "end": 7971.9000000003725,
+          "bytes": 200104
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/img/hs.webp",
+          "start": 3400.800000000745,
+          "end": 5543.300000000745,
+          "bytes": 64954
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/development.webp",
+          "start": 3401.7000000011176,
+          "end": 5714.9000000003725,
+          "bytes": 72978
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/future.webp",
+          "start": 3403.60000000149,
+          "end": 7985.5,
+          "bytes": 120762
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/light-rays-DmIry-kw.js",
+          "start": 3470.800000000745,
+          "end": 5870.9000000003725,
+          "bytes": 6800
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "soft",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2066.5999999996275,
+          "duration": 690,
+          "navigationId": 876,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 876,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2896.5999999996275,
+          "duration": 161,
+          "navigationId": 876,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 876,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3103.699999999255,
+          "duration": 84,
+          "navigationId": 876,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 876,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1328,
+          "duration": 0,
+          "navigationId": 876,
+          "paintTime": 1305.2999999988824,
+          "presentationTime": 1328,
+          "size": 1564,
+          "renderTime": 1328,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1580,
+          "duration": 0,
+          "navigationId": 876,
+          "paintTime": 1531.7999999988824,
+          "presentationTime": 1580,
+          "size": 61920,
+          "renderTime": 1580,
+          "loadTime": 1383.5,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8005.0999999996275,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/circle-check-2V_PnI10.js",
+          "start": 114.69999999925494,
+          "end": 312.5,
+          "bytes": 342
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 118.09999999962747,
+          "end": 313.40000000037253,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 119.19999999925494,
+          "end": 315.2999999988824,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 120.19999999925494,
+          "end": 327.09999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-DYDC3MVb.js",
+          "start": 121.59999999962747,
+          "end": 390.7999999988824,
+          "bytes": 7264
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-D-uyDzBv.css",
+          "start": 122.40000000037253,
+          "end": 374.69999999925494,
+          "bytes": 3107
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 123.69999999925494,
+          "end": 1469.2999999988824,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 125,
+          "end": 1389.5,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 126.29999999888241,
+          "end": 1124.5,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 127.79999999888241,
+          "end": 1345,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp",
+          "start": 128.90000000037253,
+          "end": 1221.2999999988824,
+          "bytes": 38612
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1217.9000000003725,
+          "end": 1877,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1219.699999999255,
+          "end": 1766.5,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1974.5,
+          "end": 2598.699999999255,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2894.7999999988824,
+          "end": 3082.7999999988824,
+          "bytes": 812
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "soft",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2040.1000000014901,
+          "duration": 356,
+          "navigationId": 847,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 847,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2865.60000000149,
+          "duration": 137,
+          "navigationId": 847,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 847,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3051.4000000003725,
+          "duration": 91,
+          "navigationId": 847,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 847,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1232,
+          "duration": 0,
+          "navigationId": 847,
+          "paintTime": 1213,
+          "presentationTime": 1232,
+          "size": 1564,
+          "renderTime": 1232,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1604,
+          "duration": 0,
+          "navigationId": 847,
+          "paintTime": 1555.300000000745,
+          "presentationTime": 1604,
+          "size": 41125,
+          "renderTime": 1604,
+          "loadTime": 0,
+          "id": "competencies-title",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2004,
+          "duration": 0,
+          "navigationId": 847,
+          "paintTime": 1924.800000000745,
+          "presentationTime": 2004,
+          "size": 61920,
+          "renderTime": 2004,
+          "loadTime": 1585.6000000014901,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8002.800000000745,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 120.90000000037253,
+          "end": 1476.2000000011176,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 125.40000000037253,
+          "end": 1289.5,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 126.80000000074506,
+          "end": 989.8000000007451,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/circle-check-2V_PnI10.js",
+          "start": 128.40000000037253,
+          "end": 330.90000000037253,
+          "bytes": 342
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 129.80000000074506,
+          "end": 346.40000000037253,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 131,
+          "end": 347.2000000011176,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 132.10000000149012,
+          "end": 533.5,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-DYDC3MVb.js",
+          "start": 133.10000000149012,
+          "end": 706.1000000014901,
+          "bytes": 7264
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-D-uyDzBv.css",
+          "start": 134.2000000011176,
+          "end": 595.9000000003725,
+          "bytes": 3107
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 135.30000000074506,
+          "end": 1219.5,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp",
+          "start": 136.2000000011176,
+          "end": 1352.2000000011176,
+          "bytes": 38612
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1080.9000000003725,
+          "end": 1838,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1184.300000000745,
+          "end": 1696.300000000745,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1581.800000000745,
+          "end": 2261.2000000011176,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 3050.5,
+          "end": 3220.60000000149,
+          "bytes": 812
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "odonto",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1123.2000000011176,
+          "duration": 188,
+          "navigationId": 6208,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6208,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1364.300000000745,
+          "duration": 112,
+          "navigationId": 6208,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6208,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1516.7000000011176,
+          "duration": 258,
+          "navigationId": 6208,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6208,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1064,
+          "duration": 0,
+          "navigationId": 6208,
+          "paintTime": 1014.1000000014901,
+          "presentationTime": 1064,
+          "size": 2544,
+          "renderTime": 1064,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1224,
+          "duration": 0,
+          "navigationId": 6208,
+          "paintTime": 1089,
+          "presentationTime": 1224,
+          "size": 81056,
+          "renderTime": 1224,
+          "loadTime": 1067.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8532.10000000149,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/clipboard-list-CG8yUi8X.js",
+          "start": 118.40000000037253,
+          "end": 318.30000000074506,
+          "bytes": 575
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 121.40000000037253,
+          "end": 319.40000000037253,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 122.5,
+          "end": 323.2000000011176,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-BSGeC7To.js",
+          "start": 123.5,
+          "end": 412.7000000011176,
+          "bytes": 5419
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 124.5,
+          "end": 1024.800000000745,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-kTMFZ7Rw.css",
+          "start": 125.5,
+          "end": 397.40000000037253,
+          "bytes": 4384
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 126.5,
+          "end": 492.7000000011176,
+          "bytes": 371
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp",
+          "start": 127.5,
+          "end": 1058.9000000003725,
+          "bytes": 60532
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 463.5,
+          "end": 1508.4000000003725,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/recepcao.webp",
+          "start": 1036.800000000745,
+          "end": 1337.6000000014901,
+          "bytes": 10654
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 1819.1000000014901,
+          "end": 1996,
+          "bytes": 371
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "key": "odonto",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1012.4000000003725,
+          "duration": 140,
+          "navigationId": 775,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 775,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1196.6000000014901,
+          "duration": 96,
+          "navigationId": 775,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 775,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1433.5,
+          "duration": 393,
+          "navigationId": 775,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 775,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 964,
+          "duration": 0,
+          "navigationId": 775,
+          "paintTime": 928.4000000003725,
+          "presentationTime": 964,
+          "size": 2544,
+          "renderTime": 964,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1244,
+          "duration": 0,
+          "navigationId": 775,
+          "paintTime": 1168.2000000011176,
+          "presentationTime": 1244,
+          "size": 81056,
+          "renderTime": 1244,
+          "loadTime": 1154.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8554.60000000149,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-BSGeC7To.js",
+          "start": 109.5,
+          "end": 396.6000000014901,
+          "bytes": 5419
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 112.40000000037253,
+          "end": 973.9000000003725,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/clipboard-list-CG8yUi8X.js",
+          "start": 113.60000000149012,
+          "end": 305.1000000014901,
+          "bytes": 575
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 114.5,
+          "end": 318.6000000014901,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 115.40000000037253,
+          "end": 334.1000000014901,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-kTMFZ7Rw.css",
+          "start": 116.70000000111759,
+          "end": 396.5,
+          "bytes": 4384
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 117.90000000037253,
+          "end": 477,
+          "bytes": 371
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp",
+          "start": 118.80000000074506,
+          "end": 1036.1000000014901,
+          "bytes": 60532
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 457,
+          "end": 1423.2000000011176,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/recepcao.webp",
+          "start": 947.1000000014901,
+          "end": 1237.2000000011176,
+          "bytes": 10654
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 1871.5,
+          "end": 2051.5,
+          "bytes": 371
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "journeyEN",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1909.199999999255,
+          "duration": 280,
+          "navigationId": 9245,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9245,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2672.5999999996275,
+          "duration": 129,
+          "navigationId": 9245,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9245,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2810.699999999255,
+          "duration": 324,
+          "navigationId": 9245,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9245,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3135.699999999255,
+          "duration": 107,
+          "navigationId": 9245,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 9245,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1184,
+          "duration": 0,
+          "navigationId": 9245,
+          "paintTime": 1161.800000000745,
+          "presentationTime": 1184,
+          "size": 1564,
+          "renderTime": 1184,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1744,
+          "duration": 0,
+          "navigationId": 9245,
+          "paintTime": 1693.300000000745,
+          "presentationTime": 1744,
+          "size": 31730,
+          "renderTime": 1744,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1944,
+          "duration": 0,
+          "navigationId": 9245,
+          "paintTime": 1895.5,
+          "presentationTime": 1944,
+          "size": 95349,
+          "renderTime": 1944,
+          "loadTime": 1876.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp"
+        }
+      ],
+      "draws": 57,
+      "elapsed": 8000.0999999996275,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 103.90000000037253,
+          "end": 1561,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 107.30000000074506,
+          "end": 1277.5,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 108.59999999962747,
+          "end": 996.0999999996275,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 110,
+          "end": 304.30000000074506,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 111.09999999962747,
+          "end": 305.09999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/journey-DLHCAXyV.js",
+          "start": 112.09999999962747,
+          "end": 509,
+          "bytes": 9227
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 113,
+          "end": 1215.5,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp",
+          "start": 114,
+          "end": 1857.4000000003725,
+          "bytes": 79950
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1078.4000000003725,
+          "end": 1998.9000000003725,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1080,
+          "end": 1826.800000000745,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1720.300000000745,
+          "end": 2406,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2809.4000000003725,
+          "end": 2982.300000000745,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/study.webp",
+          "start": 3236.0999999996275,
+          "end": 5734.199999999255,
+          "bytes": 80784
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/routine-cinematic.webp",
+          "start": 3237.0999999996275,
+          "end": 6854.9000000003725,
+          "bytes": 136652
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/fatherhood.webp",
+          "start": 3237.9000000003725,
+          "end": 5407.199999999255,
+          "bytes": 66764
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/hs-imas.webp",
+          "start": 3239,
+          "end": 7811.4000000003725,
+          "bytes": 200104
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/img/hs.webp",
+          "start": 3239.800000000745,
+          "end": 5376,
+          "bytes": 64954
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/development.webp",
+          "start": 3240.699999999255,
+          "end": 5548.699999999255,
+          "bytes": 72978
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/ai.webp",
+          "start": 3241.5,
+          "end": 7859,
+          "bytes": 131724
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/future.webp",
+          "start": 3242.5,
+          "end": 7827.4000000003725,
+          "bytes": 120762
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/light-rays-DmIry-kw.js",
+          "start": 3300.300000000745,
+          "end": 5705.699999999255,
+          "bytes": 6800
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "journeyEN",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1911.7000000011176,
+          "duration": 267,
+          "navigationId": 2525,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2525,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2668.2000000011176,
+          "duration": 132,
+          "navigationId": 2525,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2525,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2818.7000000011176,
+          "duration": 334,
+          "navigationId": 2525,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2525,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 3153.800000000745,
+          "duration": 113,
+          "navigationId": 2525,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 2525,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1200,
+          "duration": 0,
+          "navigationId": 2525,
+          "paintTime": 1161.4000000003725,
+          "presentationTime": 1200,
+          "size": 1564,
+          "renderTime": 1200,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1492,
+          "duration": 0,
+          "navigationId": 2525,
+          "paintTime": 1426.2000000011176,
+          "presentationTime": 1492,
+          "size": 31730,
+          "renderTime": 1492,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 2252,
+          "duration": 0,
+          "navigationId": 2525,
+          "paintTime": 2184.7000000011176,
+          "presentationTime": 2252,
+          "size": 95349,
+          "renderTime": 2252,
+          "loadTime": 2182.0999999996275,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp"
+        }
+      ],
+      "draws": 56,
+      "elapsed": 8003.5,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 105.30000000074506,
+          "end": 293.59999999962747,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 108.5,
+          "end": 294.59999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/journey-DLHCAXyV.js",
+          "start": 110,
+          "end": 467.5,
+          "bytes": 9227
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 111.09999999962747,
+          "end": 1574.9000000003725,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 112.09999999962747,
+          "end": 1292.9000000003725,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 113.59999999962747,
+          "end": 995.7000000011176,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 115.30000000074506,
+          "end": 1215.9000000003725,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/curiosity.webp",
+          "start": 116.09999999962747,
+          "end": 1932.5999999996275,
+          "bytes": 79950
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1078.2000000011176,
+          "end": 2121.2000000011176,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1080.2000000011176,
+          "end": 1886,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1441.5999999996275,
+          "end": 2402.7000000011176,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/study.webp",
+          "start": 3260.2000000011176,
+          "end": 5727.5999999996275,
+          "bytes": 80784
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/routine-cinematic.webp",
+          "start": 3261.2000000011176,
+          "end": 6856.5999999996275,
+          "bytes": 136652
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/fatherhood.webp",
+          "start": 3262.2000000011176,
+          "end": 5432.4000000003725,
+          "bytes": 66764
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/hs-imas.webp",
+          "start": 3263.0999999996275,
+          "end": 7808.700000001118,
+          "bytes": 200104
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/img/hs.webp",
+          "start": 3263.9000000003725,
+          "end": 5401.700000001118,
+          "bytes": 64954
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/development.webp",
+          "start": 3264.800000000745,
+          "end": 5588,
+          "bytes": 72978
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/ai.webp",
+          "start": 3265.800000000745,
+          "end": 7887.0999999996275,
+          "bytes": 131724
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/future.webp",
+          "start": 3266.7000000011176,
+          "end": 7824.700000001118,
+          "bytes": 120762
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 3273.2000000011176,
+          "end": 5573.300000000745,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/light-rays-DmIry-kw.js",
+          "start": 3316.300000000745,
+          "end": 5743.200000001118,
+          "bytes": 6800
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "soft",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1862.699999999255,
+          "duration": 612,
+          "navigationId": 6176,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6176,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2581,
+          "duration": 126,
+          "navigationId": 6176,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6176,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2750.7999999988824,
+          "duration": 74,
+          "navigationId": 6176,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6176,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1180,
+          "duration": 0,
+          "navigationId": 6176,
+          "paintTime": 1144.4000000003725,
+          "presentationTime": 1180,
+          "size": 1564,
+          "renderTime": 1180,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1340,
+          "duration": 0,
+          "navigationId": 6176,
+          "paintTime": 1300.9000000003725,
+          "presentationTime": 1340,
+          "size": 41125,
+          "renderTime": 1340,
+          "loadTime": 0,
+          "id": "competencies-title",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1820,
+          "duration": 0,
+          "navigationId": 6176,
+          "paintTime": 1751.5,
+          "presentationTime": 1820,
+          "size": 61920,
+          "renderTime": 1820,
+          "loadTime": 1332.9000000003725,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8057.9000000003725,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 105.59999999962747,
+          "end": 1491.5999999996275,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 108.40000000037253,
+          "end": 1271.699999999255,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 109.69999999925494,
+          "end": 973.9000000003725,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/circle-check-2V_PnI10.js",
+          "start": 111.40000000037253,
+          "end": 312.5,
+          "bytes": 342
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 113.09999999962747,
+          "end": 313.40000000037253,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 114.19999999925494,
+          "end": 328,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 115.29999999888241,
+          "end": 488.09999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-DYDC3MVb.js",
+          "start": 116.40000000037253,
+          "end": 690.1999999992549,
+          "bytes": 7264
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-D-uyDzBv.css",
+          "start": 117.40000000037253,
+          "end": 564.2999999988824,
+          "bytes": 3107
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 118.29999999888241,
+          "end": 1195.2999999988824,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp",
+          "start": 119.29999999888241,
+          "end": 1313.2999999988824,
+          "bytes": 38612
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1060.4000000003725,
+          "end": 1772.7999999988824,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1062,
+          "end": 1662.4000000003725,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1802.0999999996275,
+          "end": 2434.7999999988824,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2579.699999999255,
+          "end": 2766.2999999988824,
+          "bytes": 812
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "soft",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2012.4000000003725,
+          "duration": 320,
+          "navigationId": 6912,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6912,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2747.300000000745,
+          "duration": 121,
+          "navigationId": 6912,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6912,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 2908.5999999996275,
+          "duration": 73,
+          "navigationId": 6912,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 6912,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1312,
+          "duration": 0,
+          "navigationId": 6912,
+          "paintTime": 1286.4000000003725,
+          "presentationTime": 1312,
+          "size": 1564,
+          "renderTime": 1312,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1616,
+          "duration": 0,
+          "navigationId": 6912,
+          "paintTime": 1571.9000000003725,
+          "presentationTime": 1616,
+          "size": 61920,
+          "renderTime": 1616,
+          "loadTime": 1366.300000000745,
+          "id": "",
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8002.5,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/circle-check-2V_PnI10.js",
+          "start": 109.80000000074506,
+          "end": 305.80000000074506,
+          "bytes": 342
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/compass-BkQAAq1-.js",
+          "start": 113.30000000074506,
+          "end": 306.5,
+          "bytes": 415
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 114.30000000074506,
+          "end": 307.5,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 115.40000000037253,
+          "end": 320.59999999962747,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-DYDC3MVb.js",
+          "start": 116.59999999962747,
+          "end": 382.5,
+          "bytes": 7264
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/skills-page-D-uyDzBv.css",
+          "start": 117.90000000037253,
+          "end": 367.19999999925494,
+          "bytes": 3107
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 118.80000000074506,
+          "end": 1459.699999999255,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-Lio0RsJS.js",
+          "start": 119.80000000074506,
+          "end": 1383.0999999996275,
+          "bytes": 52771
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/main-CazSnb3c.css",
+          "start": 120.80000000074506,
+          "end": 1118.5999999996275,
+          "bytes": 33119
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 122.30000000074506,
+          "end": 1336.699999999255,
+          "bytes": 812
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/profile/about-transparent-640.webp",
+          "start": 123.19999999925494,
+          "end": 1227.300000000745,
+          "bytes": 38612
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 1204.800000000745,
+          "end": 1930.300000000745,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+          "start": 1206.5,
+          "end": 1758.0999999996275,
+          "bytes": 27348
+        },
+        {
+          "url": "http://127.0.0.1:4594/images/journey/minecraft.webp",
+          "start": 1591,
+          "end": 2318.800000000745,
+          "bytes": 92422
+        },
+        {
+          "url": "http://127.0.0.1:4594/brand/alex-a.svg",
+          "start": 2984.199999999255,
+          "end": 3163.300000000745,
+          "bytes": 812
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "odonto",
+      "variant": "control",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1015.1999999992549,
+          "duration": 135,
+          "navigationId": 663,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 663,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1199.300000000745,
+          "duration": 100,
+          "navigationId": 663,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 663,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1435.0999999996275,
+          "duration": 358,
+          "navigationId": 663,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 663,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 972,
+          "duration": 0,
+          "navigationId": 663,
+          "paintTime": 937.5999999996275,
+          "presentationTime": 972,
+          "size": 2544,
+          "renderTime": 972,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1240,
+          "duration": 0,
+          "navigationId": 663,
+          "paintTime": 1167.199999999255,
+          "presentationTime": 1240,
+          "size": 81056,
+          "renderTime": 1240,
+          "loadTime": 1153,
+          "id": "",
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8622.300000000745,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-BSGeC7To.js",
+          "start": 100.59999999962747,
+          "end": 363,
+          "bytes": 5419
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 102.80000000074506,
+          "end": 959.8000000007451,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/clipboard-list-CG8yUi8X.js",
+          "start": 104.09999999962747,
+          "end": 285.90000000037253,
+          "bytes": 575
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 105.59999999962747,
+          "end": 301.40000000037253,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 106.80000000074506,
+          "end": 301.90000000037253,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-kTMFZ7Rw.css",
+          "start": 108,
+          "end": 378.30000000074506,
+          "bytes": 4384
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 109.19999999925494,
+          "end": 458.80000000074506,
+          "bytes": 371
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp",
+          "start": 110,
+          "end": 1019.3000000007451,
+          "bytes": 60532
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 438.69999999925494,
+          "end": 1426.5999999996275,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/recepcao.webp",
+          "start": 955.5999999996275,
+          "end": 1238.199999999255,
+          "bytes": 10654
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 1833.300000000745,
+          "end": 2010.300000000745,
+          "bytes": 371
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "key": "odonto",
+      "variant": "earlier-hints",
+      "tasks": [
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1013.2000000011176,
+          "duration": 130,
+          "navigationId": 752,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 752,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1191,
+          "duration": 97,
+          "navigationId": 752,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 752,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        },
+        {
+          "name": "self",
+          "entryType": "longtask",
+          "startTime": 1437.0999999996275,
+          "duration": 362,
+          "navigationId": 752,
+          "attribution": [
+            {
+              "name": "unknown",
+              "entryType": "taskattribution",
+              "startTime": 0,
+              "duration": 0,
+              "navigationId": 752,
+              "containerType": "window",
+              "containerSrc": "",
+              "containerId": "",
+              "containerName": ""
+            }
+          ]
+        }
+      ],
+      "lcp": [
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 968,
+          "duration": 0,
+          "navigationId": 752,
+          "paintTime": 928.3000000007451,
+          "presentationTime": 968,
+          "size": 2544,
+          "renderTime": 968,
+          "loadTime": 0,
+          "id": "",
+          "url": ""
+        },
+        {
+          "name": "",
+          "entryType": "largest-contentful-paint",
+          "startTime": 1236,
+          "duration": 0,
+          "navigationId": 752,
+          "paintTime": 1160.0999999996275,
+          "presentationTime": 1236,
+          "size": 81056,
+          "renderTime": 1236,
+          "loadTime": 1146,
+          "id": "",
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp"
+        }
+      ],
+      "draws": 0,
+      "elapsed": 8722.200000001118,
+      "assets": [
+        {
+          "url": "http://127.0.0.1:4594/assets/clipboard-list-CG8yUi8X.js",
+          "start": 100,
+          "end": 287.5,
+          "bytes": 575
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/heart-handshake-HsUHnvgI.js",
+          "start": 103,
+          "end": 288.30000000074506,
+          "bytes": 622
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/shield-check-Bfgt2Pm4.js",
+          "start": 103.80000000074506,
+          "end": 303.40000000037253,
+          "bytes": 484
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-BSGeC7To.js",
+          "start": 104.70000000111759,
+          "end": 382.30000000074506,
+          "bytes": 5419
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/jsx-runtime-hBtjmZxa.js",
+          "start": 106,
+          "end": 991.3000000007451,
+          "bytes": 69631
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/odontoflow-kTMFZ7Rw.css",
+          "start": 107.20000000111759,
+          "end": 382,
+          "bytes": 4384
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 108.30000000074506,
+          "end": 460.7000000011176,
+          "bytes": 371
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/consultorio-1280.webp",
+          "start": 109.09999999962747,
+          "end": 1037,
+          "bytes": 60532
+        },
+        {
+          "url": "http://127.0.0.1:4594/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+          "start": 440.59999999962747,
+          "end": 1428.9000000003725,
+          "bytes": 48256
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/recepcao.webp",
+          "start": 947.4000000003725,
+          "end": 1242.5,
+          "bytes": 10654
+        },
+        {
+          "url": "http://127.0.0.1:4594/demo-media/odontoflow/favicon.svg",
+          "start": 1837.7000000011176,
+          "end": 2009.0999999996275,
+          "bytes": 371
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "journeyEN/control": {
+      "lcp": {
+        "count": 3,
+        "min": 1944,
+        "max": 2900,
+        "median": 2060
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 640,
+        "max": 1184,
+        "median": 693
+      },
+      "draws": {
+        "count": 3,
+        "min": 41,
+        "max": 57,
+        "median": 52
+      },
+      "bakeryReady": null
+    },
+    "journeyEN/earlier-hints": {
+      "lcp": {
+        "count": 3,
+        "min": 2020,
+        "max": 2252,
+        "median": 2044
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 646,
+        "max": 1218,
+        "median": 834
+      },
+      "draws": {
+        "count": 3,
+        "min": 44,
+        "max": 56,
+        "median": 47
+      },
+      "bakeryReady": null
+    },
+    "soft/control": {
+      "lcp": {
+        "count": 3,
+        "min": 1820,
+        "max": 2480,
+        "median": 2004
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 434,
+        "max": 712,
+        "median": 662
+      },
+      "draws": {
+        "count": 3,
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "bakeryReady": null
+    },
+    "soft/earlier-hints": {
+      "lcp": {
+        "count": 3,
+        "min": 1580,
+        "max": 2032,
+        "median": 1616
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 364,
+        "max": 785,
+        "median": 370
+      },
+      "draws": {
+        "count": 3,
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "bakeryReady": null
+    },
+    "odonto/control": {
+      "lcp": {
+        "count": 3,
+        "min": 1240,
+        "max": 1260,
+        "median": 1244
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 443,
+        "max": 507,
+        "median": 479
+      },
+      "draws": {
+        "count": 3,
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "bakeryReady": null
+    },
+    "odonto/earlier-hints": {
+      "lcp": {
+        "count": 3,
+        "min": 1224,
+        "max": 1260,
+        "median": 1236
+      },
+      "longTaskExcess": {
+        "count": 3,
+        "min": 408,
+        "max": 481,
+        "median": 439
+      },
+      "draws": {
+        "count": 3,
+        "min": 0,
+        "max": 0,
+        "median": 0
+      },
+      "bakeryReady": null
+    }
+  },
+  "noProductionFlags": true,
+  "limitation": "HTML interceptado igualmente nas duas variantes. O ensaio não altera grafo ou bytes de módulos."
+}

@@ -1,0 +1,361 @@
+{
+  "revisions": {
+    "3a81272b21c1fe09f7bfeb29de0ca51cd0df8c95": [
+      {
+        "path": "public/images/journey/ai.webp",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/App.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/commercial.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/contact-intent.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/content.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/interactive.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/journey-content.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/main.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/premium.css",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/profile.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/project-expanded.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/services-store.css",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/services-store.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/site-metadata.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/skills-page.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/styles.css",
+        "result": "byte-difference"
+      },
+      {
+        "path": "tests/portfolio.spec.mjs",
+        "result": "byte-difference"
+      },
+      {
+        "path": "tests/skills.spec.mjs",
+        "result": "byte-difference"
+      },
+      {
+        "path": "public/images/contact/hero-1152.webp",
+        "result": "absent"
+      },
+      {
+        "path": "public/images/contact/hero-640.webp",
+        "result": "absent"
+      },
+      {
+        "path": "public/images/services/ai-640.webp",
+        "result": "absent"
+      },
+      {
+        "path": "public/images/services/ai-original.png",
+        "result": "absent"
+      },
+      {
+        "path": "src/contact-content.ts",
+        "result": "absent"
+      },
+      {
+        "path": "src/contact-page.css",
+        "result": "absent"
+      },
+      {
+        "path": "src/contact-page.tsx",
+        "result": "absent"
+      },
+      {
+        "path": "src/service-details.ts",
+        "result": "absent"
+      },
+      {
+        "path": "src/service-guide.tsx",
+        "result": "absent"
+      },
+      {
+        "path": "tests/contact.spec.mjs",
+        "result": "absent"
+      },
+      {
+        "path": "tests/services.spec.mjs",
+        "result": "absent"
+      }
+    ],
+    "2d698d4": [
+      {
+        "path": "public/images/journey/ai.webp",
+        "result": "match"
+      },
+      {
+        "path": "src/App.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/commercial.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/contact-intent.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/content.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/interactive.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/journey-content.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/main.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/premium.css",
+        "result": "match"
+      },
+      {
+        "path": "src/profile.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/project-expanded.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/services-store.css",
+        "result": "match"
+      },
+      {
+        "path": "src/services-store.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/site-metadata.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/skills-page.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/styles.css",
+        "result": "match"
+      },
+      {
+        "path": "tests/portfolio.spec.mjs",
+        "result": "match"
+      },
+      {
+        "path": "tests/skills.spec.mjs",
+        "result": "match"
+      },
+      {
+        "path": "public/images/contact/hero-1152.webp",
+        "result": "match"
+      },
+      {
+        "path": "public/images/contact/hero-640.webp",
+        "result": "match"
+      },
+      {
+        "path": "public/images/services/ai-640.webp",
+        "result": "match"
+      },
+      {
+        "path": "public/images/services/ai-original.png",
+        "result": "match"
+      },
+      {
+        "path": "src/contact-content.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/contact-page.css",
+        "result": "match"
+      },
+      {
+        "path": "src/contact-page.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/service-details.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/service-guide.tsx",
+        "result": "match"
+      },
+      {
+        "path": "tests/contact.spec.mjs",
+        "result": "match"
+      },
+      {
+        "path": "tests/services.spec.mjs",
+        "result": "match"
+      }
+    ],
+    "fa8b1ca": [
+      {
+        "path": "public/images/journey/ai.webp",
+        "result": "match"
+      },
+      {
+        "path": "src/App.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/commercial.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/contact-intent.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/content.ts",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/interactive.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/journey-content.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/main.tsx",
+        "result": "match"
+      },
+      {
+        "path": "src/premium.css",
+        "result": "match"
+      },
+      {
+        "path": "src/profile.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/project-expanded.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/services-store.css",
+        "result": "match"
+      },
+      {
+        "path": "src/services-store.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/site-metadata.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/skills-page.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/styles.css",
+        "result": "match"
+      },
+      {
+        "path": "tests/portfolio.spec.mjs",
+        "result": "byte-difference"
+      },
+      {
+        "path": "tests/skills.spec.mjs",
+        "result": "match"
+      },
+      {
+        "path": "public/images/contact/hero-1152.webp",
+        "result": "match"
+      },
+      {
+        "path": "public/images/contact/hero-640.webp",
+        "result": "match"
+      },
+      {
+        "path": "public/images/services/ai-640.webp",
+        "result": "match"
+      },
+      {
+        "path": "public/images/services/ai-original.png",
+        "result": "match"
+      },
+      {
+        "path": "src/contact-content.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/contact-page.css",
+        "result": "match"
+      },
+      {
+        "path": "src/contact-page.tsx",
+        "result": "byte-difference"
+      },
+      {
+        "path": "src/service-details.ts",
+        "result": "match"
+      },
+      {
+        "path": "src/service-guide.tsx",
+        "result": "match"
+      },
+      {
+        "path": "tests/contact.spec.mjs",
+        "result": "match"
+      },
+      {
+        "path": "tests/services.spec.mjs",
+        "result": "match"
+      }
+    ]
+  },
+  "source": "portfolio-11/data/git-before.json",
+  "gitObjectBytesMayDifferFromWorkingTreeLineEndings": true,
+  "cwd": "P:\\Portifolio"
+}

@@ -2,7 +2,7 @@
 html { scroll-behavior: smooth; scrollbar-color: #625575 var(--bg); }
 body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.62 var(--body); }
 ::selection { color: var(--accent-ink); background: var(--accent-fill); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+:focus-visible { outline: var(--focus-ring-width) solid var(--accent); outline-offset: 4px; }
 [tabindex="-1"]:focus { outline: none; }
 [id] { scroll-margin-top: 5.5rem; }
 img { display: block; max-width: 100%; height: auto; }

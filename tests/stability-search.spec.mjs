@@ -33,3 +33,15 @@ for (const locale of ['pt', 'en']) {
     await expect(counter).toHaveText(locale === 'pt' ? '1 projeto exibido' : '1 project shown')
   })
 }
+
+test('o catálogo recupera filtros de sessão com tipos inválidos', async ({ page }) => {
+  const errors = []
+  page.on('pageerror', error => errors.push(error.message))
+  await page.addInitScript(() => {
+    sessionStorage.setItem('portfolio-project-filters-pt', JSON.stringify({ search: 8, technology: 'React' }))
+  })
+  await page.goto('/projetos/')
+  await expect(page.locator('.showcase-front h3')).toHaveText(['OdontoFlow', 'Bella Massa'])
+  await expect(page.getByRole('searchbox')).toHaveValue('')
+  expect(errors).toEqual([])
+})

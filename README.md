@@ -1,6 +1,8 @@
 # Portfólio de Alexsander Gianasi
 
-Portfólio bilíngue em React, TypeScript e Vite, com CSS próprio e ícones Lucide.
+Portfólio bilíngue de desenvolvimento web e automação. Reúne estudos de caso, competências, serviços, uma trajetória interativa e demonstrações de projetos. Usa React, TypeScript e Vite, com CSS próprio, fontes locais e ícones Lucide.
+
+O build estático pré-renderiza as páginas em português e inglês. O navegador hidrata o shell e carrega a tela da rota sob demanda. [Arquitetura](docs/ARCHITECTURE.md) · [Decisões técnicas](docs/ARCHITECTURE_DECISIONS.md)
 
 ## Desenvolvimento
 
@@ -15,13 +17,19 @@ Para verificar e abrir a versão de produção:
 
 ```sh
 pnpm lint
+pnpm typecheck
 pnpm build
 pnpm preview
 ```
 
-Para a suíte Playwright, rode `pnpm exec playwright install chromium` e depois `pnpm test:e2e` com o build atualizado.
+Rode `pnpm test:unit` para regras de catálogo, busca e rotas, e `pnpm test:projects` para o fluxo de importação. Para a suíte de navegador, instale o Chromium com `pnpm exec playwright install chromium` e rode `pnpm test:e2e` com o build atualizado. O Playwright abre um preview próprio na porta 4587. [Configuração e matriz cross-browser](docs/TESTING.md)
 
-Um único build gera o portfólio e as páginas da Bella Massa e da OdontoFlow em `dist/`. Defina `SITE_URL` antes do build para incluir URLs canônicas, `hreflang` e metadados de compartilhamento do portfólio. Inclua o subdiretório na URL se a hospedagem servir o site abaixo da raiz.
+Um único comando prepara o portfólio e as demos em `dist/`. A OdontoFlow é uma entrada própria do Vite. A Bella Massa é a exportação estática revisada em `public/projects/padaria/`. Em `projects/padaria/`, o manifesto dos WebP alimenta a etapa de assets e os componentes React registram uma implementação histórica. [Entradas e demos](docs/ARCHITECTURE.md#entradas-rotas-e-publicação)
+
+| Variável | Uso |
+| --- | --- |
+| `SITE_URL` | URL pública para gerar canônicas, `hreflang` e metadados. Inclua o prefixo se a hospedagem servir o site em subdiretório |
+| `PLAYWRIGHT_CHANNEL` | Use `msedge` para selecionar o Microsoft Edge instalado |
 
 ## Rotas
 
@@ -29,9 +37,12 @@ Um único build gera o portfólio e as páginas da Bella Massa e da OdontoFlow e
 | --- | --- |
 | `/`, `/en.html` | Portfólio, projetos em destaque, competências, currículo e contato |
 | `/projetos/`, `/projetos/:slug/`, `/projetos/:slug/tecnica/` | Catálogo, visão comercial e visão técnica |
-| `/sobre/`, `/contato/` | Trajetória e formulário |
+| `/sobre/` | Apresentação profissional e competências |
+| `/sobre/trajetoria/` | Trajetória cinematográfica, capítulos e modo leitura |
+| `/habilidades/`, `/habilidades/soft-skills/` | Perspectivas Hard e Soft Skills |
 | `/servicos/`, `/servicos/:slug/` | Catálogo de serviços, planos, processo e dúvidas |
-| `/404.html` | Página de erro para hospedagem estática |
+| `/contato/` | Canais diretos e formulário por intenção |
+| `/404.html`, `/en/404.html` | Documentos de erro para hospedagem estática |
 | `/projects/padaria/` | Bella Massa com cardápio, galeria e formulário de contato simulado |
 | `/projects/odontoflow/` | OdontoFlow com tratamentos e avaliação simulada |
 
@@ -42,10 +53,14 @@ A Home usa três destaques configuráveis. O catálogo inclui Bella Massa e os d
 Consulte o [relatório de implementação](docs/IMPLEMENTATION.md), a [arquitetura](docs/ARCHITECTURE.md), o [design system](docs/DESIGN_SYSTEM.md), o [guia de conteúdo](docs/CONTENT_MANAGEMENT.md), a [estratégia de animações](docs/ANIMATIONS.md), os [testes](docs/TESTING.md) e o [roadmap](docs/ROADMAP.md).
 
 - `src/content.ts` reúne os textos institucionais, o FAQ e os links de contato. `src/commercial.ts` centraliza preços em reais, benefícios, planos e mensagens de orçamento.
-- Atualize as descrições e os destinos dos cartões em `src/portfolio-projects.ts`. As páginas locais são entradas do Vite e são pré-renderizadas pelo script de build.
+- Atualize as descrições e os destinos dos cartões em `src/portfolio-projects.ts`. O catálogo e suas páginas são pré-renderizados pelo script de build.
 - Para enviar um site ou app novo para integração, coloque a pasta completa em [uploads/](uploads/README.md).
 - Siga o [fluxo de importação de projetos](docs/PROJECT_IMPORT_WORKFLOW.md) para detectar mudanças, revisar o cadastro e publicar as visões comercial e técnica.
 - A rota da Bella Massa usa a exportação estática revisada em `public/projects/padaria/`. Para atualizar a demonstração, siga o fluxo de importação e revise uma nova exportação.
 - Personalize a marca, os textos, as fotos, as cores, os tratamentos e os horários de exemplo em `projects/odontoflow/clinic.ts`. Preencha os dados da clínica somente após confirmá-los. O WhatsApp aparece como ação separada quando configurado.
 - O formulário principal usa a integração EmailJS existente. Os fluxos de contato da Bella Massa e de agendamento da OdontoFlow são simulações locais.
+
+## Limitações conhecidas
+
+Os resultados de performance locais variam por perfil e o registro `AUD-PERF-001` segue aberto. A validação física de navegação e movimento e as métricas de campo dependem de aparelhos e ambiente publicado. A hospedagem estática deve servir os documentos de erro com o status HTTP adequado. [Diagnóstico de runtime](docs/audits/portfolio-11-3-1/RELATORIO-CONSOLIDADO-11-3-1.md) · [Auditoria técnica](docs/audits/portfolio-11-4/RELATORIO-CONSOLIDADO-11-4.md)
 

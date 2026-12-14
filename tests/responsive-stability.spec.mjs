@@ -51,7 +51,9 @@ for (const { path, width, height, label, cardLabel } of [
   { path: '/servicos/', width: 820, height: 1180, label: 'Virar card · Sites Institucionais', cardLabel: 'Sites Institucionais' },
 ]) {
   test(`AUD-MOB-002 · toque real no controle visível · ${label}`, async ({ browser, browserName, baseURL }) => {
-    const device = browserName === 'webkit' ? devices['iPhone 13'] : devices['Pixel 7']
+    const device = browserName === 'webkit'
+      ? devices[width >= 768 ? 'iPad Pro 11' : 'iPhone 13']
+      : devices[width >= 768 ? 'Galaxy Tab S9' : 'Pixel 7']
     const context = await browser.newContext({
       ...device, baseURL, isMobile: browserName !== 'firefox', viewport: { width, height },
       colorScheme: 'dark', reducedMotion: 'reduce',
@@ -72,9 +74,12 @@ for (const { path, width, height, label, cardLabel } of [
 
       await page.setViewportSize({ width: 390, height: 844 })
       const back = card.getByRole('button', { name: /Voltar à frente|Show front/ })
-      await back.scrollIntoViewIfNeeded()
+      await back.evaluate(button => button.scrollIntoView({ block: 'center', behavior: 'instant' }))
+      await page.evaluate(() => new Promise(resolve => window.requestAnimationFrame(() => window.requestAnimationFrame(resolve))))
+      await expect(card).toHaveAttribute('data-flipped', 'true')
       await expect.poll(async () => (await hitPoints(back)).every(point => point.hit)).toBe(true)
-      await back.tap()
+      const [backCenter] = await hitPoints(back)
+      await page.touchscreen.tap(backCenter.x, backCenter.y)
       await expect(card).toHaveAttribute('data-flipped', 'false')
 
       const mascot = page.getByRole('button', { name: /Assistente do portfólio|Portfolio assistant/ })
@@ -142,6 +147,11 @@ test('AUD-MOB-002 · dock em fluxo, modo flutuante e hierarquia de diálogos', a
   await page.keyboard.press('Escape')
   await expect(dialog).toBeHidden()
   await expect(opener).toBeFocused()
+
+  await page.setViewportSize({ width: 912, height: 1368 })
+  await page.goto('/en/projects/')
+  const skills = page.locator('#main-nav').getByRole('link', { name: 'Skills', exact: true })
+  expect(await skills.evaluate(link => link.clientWidth >= 24 && link.scrollWidth <= link.clientWidth)).toBe(true)
 })
 
 test('AUD-MOB-003 · menu em paisagem mantém o último link alcançável com submenu aberto', async ({ page }) => {
@@ -154,8 +164,10 @@ test('AUD-MOB-003 · menu em paisagem mantém o último link alcançável com su
   const contact = nav.getByRole('link', { name: 'Contato', exact: true })
   expect(await nav.evaluate(menu => menu.getBoundingClientRect().bottom)).toBeLessThanOrEqual(320)
   expect(await nav.evaluate(menu => menu.scrollHeight > menu.clientHeight)).toBe(true)
-  await contact.scrollIntoViewIfNeeded()
-  expect((await hitPoints(contact)).every(point => point.hit)).toBe(true)
+  const box = await nav.boundingBox()
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2)
+  await page.mouse.wheel(0, 420)
+  await expect.poll(async () => (await hitPoints(contact)).every(point => point.hit)).toBe(true)
   await contact.click()
   await expect(page).toHaveURL('/contato/')
 })

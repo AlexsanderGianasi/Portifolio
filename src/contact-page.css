@@ -119,7 +119,7 @@
 }
 .contact-intent:hover { background: radial-gradient(ellipse at var(--glass-button-x, 50%) var(--glass-button-y, 50%), var(--contact-glow), transparent 85%); }
 .contact-intent:has(input:checked) { border-color: transparent; background-color: transparent; }
-.contact-intent:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
+.contact-intent:has(input:focus-visible) { outline: var(--focus-ring-width) solid var(--accent); outline-offset: 3px; }
 .contact-intent input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .contact-intent > svg { color: var(--accent); }
 .contact-intent strong { display: block; font-size: .92rem; line-height: 1.32; }
@@ -147,7 +147,7 @@
 .contact-form-grid label[hidden] { display: none; }
 .contact-field-note { color: var(--muted); font-weight: 400; }
 .contact-form-grid :is(input, select, textarea) { display: block; margin-top: .34rem; border-radius: .62rem; background: color-mix(in srgb, var(--bg) 77%, var(--panel)); }
-.contact-form-grid :is(input, select, textarea):focus { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: 2px; }
+.contact-form-grid :is(input, select, textarea):focus { border-color: var(--accent); outline: var(--focus-ring-width) solid var(--accent); outline-offset: 2px; }
 .contact-form-grid textarea::placeholder { color: var(--muted); opacity: 1; font-weight: 400; }
 .contact-form-grid :is(input, select, textarea):user-invalid { border-color: var(--error-text); }
 .contact-form-grid .contact-select { position: relative; }

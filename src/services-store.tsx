@@ -10,8 +10,9 @@ import type { Copy, Locale } from './content'
 import { contactFields, contactHref } from './contact-intent'
 import { ContactForm } from './interactive'
 import { transitionResults } from './motion-interactions'
-import { animateWindow } from './project-expanded'
+import { animateWindow } from './window-motion'
 import { ServiceGuide } from './service-guide'
+import { ServicePrice } from './service-price'
 import { GlassFlipCard, reflectOnControl } from './project-showcase'
 import { projects, projectStages, projectStatus } from './portfolio-projects'
 import { aiIllustration } from './profile'
@@ -34,15 +35,6 @@ function ServiceArt({ service }: { service: Service }) {
     <span className="store-art-glass"><Icon size={69} strokeWidth={1.5} /></span>
     <span className="store-art-spark"><Layers3 size={17} /></span>
   </div>
-}
-
-export function ServicePrice({ service, locale }: { service: Service; locale: Locale }) {
-  const text = commercialCopy[locale]
-  return <p className="store-price">
-    {service.price != null
-      ? <><span>{text.from}</span><strong>{brl(service.price)}{service.monthly && <small>{text.perMonth}</small>}</strong></>
-      : <strong>{service.quoteOnly ? text.quoteOnly : text.consultation}</strong>}
-  </p>
 }
 
 function StoreNav({ locale, t }: StoreProps) {

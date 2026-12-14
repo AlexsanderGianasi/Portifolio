@@ -46,7 +46,7 @@
 }
 
 .portfolio-theme-option:has(input:focus-visible) {
-  outline: 2px solid var(--accent);
+  outline: var(--focus-ring-width) solid var(--accent);
   outline-offset: -2px;
 }
 
@@ -71,5 +71,5 @@
     outline-offset: -1px;
   }
 
-  .portfolio-theme-option:has(input:focus-visible) { outline: 2px solid Highlight; }
+  .portfolio-theme-option:has(input:focus-visible) { outline: var(--focus-ring-width) solid Highlight; }
 }

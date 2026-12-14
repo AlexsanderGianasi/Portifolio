@@ -1,0 +1,10 @@
+{
+  "files": 182,
+  "bytes": 44352080,
+  "sha256": "cb55a71f0187752f5c969f69f975e98432e7f834ef5f0c3900c64615088eed4e",
+  "excludedDirectories": [
+    ".git",
+    ".next",
+    "node_modules"
+  ]
+}

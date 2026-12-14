@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import './contact-page.css'
 import {
   ArrowDown, ArrowUpRight, BriefcaseBusiness, Check, ChevronDown, CircleCheck, Copy as CopyIcon, Download,
   Github, Linkedin, LoaderCircle, Mail, MessageCircle, Send, SlidersHorizontal, Sparkles,
@@ -49,7 +50,7 @@ export function ContactPage({ t, locale, onContextChange }: ContactPageProps) {
       <div className="contact-hero-art" aria-hidden="true">
         <span className="contact-hero-orbits" />
         <picture>
-          <img src="./images/contact/hero-1152.webp" srcSet="./images/contact/hero-640.webp 640w, ./images/contact/hero-1152.webp 1152w"
+          <img src="./images/contact/hero-1152.webp" srcSet="./images/contact/hero-640.webp 640w, ./images/contact/hero-800.webp 800w, ./images/contact/hero-1152.webp 1152w"
             sizes="(max-width: 51.99rem) 92vw, (max-width: 83rem) 52vw, 660px" width={1152} height={649}
             loading="eager" fetchPriority="high" decoding="async" alt="" />
         </picture>

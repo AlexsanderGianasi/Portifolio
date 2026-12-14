@@ -1,0 +1,42 @@
+[
+  {
+    "key": "plain",
+    "commits": [
+      375.09999999962747,
+      406.80000000074506
+    ],
+    "navReads": [
+      "A",
+      "A"
+    ],
+    "errors": [],
+    "languageHref": "./en/contact/"
+  },
+  {
+    "key": "fragment",
+    "commits": [
+      316.09999999962747,
+      420
+    ],
+    "navReads": [
+      "A",
+      "A"
+    ],
+    "errors": [],
+    "languageHref": "./en/contact/#contact-options"
+  },
+  {
+    "key": "intent",
+    "commits": [
+      357.19999999925494,
+      393.8999999985099,
+      400.3999999985099
+    ],
+    "navReads": [
+      "A",
+      "A"
+    ],
+    "errors": [],
+    "languageHref": "./en/contact/?reason=quote#contact-form"
+  }
+]

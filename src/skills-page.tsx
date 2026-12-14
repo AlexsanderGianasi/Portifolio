@@ -1,3 +1,4 @@
+import './skills-page.css'
 import {
   ArrowDown, ArrowRight, ArrowUpRight, BookOpen, Bot, CheckCircle2, ChevronDown, CodeXml, Compass,
   Database, Download, Fingerprint, HeartHandshake, Layers3, Mail, Monitor, Search, ShieldCheck, Sparkles, Target, Terminal, Workflow,

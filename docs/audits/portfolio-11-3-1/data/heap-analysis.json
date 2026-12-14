@@ -1,0 +1,732 @@
+{
+  "limit": 50,
+  "flows": {
+    "preview": {
+      "completed": 50,
+      "samples": [
+        {
+          "step": "initial",
+          "completed": 0,
+          "usedSize": 2447264,
+          "totalSize": 5242880,
+          "embedderHeapUsedSize": 6278312,
+          "backingStorageSize": 408198,
+          "documents": 8,
+          "nodes": 959,
+          "jsEventListeners": 264,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 2,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 1,
+            "keydown": 1,
+            "pointerdown": 1,
+            "touchstart": 1,
+            "focusin": 1,
+            "hashchange": 2,
+            "popstate": 2,
+            "visibilitychange": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "warm",
+          "completed": 1,
+          "usedSize": 6999356,
+          "totalSize": 10887168,
+          "embedderHeapUsedSize": 14476744,
+          "backingStorageSize": 436370,
+          "documents": 12,
+          "nodes": 1811,
+          "jsEventListeners": 571,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 2,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 1,
+            "keydown": 1,
+            "pointerdown": 1,
+            "touchstart": 1,
+            "focusin": 1,
+            "hashchange": 2,
+            "popstate": 2,
+            "visibilitychange": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "cycles",
+          "completed": 20,
+          "usedSize": 33964840,
+          "totalSize": 45170688,
+          "embedderHeapUsedSize": 34841544,
+          "backingStorageSize": 434444,
+          "documents": 21,
+          "nodes": 8840,
+          "jsEventListeners": 1725,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 2,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 1,
+            "keydown": 1,
+            "pointerdown": 1,
+            "touchstart": 1,
+            "focusin": 1,
+            "hashchange": 2,
+            "popstate": 2,
+            "visibilitychange": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "cycles",
+          "completed": 50,
+          "usedSize": 69838764,
+          "totalSize": 89726976,
+          "embedderHeapUsedSize": 66429776,
+          "backingStorageSize": 435216,
+          "documents": 38,
+          "nodes": 16497,
+          "jsEventListeners": 3763,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 2,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 1,
+            "keydown": 1,
+            "pointerdown": 1,
+            "touchstart": 1,
+            "focusin": 1,
+            "hashchange": 2,
+            "popstate": 2,
+            "visibilitychange": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "idle",
+          "completed": 50,
+          "usedSize": 69865584,
+          "totalSize": 89726976,
+          "embedderHeapUsedSize": 66431808,
+          "backingStorageSize": 435216,
+          "documents": 38,
+          "nodes": 16497,
+          "jsEventListeners": 3763,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 2,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 1,
+            "keydown": 1,
+            "pointerdown": 1,
+            "touchstart": 1,
+            "focusin": 1,
+            "hashchange": 2,
+            "popstate": 2,
+            "visibilitychange": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "diagnostic-gc",
+          "completed": 50,
+          "usedSize": 4492188,
+          "totalSize": 7147520,
+          "embedderHeapUsedSize": 4235664,
+          "backingStorageSize": 410325,
+          "documents": 3,
+          "nodes": 911,
+          "jsEventListeners": 274,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 2,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 1,
+            "keydown": 1,
+            "pointerdown": 1,
+            "touchstart": 1,
+            "focusin": 1,
+            "hashchange": 2,
+            "popstate": 2,
+            "visibilitychange": 1,
+            "pointermove": 1
+          }
+        }
+      ],
+      "snapshots": {
+        "warm": {
+          "file": "preview-warm.heapsnapshot.gz",
+          "nodes": 112453,
+          "edges": 494757,
+          "detached": {
+            "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">": 1
+          },
+          "detachedShallowBytes": 104,
+          "rootPaths": [
+            {
+              "path": [
+                {
+                  "node": "(GC roots)",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "C++ Persistent roots",
+                  "kind": "element",
+                  "label": 28
+                },
+                {
+                  "node": "Pending activities",
+                  "kind": "internal",
+                  "label": "blink::ThreadState::ThreadState(v8::Platform *, std::optional<cppgc::StackStartMarker>)@..\\..\\third_party\\blink\\renderer\\platform\\heap\\thread_state.cc:192"
+                },
+                {
+                  "node": "blink::HeapVectorBacking<std::pair<cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::UntracedMemberTag, cppgc::internal::NoWriteBarrierPolicy>, cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "MediaQueryList",
+                  "kind": "element",
+                  "label": 7
+                },
+                {
+                  "node": "blink::EventTargetData",
+                  "kind": "element",
+                  "label": 6
+                },
+                {
+                  "node": "blink::BasicHeapVector<blink::internal::HeapCollectionType::kGCed, cppgc::internal::BasicMember<blink::RegisteredEventListener, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>, 1>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "blink::RegisteredEventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "V8EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "c",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "system / Context / scope @63673",
+                  "kind": "internal",
+                  "label": "context"
+                },
+                {
+                  "node": "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">",
+                  "kind": "context",
+                  "label": "r"
+                }
+              ],
+              "shallowBytes": 104,
+              "strongGraphRetainedBytes": 280
+            }
+          ]
+        },
+        "final": {
+          "file": "preview-final.heapsnapshot.gz",
+          "nodes": 118402,
+          "edges": 525474,
+          "detached": {
+            "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">": 1
+          },
+          "detachedShallowBytes": 104,
+          "rootPaths": [
+            {
+              "path": [
+                {
+                  "node": "(GC roots)",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "C++ Persistent roots",
+                  "kind": "element",
+                  "label": 28
+                },
+                {
+                  "node": "Pending activities",
+                  "kind": "internal",
+                  "label": "blink::ThreadState::ThreadState(v8::Platform *, std::optional<cppgc::StackStartMarker>)@..\\..\\third_party\\blink\\renderer\\platform\\heap\\thread_state.cc:192"
+                },
+                {
+                  "node": "blink::HeapVectorBacking<std::pair<cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::UntracedMemberTag, cppgc::internal::NoWriteBarrierPolicy>, cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "MediaQueryList",
+                  "kind": "element",
+                  "label": 7
+                },
+                {
+                  "node": "blink::EventTargetData",
+                  "kind": "element",
+                  "label": 6
+                },
+                {
+                  "node": "blink::BasicHeapVector<blink::internal::HeapCollectionType::kGCed, cppgc::internal::BasicMember<blink::RegisteredEventListener, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>, 1>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "blink::RegisteredEventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "V8EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "c",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "system / Context / scope @63673",
+                  "kind": "internal",
+                  "label": "context"
+                },
+                {
+                  "node": "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">",
+                  "kind": "context",
+                  "label": "r"
+                }
+              ],
+              "shallowBytes": 104,
+              "strongGraphRetainedBytes": 280
+            }
+          ]
+        }
+      },
+      "allocation": "preview-allocations.json.gz"
+    },
+    "navigation": {
+      "completed": 50,
+      "samples": [
+        {
+          "step": "initial",
+          "completed": 0,
+          "usedSize": 2551580,
+          "totalSize": 5242880,
+          "embedderHeapUsedSize": 8629488,
+          "backingStorageSize": 410202,
+          "documents": 38,
+          "nodes": 1267,
+          "jsEventListeners": 311,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 3,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 2,
+            "keydown": 2,
+            "pointerdown": 2,
+            "touchstart": 2,
+            "focusin": 1,
+            "hashchange": 3,
+            "popstate": 3,
+            "visibilitychange": 1,
+            "pageshow": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "warm",
+          "completed": 1,
+          "usedSize": 7574804,
+          "totalSize": 11149312,
+          "embedderHeapUsedSize": 23163424,
+          "backingStorageSize": 436228,
+          "documents": 52,
+          "nodes": 3887,
+          "jsEventListeners": 1106,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {}
+        },
+        {
+          "step": "cycles",
+          "completed": 20,
+          "usedSize": 60671060,
+          "totalSize": 81014784,
+          "embedderHeapUsedSize": 165507904,
+          "backingStorageSize": 439586,
+          "documents": 215,
+          "nodes": 44098,
+          "jsEventListeners": 8352,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 3,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 2,
+            "keydown": 2,
+            "pointerdown": 2,
+            "touchstart": 2,
+            "focusin": 1,
+            "hashchange": 3,
+            "popstate": 3,
+            "visibilitychange": 1,
+            "pageshow": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "cycles",
+          "completed": 50,
+          "usedSize": 128701820,
+          "totalSize": 161292288,
+          "embedderHeapUsedSize": 265289824,
+          "backingStorageSize": 443019,
+          "documents": 389,
+          "nodes": 92461,
+          "jsEventListeners": 11683,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 3,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 2,
+            "keydown": 2,
+            "pointerdown": 2,
+            "touchstart": 2,
+            "focusin": 1,
+            "hashchange": 3,
+            "popstate": 3,
+            "visibilitychange": 1,
+            "pageshow": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "idle",
+          "completed": 50,
+          "usedSize": 61953728,
+          "totalSize": 159789056,
+          "embedderHeapUsedSize": 41560712,
+          "backingStorageSize": 430942,
+          "documents": 162,
+          "nodes": 39535,
+          "jsEventListeners": 321,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 3,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 2,
+            "keydown": 2,
+            "pointerdown": 2,
+            "touchstart": 2,
+            "focusin": 1,
+            "hashchange": 3,
+            "popstate": 3,
+            "visibilitychange": 1,
+            "pageshow": 1,
+            "pointermove": 1
+          }
+        },
+        {
+          "step": "diagnostic-gc",
+          "completed": 50,
+          "usedSize": 3126080,
+          "totalSize": 4526080,
+          "embedderHeapUsedSize": 7737672,
+          "backingStorageSize": 405443,
+          "documents": 57,
+          "nodes": 1924,
+          "jsEventListeners": 321,
+          "frames": 1,
+          "domIframes": 0,
+          "listeners": {
+            "resize": 3,
+            "blur": 2,
+            "scroll": 2,
+            "wheel": 2,
+            "keydown": 2,
+            "pointerdown": 2,
+            "touchstart": 2,
+            "focusin": 1,
+            "hashchange": 3,
+            "popstate": 3,
+            "visibilitychange": 1,
+            "pageshow": 1,
+            "pointermove": 1
+          }
+        }
+      ],
+      "snapshots": {
+        "warm": {
+          "file": "navigation-warm.heapsnapshot.gz",
+          "nodes": 116901,
+          "edges": 497938,
+          "detached": {
+            "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">": 1
+          },
+          "detachedShallowBytes": 104,
+          "rootPaths": [
+            {
+              "path": [
+                {
+                  "node": "(GC roots)",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "C++ Persistent roots",
+                  "kind": "element",
+                  "label": 28
+                },
+                {
+                  "node": "Pending activities",
+                  "kind": "internal",
+                  "label": "blink::ThreadState::ThreadState(v8::Platform *, std::optional<cppgc::StackStartMarker>)@..\\..\\third_party\\blink\\renderer\\platform\\heap\\thread_state.cc:192"
+                },
+                {
+                  "node": "blink::HeapVectorBacking<std::pair<cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::UntracedMemberTag, cppgc::internal::NoWriteBarrierPolicy>, cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "MediaQueryList",
+                  "kind": "element",
+                  "label": 7
+                },
+                {
+                  "node": "blink::EventTargetData",
+                  "kind": "element",
+                  "label": 6
+                },
+                {
+                  "node": "blink::BasicHeapVector<blink::internal::HeapCollectionType::kGCed, cppgc::internal::BasicMember<blink::RegisteredEventListener, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>, 1>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "blink::RegisteredEventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "V8EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "c",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "system / Context / scope @74307",
+                  "kind": "internal",
+                  "label": "context"
+                },
+                {
+                  "node": "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">",
+                  "kind": "context",
+                  "label": "r"
+                }
+              ],
+              "shallowBytes": 104,
+              "strongGraphRetainedBytes": 280
+            }
+          ]
+        },
+        "final": {
+          "file": "navigation-final.heapsnapshot.gz",
+          "nodes": 121610,
+          "edges": 503199,
+          "detached": {
+            "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">": 1,
+            "<div>": 1
+          },
+          "detachedShallowBytes": 208,
+          "rootPaths": [
+            {
+              "path": [
+                {
+                  "node": "(GC roots)",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "C++ Persistent roots",
+                  "kind": "element",
+                  "label": 28
+                },
+                {
+                  "node": "Pending activities",
+                  "kind": "internal",
+                  "label": "blink::ThreadState::ThreadState(v8::Platform *, std::optional<cppgc::StackStartMarker>)@..\\..\\third_party\\blink\\renderer\\platform\\heap\\thread_state.cc:192"
+                },
+                {
+                  "node": "blink::HeapVectorBacking<std::pair<cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::UntracedMemberTag, cppgc::internal::NoWriteBarrierPolicy>, cppgc::internal::BasicMember<const blink::ActiveScriptWrappableBase, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "MediaQueryList",
+                  "kind": "element",
+                  "label": 7
+                },
+                {
+                  "node": "blink::EventTargetData",
+                  "kind": "element",
+                  "label": 6
+                },
+                {
+                  "node": "blink::BasicHeapVector<blink::internal::HeapCollectionType::kGCed, cppgc::internal::BasicMember<blink::RegisteredEventListener, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>, 1>",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "blink::RegisteredEventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "V8EventListener",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "c",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "system / Context / scope @64981",
+                  "kind": "internal",
+                  "label": "context"
+                },
+                {
+                  "node": "<div class=\"portfolio-proximity-ink\" aria-hidden=\"true\" inert=\"\">",
+                  "kind": "context",
+                  "label": "r"
+                }
+              ],
+              "shallowBytes": 104,
+              "strongGraphRetainedBytes": 280
+            },
+            {
+              "path": [
+                {
+                  "node": "(GC roots)",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "(Global handles)",
+                  "kind": "element",
+                  "label": 10
+                },
+                {
+                  "node": "system / NativeContext / http://127.0.0.1:4594",
+                  "kind": "internal",
+                  "label": "17 / V8PerContextData::context_"
+                },
+                {
+                  "node": "Window [JSGlobalObject] / http://127.0.0.1:4594",
+                  "kind": "internal",
+                  "label": "global_object"
+                },
+                {
+                  "node": "HTMLDocument",
+                  "kind": "property",
+                  "label": "<symbol Window#DocumentCachedAccessor>"
+                },
+                {
+                  "node": "blink::HeapVectorBacking<cppgc::internal::BasicMember<blink::ListedElement, cppgc::internal::StrongMemberTag, cppgc::internal::DijkstraWriteBarrierPolicy>>",
+                  "kind": "element",
+                  "label": 55
+                },
+                {
+                  "node": "<input type=\"radio\" autocomplete=\"off\" aria-label=\"Tema claro\" name=\"portfolio-theme\" value=\"light\">",
+                  "kind": "element",
+                  "label": 1
+                },
+                {
+                  "node": "get",
+                  "kind": "property",
+                  "label": "get checked"
+                },
+                {
+                  "node": "system / Context / scope @63365",
+                  "kind": "internal",
+                  "label": "context"
+                },
+                {
+                  "node": "system / Context / scope @57445",
+                  "kind": "internal",
+                  "label": "previous"
+                },
+                {
+                  "node": "CSSStyleDeclaration",
+                  "kind": "context",
+                  "label": "gi"
+                },
+                {
+                  "node": "<div>",
+                  "kind": "element",
+                  "label": 3
+                }
+              ],
+              "shallowBytes": 104,
+              "strongGraphRetainedBytes": 136
+            }
+          ]
+        }
+      },
+      "allocation": "navigation-allocations.json.gz"
+    }
+  }
+}

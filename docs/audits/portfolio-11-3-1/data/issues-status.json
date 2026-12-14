@@ -1,0 +1,24 @@
+﻿{
+  "id": "AUD-PERF-001",
+  "priority": "P1",
+  "state": "open",
+  "stage": "partially-completed",
+  "targets": {
+    "lighthousePerformance": 90,
+    "favorableLighthousePerformance": 95,
+    "lcpMs": 2500,
+    "tbtMs": 200,
+    "cls": 0.1,
+    "futureFieldInpMs": 200
+  },
+  "pending": [
+    "Atingir TBT e Lighthouse em condições de referência.",
+    "Confirmar as regressões de carregamento residuais em amostras comparáveis.",
+    "Avaliar agrupamento e reversão localizada de chunks quando houver evidência por módulo.",
+    "Confirmar a emissão real de visibilitychange e a suspensão WebGL em outra sessão.",
+    "Investigar a apresentação tardia do título no código e export autorizados da Bella Massa.",
+    "Validar em aparelhos físicos e obter métricas de campo após publicação."
+  ],
+  "evidence": ["benchmark-validation.json", "performance-comparison.csv", "main-thread-analysis.json"],
+  "historicalBacklog": "../../portfolio-11-3/data/issues-status.json"
+}

@@ -1,0 +1,204 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "P:\\Portifolio\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/stability-menu.spec.mjs",
+      "--grep",
+      "toque ativa links e dropdowns do menu em EN",
+      "--browser=firefox",
+      "--workers=1",
+      "--output",
+      "test-results/portfolio-11-2/firefox-retest",
+      "--reporter=line,json"
+    ],
+    "configFile": "P:\\Portifolio\\playwright.config.mjs",
+    "rootDir": "P:/Portifolio/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-2/firefox-retest",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-2\\firefox-retest",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4587",
+          "colorScheme": "light",
+          "trace": "retain-on-failure",
+          "browserName": "firefox"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "line"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "pnpm preview --host 127.0.0.1 --port 4587 --strictPort --bypass-lock",
+      "url": "http://127.0.0.1:4587",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "stability-menu.spec.mjs",
+      "file": "stability-menu.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-NAV-001 · toque ativa links e dropdowns do menu em EN",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 75000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 21270,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Home · 320×568",
+                      "duration": 3309
+                    },
+                    {
+                      "title": "About me · 360×640",
+                      "duration": 1188
+                    },
+                    {
+                      "title": "My journey · 390×844",
+                      "duration": 1517
+                    },
+                    {
+                      "title": "Projects · 430×932",
+                      "duration": 1694
+                    },
+                    {
+                      "title": "Portfolio · 768×1024",
+                      "duration": 1176
+                    },
+                    {
+                      "title": "Skills · 844×390",
+                      "duration": 1462
+                    },
+                    {
+                      "title": "Overview · 320×568",
+                      "duration": 1000
+                    },
+                    {
+                      "title": "Hard Skills · 360×640",
+                      "duration": 780
+                    },
+                    {
+                      "title": "Soft Skills · 390×844",
+                      "duration": 787
+                    },
+                    {
+                      "title": "Services · 430×932",
+                      "duration": 1079
+                    },
+                    {
+                      "title": "Contact · 768×1024",
+                      "duration": 994
+                    },
+                    {
+                      "title": "Contact · 844×390",
+                      "duration": 931
+                    }
+                  ],
+                  "startTime": "2026-12-13T13:11:49.793Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "1e71825085f51e37b961-4cdba9a695274a1b040f",
+          "file": "stability-menu.spec.mjs",
+          "line": 26,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-13T13:11:46.554Z",
+    "duration": 26917.222,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
