@@ -111,7 +111,7 @@ export const journeyChapters: readonly Chapter[] = [
     id: 'futuro', label: local('Futuro', 'Future'), title: local('Minha história ainda está sendo escrita.', 'I’m still writing my story.'),
     scene: 'future',
     paragraphs: [
-      local('Busco minha primeira oportunidade profissional na programação para aprender com pessoas experientes, contribuir com novos projetos e evoluir como desenvolvedor full stack.', 'I’m looking for my first professional opportunity in software development so I can learn from experienced people, contribute to new projects, and grow into a full-stack developer.'),
+      local('Busco minha primeira vaga formal em desenvolvimento para aprender com pessoas experientes, contribuir com novos projetos e evoluir como desenvolvedor full stack.', 'I’m looking for my first formal software development role so I can learn from experienced developers, contribute to new projects, and grow into a full-stack developer.'),
       local('No futuro, quero construir minha própria empresa. A responsabilidade com minha família dá sentido a esse plano e às escolhas que faço hoje.', 'In the future, I want to build my own company. My responsibility to my family gives that plan, and the choices I make today, a sense of purpose.'),
     ],
   },

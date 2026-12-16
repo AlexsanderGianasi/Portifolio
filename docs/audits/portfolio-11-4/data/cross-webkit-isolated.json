@@ -1,0 +1,186 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "P:\\Portifolio\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/stability-projects.spec.mjs",
+      "--grep",
+      "pt/light",
+      "--browser=webkit",
+      "--workers=1",
+      "--retries=0",
+      "--reporter=json",
+      "--output=test-results/portfolio-11-4/webkit-isolated"
+    ],
+    "configFile": "P:\\Portifolio\\playwright.config.mjs",
+    "rootDir": "P:/Portifolio/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "P:/Portifolio/test-results/portfolio-11-4/webkit-isolated",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "P:/Portifolio/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.mjs"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "P:\\Portifolio\\test-results\\portfolio-11-4\\webkit-isolated",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "P:\\Portifolio\\tests",
+        "snapshotDir": "P:\\Portifolio\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.spec.mjs",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4587",
+          "colorScheme": "light",
+          "trace": "retain-on-failure",
+          "browserName": "webkit"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": {
+      "command": "pnpm preview --host 127.0.0.1 --port 4587 --strictPort --bypass-lock",
+      "url": "http://127.0.0.1:4587",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "stability-projects.spec.mjs",
+      "file": "stability-projects.spec.mjs",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUD-A11Y-001 · prévias com rótulo, teclado e foco · pt/light",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6955,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true })\u001b[22m\n\u001b[2m    13 × locator resolved to <button type=\"button\" aria-label=\"Fechar versão mobile\" class=\"icon-button liquid-glass-button\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true })\u001b[22m\n\u001b[2m    13 × locator resolved to <button type=\"button\" aria-label=\"Fechar versão mobile\" class=\"icon-button liquid-glass-button\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n    at P:\\Portifolio\\tests\\stability-projects.spec.mjs:36:29",
+                    "location": {
+                      "file": "P:\\Portifolio\\tests\\stability-projects.spec.mjs",
+                      "column": 29,
+                      "line": 36
+                    },
+                    "snippet": " \u001b[90m 34 |\u001b[39m         \u001b[36mawait\u001b[39m close\u001b[33m.\u001b[39mfocus()\n \u001b[90m 35 |\u001b[39m         \u001b[36mawait\u001b[39m trigger\u001b[33m.\u001b[39mevaluate(button \u001b[33m=>\u001b[39m button\u001b[33m.\u001b[39mfocus())\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 36 |\u001b[39m         \u001b[36mawait\u001b[39m expect(close)\u001b[33m.\u001b[39mtoBeFocused()\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 37 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mkeyboard\u001b[33m.\u001b[39mpress(\u001b[32m'Shift+Tab'\u001b[39m)\n \u001b[90m 38 |\u001b[39m         \u001b[36mawait\u001b[39m expect(preview\u001b[33m.\u001b[39mlocator(\u001b[32m':focus'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m1\u001b[39m)\n \u001b[90m 39 |\u001b[39m         \u001b[36mawait\u001b[39m close\u001b[33m.\u001b[39mpress(\u001b[32m'Escape'\u001b[39m)"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "P:\\Portifolio\\tests\\stability-projects.spec.mjs",
+                        "column": 29,
+                        "line": 36
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeFocused\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeFocused\" getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true }) with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('dialog', { name: 'Versão mobile interativa · HS Imãs', exact: true }).getByRole('button', { name: 'Fechar versão mobile', exact: true })\u001b[22m\n\u001b[2m    13 × locator resolved to <button type=\"button\" aria-label=\"Fechar versão mobile\" class=\"icon-button liquid-glass-button\">…</button>\u001b[22m\n\u001b[2m       - unexpected value \"inactive\"\u001b[22m\n\n\n  34 |         await close.focus()\n  35 |         await trigger.evaluate(button => button.focus())\n> 36 |         await expect(close).toBeFocused()\n     |                             ^\n  37 |         await page.keyboard.press('Shift+Tab')\n  38 |         await expect(preview.locator(':focus')).toHaveCount(1)\n  39 |         await close.press('Escape')\n    at P:\\Portifolio\\tests\\stability-projects.spec.mjs:36:29"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T21:47:21.508Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "P:\\Portifolio\\test-results\\portfolio-11-4\\webkit-isolated\\stability-projects-AUD-A11-fc276-o-teclado-e-foco-·-pt-light-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "P:\\Portifolio\\test-results\\portfolio-11-4\\webkit-isolated\\stability-projects-AUD-A11-fc276-o-teclado-e-foco-·-pt-light-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "P:\\Portifolio\\tests\\stability-projects.spec.mjs",
+                    "column": 29,
+                    "line": 36
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "97cfc74a129cb82bf95c-2efee9b9e3407331242f",
+          "file": "stability-projects.spec.mjs",
+          "line": 11,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T21:47:19.792Z",
+    "duration": 9151.182999999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

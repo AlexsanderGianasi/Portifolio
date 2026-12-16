@@ -20,5 +20,6 @@ try {
   status = error.status
 }
 const result = await readFile(join(location, 'budget-check.json'))
-await writeFile(new URL('../data/budget-check.json', import.meta.url), result)
+const output = process.argv[2] === 'verified' ? 'budget-check-verified.json' : 'budget-check.json'
+await writeFile(new URL('../data/' + output, import.meta.url), result)
 process.exitCode = status

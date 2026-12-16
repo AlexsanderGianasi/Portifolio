@@ -1,6 +1,6 @@
 ﻿# Portfólio 11.4 · Qualidade técnica
 
-Auditoria local de 13 de dezembro de 2026. A referência foi o workspace em `fa8b1ca` com as alterações locais das etapas anteriores. O inventário inicial incluiu testes, bundles, Git, capturas e hashes dos originais. [Git inicial](data/git-before.txt) · [11.0 e 11.1](../RELATORIO-CONSOLIDADO-PORTFOLIO-11.md) · [11.2](../portfolio-11-2/00-LEIA-ME.md) · [11.3](../portfolio-11-3/RELATORIO-CONSOLIDADO-11-3.md) · [11.3.1](../portfolio-11-3-1/RELATORIO-CONSOLIDADO-11-3-1.md)
+Auditoria local iniciada em 13 de dezembro de 2026 e retomada em 14 de dezembro para o reteste entre navegadores. A referência foi o workspace em `fa8b1ca` com as alterações locais das etapas anteriores. O inventário inicial incluiu testes, bundles, Git, capturas e hashes dos originais. [Git inicial](data/git-before.txt) · [11.0 e 11.1](../RELATORIO-CONSOLIDADO-PORTFOLIO-11.md) · [11.2](../portfolio-11-2/00-LEIA-ME.md) · [11.3](../portfolio-11-3/RELATORIO-CONSOLIDADO-11-3.md) · [11.3.1](../portfolio-11-3-1/RELATORIO-CONSOLIDADO-11-3-1.md)
 
 ## Avaliação técnica
 
@@ -60,14 +60,28 @@ Na simulação de onboarding, a trilha README → Arquitetura localizou rotas e 
 
 ## Regressão visual e performance
 
-Foram comparados 25 pares no Edge, incluindo desktop escuro em PT, tablet claro em EN, mobile claro em PT, menu, rodapé, mascote, card virado, janelas de projeto e serviço e formulário. As capturas usam movimento reduzido e ações equivalentes. Vinte pares foram idênticos. Nos demais, a diferença foi de 1 a 19 pixels. [Comparação visual](data/visual-comparison.json) · [Capturas](evidence/)
+Foram comparados 25 pares no Edge, incluindo desktop escuro em PT, tablet claro em EN, mobile claro em PT, menu, rodapé, mascote, card virado, janelas de projeto e serviço e formulário. As capturas usam movimento reduzido e ações equivalentes. No primeiro candidato, 20 pares ficaram idênticos e a maior diferença foi de 19 pixels. No build final, 16 pares ficaram idênticos e os demais diferiram de 1 a 16 pixels. [Comparação visual](data/visual-comparison.json) · [Capturas finais](evidence/verified/)
 
-Os dez orçamentos de entrada passaram com os limites da 11.3. O verificador existente rodou em um diretório temporário com os limites históricos e o build 11.4. [Orçamentos](data/budget-check.json)
+Os dez orçamentos de entrada passaram com os limites da 11.3. O verificador existente rodou em um diretório temporário com os limites históricos e o build final 11.4. [Orçamentos](data/budget-check-verified.json)
 
 | Rota | JS de rede antes → depois | Requisições antes → depois | LCP CDP antes → depois | Trabalho total CDP antes → depois |
 |---|---:|---:|---:|---:|
-| Home | 123.002 → 123.318 B | 27 → 27 | 1.776 → 2.372 ms | 3.605 → 3.532 ms |
-| Projetos | 123.002 → 123.318 B | 11 → 11 | 2.840 → 2.856 ms | 2.178 → 2.282 ms |
-| Serviços | 147.179 → 147.499 B | 13 → 13 | 3.132 → 3.172 ms | 3.413 → 3.437 ms |
+| Home | 123.002 → 123.490 B | 27 → 27 | 1.776 → 1.832 ms | 3.605 → 3.443 ms |
+| Projetos | 123.002 → 123.490 B | 11 → 11 | 2.840 → 2.588 ms | 2.178 → 2.053 ms |
+| Serviços | 147.179 → 147.673 B | 13 → 13 | 3.132 → 3.196 ms | 3.413 → 3.302 ms |
 
-São medianas de três amostras por fase no perfil CDP B, com cache frio e corte de 950 ms após load. Os intervalos de LCP se sobrepõem nas três rotas. A Home teve 1.756–2.976 ms inicialmente e 1.784–3.004 ms no candidato. A subida da mediana da Home continua inconclusiva. Ela veio com redução da mediana de trabalho total, as mesmas 27 requisições e acréscimo de 316 bytes de JS. Home e Projetos continuaram sem as telas exclusivas. AUD-PERF-001 continua aberto com metas e limitações da 11.3.1, incluindo composição, validação física, campo e apresentação da Bella Massa. [Guardrails](data/performance-guardrails.json) · [Runtime anterior](../portfolio-11-3-1/RELATORIO-CONSOLIDADO-11-3-1.md)
+São medianas de três amostras por fase no perfil CDP B, com cache frio e corte de 950 ms após load. Os intervalos de LCP se sobrepõem nas três rotas. A Home teve mediana de 2.372 ms no primeiro candidato e voltou a 1.832 ms na verificação final. O build final manteve o número de requisições nas três rotas. Home e Projetos continuaram sem as telas exclusivas e tiveram acréscimo de 488 bytes de JS. AUD-PERF-001 continua aberto com metas e limitações da 11.3.1, incluindo composição, validação física, campo e apresentação da Bella Massa. [Guardrails](data/performance-guardrails.json) · [Primeiro candidato](data/targeted-performance-after.json) · [Runtime anterior](../portfolio-11-3-1/RELATORIO-CONSOLIDADO-11-3-1.md)
+
+## Reteste cross-browser
+
+A matriz ampliada inicial registrou 76 aprovações em 81 execuções. Em quatro combinações de idioma e tema no WebKit, a prévia de projeto permitia que um controle do diálogo pai recebesse foco enquanto a prévia continuava aberta. O ensaio isolado confirmou o foco no acionador externo à prévia e o passo seguinte levou ao botão de fechar do diálogo pai. [Matriz inicial](data/final-cross.json) · [Sonda de foco](data/webkit-focus-probe.json)
+
+A correção da prévia aplica foco inicial ao botão de fechar, devolve o foco à prévia se o diálogo pai o receber e explicita a navegação reversa da barra. O listener existe enquanto a prévia está aberta. O fechamento conserva a devolução de foco ao acionador. O primeiro ajuste corrigiu o foco programático, mas o teste de Shift+Tab ainda descobriu uma saída de foco. A segunda iteração tratou essa etapa também. [Implementação](../../../src/project-presentation.tsx) · [Primeira iteração](data/verified-focus-webkit.json) · [Revalidação WebKit](data/verified-focus-webkit-final.json)
+
+O guia de Serviços no Firefox esgotava os 30 s na última ficha, em interações diferentes nas duas tentativas. Os testes foram repartidos em dois grupos por idioma e mantêm as verificações dos 11 serviços e dos quatro painéis em cada idioma. A cobertura e os limites de tempo foram preservados. Os quatro grupos passaram no reteste isolado. [Reteste com a suíte original](data/cross-firefox-isolated.json) · [Reteste repartido](data/verified-guides-firefox.json)
+
+## Resultado final
+
+A 11.4 está concluída no recorte local validado. Passaram lint, typecheck, build, sete testes unitários, quatro testes de importação, 82 testes globais no Edge e 87 execuções na matriz Chromium, Firefox e WebKit. As duas suítes de navegador usaram zero retries. O teste de Contato interceptou o EmailJS. A comparação antes e depois confirmou o mesmo SHA-256 agregado para os 30.983 arquivos regulares de uploads/. [Testes](data/test-results.json) · [Suíte global](data/verified-e2e.json) · [Matriz final](data/verified-cross.json) · [Hashes finais](data/uploads-verified.json)
+
+AUD-ARCH-001 e a recuperação de filtros de sessão foram validados localmente. AUD-UI-001 foi parcialmente tratado pela consolidação do foco e pelo catálogo de padrões. A contenção de foco na prévia ficou registrada como AUD-A11Y-003 e passou no WebKit instalado no ambiente de teste, além dos outros motores da matriz. AUD-PERF-001 mantém as metas anteriores e as limitações já documentadas. [Backlog atualizado](data/issues-status.json) · [Percurso de onboarding](data/onboarding.json)

@@ -1,0 +1,12 @@
+{
+  "locales": ["pt", "en"],
+  "changedContent": [
+    {"area": "Home e Trajetória", "check": "Mesmo estágio profissional e primeira vaga formal. Estudo, projetos próprios e freelance aparecem de forma distinta."},
+    {"area": "Menu e projetos", "check": "Destaques, catálogo e estudos de caso têm rótulo próprio em ambos os idiomas, com destinos e nomes acessíveis."},
+    {"area": "Habilidades", "check": "Uso de IA para estudo, investigação, implementação, testes e documentação exige revisão e validação em ambas as versões."},
+    {"area": "Serviços", "check": "Escopo, valores de proposta, recorrência aplicável e custos externos têm o mesmo significado."},
+    {"area": "Contato", "check": "Atalho WhatsApp, motivo do contato, rascunho, finalidade, EmailJS e canal de dados equivalentes."}
+  ],
+  "evidence": ["content-changes.json", "cta-inventory.json", "after-e2e.json", "viewport-matrix.json"],
+  "languageSpecific": ["Currículo disponível em português.", "Os preços usam BRL e formatação brasileira nos dois idiomas.", "Textos do formulário de exemplo da Bella Massa pertencem à demo local."]
+}

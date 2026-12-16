@@ -1,0 +1,90 @@
+{
+  "window": "load + 950 ms",
+  "profile": "11.3 B, CDP direto",
+  "samples": {
+    "/": [
+      {
+        "lcp": 2604,
+        "requests": 27,
+        "js": 123490,
+        "transfer": 530512,
+        "routeScripts": [],
+        "taskMs": 3671.313
+      },
+      {
+        "lcp": 1832,
+        "requests": 27,
+        "js": 123490,
+        "transfer": 530512,
+        "routeScripts": [],
+        "taskMs": 3424.1450000000004
+      },
+      {
+        "lcp": 1752,
+        "requests": 27,
+        "js": 123490,
+        "transfer": 530512,
+        "routeScripts": [],
+        "taskMs": 3442.748
+      }
+    ],
+    "/projetos/": [
+      {
+        "lcp": 3044,
+        "requests": 11,
+        "js": 123490,
+        "transfer": 398429,
+        "routeScripts": [],
+        "taskMs": 3123.989
+      },
+      {
+        "lcp": 2564,
+        "requests": 11,
+        "js": 123490,
+        "transfer": 398429,
+        "routeScripts": [],
+        "taskMs": 2052.762
+      },
+      {
+        "lcp": 2588,
+        "requests": 11,
+        "js": 123490,
+        "transfer": 398429,
+        "routeScripts": [],
+        "taskMs": 2042.786
+      }
+    ],
+    "/servicos/": [
+      {
+        "lcp": 3204,
+        "requests": 13,
+        "js": 147673,
+        "transfer": 347478,
+        "routeScripts": [
+          "/assets/services-store-BGX3I8ls.js"
+        ],
+        "taskMs": 3304.432
+      },
+      {
+        "lcp": 3184,
+        "requests": 13,
+        "js": 147673,
+        "transfer": 347478,
+        "routeScripts": [
+          "/assets/services-store-BGX3I8ls.js"
+        ],
+        "taskMs": 3301.799
+      },
+      {
+        "lcp": 3196,
+        "requests": 13,
+        "js": 147673,
+        "transfer": 347478,
+        "routeScripts": [
+          "/assets/services-store-BGX3I8ls.js"
+        ],
+        "taskMs": 3270.441
+      }
+    ]
+  }
+}

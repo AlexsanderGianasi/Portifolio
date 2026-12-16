@@ -9,14 +9,14 @@ const locales = {
   pt: {
     home: '/', journey: '/sobre/trajetoria/', catalog: '/projetos/', hard: '/habilidades/', soft: '/habilidades/soft-skills/',
     store: '/servicos/', contact: '/contato/', resume: 'Baixar currículo', about: 'Sobre mim', overview: 'Visão geral',
-    nav: { home: 'Início', about: 'Sobre', journey: 'Minha trajetória', projects: 'Projetos', catalog: 'Portfólio',
+    nav: { home: 'Início', about: 'Sobre', journey: 'Minha trajetória', projects: 'Projetos', catalog: 'Catálogo de projetos',
       skills: 'Habilidades', store: 'Serviços', contact: 'Contato' },
     projectsMenu: 'Opções de projetos', skillsMenu: 'Opções de habilidades', theme: 'Tema escuro', switchPath: '/en.html',
   },
   en: {
     home: '/en.html', journey: '/en/about/journey/', catalog: '/en/projects/', hard: '/en/skills/', soft: '/en/skills/soft-skills/',
     store: '/en/services/', contact: '/en/contact/', resume: 'Download résumé', about: 'About me', overview: 'Overview',
-    nav: { home: 'Home', about: 'About', journey: 'My journey', projects: 'Projects', catalog: 'Portfolio',
+    nav: { home: 'Home', about: 'About', journey: 'My journey', projects: 'Projects', catalog: 'Project catalog',
       skills: 'Skills', store: 'Services', contact: 'Contact' },
     projectsMenu: 'Project options', skillsMenu: 'Skill options', theme: 'Dark theme', switchPath: '/',
   },

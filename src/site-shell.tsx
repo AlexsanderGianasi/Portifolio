@@ -159,8 +159,8 @@ export function Header({ locale, page, languageHref, t, journeyProgress }: {
             if (id === 'portfolio') return <HeaderDropdown key={id} label={t.nav[id]} href={featuredHref}
               toggleLabel={local('Opções de projetos', 'Project options')[locale]} follow={follow}
               active={featuredActive ? 'location' : catalogActive ? 'page' : undefined}>
-              <a href={featuredHref} aria-current={featuredActive ? 'location' : undefined}>{t.nav[id]}</a>
-              <a href={portfolioHref('projects', locale)} aria-current={catalogActive ? 'page' : undefined}>{local('Portfólio', 'Portfolio')[locale]}</a>
+              <a href={featuredHref} aria-current={featuredActive ? 'location' : undefined}>{homeText.featuredProjects[locale]}</a>
+              <a href={portfolioHref('projects', locale)} aria-current={catalogActive ? 'page' : undefined}>{homeText.projectCatalog[locale]}</a>
             </HeaderDropdown>
             if (id === 'skills') return <HeaderDropdown key={id} label={t.nav[id]} href={skillsHref}
               toggleLabel={local('Opções de habilidades', 'Skill options')[locale]} follow={follow}

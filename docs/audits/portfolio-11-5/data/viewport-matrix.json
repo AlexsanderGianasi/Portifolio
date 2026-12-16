@@ -1,0 +1,2536 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 300,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 300,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 281.59375,
+      "height": 352,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 307.1875,
+      "height": 545.265625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 281.59375,
+      "height": 352,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 307.1875,
+      "height": 545.265625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 273,
+      "height": 392,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 300.796875,
+      "height": 516.875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 273,
+      "height": 392,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 300.796875,
+      "height": 516.875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 536.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 257.21875,
+      "height": 170.625,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 288,
+      "height": 844.265625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 536.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 257.21875,
+      "height": 170.625,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 288,
+      "height": 811.65625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 340,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 340,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 313,
+      "height": 391.25,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 345.59375,
+      "height": 614.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 313,
+      "height": 391.25,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 345.59375,
+      "height": 614.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 313,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 338.390625,
+      "height": 582.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 313,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 338.390625,
+      "height": 582.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 536.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 297.21875,
+      "height": 149.296875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 328,
+      "height": 790.328125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 483.390625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 297.21875,
+      "height": 149.296875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 328,
+      "height": 790.328125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 355,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 355,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 328,
+      "height": 410,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 360,
+      "height": 779.515625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 328,
+      "height": 410,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 360,
+      "height": 779.515625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 328,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 352.5,
+      "height": 738.90625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 328,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 352.5,
+      "height": 738.90625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 536.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 312.21875,
+      "height": 149.296875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 343,
+      "height": 790.328125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 483.390625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 312.21875,
+      "height": 127.96875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 343,
+      "height": 769,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 358,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 358,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 343,
+      "height": 428.75,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 374.390625,
+      "height": 810.234375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 343,
+      "height": 428.75,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 374.390625,
+      "height": 810.234375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 343,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 366.59375,
+      "height": 768.03125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 343,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 366.59375,
+      "height": 768.03125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 536.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 327.21875,
+      "height": 127.96875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 358,
+      "height": 769,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 483.390625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 327.21875,
+      "height": 127.96875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 358,
+      "height": 769,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 398,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 398,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 383,
+      "height": 478.75,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 412.796875,
+      "height": 894.71875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 383,
+      "height": 478.75,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 412.796875,
+      "height": 894.71875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 383,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 404.1875,
+      "height": 848.109375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 383,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 404.1875,
+      "height": 848.109375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 536.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 367.21875,
+      "height": 127.96875,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 398,
+      "height": 769,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 417.875,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 367.21875,
+      "height": 106.640625,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 398,
+      "height": 747.671875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 621.640625,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 621.640625,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 296.53125,
+      "height": 370.65625,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 600.296875,
+      "height": 337.5,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 296.53125,
+      "height": 370.65625,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 600.296875,
+      "height": 337.5,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 296.515625,
+      "height": 392,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 566.9375,
+      "height": 311.25,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 296.515625,
+      "height": 392,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 566.9375,
+      "height": 311.25,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 424.828125,
+      "inFirstViewport": false
+    },
+    "notice": {
+      "width": 579.640625,
+      "height": 85.3125,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 621.640625,
+      "height": 570.65625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 400.734375,
+      "inFirstViewport": false
+    },
+    "notice": {
+      "width": 579.640625,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 621.640625,
+      "height": 549.328125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 786.59375,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 786.59375,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 378.625,
+      "height": 473.28125,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 759.59375,
+      "height": 351,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 378.625,
+      "height": 473.28125,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 759.59375,
+      "height": 351,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 377.359375,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 717.390625,
+      "height": 323.6875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 377.359375,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 717.390625,
+      "height": 323.6875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 589.28125,
+      "inFirstViewport": false
+    },
+    "notice": {
+      "width": 416.21875,
+      "height": 106.640625,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 468.84375,
+      "height": 602.609375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 510.5625,
+      "inFirstViewport": false
+    },
+    "notice": {
+      "width": 416.21875,
+      "height": 106.640625,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 468.84375,
+      "height": 602.609375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 715.765625,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 715.765625,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 343.59375,
+      "height": 429.484375,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 691.1875,
+      "height": 921.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 343.59375,
+      "height": 429.484375,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 691.1875,
+      "height": 921.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 342.703125,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 652.796875,
+      "height": 849.90625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 342.703125,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 652.796875,
+      "height": 849.90625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 443.859375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 667.703125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 715.765625,
+      "height": 555.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 419.765625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 667.703125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 715.765625,
+      "height": 555.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 764.234375,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "menu": {
+      "width": 764.234375,
+      "height": 278.78125,
+      "horizontallyContained": true
+    },
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 367.65625,
+      "height": 459.5625,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 738,
+      "height": 1062,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 367.65625,
+      "height": 459.5625,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 738,
+      "height": 1062,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 366.421875,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 697,
+      "height": 979.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 366.421875,
+      "height": 348,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 697,
+      "height": 979.390625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 453.640625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 713.046875,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 764.234375,
+      "height": 558.515625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 429.546875,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 713.046875,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 764.234375,
+      "height": 558.515625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 44,
+      "height": 44,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1092.796875,
+      "height": 645.109375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1092.796875,
+      "height": 645.109375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 403.90625,
+      "height": 368,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 819.59375,
+      "height": 576,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 403.90625,
+      "height": 368,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 819.59375,
+      "height": 576,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 653.5625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 629.46875,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 57.59375,
+      "height": 57.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 57.59375,
+      "height": 57.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1152,
+      "height": 756,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1152,
+      "height": 756,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 405.875,
+      "height": 368,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 864,
+      "height": 675,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 405.875,
+      "height": 368,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 864,
+      "height": 675,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 672.078125,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 647.984375,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 57.59375,
+      "height": 57.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 57.59375,
+      "height": 57.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1440,
+      "height": 907.1875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1440,
+      "height": 907.1875,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 298.609375,
+      "height": 398.671875,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 960,
+      "height": 810,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 298.609375,
+      "height": 392,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 960,
+      "height": 810,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 679.390625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 655.296875,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 57.59375,
+      "height": 57.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/en.html",
+    "overflow": 0,
+    "title": "Alexsander Gianasi",
+    "whatsapp": null,
+    "mascot": {
+      "width": 57.59375,
+      "height": 57.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/sobre/trajetoria/",
+    "overflow": 0,
+    "title": "Tudo começou com a curiosidade.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/en/about/journey/",
+    "overflow": 0,
+    "title": "It all began with curiosity.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/projetos/",
+    "overflow": -15,
+    "title": "Ideias que se transformam em soluções.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1440,
+      "height": 1209.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/en/projects/",
+    "overflow": -15,
+    "title": "Ideas that become solutions.",
+    "whatsapp": null,
+    "card": {
+      "width": 358.40625,
+      "height": 448,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 1440,
+      "height": 1209.59375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/habilidades/",
+    "overflow": 0,
+    "title": "Conhecimento que se transforma em soluções.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/en/skills/",
+    "overflow": 0,
+    "title": "Knowledge put to work.",
+    "whatsapp": null,
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/servicos/",
+    "overflow": -15,
+    "title": "Seu negócio merece mais do que apenas um site.",
+    "whatsapp": null,
+    "card": {
+      "width": 298.609375,
+      "height": 398.671875,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 960,
+      "height": 1030.375,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/en/services/",
+    "overflow": -15,
+    "title": "Your business deserves more than just a website.",
+    "whatsapp": null,
+    "card": {
+      "width": 298.609375,
+      "height": 392,
+      "horizontallyContained": true
+    },
+    "dialog": {
+      "width": 960,
+      "height": 1010.203125,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/contato/",
+    "overflow": 0,
+    "title": "Grandes ideias começam com uma conversa.",
+    "whatsapp": {
+      "width": 239.03125,
+      "height": 44.796875,
+      "bottom": 679.390625,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "route": "/en/contact/",
+    "overflow": 0,
+    "title": "Great ideas begin with a conversation.",
+    "whatsapp": {
+      "width": 187.890625,
+      "height": 44.796875,
+      "bottom": 655.296875,
+      "inFirstViewport": true
+    },
+    "notice": {
+      "width": 706.8125,
+      "height": 63.984375,
+      "horizontallyContained": true
+    },
+    "form": {
+      "width": 761.59375,
+      "height": 565.640625,
+      "horizontallyContained": true
+    },
+    "errors": []
+  }
+]

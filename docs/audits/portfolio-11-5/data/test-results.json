@@ -1,0 +1,70 @@
+{
+  "before": {
+    "commands": {
+      "lint": 0,
+      "typecheck": 0,
+      "build": 0,
+      "unit": 0,
+      "projects": 0,
+      "e2e": 0
+    },
+    "edge": {
+      "file": "before-e2e.json",
+      "startTime": "2026-12-15T00:01:21.572Z",
+      "duration": 172069.25199999998,
+      "expected": 82,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "retriesConfigured": 0
+    }
+  },
+  "after": {
+    "commands": {
+      "build": 0,
+      "lint": 0,
+      "typecheck": 0,
+      "unit": 0,
+      "projects": 0,
+      "cross": 0,
+      "e2e": 0
+    },
+    "edge": {
+      "file": "after-e2e.json",
+      "startTime": "2026-12-15T00:22:03.965Z",
+      "duration": 253356.508,
+      "expected": 86,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "retriesConfigured": 0
+    },
+    "crossBrowser": {
+      "file": "after-cross.json",
+      "startTime": "2026-12-15T00:29:49.897Z",
+      "duration": 259627.237,
+      "expected": 99,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "retriesConfigured": 0
+    },
+    "unitPassed": 7,
+    "importPassed": 4
+  },
+  "exploratoryCheck": {
+    "file": "focused-e2e.json",
+    "finding": "O primeiro teste de aviso em Serviços precisava abrir o formulário recolhível antes de conferir a visibilidade. A suíte final reproduz a abertura pelo visitante."
+  },
+  "parallelCrossCheck": {
+    "file": "parallel-cross.json",
+    "startTime": "2026-12-15T00:22:03.986Z",
+    "duration": 424720.087,
+    "expected": 98,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0,
+    "retriesConfigured": 0,
+    "finding": "A checagem do sexto guia em português no Firefox atingiu o limite global de 30 segundos enquanto a suíte Edge rodava em paralelo. O trace registrou as verificações finais continuando durante a preparação da evidência. A matriz final usa a configuração padrão e roda sem outra suíte ativa."
+  }
+}

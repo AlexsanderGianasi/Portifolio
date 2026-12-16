@@ -3,8 +3,8 @@ import { local } from './commercial'
 export const homeContent = {
   role: local('Desenvolvedor Front-End | Soluções Web, IA e Automações', 'Front-End Developer | Web Solutions, AI, and Automation'),
   intro: local(
-    'Transformo ideias em soluções digitais modernas, desenvolvendo websites, interfaces e automações com foco em performance, experiência do usuário e necessidades reais de cada projeto.',
-    'I turn ideas into websites, interfaces, and automations with a focus on performance, user experience, and the needs of each project.',
+    'Desenvolvo sites responsivos e interfaces com JavaScript, TypeScript e React. Busco minha primeira vaga formal em desenvolvimento.',
+    'I build responsive websites and interfaces with JavaScript, TypeScript, and React. I’m looking for my first formal software development role.',
   ),
   explore: local('Ver meus projetos', 'View my projects'),
   exploreWork: local('Explore meu trabalho', 'Explore my work'),
@@ -13,12 +13,14 @@ export const homeContent = {
   servicesIntro: local('Desenvolvimento web, sistemas e automações pensados para transformar necessidades em soluções funcionais.', 'Web development, systems, and automation tailored to real needs.'),
   allServices: local('Conhecer todos os serviços', 'Explore all services'),
   available: local('Disponível para novos desafios', 'Available for new opportunities'),
-  portfolioIntro: local('Alguns dos projetos que desenvolvi, unindo tecnologia, design e resultado.', 'Selected projects that bring together technology, design, and results.'),
+  portfolioIntro: local('Um site entregue a um cliente e duas demonstrações navegáveis, com detalhes sobre a solução e sua implementação.', 'A website delivered to a client and two interactive demos, with details on what each project does and how it was built.'),
+  featuredProjects: local('Projetos em destaque', 'Featured projects'),
+  projectCatalog: local('Catálogo de projetos', 'Project catalog'),
   aboutLead: local('Mais do que código,', 'More than code,'),
   aboutHighlight: local('solução.', 'solutions.'),
   aboutIntro: local(
-    'Minha jornada na programação começou há cerca de 4 a 5 anos, movida pela curiosidade sobre como a tecnologia funciona. Hoje, aplico esse conhecimento para criar sites, interfaces e automações que resolvem necessidades reais.',
-    'I began learning to code about four to five years ago, curious about how technology works. Today I use what I’ve learned to build websites, interfaces, and automations that address real needs.',
+    'Comecei a programar por curiosidade. Hoje estudo Engenharia de Software, desenvolvo projetos próprios e freelance e aprofundo meus conhecimentos em back-end. Meu primeiro site comercial foi para a HS Imãs.',
+    'Curiosity got me into coding. I now study Software Engineering, build personal and freelance projects, and deepen my back-end skills. My first commercial website was for HS Imãs.',
   ),
   moreAbout: local('Conheça minha trajetória', 'Read about my background'),
   skillsTitle: local('Minhas principais habilidades', 'My main skills'),
@@ -56,7 +58,7 @@ export const technologyIcons: Readonly<Record<string, string>> = {
 }
 
 export const indicators = [
-  { title: local('4–5 anos', '4–5 years'), detail: local('de estudo e prática', 'of study and practice') },
+  { title: local('Graduação', 'Degree in progress'), detail: local('em Engenharia de Software', 'Software Engineering') },
   { title: local('Projetos', 'Projects'), detail: local('pessoais e freelances', 'personal and freelance') },
   { title: local('Aprendizado', 'Learning'), detail: local('contínuo', 'and continuous improvement') },
   { title: local('Dedicação', 'Dedication'), detail: local('e comprometimento', 'and commitment') },

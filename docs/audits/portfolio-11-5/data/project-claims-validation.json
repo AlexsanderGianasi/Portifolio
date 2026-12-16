@@ -1,0 +1,24 @@
+{
+  "hs-imas": {
+    "classification": "Entrega comercial real e freelance",
+    "verified": ["site público", "vitrine de produtos", "seções de serviço", "canais de contato", "repositório em HTML, CSS e JavaScript"],
+    "contributionEvidence": ["currículo", "Trajetória / primeiro projeto", "cadastro e repositório público"],
+    "pending": ["datas com significados distintos a confirmar", "métrica de vendas informada no currículo", "atribuição detalhada por arquivo"],
+    "links": ["https://www.hsimas.com/", "https://github.com/AlexsanderGianasi/HsImas--Concluido-"]
+  },
+  "bella-massa": {
+    "classification": "Projeto pessoal demonstrativo",
+    "verified": ["cardápio e preços de exemplo", "galeria", "promoção e avaliações ilustrativas", "formulário simulado", "Next.js static export", "React, TypeScript, Tailwind CSS e Framer Motion"],
+    "contributionEvidence": ["cadastro", "repositório público", "componentes e configuração no original recebido"],
+    "pending": ["contribuição por componente e ferramentas externas quando exigido"],
+    "links": ["/projects/padaria/", "https://github.com/AlexsanderGianasi/Projeto-Padaria"]
+  },
+  "odontoflow": {
+    "classification": "Demonstração comercial",
+    "verified": ["tratamentos e FAQ", "data e horários ilustrativos", "diálogo nativo", "seleção e confirmação no navegador", "React, TypeScript e CSS"],
+    "contributionEvidence": ["cadastro", "fonte local projects/odontoflow", "demo navegável"],
+    "pending": ["agenda real, notificações e registro de reservas exigiriam integração", "link de repositório separado não confirmado"],
+    "links": ["/projects/odontoflow/"]
+  },
+  "drafts": "Rascunhos locais continuam sujeitos ao fluxo de importação, atribuição, revisão de privacidade e autorização."
+}

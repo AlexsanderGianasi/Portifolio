@@ -58,7 +58,7 @@ export const technologyGroups: readonly TechnologyGroup[] = [
   },
   {
     id: 'ai', title: local('IA e automações', 'AI and automation'),
-    intro: local('Uso IA para explorar ideias, comparar soluções e revisar hipóteses no estudo e no desenvolvimento.', 'I use AI to explore ideas, compare solutions, and review assumptions while learning and building.'),
+    intro: local('Uso IA para estudar, pesquisar, investigar falhas e apoiar a implementação, os testes e a documentação. Reviso as sugestões e verifico o comportamento do código antes de incorporá-lo.', 'I use AI to learn, research, investigate bugs, and support implementation, testing, and documentation. I review suggestions and verify how the code behaves before using it.'),
     technologies: [
       { name: 'Codex', level: 'practical' }, { name: 'Claude Code', level: 'practical' },
     ],

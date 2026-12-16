@@ -5,10 +5,10 @@ export const contactCopy = {
   title: local('Grandes ideias começam com uma', 'Great ideas begin with a'),
   titleAccent: local('conversa.', 'conversation.'),
   intro: local(
-    'Tem um projeto em mente, precisa de uma solução para seu negócio ou procura um desenvolvedor para sua equipe? Quero conhecer suas ideias e descobrir como posso contribuir.',
-    'Have a project in mind, need a solution for your business, or looking for a developer to join your team? I’d love to hear your ideas and see how I can help.',
+    'Use o formulário para pedir um orçamento, apresentar uma vaga ou conversar sobre outro assunto.',
+    'Use the form to request a quote, share a job opportunity, or get in touch about something else.',
   ),
-  aside: local('Não é necessário ter tudo definido. Podemos começar conversando sobre o que você precisa.', 'You don’t need to have everything figured out. We can start by talking through what you need.'),
+  aside: local('Se a ideia ainda estiver tomando forma, conte o que você precisa resolver.', 'If your idea is still taking shape, tell me what you need to solve.'),
   talk: local('Vamos conversar', 'Let’s talk'),
   choose: local('Como posso ajudar você?', 'How can I help?'),
   chooseIntro: local('Escolha o motivo do seu contato para que possamos começar da melhor maneira.', 'Choose a reason for getting in touch so we can get off to the right start.'),
@@ -36,7 +36,7 @@ export const contactCopy = {
     local('Outro tipo de oportunidade', 'Other opportunity'),
   ],
   projectMessage: local('Descrição do projeto', 'Project description'),
-  projectPlaceholder: local('Conte-me um pouco sobre seu negócio, sua ideia ou o problema que você deseja resolver.', 'Tell me about your business, your idea, or the problem you’d like to solve.'),
+  projectPlaceholder: local('Conte o que precisa resolver. Se já souber, inclua o prazo e as ferramentas que usa hoje.', 'Tell me what you need to solve. If you know your timeline and the tools you use today, include those too.'),
   send: {
     project: local('Enviar solicitação de orçamento', 'Request a quote'),
     work: local('Entrar em contato', 'Get in touch'),

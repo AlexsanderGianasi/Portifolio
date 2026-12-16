@@ -114,7 +114,7 @@ export const publishedEntries: readonly Project[] = [
     stack: [{ title: local('Interface Web', 'Web interface'), tools: [
       { name: 'HTML', usage: local('Estrutura a apresentação de produtos e serviços.', 'Structures the product and service showcase.') },
       { name: 'CSS', usage: local('Define o layout e adapta a vitrine a telas menores.', 'Styles the layout and adapts the showcase to smaller screens.') },
-      { name: 'JavaScript', usage: local('Complementa as interações da interface.', 'Supports interactions in the interface.') },
+      { name: 'JavaScript', usage: local('Controla interações de navegação na vitrine institucional.', 'Handles navigation interactions in the company website.') },
     ] }],
     image: { src: './assets/img/hs.webp', width: 1440, height: 816, alt: local('Página inicial da HS Imãs com uma placa magnética industrial em destaque', 'HS Imãs homepage showcasing an industrial magnetic plate') },
     gallery: [{ src: './images/projects/hs-mobile.webp', width: 420, height: 800, alt: local('Site da HS Imãs na versão mobile', 'HS Imãs website on mobile') }],
@@ -174,10 +174,10 @@ export const publishedEntries: readonly Project[] = [
     technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     features: { pt: ['Cardápio com produtos em destaque e preços de exemplo', 'Galeria ampliável', 'Promoção e avaliações ilustrativas', 'Formulário de contato simulado'], en: ['Menu with featured products and sample prices', 'Expandable gallery', 'Sample promotion and reviews', 'Simulated contact form'] },
     caseStudy: {
-      context: local('Projeto pessoal de uma padaria artesanal.', 'Personal project for an artisan bakery.'),
+      context: local('Projeto pessoal que demonstra uma vitrine para uma padaria artesanal.', 'A personal project demonstrating a storefront for an artisan bakery.'),
       problem: local('Dar visibilidade aos produtos de uma padaria artesanal e mostrar como um visitante chegaria ao contato.', 'Showcase an artisan bakery’s products and demonstrate how a visitor could get in touch.'),
       solution: local('Vitrine responsiva que reúne cardápio, promoção ilustrativa, galeria e formulário de contato simulado.', 'A responsive storefront with a menu, sample promotion, gallery, and simulated contact form.'),
-      contribution: local('Desenvolvimento da vitrine, dos componentes de cardápio e galeria e do formulário demonstrativo.', 'Built the storefront, menu and gallery components, and demo form.'),
+      contribution: local('Organizei o cardápio, a galeria e o contato simulado em uma vitrine responsiva. O repositório reúne a implementação e as dependências utilizadas.', 'I organized the menu, gallery, and simulated contact flow into a responsive storefront. The repository contains the implementation and its dependencies.'),
       design: local('Fotografias de produtos e navegação por âncoras conectam cardápio, galeria e contato na mesma página.', 'Product photography and anchor links connect the menu, gallery, and contact section on one page.'),
       technical: local('O Next.js gera a saída estática e os componentes de cliente cuidam do menu móvel, da galeria e da confirmação simulada do contato.', 'Next.js generates the static export and client components handle the mobile menu, gallery, and simulated contact confirmation.'),
     },
@@ -203,11 +203,14 @@ export const publishedEntries: readonly Project[] = [
     commercial: [{ title: local('Como funciona na prática', 'How it works'), ordered: true, items: [
       local('Conheça os tratamentos e tire dúvidas comuns.', 'Explore treatments and find answers to common questions.'), local('Abra o formulário e escolha uma data e um horário.', 'Open the form and choose a date and time.'), local('Veja a confirmação da simulação na tela.', 'See the simulated confirmation on screen.'),
     ] }],
-    technical: [{ title: local('Configuração da clínica', 'Clinic configuration'), text: local('A configuração tipada reúne textos, tratamentos e horários de exemplo. O diálogo nativo controla a interação e devolve o foco ao fechar.', 'A typed configuration brings together copy, treatments, and sample time slots. The native dialog handles interaction and restores focus on close.') }],
+    technical: [
+      { title: local('Configuração da clínica', 'Clinic configuration'), text: local('A configuração tipada reúne textos, tratamentos e horários de exemplo. O diálogo nativo controla a interação e devolve o foco ao fechar.', 'A typed configuration brings together copy, treatments, and sample time slots. The native dialog handles interaction and restores focus on close.') },
+      { title: local('Escopo da demonstração', 'Demo scope'), text: local('A seleção e a confirmação ficam no navegador. Uma agenda com disponibilidade real, registro de reservas e avisos depende de integrações adicionais.', 'Selection and confirmation happen in the browser. Live availability, saved bookings, and notifications would require additional integrations.') },
+    ],
     relatedServices: ['odontoflow'],
     architecture: [local('Configuração tipada da clínica', 'Typed clinic configuration'), local('Página e tratamentos em React', 'React page and treatments'), local('Diálogo de agendamento simulado', 'Simulated booking dialog')],
     stack: [{ title: local('Front-end', 'Front end'), tools: [
-      { name: 'React', usage: local('Organiza tratamentos, FAQ e o fluxo de agendamento.', 'Organizes treatments, FAQ, and the booking flow.') },
+      { name: 'React', usage: local('Exibe os tratamentos e controla a escolha de data e horário e a confirmação simulada.', 'Renders the treatments and manages date and time selection and simulated confirmation.') },
       { name: 'TypeScript', usage: local('Tipa os dados da clínica e a seleção de horários.', 'Types clinic data and time selection.') },
       { name: 'CSS', usage: local('Adapta a interface da clínica e o diálogo a diferentes telas.', 'Adapts the clinic interface and dialog to different screens.') },
     ] }],

@@ -10,7 +10,7 @@ import type { Copy, Locale } from './content'
 import { contactCopy as text } from './contact-content'
 import { contactFields, contactSubject, contactTopicForSubject, readContactContext } from './contact-intent'
 import type { ContactContext } from './contact-intent'
-import { ContactFeedback, useContactSubmission } from './interactive'
+import { ContactFeedback, ContactPrivacy, useContactSubmission } from './interactive'
 import { reflectOnControl } from './project-showcase'
 import { portfolioHref } from './site-metadata'
 
@@ -44,6 +44,9 @@ export function ContactPage({ t, locale, onContextChange }: ContactPageProps) {
               target.focus({ preventScroll: true })
               target.scrollIntoView({ block: 'start' })
             }}>{text.talk[locale]}<ArrowDown size={18} aria-hidden="true" /></a>
+          <a href={links.whatsapp} className="button" target="_blank" rel="noopener noreferrer">
+            <MessageCircle size={17} aria-hidden="true" />{text.chat[locale]}
+          </a>
           <a href={links.resume} className="button" download><Download size={17} aria-hidden="true" />{t.download}</a>
         </div>
       </div>
@@ -227,7 +230,8 @@ function IntentForm({ t, locale, onContextChange }: ContactPageProps) {
             placeholder={intent === 'project' ? text.projectPlaceholder[locale] : undefined} onChange={event => change('message', event.target.value)} />
         </div>
       </div>
-      <button type="submit" className="button liquid-glass-button contact-submit" data-glass-primary disabled={sending || intent !== selectedIntent} onPointerMove={reflectOnControl}>
+      <ContactPrivacy locale={locale} />
+      <button type="submit" className="button liquid-glass-button contact-submit" data-glass-primary aria-describedby="contact-privacy" disabled={sending || intent !== selectedIntent} onPointerMove={reflectOnControl}>
         {text.send[intent][locale]}{sending ? <LoaderCircle className="form-spinner" size={18} aria-hidden="true" /> : <Send size={18} aria-hidden="true" />}
       </button>
       <ContactFeedback t={t} status={status} />

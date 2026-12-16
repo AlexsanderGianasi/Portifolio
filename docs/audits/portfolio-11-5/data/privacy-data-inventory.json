@@ -1,0 +1,29 @@
+{
+  "forms": [
+    {"location": "Contato / Contact", "required": ["name", "email", "message", "subject and opportunity type when relevant"], "optional": ["company for project or opportunity", "service or plan"], "purpose": "Entender e responder à solicitação."},
+    {"location": "Serviços / Services", "required": ["name", "email", "message"], "optional": ["reason", "subject"], "purpose": "Entender e responder à solicitação."}
+  ],
+  "submission": {
+    "provider": "EmailJS via @emailjs/browser, importado sob demanda",
+    "payload": ["name", "email", "reason", "subject", "message"],
+    "messageIncludes": ["reason when selected", "subject when present", "company when present", "opportunity type when present"],
+    "fallback": "O HTML dos dois formulários declara mailto para o endereço público do portfólio e depende de cliente de e-mail. Falha do envio via JavaScript é apresentada na interface.",
+    "retention": "Dependente do proprietário, das configurações do provedor e da caixa de entrada.",
+    "mailtoForDataQuestions": true,
+    "testDelivery": "Interceptado no navegador. Sem envios reais."
+  },
+  "storage": {
+    "page": "DOM dos campos e estado React de assunto, tipo de oportunidade e mensagem por intenção em Contato. Envio bem-sucedido limpa o formulário. O preenchimento automático e o restauro pelo histórico podem depender do navegador.",
+    "localStorage": ["alex-gianasi-theme", "portfolio-journey-reading"],
+    "sessionStorage": ["portfolio-intro", "portfolio-project-filters-{locale}", "portfolio-project-position-{locale}"],
+    "removal": "Limpar dados do site remove preferências locais. Fechar a sessão remove as chaves de sessão. Limpar dados de preenchimento automático depende do navegador. Dados recebidos externamente dependem do responsável e do provedor.",
+    "generatedUrlFields": ["reason", "service", "plan", "project"],
+    "legacyHandling": "Contato aceita nomes conhecidos em subject. A alternância reemite somente contexto reconhecido. Serviços tem assunto editável e aceita o parâmetro opcional subject localmente."
+  },
+  "externalLinks": "WhatsApp, GitHub, LinkedIn, Instagram, site HS Imãs e cliente de e-mail abrem seus próprios ambientes. Destinos foram conferidos sem enviar mensagens.",
+  "demos": {
+    "odontoFlow": "Data, horário e dados de exemplo ficam na simulação de agenda. O link externo de WhatsApp é uma ação separada.",
+    "bellaMassa": "O formulário simulado usa estado de interface e confirmação no navegador, sem envio pelo formulário. A análise exclui o tratamento por destinos externos acessados por links."
+  },
+  "sources": ["src/interactive.tsx", "src/contact-page.tsx", "src/contact-intent.ts", "src/theme.ts", "src/App.tsx", "src/main.tsx", "src/journey-stage.ts", "projects/odontoflow/OdontoFlow.tsx", "uploads/Projeto-Padaria/components/contact-section.tsx", "https://www.emailjs.com/docs/sdk/send/"]
+}

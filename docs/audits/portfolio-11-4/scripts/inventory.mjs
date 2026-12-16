@@ -6,7 +6,7 @@ import { gzipSync } from 'node:zlib'
 import ts from 'typescript'
 
 const phase = process.argv[2]
-if (!['before', 'after'].includes(phase)) throw new Error('Use before ou after')
+if (!['before', 'after', 'verified'].includes(phase)) throw new Error('Use before, after ou verified')
 const out = new URL('../data/', import.meta.url)
 const save = (name, value) => writeFile(new URL(name + '-' + phase + '.json', out), JSON.stringify(value, null, 2) + '\n')
 const filesIn = async directory => (await readdir(directory, { withFileTypes: true, recursive: true }))

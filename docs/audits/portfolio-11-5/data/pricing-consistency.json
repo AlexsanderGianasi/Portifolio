@@ -1,0 +1,241 @@
+{
+  "currency": "BRL em PT e EN",
+  "catalogAndPlansUnchanged": true,
+  "serviceGuidesUnchanged": true,
+  "noConfiguredCampaigns": true,
+  "services": {
+    "landing-pages": {
+      "startingAt": 597,
+      "monthly": false
+    },
+    "sites-institucionais": {
+      "startingAt": 997,
+      "monthly": false
+    },
+    "catalogos-digitais": {
+      "startingAt": 497,
+      "monthly": false
+    },
+    "portfolios": {
+      "startingAt": 497,
+      "monthly": false
+    },
+    "lojas-virtuais": {
+      "startingAt": 1497,
+      "monthly": false
+    },
+    "agendamento": {
+      "startingAt": 997,
+      "monthly": false
+    },
+    "agentes-ia": {
+      "kind": "by consultation"
+    },
+    "automacoes": {
+      "kind": "by consultation"
+    },
+    "sistemas-personalizados": {
+      "kind": "custom quote"
+    },
+    "manutencao": {
+      "startingAt": 99,
+      "monthly": true
+    },
+    "odontoflow": {
+      "kind": "custom quote"
+    }
+  },
+  "plans": {
+    "essential": {
+      "setup": 1290,
+      "monthly": 199
+    },
+    "professional": {
+      "setup": 1690,
+      "monthly": 300
+    },
+    "custom": {
+      "setup": 2990,
+      "monthly": 599
+    }
+  },
+  "renderedServiceRoutes": [
+    {
+      "locale": "pt",
+      "path": "/servicos/landing-pages/",
+      "slug": "landing-pages",
+      "price": "A partir deR$ 597",
+      "selected": "Landing Pages",
+      "target": "/contato/?reason=quote&service=landing-pages&subject=Landing+Pages#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/sites-institucionais/",
+      "slug": "sites-institucionais",
+      "price": "A partir deR$ 997",
+      "selected": "Sites Institucionais",
+      "target": "/contato/?reason=quote&service=sites-institucionais&subject=Sites+Institucionais#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/catalogos-digitais/",
+      "slug": "catalogos-digitais",
+      "price": "A partir deR$ 497",
+      "selected": "Catálogos Digitais",
+      "target": "/contato/?reason=quote&service=catalogos-digitais&subject=Cat%C3%A1logos+Digitais#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/portfolios/",
+      "slug": "portfolios",
+      "price": "A partir deR$ 497",
+      "selected": "Portfólios Profissionais",
+      "target": "/contato/?reason=quote&service=portfolios&subject=Portf%C3%B3lios+Profissionais#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/lojas-virtuais/",
+      "slug": "lojas-virtuais",
+      "price": "A partir deR$ 1.497",
+      "selected": "Lojas Virtuais",
+      "target": "/contato/?reason=quote&service=lojas-virtuais&subject=Lojas+Virtuais#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/agendamento/",
+      "slug": "agendamento",
+      "price": "A partir deR$ 997",
+      "selected": "Sistemas de Agendamento",
+      "target": "/contato/?reason=quote&service=agendamento&subject=Sistemas+de+Agendamento#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/agentes-ia/",
+      "slug": "agentes-ia",
+      "price": "Sob consulta",
+      "selected": "Agentes de Inteligência Artificial",
+      "target": "/contato/?reason=quote&service=agentes-ia&subject=Agentes+de+Intelig%C3%AAncia+Artificial#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/automacoes/",
+      "slug": "automacoes",
+      "price": "Sob consulta",
+      "selected": "Automações Empresariais",
+      "target": "/contato/?reason=quote&service=automacoes&subject=Automa%C3%A7%C3%B5es+Empresariais#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/sistemas-personalizados/",
+      "slug": "sistemas-personalizados",
+      "price": "Sob orçamento",
+      "selected": "Sistemas Personalizados",
+      "target": "/contato/?reason=quote&service=sistemas-personalizados&subject=Sistemas+Personalizados#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/manutencao/",
+      "slug": "manutencao",
+      "price": "A partir deR$ 99/mês",
+      "selected": "Manutenção de Sites",
+      "target": "/contato/?reason=quote&service=manutencao&subject=Manuten%C3%A7%C3%A3o+de+Sites#contact-form"
+    },
+    {
+      "locale": "pt",
+      "path": "/servicos/odontoflow/",
+      "slug": "odontoflow",
+      "price": "Sob orçamento",
+      "selected": "OdontoFlow",
+      "target": "/contato/?reason=quote&service=odontoflow&subject=OdontoFlow#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/landing-pages/",
+      "slug": "landing-pages",
+      "price": "Starting atR$ 597",
+      "selected": "Landing Pages",
+      "target": "/en/contact/?reason=quote&service=landing-pages&subject=Landing+Pages#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/sites-institucionais/",
+      "slug": "sites-institucionais",
+      "price": "Starting atR$ 997",
+      "selected": "Company Websites",
+      "target": "/en/contact/?reason=quote&service=sites-institucionais&subject=Company+Websites#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/catalogos-digitais/",
+      "slug": "catalogos-digitais",
+      "price": "Starting atR$ 497",
+      "selected": "Digital Catalogs",
+      "target": "/en/contact/?reason=quote&service=catalogos-digitais&subject=Digital+Catalogs#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/portfolios/",
+      "slug": "portfolios",
+      "price": "Starting atR$ 497",
+      "selected": "Professional Portfolios",
+      "target": "/en/contact/?reason=quote&service=portfolios&subject=Professional+Portfolios#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/lojas-virtuais/",
+      "slug": "lojas-virtuais",
+      "price": "Starting atR$ 1.497",
+      "selected": "Online Stores",
+      "target": "/en/contact/?reason=quote&service=lojas-virtuais&subject=Online+Stores#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/agendamento/",
+      "slug": "agendamento",
+      "price": "Starting atR$ 997",
+      "selected": "Booking Systems",
+      "target": "/en/contact/?reason=quote&service=agendamento&subject=Booking+Systems#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/agentes-ia/",
+      "slug": "agentes-ia",
+      "price": "By consultation",
+      "selected": "AI Agents",
+      "target": "/en/contact/?reason=quote&service=agentes-ia&subject=AI+Agents#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/automacoes/",
+      "slug": "automacoes",
+      "price": "By consultation",
+      "selected": "Business Automation",
+      "target": "/en/contact/?reason=quote&service=automacoes&subject=Business+Automation#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/sistemas-personalizados/",
+      "slug": "sistemas-personalizados",
+      "price": "Custom quote",
+      "selected": "Custom Systems",
+      "target": "/en/contact/?reason=quote&service=sistemas-personalizados&subject=Custom+Systems#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/manutencao/",
+      "slug": "manutencao",
+      "price": "Starting atR$ 99/month",
+      "selected": "Website Maintenance",
+      "target": "/en/contact/?reason=quote&service=manutencao&subject=Website+Maintenance#contact-form"
+    },
+    {
+      "locale": "en",
+      "path": "/en/services/odontoflow/",
+      "slug": "odontoflow",
+      "price": "Custom quote",
+      "selected": "OdontoFlow",
+      "target": "/en/contact/?reason=quote&service=odontoflow&subject=OdontoFlow#contact-form"
+    }
+  ],
+  "otherSurfaces": "after-e2e.json · commercial-recruiter.spec.mjs"
+}

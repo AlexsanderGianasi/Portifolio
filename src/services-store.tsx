@@ -82,8 +82,8 @@ function StoreHero({ locale }: { locale: Locale }) {
       <p className="store-badge"><Workflow size={16} aria-hidden="true" />{local('Soluções digitais personalizadas', 'Custom digital solutions')[locale]}</p>
       <h1 id="services-page-title">{words(lead)}{' '}<span className="store-hero-emphasis">{words(emphasis, lead.length)}</span></h1>
       <div className="store-hero-intro">
-        <p>{local('Desenvolvo websites, sistemas personalizados, automações e soluções com inteligência artificial para ajudar seu negócio a crescer, simplificar processos e oferecer melhores experiências aos seus clientes.', 'I build websites, custom systems, automations, and AI solutions to help your business grow, simplify processes, and improve the customer experience.')[locale]}</p>
-        <p>{local('Da presença digital à automação de processos, cada solução é pensada para atender às necessidades reais do seu negócio.', 'From building your online presence to automating workflows, each solution is shaped around what your business needs.')[locale]}</p>
+        <p>{text.heroIntro}</p>
+        <p>{text.heroScope}</p>
       </div>
       <div className="actions store-hero-actions">
         <a className="button liquid-glass-button" data-glass-primary href={catalog} onPointerMove={reflectOnControl}>{local('Encontrar minha solução', 'Find my solution')[locale]}<ArrowDown size={17} aria-hidden="true" /></a>

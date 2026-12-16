@@ -1,0 +1,60 @@
+{
+  "method": "conferência local com README e guia de arquitetura",
+  "tasks": {
+    "rotas": {
+      "path": "src/site-metadata.ts",
+      "exists": true
+    },
+    "projetos": {
+      "path": "src/portfolio-projects.ts",
+      "exists": true
+    },
+    "serviços": {
+      "path": "src/commercial.ts",
+      "exists": true
+    },
+    "traduções": {
+      "path": "src/content.ts",
+      "exists": true
+    },
+    "tokens": {
+      "path": "src/design-tokens.css",
+      "exists": true
+    },
+    "Trajetória": {
+      "path": "src/journey-stage.ts",
+      "exists": true
+    },
+    "diálogos": {
+      "path": "src/project-expanded.tsx",
+      "exists": true
+    },
+    "Contato": {
+      "path": "src/contact-page.tsx",
+      "exists": true
+    },
+    "importação": {
+      "path": "docs/PROJECT_IMPORT_WORKFLOW.md",
+      "exists": true
+    },
+    "testes": {
+      "path": "docs/TESTING.md",
+      "exists": true
+    },
+    "build": {
+      "path": "scripts/render.mjs",
+      "exists": true
+    }
+  },
+  "verified": [
+    "build local",
+    "preview",
+    "rotas estáticas",
+    "testes",
+    "importação em fixture"
+  ],
+  "friction": [
+    "fonte histórica e export ativo da padaria",
+    "build prévio para a suíte do navegador"
+  ]
+}

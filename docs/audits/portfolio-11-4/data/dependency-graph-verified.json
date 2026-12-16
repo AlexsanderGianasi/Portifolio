@@ -1,0 +1,1549 @@
+{
+  "graph": {
+    "src/App.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "type",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "type",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./profile",
+        "kind": "static",
+        "target": "src/profile.ts"
+      },
+      {
+        "specifier": "./home-content",
+        "kind": "static",
+        "target": "src/home-content.ts"
+      },
+      {
+        "specifier": "./home-sections",
+        "kind": "static",
+        "target": "src/home-sections.tsx"
+      },
+      {
+        "specifier": "./motion-interactions",
+        "kind": "static",
+        "target": "src/motion-interactions.ts"
+      },
+      {
+        "specifier": "./service-price",
+        "kind": "static",
+        "target": "src/service-price.tsx"
+      },
+      {
+        "specifier": "./contact-intent",
+        "kind": "static",
+        "target": "src/contact-intent.ts"
+      },
+      {
+        "specifier": "./contact-intent",
+        "kind": "type",
+        "target": "src/contact-intent.ts"
+      },
+      {
+        "specifier": "./loading-screen",
+        "kind": "static",
+        "target": "src/loading-screen.tsx"
+      },
+      {
+        "specifier": "./portfolio-mascot",
+        "kind": "static",
+        "target": "src/portfolio-mascot.tsx"
+      },
+      {
+        "specifier": "./project-presentation",
+        "kind": "static",
+        "target": "src/project-presentation.tsx"
+      },
+      {
+        "specifier": "./project-showcase",
+        "kind": "static",
+        "target": "src/project-showcase.tsx"
+      },
+      {
+        "specifier": "./project-expanded",
+        "kind": "static",
+        "target": "src/project-expanded.tsx"
+      },
+      {
+        "specifier": "./project-expanded",
+        "kind": "type",
+        "target": "src/project-expanded.tsx"
+      },
+      {
+        "specifier": "./home-navigation",
+        "kind": "static",
+        "target": "src/home-navigation.ts"
+      },
+      {
+        "specifier": "./site-shell",
+        "kind": "static",
+        "target": "src/site-shell.tsx"
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      },
+      {
+        "specifier": "./route-screens",
+        "kind": "type",
+        "target": "src/route-screens.ts"
+      },
+      {
+        "specifier": "./project-search",
+        "kind": "static",
+        "target": "src/project-search.ts"
+      }
+    ],
+    "src/campaigns.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      }
+    ],
+    "src/commercial.ts": [
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "./content.ts",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      }
+    ],
+    "src/contact-content.ts": [
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      }
+    ],
+    "src/contact-intent.ts": [
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      }
+    ],
+    "src/contact-page.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./contact-page.css",
+        "kind": "static",
+        "target": "src/contact-page.css"
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./contact-content",
+        "kind": "static",
+        "target": "src/contact-content.ts"
+      },
+      {
+        "specifier": "./contact-intent",
+        "kind": "static",
+        "target": "src/contact-intent.ts"
+      },
+      {
+        "specifier": "./contact-intent",
+        "kind": "type",
+        "target": "src/contact-intent.ts"
+      },
+      {
+        "specifier": "./interactive",
+        "kind": "static",
+        "target": "src/interactive.tsx"
+      },
+      {
+        "specifier": "./project-showcase",
+        "kind": "static",
+        "target": "src/project-showcase.tsx"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      }
+    ],
+    "src/content.ts": [
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./profile.ts",
+        "kind": "static",
+        "target": "src/profile.ts"
+      }
+    ],
+    "src/home-content.ts": [
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      }
+    ],
+    "src/home-navigation.ts": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      }
+    ],
+    "src/home-sections.tsx": [
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./home-content",
+        "kind": "static",
+        "target": "src/home-content.ts"
+      },
+      {
+        "specifier": "./logo-loop",
+        "kind": "static",
+        "target": "src/logo-loop.tsx"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      }
+    ],
+    "src/interactive.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./contact-intent",
+        "kind": "static",
+        "target": "src/contact-intent.ts"
+      },
+      {
+        "specifier": "@emailjs/browser",
+        "kind": "dynamic",
+        "target": null
+      }
+    ],
+    "src/journey-calibration.tsx": [
+      {
+        "specifier": "./journey-content",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      }
+    ],
+    "src/journey-content.ts": [
+      {
+        "specifier": "./commercial.ts",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./profile.ts",
+        "kind": "static",
+        "target": "src/profile.ts"
+      }
+    ],
+    "src/journey-gestures.ts": [],
+    "src/journey-lighting.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./light-rays",
+        "kind": "type",
+        "target": "src/light-rays.tsx"
+      },
+      {
+        "specifier": "./theme",
+        "kind": "static",
+        "target": "src/theme.ts"
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      },
+      {
+        "specifier": "./light-rays",
+        "kind": "dynamic",
+        "target": "src/light-rays.tsx"
+      }
+    ],
+    "src/journey-progress.ts": [
+      {
+        "specifier": "./journey-stage",
+        "kind": "static",
+        "target": "src/journey-stage.ts"
+      }
+    ],
+    "src/journey-reveal.tsx": [
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      }
+    ],
+    "src/journey-spatial.ts": [],
+    "src/journey-stage.ts": [
+      {
+        "specifier": "./journey-content",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      },
+      {
+        "specifier": "./journey-calibration",
+        "kind": "static",
+        "target": "src/journey-calibration.tsx"
+      },
+      {
+        "specifier": "./journey-gestures",
+        "kind": "static",
+        "target": "src/journey-gestures.ts"
+      },
+      {
+        "specifier": "./journey-spatial",
+        "kind": "static",
+        "target": "src/journey-spatial.ts"
+      }
+    ],
+    "src/journey.tsx": [
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./journey-content",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      },
+      {
+        "specifier": "./journey-reveal",
+        "kind": "static",
+        "target": "src/journey-reveal.tsx"
+      },
+      {
+        "specifier": "./journey-calibration",
+        "kind": "static",
+        "target": "src/journey-calibration.tsx"
+      },
+      {
+        "specifier": "./journey-lighting",
+        "kind": "static",
+        "target": "src/journey-lighting.tsx"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./journey-progress",
+        "kind": "static",
+        "target": "src/journey-progress.ts"
+      }
+    ],
+    "src/light-rays.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      }
+    ],
+    "src/loading-screen.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      }
+    ],
+    "src/logo-loop.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      }
+    ],
+    "src/main.tsx": [
+      {
+        "specifier": "react-dom/client",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "@fontsource-variable/inter/wght.css",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "@fontsource-variable/plus-jakarta-sans/wght.css",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./App",
+        "kind": "static",
+        "target": "src/App.tsx"
+      },
+      {
+        "specifier": "./route-screens",
+        "kind": "static",
+        "target": "src/route-screens.ts"
+      },
+      {
+        "specifier": "./route-screens",
+        "kind": "type",
+        "target": "src/route-screens.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "type",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      },
+      {
+        "specifier": "./design-tokens.css",
+        "kind": "static",
+        "target": "src/design-tokens.css"
+      },
+      {
+        "specifier": "./styles.css",
+        "kind": "static",
+        "target": "src/styles.css"
+      },
+      {
+        "specifier": "./premium.css",
+        "kind": "static",
+        "target": "src/premium.css"
+      },
+      {
+        "specifier": "./motion.css",
+        "kind": "static",
+        "target": "src/motion.css"
+      },
+      {
+        "specifier": "./loading-screen.css",
+        "kind": "static",
+        "target": "src/loading-screen.css"
+      },
+      {
+        "specifier": "./logo-loop.css",
+        "kind": "static",
+        "target": "src/logo-loop.css"
+      },
+      {
+        "specifier": "./scroll-reveal.css",
+        "kind": "static",
+        "target": "src/scroll-reveal.css"
+      },
+      {
+        "specifier": "./variable-proximity.css",
+        "kind": "static",
+        "target": "src/variable-proximity.css"
+      },
+      {
+        "specifier": "./project-presentation.css",
+        "kind": "static",
+        "target": "src/project-presentation.css"
+      },
+      {
+        "specifier": "./project-case.css",
+        "kind": "static",
+        "target": "src/project-case.css"
+      },
+      {
+        "specifier": "./services-store.css",
+        "kind": "static",
+        "target": "src/services-store.css"
+      },
+      {
+        "specifier": "./journey.css",
+        "kind": "static",
+        "target": "src/journey.css"
+      },
+      {
+        "specifier": "./portfolio-mascot.css",
+        "kind": "static",
+        "target": "src/portfolio-mascot.css"
+      }
+    ],
+    "src/motion-interactions.ts": [
+      {
+        "specifier": "react-dom",
+        "kind": "static",
+        "target": null
+      }
+    ],
+    "src/motion.ts": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "./pointer-motion",
+        "kind": "static",
+        "target": "src/pointer-motion.ts"
+      },
+      {
+        "specifier": "./variable-proximity",
+        "kind": "static",
+        "target": "src/variable-proximity.ts"
+      },
+      {
+        "specifier": "./scroll-reveal",
+        "kind": "static",
+        "target": "src/scroll-reveal.ts"
+      },
+      {
+        "specifier": "./smooth-wheel",
+        "kind": "static",
+        "target": "src/smooth-wheel.ts"
+      },
+      {
+        "specifier": "./journey-progress",
+        "kind": "type",
+        "target": "src/journey-progress.ts"
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      }
+    ],
+    "src/pointer-motion.ts": [],
+    "src/portfolio-mascot.tsx": [
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./startup-timing",
+        "kind": "static",
+        "target": "src/startup-timing.ts"
+      }
+    ],
+    "src/portfolio-projects.ts": [
+      {
+        "specifier": "./commercial.ts",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./project-drafts.ts",
+        "kind": "static",
+        "target": "src/project-drafts.ts"
+      }
+    ],
+    "src/prerender.tsx": [
+      {
+        "specifier": "react-dom/server",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./App",
+        "kind": "static",
+        "target": "src/App.tsx"
+      },
+      {
+        "specifier": "./route-screens",
+        "kind": "static",
+        "target": "src/route-screens.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "../projects/odontoflow/OdontoFlow",
+        "kind": "static",
+        "target": "projects/odontoflow/OdontoFlow.tsx"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "type",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./profile",
+        "kind": "static",
+        "target": "src/profile.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./route-screens",
+        "kind": "static",
+        "target": "src/route-screens.ts"
+      }
+    ],
+    "src/profile.ts": [],
+    "src/project-drafts.ts": [
+      {
+        "specifier": "./portfolio-projects.ts",
+        "kind": "type",
+        "target": "src/portfolio-projects.ts"
+      }
+    ],
+    "src/project-expanded.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "react-dom",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./loading-screen",
+        "kind": "static",
+        "target": "src/loading-screen.tsx"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "type",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./project-showcase",
+        "kind": "static",
+        "target": "src/project-showcase.tsx"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./window-motion",
+        "kind": "static",
+        "target": "src/window-motion.ts"
+      }
+    ],
+    "src/project-presentation.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "type",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./loading-screen",
+        "kind": "static",
+        "target": "src/loading-screen.tsx"
+      }
+    ],
+    "src/project-search.ts": [],
+    "src/project-showcase.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "type",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./project-presentation",
+        "kind": "static",
+        "target": "src/project-presentation.tsx"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./project-showcase.css",
+        "kind": "static",
+        "target": "src/project-showcase.css"
+      }
+    ],
+    "src/route-screens.ts": [
+      {
+        "specifier": "./site-metadata",
+        "kind": "type",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./journey",
+        "kind": "dynamic",
+        "target": "src/journey.tsx"
+      },
+      {
+        "specifier": "./skills-page",
+        "kind": "dynamic",
+        "target": "src/skills-page.tsx"
+      },
+      {
+        "specifier": "./contact-page",
+        "kind": "dynamic",
+        "target": "src/contact-page.tsx"
+      },
+      {
+        "specifier": "./services-store",
+        "kind": "dynamic",
+        "target": "src/services-store.tsx"
+      }
+    ],
+    "src/scroll-reveal.ts": [],
+    "src/service-details.ts": [
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      }
+    ],
+    "src/service-guide.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react-dom",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "type",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./service-details",
+        "kind": "static",
+        "target": "src/service-details.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      }
+    ],
+    "src/service-price.tsx": [
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "type",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      }
+    ],
+    "src/services-store.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "react-dom",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./campaigns",
+        "kind": "static",
+        "target": "src/campaigns.tsx"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "type",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./contact-intent",
+        "kind": "static",
+        "target": "src/contact-intent.ts"
+      },
+      {
+        "specifier": "./interactive",
+        "kind": "static",
+        "target": "src/interactive.tsx"
+      },
+      {
+        "specifier": "./motion-interactions",
+        "kind": "static",
+        "target": "src/motion-interactions.ts"
+      },
+      {
+        "specifier": "./window-motion",
+        "kind": "static",
+        "target": "src/window-motion.ts"
+      },
+      {
+        "specifier": "./service-guide",
+        "kind": "static",
+        "target": "src/service-guide.tsx"
+      },
+      {
+        "specifier": "./service-price",
+        "kind": "static",
+        "target": "src/service-price.tsx"
+      },
+      {
+        "specifier": "./project-showcase",
+        "kind": "static",
+        "target": "src/project-showcase.tsx"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./profile",
+        "kind": "static",
+        "target": "src/profile.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      }
+    ],
+    "src/site-metadata.ts": [
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects.ts",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./commercial.ts",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./journey-content.ts",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      }
+    ],
+    "src/site-shell.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./home-content",
+        "kind": "static",
+        "target": "src/home-content.ts"
+      },
+      {
+        "specifier": "./home-navigation",
+        "kind": "static",
+        "target": "src/home-navigation.ts"
+      },
+      {
+        "specifier": "./journey-content",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      },
+      {
+        "specifier": "./motion",
+        "kind": "static",
+        "target": "src/motion.ts"
+      },
+      {
+        "specifier": "./portfolio-mascot",
+        "kind": "static",
+        "target": "src/portfolio-mascot.tsx"
+      },
+      {
+        "specifier": "./profile",
+        "kind": "static",
+        "target": "src/profile.ts"
+      },
+      {
+        "specifier": "./route-screens",
+        "kind": "type",
+        "target": "src/route-screens.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "type",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./theme-switcher",
+        "kind": "static",
+        "target": "src/theme-switcher.tsx"
+      }
+    ],
+    "src/skills-content.ts": [
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./journey-content",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      }
+    ],
+    "src/skills-page.tsx": [
+      {
+        "specifier": "./skills-page.css",
+        "kind": "static",
+        "target": "src/skills-page.css"
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./commercial",
+        "kind": "static",
+        "target": "src/commercial.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "static",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./home-content",
+        "kind": "static",
+        "target": "src/home-content.ts"
+      },
+      {
+        "specifier": "./journey-content",
+        "kind": "static",
+        "target": "src/journey-content.ts"
+      },
+      {
+        "specifier": "./portfolio-projects",
+        "kind": "static",
+        "target": "src/portfolio-projects.ts"
+      },
+      {
+        "specifier": "./profile",
+        "kind": "static",
+        "target": "src/profile.ts"
+      },
+      {
+        "specifier": "./site-metadata",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./skills-content",
+        "kind": "static",
+        "target": "src/skills-content.ts"
+      },
+      {
+        "specifier": "./skills-content",
+        "kind": "type",
+        "target": "src/skills-content.ts"
+      }
+    ],
+    "src/smooth-wheel.ts": [],
+    "src/startup-timing.ts": [],
+    "src/theme-switcher.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./content",
+        "kind": "type",
+        "target": "src/content.ts"
+      },
+      {
+        "specifier": "./theme",
+        "kind": "static",
+        "target": "src/theme.ts"
+      },
+      {
+        "specifier": "./theme-switcher.css",
+        "kind": "static",
+        "target": "src/theme-switcher.css"
+      }
+    ],
+    "src/theme.ts": [],
+    "src/variable-proximity.ts": [],
+    "src/window-motion.ts": [],
+    "projects/odontoflow/OdontoFlow.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./clinic",
+        "kind": "static",
+        "target": "projects/odontoflow/clinic.ts"
+      }
+    ],
+    "projects/odontoflow/clinic.ts": [],
+    "projects/odontoflow/main.tsx": [
+      {
+        "specifier": "react-dom/client",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "@fontsource-variable/inter",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./OdontoFlow",
+        "kind": "static",
+        "target": "projects/odontoflow/OdontoFlow.tsx"
+      },
+      {
+        "specifier": "./styles.css",
+        "kind": "static",
+        "target": "projects/odontoflow/styles.css"
+      }
+    ],
+    "projects/padaria/Bakery.tsx": [
+      {
+        "specifier": "react",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "react",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "lucide-react",
+        "kind": "static",
+        "target": null
+      }
+    ],
+    "projects/padaria/main.tsx": [
+      {
+        "specifier": "react-dom/client",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "@fontsource-variable/inter",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./Bakery",
+        "kind": "static",
+        "target": "projects/padaria/Bakery.tsx"
+      },
+      {
+        "specifier": "./styles.css",
+        "kind": "static",
+        "target": "projects/padaria/styles.css"
+      }
+    ],
+    "vite.config.ts": [
+      {
+        "specifier": "node:url",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "node:fs",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "node:fs/promises",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "node:http",
+        "kind": "type",
+        "target": null
+      },
+      {
+        "specifier": "node:path",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "vite",
+        "kind": "static",
+        "target": null
+      },
+      {
+        "specifier": "./src/site-metadata.ts",
+        "kind": "static",
+        "target": "src/site-metadata.ts"
+      },
+      {
+        "specifier": "./projects/odontoflow/clinic.ts",
+        "kind": "static",
+        "target": "projects/odontoflow/clinic.ts"
+      },
+      {
+        "specifier": "./src/theme.ts",
+        "kind": "static",
+        "target": "src/theme.ts"
+      }
+    ]
+  },
+  "staticRuntimeCycles": []
+}

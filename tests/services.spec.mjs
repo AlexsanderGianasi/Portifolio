@@ -108,15 +108,22 @@ test('a janela compacta se transforma a partir do verso e devolve o foco ao fech
   await expect(card).toHaveAttribute('data-flipped', 'true')
 })
 
-for (const [locale, route] of [['pt', '/servicos/'], ['en', '/en/services/']]) {
-  test(`o guia comercial de cada serviço está completo em ${locale}`, async ({ page }) => {
+const guideCases = [
+  { locale: 'pt', route: '/servicos/', start: 0, end: 6 },
+  { locale: 'pt', route: '/servicos/', start: 6, end: 11 },
+  { locale: 'en', route: '/en/services/', start: 0, end: 6 },
+  { locale: 'en', route: '/en/services/', start: 6, end: 11 },
+]
+
+for (const { locale, route, start, end } of guideCases) {
+  test(`o guia comercial de cada serviço está completo em ${locale} · ${start + 1}–${end}`, async ({ page }) => {
     await page.setViewportSize({ width: locale === 'pt' ? 1440 : 390, height: 820 })
     await page.emulateMedia({ reducedMotion: 'reduce', colorScheme: locale === 'pt' ? 'dark' : 'light' })
     await page.goto(route)
     await page.locator('.store-expand-button').click()
     const cards = page.locator('.store-card')
     await expect(cards).toHaveCount(11)
-    for (const card of await cards.all()) {
+    for (const card of (await cards.all()).slice(start, end)) {
       const title = await card.getAttribute('aria-label')
       await card.locator('.showcase-front [aria-haspopup="dialog"]').press('Enter')
       const dialog = page.getByRole('dialog', { name: title, exact: true })

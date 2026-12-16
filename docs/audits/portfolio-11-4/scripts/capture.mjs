@@ -4,7 +4,7 @@ import { mkdir, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 
 const phase = process.argv[2]
-if (!['before', 'after'].includes(phase)) throw new Error('Use before ou after')
+if (!['before', 'after', 'verified'].includes(phase)) throw new Error('Use before, after ou verified')
 const origin = process.env.AUDIT_ORIGIN ?? 'http://127.0.0.1:4596'
 const output = new URL('../evidence/' + phase + '/', import.meta.url)
 await mkdir(output, { recursive: true })

@@ -1,0 +1,186 @@
+{
+  "window": "load + 950 ms",
+  "profile": "11.3 B, CDP direto",
+  "samples": {
+    "/": [
+      {
+        "lcp": 2540,
+        "requests": 27,
+        "js": 123890,
+        "transfer": 530933,
+        "routeScripts": [],
+        "taskMs": 3705.3410000000003
+      },
+      {
+        "lcp": 1784,
+        "requests": 27,
+        "js": 123890,
+        "transfer": 530933,
+        "routeScripts": [],
+        "taskMs": 3510.231
+      },
+      {
+        "lcp": 1828,
+        "requests": 27,
+        "js": 123890,
+        "transfer": 530933,
+        "routeScripts": [],
+        "taskMs": 3478.747
+      }
+    ],
+    "/projetos/": [
+      {
+        "lcp": 3056,
+        "requests": 11,
+        "js": 123890,
+        "transfer": 398864,
+        "routeScripts": [],
+        "taskMs": 3195.276
+      },
+      {
+        "lcp": 2940,
+        "requests": 11,
+        "js": 123890,
+        "transfer": 398864,
+        "routeScripts": [],
+        "taskMs": 2262.118
+      },
+      {
+        "lcp": 2816,
+        "requests": 11,
+        "js": 123890,
+        "transfer": 398864,
+        "routeScripts": [],
+        "taskMs": 2136.689
+      }
+    ],
+    "/servicos/": [
+      {
+        "lcp": 3220,
+        "requests": 13,
+        "js": 150049,
+        "transfer": 350082,
+        "routeScripts": [
+          "/assets/services-store-BXgaMFBP.js"
+        ],
+        "taskMs": 3375.6040000000003
+      },
+      {
+        "lcp": 2448,
+        "requests": 13,
+        "js": 150049,
+        "transfer": 350082,
+        "routeScripts": [
+          "/assets/services-store-BXgaMFBP.js"
+        ],
+        "taskMs": 3442.488
+      },
+      {
+        "lcp": 2544,
+        "requests": 13,
+        "js": 150049,
+        "transfer": 350082,
+        "routeScripts": [
+          "/assets/services-store-BXgaMFBP.js"
+        ],
+        "taskMs": 3648.2619999999997
+      }
+    ],
+    "/contato/": [
+      {
+        "lcp": 2392,
+        "requests": 13,
+        "js": 132963,
+        "transfer": 358407,
+        "routeScripts": [
+          "/assets/contact-page-CqwNpe_B.js"
+        ],
+        "taskMs": 2167.6510000000003
+      },
+      {
+        "lcp": 2380,
+        "requests": 13,
+        "js": 132963,
+        "transfer": 358407,
+        "routeScripts": [
+          "/assets/contact-page-CqwNpe_B.js"
+        ],
+        "taskMs": 2161.435
+      },
+      {
+        "lcp": 2892,
+        "requests": 13,
+        "js": 132963,
+        "transfer": 358407,
+        "routeScripts": [
+          "/assets/contact-page-CqwNpe_B.js"
+        ],
+        "taskMs": 2237.0899999999997
+      }
+    ],
+    "/habilidades/": [
+      {
+        "lcp": 2112,
+        "requests": 24,
+        "js": 134599,
+        "transfer": 309175,
+        "routeScripts": [
+          "/assets/skills-page-CCOsmrVw.js"
+        ],
+        "taskMs": 2586.109
+      },
+      {
+        "lcp": 1740,
+        "requests": 24,
+        "js": 134599,
+        "transfer": 309175,
+        "routeScripts": [
+          "/assets/skills-page-CCOsmrVw.js"
+        ],
+        "taskMs": 2610.678
+      },
+      {
+        "lcp": 2128,
+        "requests": 24,
+        "js": 134599,
+        "transfer": 309175,
+        "routeScripts": [
+          "/assets/skills-page-CCOsmrVw.js"
+        ],
+        "taskMs": 2465.777
+      }
+    ],
+    "/sobre/trajetoria/": [
+      {
+        "lcp": 2348,
+        "requests": 13,
+        "js": 134919,
+        "transfer": 430154,
+        "routeScripts": [
+          "/assets/journey-ZLJE0ZCx.js"
+        ],
+        "taskMs": 2673.779
+      },
+      {
+        "lcp": 2540,
+        "requests": 13,
+        "js": 134919,
+        "transfer": 430154,
+        "routeScripts": [
+          "/assets/journey-ZLJE0ZCx.js"
+        ],
+        "taskMs": 2563.11
+      },
+      {
+        "lcp": 2776,
+        "requests": 13,
+        "js": 134919,
+        "transfer": 430154,
+        "routeScripts": [
+          "/assets/journey-ZLJE0ZCx.js"
+        ],
+        "taskMs": 2519.5820000000003
+      }
+    ]
+  }
+}

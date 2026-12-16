@@ -1,0 +1,206 @@
+{
+  "mode": "Edge, movimento reduzido, luz/escuro, PT/EN",
+  "pairs": [
+    {
+      "image": "desktop-contact.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 28.5
+    },
+    {
+      "image": "desktop-footer.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 4.07
+    },
+    {
+      "image": "desktop-home.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 6.17
+    },
+    {
+      "image": "desktop-journey.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "desktop-mascot.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 6.17
+    },
+    {
+      "image": "desktop-project-dialog.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "desktop-projects.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 0.52
+    },
+    {
+      "image": "desktop-service-dialog.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 0.8
+    },
+    {
+      "image": "desktop-service-flip.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 0.78
+    },
+    {
+      "image": "desktop-services.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 16.89
+    },
+    {
+      "image": "desktop-skills.png",
+      "width": 1440,
+      "height": 900,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "mobile-contact.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 47.46
+    },
+    {
+      "image": "mobile-home.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 44.99
+    },
+    {
+      "image": "mobile-journey.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "mobile-menu.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 40.25
+    },
+    {
+      "image": "mobile-projects.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "mobile-services.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 24.37
+    },
+    {
+      "image": "mobile-skills.png",
+      "width": 390,
+      "height": 844,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "tablet-contact-form.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 90.62
+    },
+    {
+      "image": "tablet-contact.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 56.01
+    },
+    {
+      "image": "tablet-home.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 5.56
+    },
+    {
+      "image": "tablet-journey.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 0.0
+    },
+    {
+      "image": "tablet-projects.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 1.07
+    },
+    {
+      "image": "tablet-services.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 1.72
+    },
+    {
+      "image": "tablet-skills.png",
+      "width": 820,
+      "height": 1180,
+      "pixelsChangedPercent": 0.0
+    }
+  ],
+  "viewportCases": 156,
+  "horizontalDocumentOverflowCases": 0,
+  "elementContainment": {
+    "card": {
+      "checked": 52,
+      "overflow": 0
+    },
+    "dialog": {
+      "checked": 52,
+      "overflow": 0
+    },
+    "form": {
+      "checked": 26,
+      "overflow": 0
+    },
+    "mascot": {
+      "checked": 26,
+      "overflow": 0
+    },
+    "menu": {
+      "checked": 18,
+      "overflow": 0
+    },
+    "notice": {
+      "checked": 26,
+      "overflow": 0
+    }
+  },
+  "whatsAppBelowFold": [
+    {
+      "size": "667×375",
+      "route": "/contato/",
+      "bottom": 425
+    },
+    {
+      "size": "667×375",
+      "route": "/en/contact/",
+      "bottom": 401
+    },
+    {
+      "size": "844×390",
+      "route": "/contato/",
+      "bottom": 589
+    },
+    {
+      "size": "844×390",
+      "route": "/en/contact/",
+      "bottom": 511
+    }
+  ],
+  "limits": "Diferenças de pixel incluem o fluxo natural da tipografia e o estado capturado. Matriz emulada."
+}

@@ -1,0 +1,76 @@
+﻿ M docs/audits/portfolio-11-4/RELATORIO-CONSOLIDADO-11-4.md
+ M docs/audits/portfolio-11-4/scripts/budgets.mjs
+ M docs/audits/portfolio-11-4/scripts/capture.mjs
+ M docs/audits/portfolio-11-4/scripts/consolidate.py
+ M docs/audits/portfolio-11-4/scripts/inventory.mjs
+ M docs/audits/portfolio-11-4/scripts/performance.mjs
+ M src/project-presentation.tsx
+ M tests/services.spec.mjs
+?? docs/audits/portfolio-11-4/data/architecture-inventory.json
+?? docs/audits/portfolio-11-4/data/budget-check-verified.json
+?? docs/audits/portfolio-11-4/data/bundles-verified.json
+?? docs/audits/portfolio-11-4/data/component-analysis.json
+?? docs/audits/portfolio-11-4/data/components-inventory-verified.json
+?? docs/audits/portfolio-11-4/data/cross-firefox-isolated.json
+?? docs/audits/portfolio-11-4/data/cross-firefox-isolated.txt
+?? docs/audits/portfolio-11-4/data/cross-webkit-isolated.json
+?? docs/audits/portfolio-11-4/data/cross-webkit-isolated.txt
+?? docs/audits/portfolio-11-4/data/css-analysis.json
+?? docs/audits/portfolio-11-4/data/css-inventory-verified.json
+?? docs/audits/portfolio-11-4/data/dependency-analysis.json
+?? docs/audits/portfolio-11-4/data/dependency-graph-verified.json
+?? docs/audits/portfolio-11-4/data/design-system-analysis.json
+?? docs/audits/portfolio-11-4/data/inventory-verified.json
+?? docs/audits/portfolio-11-4/data/issues-status.json
+?? docs/audits/portfolio-11-4/data/onboarding.json
+?? docs/audits/portfolio-11-4/data/performance-guardrails.json
+?? docs/audits/portfolio-11-4/data/targeted-performance-verified.json
+?? docs/audits/portfolio-11-4/data/test-results.json
+?? docs/audits/portfolio-11-4/data/typescript-analysis.json
+?? docs/audits/portfolio-11-4/data/typescript-inventory-verified.json
+?? docs/audits/portfolio-11-4/data/uploads-verified.json
+?? docs/audits/portfolio-11-4/data/verified-budgets.txt
+?? docs/audits/portfolio-11-4/data/verified-build.txt
+?? docs/audits/portfolio-11-4/data/verified-cross.json
+?? docs/audits/portfolio-11-4/data/verified-cross.txt
+?? docs/audits/portfolio-11-4/data/verified-e2e.json
+?? docs/audits/portfolio-11-4/data/verified-e2e.txt
+?? docs/audits/portfolio-11-4/data/verified-exits.json
+?? docs/audits/portfolio-11-4/data/verified-focus-webkit-final.json
+?? docs/audits/portfolio-11-4/data/verified-focus-webkit.json
+?? docs/audits/portfolio-11-4/data/verified-focus-webkit.txt
+?? docs/audits/portfolio-11-4/data/verified-focused.txt
+?? docs/audits/portfolio-11-4/data/verified-guides-firefox.json
+?? docs/audits/portfolio-11-4/data/verified-guides-firefox.txt
+?? docs/audits/portfolio-11-4/data/verified-lint.txt
+?? docs/audits/portfolio-11-4/data/verified-projects.txt
+?? docs/audits/portfolio-11-4/data/verified-typecheck.txt
+?? docs/audits/portfolio-11-4/data/verified-unit.txt
+?? docs/audits/portfolio-11-4/data/visual-comparison.json
+?? docs/audits/portfolio-11-4/data/visual-verified.json
+?? docs/audits/portfolio-11-4/data/webkit-focus-probe.json
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-contact.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-footer.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-home.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-journey.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-mascot.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-project-dialog.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-projects.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-service-dialog.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-service-flip.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-services.png
+?? docs/audits/portfolio-11-4/evidence/verified/desktop-skills.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-contact.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-home.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-journey.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-menu.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-projects.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-services.png
+?? docs/audits/portfolio-11-4/evidence/verified/mobile-skills.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-contact-form.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-contact.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-home.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-journey.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-projects.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-services.png
+?? docs/audits/portfolio-11-4/evidence/verified/tablet-skills.png

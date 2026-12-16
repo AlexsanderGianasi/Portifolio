@@ -3,7 +3,7 @@ import { chromium } from '@playwright/test'
 import { writeFile } from 'node:fs/promises'
 
 const phase = process.argv[2]
-if (!['before', 'after'].includes(phase)) throw new Error('Use before ou after')
+if (!['before', 'after', 'verified'].includes(phase)) throw new Error('Use before, after ou verified')
 const origin = process.env.AUDIT_ORIGIN ?? 'http://127.0.0.1:4596'
 const browser = await chromium.launch({ channel: 'msedge' })
 const samples = {}

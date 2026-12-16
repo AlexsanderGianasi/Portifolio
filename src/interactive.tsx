@@ -3,6 +3,7 @@ import type { FormEvent } from 'react'
 import { LoaderCircle, Send } from 'lucide-react'
 import { links } from './content'
 import type { Copy, Locale } from './content'
+import { contactPrivacyCopy } from './contact-privacy-content'
 import { contactFields, contactReasons, isContactReason } from './contact-intent'
 
 
@@ -61,6 +62,13 @@ export function ContactFeedback({ status, t }: { status: FormStatus; t: Copy }) 
   return <p className="feedback" data-status={status} role="status"><span key={status}>{status !== 'idle' && t[status]}</span></p>
 }
 
+export function ContactPrivacy({ locale }: { locale: Locale }) {
+  return <p id="contact-privacy" className="contact-privacy">
+    {contactPrivacyCopy.purpose[locale]}{' '}{contactPrivacyCopy.draft[locale]}
+    <a href={`mailto:${links.email}`}>{contactPrivacyCopy.email[locale]}</a>.
+  </p>
+}
+
 export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
   const { status, submit } = useContactSubmission(locale)
   const reasonField = useRef<HTMLSelectElement>(null)
@@ -89,7 +97,8 @@ export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
       <input type="text" id="contact-subject" name="subject" maxLength={120} ref={subjectField} />
       <label htmlFor="message">{t.message}</label>
       <textarea id="message" name="message" rows={4} maxLength={3000} required />
-      <button type="submit" className="button" disabled={status === 'sending'}>
+      <ContactPrivacy locale={locale} />
+      <button type="submit" className="button" aria-describedby="contact-privacy" disabled={status === 'sending'}>
         {t.submit}{status === 'sending' ? <LoaderCircle className="form-spinner" size={16} aria-hidden="true" /> : <Send size={16} />}
       </button>
       <ContactFeedback status={status} t={t} />

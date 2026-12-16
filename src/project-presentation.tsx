@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { PointerEvent } from 'react'
 import { ArrowLeft, ArrowRight, ArrowUpRight, Atom, BriefcaseBusiness, Check, CodeXml, ImageOff, Layers3, Monitor, Palette, PanelTop, Route, Smartphone, X, Zap, ZoomIn, ZoomOut } from 'lucide-react'
 import { local } from './commercial'
@@ -8,7 +8,7 @@ import { portfolioHref } from './site-metadata'
 import { ThreeBodyLoader } from './loading-screen'
 
 export const openProject = local('Abrir site', 'Open site')
-export const learnAboutProject = local('Saiba mais', 'Learn more')
+export const learnAboutProject = local('Ver estudo de caso', 'View case study')
 export const missingDemo = local('Demonstração indisponível', 'Demo unavailable')
 
 export function ProjectIllustration({ image, locale, eager = false }: { image?: ProjectImage; locale: Locale; eager?: boolean }) {
@@ -31,22 +31,50 @@ function mobilePreviewUrl(project: Project) {
 function MobileProjectPreview({ image, locale, title, url }: { image?: ProjectImage; locale: Locale; title: string; url: string }) {
   const dialog = useRef<HTMLDialogElement>(null)
   const trigger = useRef<HTMLButtonElement>(null)
+  const closeButton = useRef<HTMLButtonElement>(null)
+  const externalLink = useRef<HTMLAnchorElement>(null)
   const frameKeys = useRef<AbortController | null>(null)
   const [open, setOpen] = useState(false)
   const [loading, setLoading] = useState(true)
   const label = local('Versão mobile interativa', 'Interactive mobile preview')[locale]
   const action = local('Interagir', 'Try it')[locale]
+
+  useEffect(() => {
+    const modal = dialog.current
+    if (!open || !modal) return
+    // WebKit can focus controls in the parent dialog while this dialog is modal.
+    const keepFocusInside = (event: FocusEvent) => {
+      if (modal.open && event.target instanceof Node && !modal.contains(event.target)) {
+        closeButton.current?.focus({ preventScroll: true })
+      }
+    }
+    const owner = modal.ownerDocument
+    owner.addEventListener('focusin', keepFocusInside, true)
+    return () => owner.removeEventListener('focusin', keepFocusInside, true)
+  }, [open])
+
   return <>
     <button type="button" ref={trigger} className={image ? 'case-phone case-phone-trigger' : 'button liquid-glass-button case-gallery-live'} aria-haspopup="dialog"
       aria-label={`${action} · ${label} · ${title}`} onClick={() => {
         dialog.current?.showModal()
+        closeButton.current?.focus({ preventScroll: true })
         setLoading(true)
         setOpen(true)
       }}>
       {image && <ProjectIllustration image={image} locale={locale} />}
       <span className={image ? 'case-phone-action' : 'case-gallery-live-label'}><Smartphone size={13} aria-hidden="true" />{action}</span>
     </button>
-    <dialog ref={dialog} className="case-mobile-preview" aria-label={`${label} · ${title}`} onClose={() => {
+    <dialog ref={dialog} className="case-mobile-preview" aria-label={`${label} · ${title}`} onKeyDown={event => {
+      if (event.key !== 'Tab' || !event.shiftKey) return
+      if (event.target === closeButton.current) {
+        event.preventDefault()
+        externalLink.current?.focus()
+      } else if (event.target === externalLink.current) {
+        event.preventDefault()
+        const lastControl = event.currentTarget.querySelector('iframe') ?? closeButton.current
+        lastControl?.focus()
+      }
+    }} onClose={() => {
       frameKeys.current?.abort()
       setOpen(false)
       trigger.current?.focus({ preventScroll: true })
@@ -54,9 +82,9 @@ function MobileProjectPreview({ image, locale, title, url }: { image?: ProjectIm
       <header className="case-mobile-toolbar">
         <div>
           <strong>{label}</strong>
-          <a href={url} target="_blank" rel="noopener noreferrer">{local('Abrir em nova aba', 'Open in new tab')[locale]}<ArrowUpRight size={14} aria-hidden="true" /></a>
+          <a ref={externalLink} href={url} target="_blank" rel="noopener noreferrer">{local('Abrir em nova aba', 'Open in new tab')[locale]}<ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
-        <button type="button" className="icon-button liquid-glass-button" autoFocus onClick={() => dialog.current?.close()}
+        <button type="button" ref={closeButton} className="icon-button liquid-glass-button" autoFocus onClick={() => dialog.current?.close()}
           aria-label={local('Fechar versão mobile', 'Close mobile preview')[locale]}><X size={20} /></button>
       </header>
       <div className="case-mobile-viewport" data-loading={loading || undefined}>
