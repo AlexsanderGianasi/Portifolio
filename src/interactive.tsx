@@ -7,7 +7,7 @@ import { contactPrivacyCopy } from './contact-privacy-content'
 import { contactFields, contactReasons, isContactReason } from './contact-intent'
 
 
-type FormStatus = 'idle' | 'sending' | 'sent' | 'error' | 'required'
+type FormStatus = 'idle' | 'sending' | 'sent' | 'error' | 'required' | 'timeout' | 'unavailable'
 
 export function useContactSubmission(locale: Locale, submitted?: () => void) {
   const [status, setStatus] = useState<FormStatus>('idle')
@@ -29,7 +29,7 @@ export function useContactSubmission(locale: Locale, submitted?: () => void) {
     pending.current = true
     setStatus('sending')
     try {
-      const { send } = await import('@emailjs/browser')
+      const { deliverContact } = await import('./email-delivery')
       const reason = String(fields.get('reason') ?? '')
       const reasonLabel = isContactReason(reason) ? contactReasons[reason][locale] : ''
       const subject = String(fields.get('subject') ?? '').trim()
@@ -42,12 +42,14 @@ export function useContactSubmission(locale: Locale, submitted?: () => void) {
         opportunity && `${locale === 'pt' ? 'Tipo de oportunidade' : 'Opportunity type'}: ${opportunity}`,
         String(fields.get('message')).trim(),
       ].filter(Boolean).join('\n\n')
-      await send('service_rk54nfk', 'template_oa9mpf3', {
+      const outcome = await deliverContact({
         name: String(fields.get('name')).trim(), email: String(fields.get('email')).trim(), reason: reasonLabel, subject, message,
-      }, { publicKey: '7OMytcdtO0Or0HZEn' })
-      form.reset()
-      submitted?.()
-      setStatus('sent')
+      })
+      if (outcome === 'sent') {
+        form.reset()
+        submitted?.()
+      }
+      setStatus(outcome)
     } catch {
       setStatus('error')
     } finally {
@@ -58,8 +60,12 @@ export function useContactSubmission(locale: Locale, submitted?: () => void) {
   return { status, submit, clearFeedback: () => setStatus('idle') }
 }
 
-export function ContactFeedback({ status, t }: { status: FormStatus; t: Copy }) {
-  return <p className="feedback" data-status={status} role="status"><span key={status}>{status !== 'idle' && t[status]}</span></p>
+export function ContactFeedback({ status, t, locale }: { status: FormStatus; t: Copy; locale: Locale }) {
+  const channel = status === 'unavailable' || status === 'timeout'
+  return <p className="feedback" data-status={channel ? 'error' : status} role="status"><span key={status}>
+    {channel ? <>{contactPrivacyCopy[status][locale]} <a href={`mailto:${links.email}`}>{contactPrivacyCopy.email[locale]}</a>.</>
+      : status !== 'idle' && t[status]}
+  </span></p>
 }
 
 export function ContactPrivacy({ locale }: { locale: Locale }) {
@@ -101,7 +107,7 @@ export function ContactForm({ t, locale }: { t: Copy; locale: Locale }) {
       <button type="submit" className="button" aria-describedby="contact-privacy" disabled={status === 'sending'}>
         {t.submit}{status === 'sending' ? <LoaderCircle className="form-spinner" size={16} aria-hidden="true" /> : <Send size={16} />}
       </button>
-      <ContactFeedback status={status} t={t} />
+      <ContactFeedback status={status} t={t} locale={locale} />
     </form>
   )
 }

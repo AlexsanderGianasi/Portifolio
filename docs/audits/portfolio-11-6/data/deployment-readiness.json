@@ -1,0 +1,23 @@
+{
+  "verdict": "RELEASE CANDIDATE — EXTERNAL VALIDATION PENDING",
+  "candidate": {
+    "site": "https://alexgianasi.com/",
+    "fileCount": 256,
+    "bytes": 37039311,
+    "manifestSha256": "cb87936587ca3f757dea01ed7a9812105e532815c4af02eea9640e2b4b8dc855"
+  },
+  "configuration": {
+    "PORTFOLIO_BUILD": "release",
+    "SITE_URL": "https://alexgianasi.com/",
+    "PORTFOLIO_CONTACT": "off"
+  },
+  "externalPending": [
+    "Proprietário e host definitivo",
+    "Entrega EmailJS",
+    "Prévia social real",
+    "HTTPS, redirects e headers no artefato publicado",
+    "Validação física",
+    "Política operacional de privacidade",
+    "Rollback no host"
+  ]
+}

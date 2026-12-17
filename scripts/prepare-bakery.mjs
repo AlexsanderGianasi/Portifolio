@@ -29,9 +29,12 @@ export async function prepareBakery(dist, site) {
     // The Next export repeats URLs in its HTML, client chunks and serialized route data.
     const mapped = content.replace(/(\/images\/)([a-z\d-]+\.png)\b/g, (reference, prefix, image) =>
       optimized.has(image) ? prefix + optimized.get(image) : reference)
-    const published = mount && mount !== '/' + relativePath
+    const mounted = mount && mount !== '/' + relativePath
       ? mapped.replaceAll('/' + relativePath, () => mount)
       : mapped
+    const published = file.endsWith('.html') && !/<meta\b[^>]*name=["']robots["']/i.test(mounted)
+      ? mounted.replace(/<head(?:\s[^>]*)?>/i, '$&<meta name="robots" content="noindex">')
+      : mounted
     if (published !== content) await writeFile(path, published)
   }
 }

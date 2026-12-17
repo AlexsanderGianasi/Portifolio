@@ -44,13 +44,13 @@ export const siteMetadata = {
     title: 'Alexsander Gianasi | Desenvolvimento Web e Automação',
     description: 'Portfólio de Alexsander Gianasi, desenvolvedor front-end. Conheça projetos e serviços de sites, landing pages, aplicações web e automação.',
     socialLocale: 'pt_BR',
-    imageAlt: 'Retrato de Alexsander Gianasi',
+    imageAlt: 'Cartão de Alexsander Gianasi, desenvolvedor front-end, com sua ilustração em roxo',
   },
   en: {
     title: 'Alexsander Gianasi | Web Development & Automation',
     description: 'Portfolio of Alexsander Gianasi, a front-end developer. Explore projects and services for websites, landing pages, web apps and automation.',
     socialLocale: 'en_US',
-    imageAlt: 'Portrait of Alexsander Gianasi',
+    imageAlt: 'Alexsander Gianasi, Front-end Developer, on a card with his purple illustration',
   },
 } as const
 
@@ -78,9 +78,12 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
   }
   if (page === 'skills' || page === 'skills-soft') {
     const perspective = page === 'skills' ? 'Hard Skills' : 'Soft Skills'
-    return { ...metadata, title: `${perspective} | Alexsander Gianasi`, description: locale === 'pt'
-      ? 'Conheça as competências de Alexsander Gianasi, com projetos, formação em Engenharia de Software e histórias sobre como aprende e trabalha.'
-      : 'Explore Alexsander Gianasi’s skills through projects, Software Engineering studies, and stories about how he learns and works.' }
+    const description = page === 'skills'
+      ? { pt: 'Veja como Alexsander Gianasi aplica JavaScript, TypeScript e React em seus projetos e quais tecnologias está aprofundando.',
+        en: 'See how Alexsander Gianasi uses JavaScript, TypeScript, and React in projects and which technologies he is studying next.' }
+      : { pt: 'Conheça exemplos de aprendizado, autonomia, persistência e resolução de problemas na trajetória de Alexsander Gianasi.',
+        en: 'Explore examples of learning, initiative, persistence, and problem-solving from Alexsander Gianasi’s background.' }
+    return { ...metadata, title: `${perspective} | Alexsander Gianasi`, description: description[locale] }
   }
   if (page === 'journey') return {
     ...metadata,
@@ -109,7 +112,15 @@ export function getSiteMetadata(page: PortfolioPage, locale: Locale, slug?: stri
     projects: { pt: 'Projetos', en: 'Projects' },
     'not-found': { pt: 'Página não encontrada', en: 'Page not found' },
   }
-  return { ...metadata, title: `${labels[page][locale]} | Alex Gianasi` }
+  const descriptions = {
+    about: { pt: 'Conheça a formação em Engenharia de Software, a prática em projetos freelance e o foco front-end de Alexsander Gianasi.',
+      en: 'Learn about Alexsander Gianasi’s Software Engineering studies, freelance projects, and front-end focus.' },
+    projects: { pt: 'Explore a entrega comercial HS Imãs e as demonstrações Bella Massa e OdontoFlow, com estudos de caso e detalhes de implementação.',
+      en: 'Explore the HS Imãs client project and the Bella Massa and OdontoFlow demos through case studies and implementation details.' },
+    'not-found': { pt: 'Encontre atalhos para a Home e os projetos do portfólio de Alexsander Gianasi.',
+      en: 'Find links back to the homepage and projects in Alexsander Gianasi’s portfolio.' },
+  }
+  return { ...metadata, title: `${labels[page][locale]} | Alex Gianasi`, description: descriptions[page][locale] }
 }
 
 export function escapeHtml(value: string) {

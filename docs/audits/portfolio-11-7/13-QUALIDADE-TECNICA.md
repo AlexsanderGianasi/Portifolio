@@ -1,0 +1,9 @@
+# Qualidade técnica
+
+Vite entrega HTML estático por rota, com hidratação e chunks exclusivos de Trajetória, Serviços, Habilidades e Contato. O caso técnico e o comercial têm entradas estáticas próprias e compartilham os dados. Isso permite abrir URLs diretas e preserva conteúdo básico na falha de chunk. O acoplamento remanescente está em seletores, contratos de rota, efeitos de câmera e mecanismos próprios de modal. Mudar essas áreas exige cuidado com foco, histórico e montagem em idioma alternativo, mesmo com os testes existentes. [Arquitetura](../../ARCHITECTURE.md) · [Orçamentos](data/budget-check-after.json)
+
+Os catálogos são tipados. A estrutura de preços diferencia valor, recorrência e orçamento. Configuração e catálogos concentram conteúdo e URLs. A prerenderização reutiliza o manifesto do Vite e a montagem da Bella Massa tem cuidados específicos com o prefixo e as imagens otimizadas.
+
+O pipeline de importação usa fixtures, isolamento do rascunho, validação editorial e proteção de diretório privado. A suíte cobriu manifesto, campos inválidos, cópia e geração pública. O catálogo público gerou os dois caminhos de cada caso e todos os assets referenciados passaram pelo inventário de publicação. O fingerprint integral de `uploads/` coincide com 11.6. [Teste de importação](data/test-projects.txt) · [Fixtures de entradas limite](data/import-fixtures.json) · [Originais](data/uploads-after.json) · [Fluxo de importação](../../PROJECT_IMPORT_WORKFLOW.md)
+
+Os tokens de cor e foco sustentam a identidade. Variantes de vidro, câmera e superfícies têm regras locais necessárias. O custo de manutenção vem de decisões de contraste e altura repetidas por superfície, principalmente em formas translúcidas e em botões compactos. O detector de implementação serve de triagem e requer verificação contextual. [Design System](../../DESIGN_SYSTEM.md) · [Detector](data/impeccable.json) · [UI e UX](04-UI-UX.md)

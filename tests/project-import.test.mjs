@@ -3,7 +3,7 @@ import { mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promise
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
-import { scanProjects, snapshot } from '../scripts/project-import.mjs'
+import { readRegistry, scanProjects, snapshot } from '../scripts/project-import.mjs'
 
 async function fixture(t, name) {
   const root = await mkdtemp(join(tmpdir(), 'portfolio-import-'))
@@ -64,4 +64,25 @@ test('inventaria documentação extensa e divergente e distingue revisão repeti
   const rows = await scanProjects(root, { entries }, catalog)
   assert.equal(rows.find(({ source }) => source === 'Painel').status, 'source-missing')
   assert.equal(rows.find(({ source }) => source === 'Painel').published, true)
+})
+
+test('identifica estrutura e tipos no registro sem aceitar entradas parciais', async (t) => {
+  const { root } = await fixture(t, 'Painel')
+  const path = join(root, 'project-imports.json')
+  const valid = { source: 'Painel', slug: 'painel', fingerprint: 'a'.repeat(64), review: 'ready', report: 'docs/project-imports/painel.md' }
+  const rejected = [
+    [{ version: 1, entries: [valid, null] }, /entries\[1\].*objeto.*recebido null/],
+    [{ version: 1, entries: [valid, undefined] }, /entries\[1\].*recebido null/],
+    [{ version: 1, entries: [[], false] }, /entries\[0\].*recebido array[\s\S]*entries\[1\].*recebido boolean/],
+    [{ version: 1, entries: [{ ...valid, source: 3, report: undefined }] }, /entries\[0\]\.source.*recebido number[\s\S]*entries\[0\]\.report.*recebido undefined/],
+    [{ version: 1, entries: {} }, /entries: esperado array.*recebido object/],
+    [null, /raiz: esperado objeto JSON.*recebido null/],
+  ]
+  for (const [document, diagnostic] of rejected) {
+    await writeFile(path, JSON.stringify(document))
+    await assert.rejects(readRegistry(path), error => diagnostic.test(error.message) && error.message.includes('pnpm projects:validate'))
+  }
+  const registry = { version: 1, entries: [valid] }
+  await writeFile(path, JSON.stringify(registry))
+  assert.deepEqual(await readRegistry(path), registry)
 })

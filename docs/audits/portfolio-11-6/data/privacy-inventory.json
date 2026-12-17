@@ -1,0 +1,13 @@
+{
+  "sources": ["src/interactive.tsx", "src/contact-page.tsx", "src/contact-privacy-content.ts", "src/email-delivery.ts", "src/theme.ts", "src/journey-stage.ts", "src/project-showcase.tsx", "vite.config.ts"],
+  "inputs": ["nome", "e-mail", "mensagem", "motivo", "assunto", "empresa opcional", "tipo de oportunidade quando aplicável"],
+  "purpose": "Entender a solicitação e responder por e-mail.",
+  "delivery": {"provider": "EmailJS quando configurado", "payload": ["name", "email", "reason", "subject", "message"], "embeddedInMessage": ["company", "opportunityType"], "recipient": "A confirmar no template e no serviço"},
+  "draft": "DOM e estado React. O envio confirmado limpa os campos. Falha, indisponibilidade ou timeout preservam o rascunho na página.",
+  "localStorage": ["alex-gianasi-theme", "portfolio-journey-reading"],
+  "sessionStorage": ["portfolio-loader-seen", "portfolio-intro", "portfolio-project-filters-{locale}", "portfolio-project-position-{locale}"],
+  "urlState": ["reason", "service", "plan", "project", "subject em links antigos e no formulário simples de Serviços"],
+  "network": "O recorte de navegação local bloqueou destinos externos. Os testes com transporte habilitado simularam o EmailJS. O candidato auditado usou formulário desabilitado.",
+  "trackersAdded": [],
+  "unknown": ["Prazo de retenção", "Acesso ao destinatário", "Política de terceiros e tratamento no provedor", "Resposta a solicitações de titulares"]
+}

@@ -7,7 +7,7 @@ pnpm install --frozen-lockfile
 pnpm exec playwright install chromium
 pnpm lint
 pnpm typecheck
-pnpm build
+PORTFOLIO_BUILD=test pnpm build
 pnpm test:unit
 pnpm test:projects
 pnpm test:e2e
@@ -15,7 +15,7 @@ pnpm test:e2e
 
 - `test:unit` verifica normalização, restauração dos filtros e contratos de rotas e catálogos.
 - `test:projects` usa pastas temporárias para detectar incompletude, colisões, dados sensíveis e a fronteira rascunho/publicação.
-- `test:e2e` verifica as rotas, teclado, toque, responsividade, acessibilidade funcional, idiomas, temas, demos e carregamento seletivo. A suíte intercepta o EmailJS.
+- `test:e2e` verifica as rotas, teclado, toque, responsividade, acessibilidade funcional, idiomas, temas, demos e carregamento seletivo. A suíte intercepta o EmailJS. Em PowerShell, defina `$env:PORTFOLIO_BUILD = 'test'` antes de executar `pnpm build`.
 
 Para o Edge instalado no Windows, defina `PLAYWRIGHT_CHANNEL=msedge`. Limpe essa variável antes da matriz abaixo.
 

@@ -7,6 +7,7 @@ const generated = new Set(['node_modules', '.git', '.next', 'dist', 'build', 'co
 const temporary = /(?:\.(?:log|tmp|swp|part|bak|crdownload)$|^\.DS_Store$|^Thumbs\.db$|~$)/i
 const privateFile = /(?:^\.env(?:\.|$)|^\.npmrc$|^\.netrc$|^id_(?:rsa|ed25519|ecdsa)(?:\.|$)|(?:secret|credentials|service-account)[-.\w]*\.(?:json|ya?ml|toml|ini)$|\.(?:pem|key|p12|pfx|sqlite3?|db)$)/i
 const partial = /\.(?:part|tmp|crdownload)$/i
+const registryFields = ['source', 'slug', 'fingerprint', 'review', 'report']
 
 export const projectSlug = (name) => name.normalize('NFKD').replace(/\p{M}/gu, '').replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
@@ -48,11 +49,37 @@ export async function snapshot(directory) {
 }
 
 export async function readRegistry(path) {
-  try { return JSON.parse(await readFile(path, 'utf8')) }
+  let content
+  try { content = await readFile(path, 'utf8') }
   catch (error) {
     if (error.code === 'ENOENT') return { version: 1, entries: [] }
     throw error
   }
+  let registry
+  try { registry = JSON.parse(content) }
+  catch (error) { throw new Error('Leitura do registro de importações: corrija a sintaxe JSON antes de validar.', { cause: error }) }
+  const problem = (location, expected, value) => {
+    const type = value === null ? 'null' : Array.isArray(value) ? 'array' : typeof value
+    return `Validação do registro de importações — ${location}: esperado ${expected}; recebido ${type}. Corrija a estrutura e execute pnpm projects:validate.`
+  }
+  if (!registry || typeof registry !== 'object' || Array.isArray(registry)) throw new Error(problem('raiz', 'objeto JSON', registry))
+  if (registry.version !== 1) throw new Error(problem('version', 'a versão numérica 1', registry.version))
+  if (!Array.isArray(registry.entries)) throw new Error(problem('entries', 'array de registros', registry.entries))
+  const errors = []
+  for (const [index, entry] of registry.entries.entries()) {
+    const location = `entries[${index}]`
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry)) {
+      errors.push(problem(location, `objeto com ${registryFields.join(', ')}`, entry))
+      continue
+    }
+    for (const field of registryFields) {
+      if (typeof entry[field] !== 'string' || !entry[field].trim()) {
+        errors.push(problem(`${location}.${field}`, 'texto obrigatório não vazio', entry[field]))
+      }
+    }
+  }
+  if (errors.length) throw new Error(errors.join('\n'))
+  return registry
 }
 
 export async function scanProjects(root, registry, catalog = []) {

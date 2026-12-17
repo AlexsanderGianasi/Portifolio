@@ -25,7 +25,7 @@ A referência é uma página completa. A Home mantém sua ordem visual e acresce
 
 ## Execução
 
-Use `pnpm install --frozen-lockfile` e `pnpm dev`. Para inspecionar o build, rode `pnpm build` e `pnpm preview`. Defina `SITE_URL` com a URL pública antes da publicação para gerar o sitemap e as URLs canônicas.
+Use `pnpm install --frozen-lockfile` e `pnpm dev`. Para inspecionar o build, rode `pnpm build` e `pnpm preview`. O perfil `release` gera sitemap e URLs canônicas com a URL pública em `SITE_URL`.
 
 ## Validação local
 

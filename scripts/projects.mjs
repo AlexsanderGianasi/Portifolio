@@ -84,8 +84,7 @@ async function validate(registry) {
   }
   const sources = new Set()
   const owners = new Set()
-  if (registry.version !== 1 || !Array.isArray(registry.entries)) errors.push('Registro de importações inválido')
-  else for (const entry of registry.entries) {
+  for (const entry of registry.entries) {
     const { source, slug, fingerprint, review, report } = entry
     if (typeof source !== 'string' || !source.trim() || source === '.' || source === '..' || /[\\/]/.test(source) || sources.has(source) ||
       !validSlug.test(slug) || owners.has(slug) || !/^[a-f\d]{64}$/.test(fingerprint) ||

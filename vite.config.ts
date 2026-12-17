@@ -7,9 +7,21 @@ import { defineConfig } from 'vite'
 import { escapeHtml, getExpandedRoutes, getSiteMetadata, portfolioHref, portfolioPages } from './src/site-metadata.ts'
 import { clinic } from './projects/odontoflow/clinic.ts'
 import { themeInitScript } from './src/theme.ts'
+import { readBuildEnvironment } from './scripts/site-environment.ts'
 
 const loaderInitScript = `{
   const root = document.documentElement
+  const showAssetError = () => {
+    const notice = document.getElementById('portfolio-asset-error')
+    if (!notice) return
+    root.removeAttribute('data-portfolio-loading')
+    notice.querySelector('button').onclick = () => location.reload()
+    notice.hidden = false
+  }
+  addEventListener('portfolio:asset-error', showAssetError)
+  addEventListener('error', (event) => {
+    if (event.target instanceof HTMLScriptElement && event.target.type === 'module') showAssetError()
+  }, true)
   const startLoader = (mode) => {
     root.setAttribute('data-portfolio-loading', mode)
     setTimeout(() => root.removeAttribute('data-portfolio-loading'), 3000)
@@ -63,6 +75,7 @@ export default defineConfig(({ mode, command }) => {
   return {
     appType: 'mpa',
     base: './',
+    define: { __PORTFOLIO_EMAIL__: JSON.stringify(readBuildEnvironment().email) },
     // Review fixtures can share node_modules with the running development server.
     cacheDir: review ? '.vite-review' : undefined,
     server: {
@@ -90,20 +103,42 @@ export default defineConfig(({ mode, command }) => {
         return undefined
       },
       configurePreviewServer(server) {
+        const prefix = absoluteBase(server.config.base)
+        const aliases = new Map([
+          ['index.html', ''], ['en', 'en.html'], ['en/', 'en.html'],
+          ['servicos.html', 'servicos/'], ['services.html', 'en/services/'],
+          ...expandedRoutes.filter(({ path }) => path.endsWith('/')).flatMap(({ path, file }) =>
+            [[path.slice(0, -1), path], [file, path]] as const),
+          ...['projects/odontoflow', 'projects/padaria'].flatMap(path =>
+            [[path, path + '/'], [path + '/index.html', path + '/']] as const),
+        ])
+        const renderError = async (path: string, response: import('node:http').ServerResponse) => {
+          const file = portfolioHref('not-found', errorLocale(path))
+          const page = await readFile(resolve(server.config.root, server.config.build.outDir, file), 'utf8')
+          response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' })
+            .end(page.replace(/<base href="[^"]*">/, () => `<base href="${escapeHtml(prefix)}">`))
+        }
+
+        server.middlewares.use(async (request, response, next) => {
+          if (request.method !== 'GET' && request.method !== 'HEAD') return next()
+          const url = new URL(request.url ?? '/', 'http://localhost')
+          if (!url.pathname.startsWith(prefix)) return next()
+          const path = url.pathname.slice(prefix.length)
+          const target = aliases.get(path)
+          if (target !== undefined) {
+            response.writeHead(308, { Location: prefix + target + url.search }).end()
+            return
+          }
+          if (path !== '404.html' && path !== 'en/404.html') return next()
+          try { await renderError('/' + path, response) } catch (error) { next(error) }
+        })
+
         return () => {
           server.middlewares.use(async (request, response, next) => {
             if (!isDocumentRequest(request)) return next()
             const path = new URL(request.url ?? '/', 'http://localhost').pathname
             if (htmlPaths.has(path)) return next()
-            try {
-              const file = portfolioHref('not-found', errorLocale(path))
-              const page = await readFile(resolve(server.config.root, server.config.build.outDir, file), 'utf8')
-              const base = escapeHtml(absoluteBase(server.config.base))
-              response.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' })
-                .end(page.replace(/<base href="[^"]*">/, () => `<base href="${base}">`))
-            } catch {
-              next()
-            }
+            try { await renderError(path, response) } catch (error) { next(error) }
           })
         }
       },

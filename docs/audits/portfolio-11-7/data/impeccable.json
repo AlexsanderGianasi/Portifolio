@@ -1,0 +1,120 @@
+[
+  {
+    "antipattern": "gradient-text",
+    "name": "Gradient text",
+    "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\contact-page.css",
+    "line": 47,
+    "snippet": "background-clip: text + gradient"
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\loading-screen.css",
+    "line": 80,
+    "snippet": "animation: portfolio-loader-wobble-up",
+    "importedBy": [
+      "App.tsx",
+      "main.tsx",
+      "project-expanded.tsx",
+      "project-presentation.tsx"
+    ]
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\loading-screen.css",
+    "line": 84,
+    "snippet": "animation: portfolio-loader-wobble-up",
+    "importedBy": [
+      "App.tsx",
+      "main.tsx",
+      "project-expanded.tsx",
+      "project-presentation.tsx"
+    ]
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\loading-screen.css",
+    "line": 87,
+    "snippet": "animation: portfolio-loader-wobble-down",
+    "importedBy": [
+      "App.tsx",
+      "main.tsx",
+      "project-expanded.tsx",
+      "project-presentation.tsx"
+    ]
+  },
+  {
+    "antipattern": "gradient-text",
+    "name": "Gradient text",
+    "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\premium.css",
+    "line": 20,
+    "snippet": "background-clip: text + gradient",
+    "importedBy": [
+      "main.tsx"
+    ]
+  },
+  {
+    "antipattern": "gradient-text",
+    "name": "Gradient text",
+    "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\project-showcase.css",
+    "line": 8,
+    "snippet": "background-clip: text + gradient",
+    "importedBy": [
+      "App.tsx",
+      "contact-page.tsx",
+      "project-expanded.tsx",
+      "project-showcase.tsx",
+      "services-store.tsx"
+    ]
+  },
+  {
+    "antipattern": "side-tab",
+    "name": "Side-tab accent border",
+    "description": "Thick colored border on one side of a card — the most recognizable tell of AI-generated UIs. Use a subtler accent or remove it entirely.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\project-showcase.css",
+    "line": 78,
+    "snippet": ".showcase-rotator::before, .showcase-rotator::after — absolute 5px pseudo-element stripe (left: 0)",
+    "importedBy": [
+      "App.tsx",
+      "contact-page.tsx",
+      "project-expanded.tsx",
+      "project-showcase.tsx",
+      "services-store.tsx"
+    ]
+  },
+  {
+    "antipattern": "gradient-text",
+    "name": "Gradient text",
+    "description": "Gradient text is decorative rather than meaningful — a common AI tell, especially on headings and metrics. Use solid colors for text.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "P:\\Portifolio\\src\\services-store.css",
+    "line": 39,
+    "snippet": "background-clip: text + gradient",
+    "importedBy": [
+      "main.tsx"
+    ]
+  }
+]

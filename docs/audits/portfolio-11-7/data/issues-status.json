@@ -1,0 +1,282 @@
+[
+  {
+    "id": "AUD-NAV-001",
+    "priority": "P1",
+    "state": "validado-no-webkit-windows",
+    "evidence": [
+      "tests.json",
+      "manual-checks.json"
+    ],
+    "previous": {
+      "state": "implemented-11.1",
+      "pending": "Safari em iPhone físico"
+    }
+  },
+  {
+    "id": "AUD-A11Y-001",
+    "priority": "P1",
+    "state": "validado-localmente",
+    "evidence": [
+      "tests.json",
+      "../evidence/accessibility/axe.json"
+    ],
+    "previous": {
+      "state": "validated-11.1",
+      "pending": "Tecnologia assistiva física"
+    }
+  },
+  {
+    "id": "AUD-PERF-001",
+    "priority": "P1",
+    "state": "aberto",
+    "evidence": [
+      "performance-summary.json",
+      "bella-timeline.json",
+      "heap-analysis.json"
+    ],
+    "previous": {
+      "state": "open",
+      "pending": "limitações registradas na 11.3.1"
+    }
+  },
+  {
+    "id": "AUD-NAV-002",
+    "priority": "P2",
+    "state": "validado-localmente",
+    "evidence": [
+      "host-smoke.json",
+      "tests.json"
+    ],
+    "previous": {
+      "state": "validado-localmente-11.6",
+      "pending": "Validar no host autorizado o fallback localizado e o HTTP de aliases, erros e assets ausentes."
+    }
+  },
+  {
+    "id": "AUD-FUN-001",
+    "priority": "P2",
+    "state": "validado-localmente",
+    "evidence": [
+      "e2e.json",
+      "cross.json"
+    ],
+    "previous": {
+      "state": "validated-11.1"
+    }
+  },
+  {
+    "id": "AUD-MOB-001",
+    "priority": "P2",
+    "state": "validado-na-escala-padrao",
+    "evidence": [
+      "responsive.json",
+      "text-resize.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.2",
+      "pending": "iPhone, Android e iPad físicos"
+    }
+  },
+  {
+    "id": "AUD-MOB-002",
+    "priority": "P2",
+    "state": "validado-localmente",
+    "evidence": [
+      "responsive.json",
+      "manual-checks.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.2",
+      "pending": "Toque em aparelhos físicos"
+    }
+  },
+  {
+    "id": "AUD-I18N-001",
+    "priority": "P2",
+    "state": "validado-localmente",
+    "evidence": [
+      "contact-flow-results.json",
+      "tests.json"
+    ],
+    "previous": {
+      "state": "validated-11.1"
+    }
+  },
+  {
+    "id": "AUD-PRIV-001",
+    "priority": "P2",
+    "state": "validado-localmente-pendente-externo",
+    "evidence": [
+      "host-smoke.json",
+      "../14-SEGURANCA-E-PRIVACIDADE.md"
+    ],
+    "previous": {
+      "state": "validado-localmente-11.6",
+      "pending": "Confirmar conta EmailJS, destinatário, retenção, tratamento e autorização de teste real."
+    }
+  },
+  {
+    "id": "AUD-SEO-001",
+    "priority": "P2",
+    "state": "validado-localmente-pendente-externo",
+    "evidence": [
+      "sitemap-validation.json",
+      "external-links.json"
+    ],
+    "previous": {
+      "state": "validado-localmente-11.6",
+      "pending": "Aplicar e verificar o release no host autorizado. Sitemap público atual respondeu 404. Validar idioma do erro e cards externos."
+    }
+  },
+  {
+    "id": "AUD-A11Y-002",
+    "priority": "P3",
+    "state": "validado-localmente",
+    "evidence": [
+      "tests.json",
+      "../evidence/accessibility/axe.json"
+    ],
+    "previous": {
+      "state": "validated-11.1"
+    }
+  },
+  {
+    "id": "AUD-ARCH-001",
+    "priority": "P3",
+    "state": "validado-localmente",
+    "evidence": [
+      "build-validation.json",
+      "import-fixtures.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.4"
+    }
+  },
+  {
+    "id": "AUD-UX-001",
+    "priority": "P4",
+    "state": "parcial",
+    "evidence": [
+      "manual-checks.json",
+      "cta-inventory.json"
+    ],
+    "previous": {
+      "state": "parcialmente-tratado-11.5",
+      "pending": "Catálogo permanece no submenu e no CTA dos destaques; atalho mobile de WhatsApp pode ficar abaixo da dobra em paisagem."
+    }
+  },
+  {
+    "id": "AUD-REC-001",
+    "priority": "P4",
+    "state": "parcial",
+    "evidence": [
+      "first-impression-after.json",
+      "../17-AVALIACAO-RECRUTAMENTO.md"
+    ],
+    "previous": {
+      "state": "parcialmente-tratado-11.5",
+      "pending": "Datas, alegação de vendas no currículo e autoria detalhada dependem do proprietário."
+    }
+  },
+  {
+    "id": "AUD-UI-001",
+    "priority": "P4",
+    "state": "parcial",
+    "evidence": [
+      "impeccable.json",
+      "responsive.json"
+    ],
+    "previous": {
+      "state": "parcialmente-tratado-11.5",
+      "pending": "Aviso e atalho reutilizam componentes e tokens existentes; continua aberta a revisão visual residual."
+    }
+  },
+  {
+    "id": "AUD-MOB-003",
+    "priority": "P2",
+    "state": "validado-em-emulacao",
+    "evidence": [
+      "cross.json",
+      "manual-checks.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.2",
+      "pending": "Paisagem em aparelhos físicos"
+    }
+  },
+  {
+    "id": "AUD-MOB-004",
+    "priority": "P2",
+    "state": "validado-em-emulacao",
+    "evidence": [
+      "cross.json",
+      "manual-checks.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.2",
+      "pending": "Mudança de orientação em iPad físico"
+    }
+  },
+  {
+    "id": "AUD-FUN-002",
+    "priority": null,
+    "state": "validado-localmente",
+    "evidence": [
+      "e2e.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.4"
+    }
+  },
+  {
+    "id": "AUD-DEP-001",
+    "priority": null,
+    "state": "alerta-historico-ausente-na-consulta",
+    "evidence": [
+      "dependencies.json",
+      "dependencies-production.json"
+    ],
+    "previous": {
+      "state": "corrigido-e-validado-localmente-11.6",
+      "pending": "Monitorar avisos na atualização de ferramentas."
+    }
+  },
+  {
+    "id": "AUD-A11Y-003",
+    "priority": null,
+    "state": "validado-localmente",
+    "evidence": [
+      "tests.json"
+    ],
+    "previous": {
+      "state": "validated-locally-11.4"
+    }
+  },
+  {
+    "id": "AUD-A11Y-004",
+    "priority": "P2",
+    "state": "reproduzido",
+    "evidence": [
+      "text-resize.json"
+    ],
+    "pending": "Confirmar ampliação nativa e 320 CSS px após correção."
+  },
+  {
+    "id": "AUD-UX-002",
+    "priority": "P2",
+    "state": "reproduzido-no-modo-desabilitado",
+    "evidence": [
+      "host-smoke.json"
+    ],
+    "pending": "Informar a indisponibilidade antes da digitação."
+  },
+  {
+    "id": "AUD-IMP-001",
+    "priority": "P3",
+    "state": "reproduzido-em-fixture",
+    "evidence": [
+      "import-fixtures.json"
+    ],
+    "pending": "Localizar a entrada inválida no diagnóstico do CLI."
+  }
+]

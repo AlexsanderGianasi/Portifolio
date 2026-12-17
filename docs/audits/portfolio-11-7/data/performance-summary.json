@@ -1,0 +1,2211 @@
+{
+  "environment": {
+    "browser": "159.0.4402.55",
+    "channel": "msedge",
+    "headless": true,
+    "gpu": {
+      "amdSwitchable": false,
+      "bgra8OverlaySupport": "SOFTWARE",
+      "canSupportThreadedTextureMailbox": false,
+      "directComposition": true,
+      "directMLFeatureLevel": "Not supported",
+      "directRenderingVersion": "",
+      "displayType": "ANGLE_D3D11",
+      "dx11FeatureLevel": "Not supported",
+      "dx12FeatureLevel": "Not supported",
+      "glExtensions": "GL_AMD_performance_monitor GL_ANGLE_base_vertex_base_instance_shader_builtin GL_ANGLE_blob_cache GL_ANGLE_client_arrays GL_ANGLE_clip_cull_distance GL_ANGLE_copy_texture_3d GL_ANGLE_depth_texture GL_ANGLE_framebuffer_blit GL_ANGLE_framebuffer_multisample GL_ANGLE_get_serialized_context_string GL_ANGLE_get_tex_level_parameter GL_ANGLE_instanced_arrays GL_ANGLE_memory_size GL_ANGLE_multiview_multisample GL_ANGLE_pack_reverse_row_order GL_ANGLE_polygon_mode GL_ANGLE_program_binary_readiness_query GL_ANGLE_program_cache_control GL_ANGLE_provoking_vertex GL_ANGLE_renderability_validation GL_ANGLE_request_extension GL_ANGLE_robust_client_memory GL_ANGLE_shader_pixel_local_storage GL_ANGLE_shader_pixel_local_storage_coherent GL_ANGLE_stencil_texturing GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ANGLE_texture_multisample GL_ANGLE_texture_usage GL_ANGLE_translated_shader_source GL_APPLE_clip_distance GL_ARM_rgba8 GL_CHROMIUM_bind_generates_resource GL_CHROMIUM_bind_uniform_location GL_CHROMIUM_copy_compressed_texture GL_CHROMIUM_copy_texture GL_CHROMIUM_lose_context GL_EXT_EGL_image_external_wrap_modes GL_EXT_base_instance GL_EXT_blend_func_extended GL_EXT_blend_minmax GL_EXT_clip_control GL_EXT_clip_cull_distance GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_debug_label GL_EXT_debug_marker GL_EXT_depth_clamp GL_EXT_discard_framebuffer GL_EXT_disjoint_timer_query GL_EXT_draw_buffers GL_EXT_draw_buffers_indexed GL_EXT_draw_elements_base_vertex GL_EXT_float_blend GL_EXT_frag_depth GL_EXT_instanced_arrays GL_EXT_map_buffer_range GL_EXT_occlusion_query_boolean GL_EXT_polygon_offset_clamp GL_EXT_read_format_bgra GL_EXT_render_snorm GL_EXT_robustness GL_EXT_sRGB GL_EXT_shader_texture_lod GL_EXT_texture_border_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc_srgb GL_EXT_texture_filter_anisotropic GL_EXT_texture_format_BGRA8888 GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_EXT_texture_rg GL_EXT_texture_storage GL_EXT_texture_type_2_10_10_10_REV GL_EXT_unpack_subimage GL_KHR_debug GL_KHR_parallel_shader_compile GL_KHR_robustness GL_NV_EGL_stream_consumer_external GL_NV_fence GL_NV_framebuffer_blit GL_NV_pack_subimage GL_NV_pixel_buffer_object GL_NV_shader_noperspective_interpolation GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_depth24 GL_OES_depth32 GL_OES_draw_buffers_indexed GL_OES_draw_elements_base_vertex GL_OES_element_index_uint GL_OES_fbo_render_mipmap GL_OES_get_program_binary GL_OES_mapbuffer GL_OES_packed_depth_stencil GL_OES_required_internalformat GL_OES_rgb8_rgba8 GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_standard_derivatives GL_OES_surfaceless_context GL_OES_texture_border_clamp GL_OES_texture_float GL_OES_texture_float_linear GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_texture_npot GL_OES_texture_stencil8 GL_OES_texture_storage_multisample_2d_array GL_OES_vertex_array_object GL_OVR_multiview GL_OVR_multiview2 ",
+      "glImplementationParts": "(gl=egl-angle,angle=d3d11)",
+      "glRenderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 960 (0x00001401) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.15.8266)",
+      "glResetNotificationStrategy": 33362,
+      "glVendor": "Google Inc. (NVIDIA)",
+      "glVersion": "OpenGL ES 3.0 (ANGLE 2.1.49389 git hash: 1e8c9947d09b)",
+      "glWsExtensions": "EGL_EXT_create_context_robustness EGL_ANGLE_d3d_share_handle_client_buffer EGL_ANGLE_d3d_texture_client_buffer EGL_ANGLE_surface_d3d_texture_2d_share_handle EGL_ANGLE_query_surface_pointer EGL_ANGLE_window_fixed_size EGL_ANGLE_keyed_mutex EGL_ANGLE_surface_orientation EGL_ANGLE_direct_composition EGL_NV_post_sub_buffer EGL_KHR_create_context EGL_KHR_image EGL_KHR_image_base EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_gl_renderbuffer_image EGL_KHR_get_all_proc_addresses EGL_KHR_stream EGL_KHR_stream_consumer_gltexture EGL_NV_stream_consumer_gltexture_yuv EGL_ANGLE_stream_producer_d3d_texture EGL_ANGLE_create_context_webgl_compatibility EGL_CHROMIUM_create_context_bind_generates_resource EGL_CHROMIUM_sync_control EGL_EXT_pixel_format_float EGL_KHR_surfaceless_context EGL_ANGLE_display_texture_share_group EGL_ANGLE_display_semaphore_share_group EGL_ANGLE_create_context_client_arrays EGL_ANGLE_program_cache_control EGL_ANGLE_robust_resource_initialization EGL_ANGLE_create_context_extensions_enabled EGL_ANDROID_blob_cache EGL_ANDROID_recordable EGL_ANGLE_image_d3d11_texture EGL_ANGLE_create_context_backwards_compatible EGL_KHR_no_config_context EGL_KHR_create_context_no_error EGL_KHR_reusable_sync EGL_ANGLE_memory_usage_report EGL_ANGLE_query_renderer_strings ",
+      "glWsVendor": "Google Inc. (NVIDIA)",
+      "glWsVersion": "1.5 (ANGLE 2.1.49389 git hash: 1e8c9947d09b)",
+      "inProcessGpu": false,
+      "initializationTime": 0.354878,
+      "isAsan": false,
+      "isClangCoverage": false,
+      "jpegDecodeAcceleratorSupported": false,
+      "nv12OverlaySupport": "SOFTWARE",
+      "optimus": false,
+      "p010OverlaySupport": "SOFTWARE",
+      "passthroughCmdDecoder": true,
+      "pixelShaderVersion": "5.0",
+      "playreadyHardwareDrmSupport": false,
+      "processCrashCount": 0,
+      "rgb10a2OverlaySupport": "SOFTWARE",
+      "sandboxed": false,
+      "skiaBackendType": "GraphiteDawnD3D11",
+      "subpixelFontRendering": true,
+      "supportsD3dSharedImages": false,
+      "supportsDirectML": false,
+      "supportsDx12": false,
+      "supportsOverlays": true,
+      "supportsVulkan": false,
+      "targetCpuBits": 64,
+      "vertexShaderVersion": "5.0",
+      "visibilityCallbackCallCount": 0,
+      "vulkanVersion": "Not supported",
+      "yuy2OverlaySupport": "SOFTWARE"
+    },
+    "platform": "win32",
+    "release": "10.0.22631",
+    "cpu": "Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz"
+  },
+  "routes": {
+    "bella": {
+      "direct": {
+        "samples": 5,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 5,
+            "min": 5132,
+            "median": 5152,
+            "max": 5192,
+            "stdev": 19.82
+          },
+          "fcp": {
+            "n": 5,
+            "min": 1764,
+            "median": 1776,
+            "max": 1800,
+            "stdev": 13.24
+          },
+          "ttfb": {
+            "n": 5,
+            "min": 152.9,
+            "median": 153.2,
+            "max": 153.7,
+            "stdev": 0.3
+          },
+          "transferBytes": {
+            "n": 5,
+            "min": 612064,
+            "median": 612064,
+            "max": 612064,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 5,
+            "min": 22,
+            "median": 22,
+            "max": 22,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 5,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 5,
+            "min": 6,
+            "median": 6,
+            "max": 7,
+            "stdev": 0.49
+          },
+          "longAnimationFrames": {
+            "n": 5,
+            "min": 8,
+            "median": 9,
+            "max": 9,
+            "stdev": 0.4
+          },
+          "longFrameWorstMs": {
+            "n": 5,
+            "min": 1389.7,
+            "median": 1409.8,
+            "max": 1425.9,
+            "stdev": 11.52
+          },
+          "longFrameScriptMs": {
+            "n": 5,
+            "min": 796.8,
+            "median": 799.8,
+            "max": 873.7,
+            "stdev": 29.48
+          },
+          "longFrameLayoutMs": {
+            "n": 5,
+            "min": 510.1,
+            "median": 520.3,
+            "max": 717.5,
+            "stdev": 79.88
+          },
+          "blockingExcessWithinWindow": {
+            "n": 5,
+            "min": 554,
+            "median": 566,
+            "max": 615,
+            "stdev": 22.78
+          }
+        },
+        "lcpCandidates": {
+          "H1 text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-serif font-bold text-foreground mb-6 leading-tight text-balance": 5
+        }
+      }
+    },
+    "contact": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 2420,
+            "median": 2896,
+            "max": 2896,
+            "stdev": 224.39
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1312,
+            "median": 1324,
+            "max": 1324,
+            "stdev": 5.66
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 153,
+            "median": 153.3,
+            "max": 153.7,
+            "stdev": 0.29
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 359329,
+            "median": 359329,
+            "max": 359329,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 13,
+            "median": 13,
+            "max": 13,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 4,
+            "stdev": 0.47
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 7,
+            "median": 7,
+            "max": 8,
+            "stdev": 0.47
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 1027.5,
+            "median": 1028.1,
+            "max": 1028.6,
+            "stdev": 0.45
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 498.2,
+            "median": 501.5,
+            "max": 505.6,
+            "stdev": 3.03
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 502.3,
+            "median": 792.1,
+            "max": 802.4,
+            "stdev": 139.1
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 423,
+            "median": 425,
+            "max": 677,
+            "stdev": 119.27
+          },
+          "interactiveEventLab": {
+            "n": 3,
+            "min": 152,
+            "median": 168,
+            "max": 168,
+            "stdev": 7.54
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      },
+      "unlimited": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 304,
+            "median": 312,
+            "max": 396,
+            "stdev": 41.61
+          },
+          "fcp": {
+            "n": 3,
+            "min": 208,
+            "median": 220,
+            "max": 224,
+            "stdev": 6.8
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 6,
+            "median": 6.3,
+            "max": 6.5,
+            "stdev": 0.21
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 359329,
+            "median": 359329,
+            "max": 359329,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 13,
+            "median": 13,
+            "max": 13,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 1,
+            "median": 1,
+            "max": 1,
+            "stdev": 0.0
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 3,
+            "stdev": 0.0
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 157.9,
+            "median": 161.3,
+            "max": 391.2,
+            "stdev": 109.19
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 0,
+            "median": 45.5,
+            "max": 45.5,
+            "stdev": 21.45
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 79.1,
+            "median": 80.0,
+            "max": 80.6,
+            "stdev": 0.62
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 4,
+            "median": 7,
+            "max": 10,
+            "stdev": 2.45
+          },
+          "interactiveEventLab": {
+            "n": 3,
+            "min": 64,
+            "median": 64,
+            "max": 64,
+            "stdev": 0.0
+          }
+        },
+        "lcpCandidates": {
+          "H1": 2,
+          "IMG": 1
+        }
+      }
+    },
+    "hard": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 2128,
+            "median": 2132,
+            "max": 2156,
+            "stdev": 12.36
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1304,
+            "median": 1436,
+            "max": 2060,
+            "stdev": 329.7
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 152.9,
+            "median": 153,
+            "max": 153.3,
+            "stdev": 0.17
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 309841,
+            "median": 309841,
+            "max": 309841,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 24,
+            "median": 24,
+            "max": 24,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 0.0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 4,
+            "stdev": 0.47
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 7,
+            "median": 8,
+            "max": 9,
+            "stdev": 0.82
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 914.9,
+            "median": 997.5,
+            "max": 1009,
+            "stdev": 41.91
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 530.9,
+            "median": 537.0,
+            "max": 543.4,
+            "stdev": 5.1
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 358.1,
+            "median": 1018.7,
+            "max": 1029.5,
+            "stdev": 313.99
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 356,
+            "median": 362,
+            "max": 906,
+            "stdev": 257.87
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "home": {
+      "direct": {
+        "samples": 5,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 5,
+            "min": 1780,
+            "median": 1844,
+            "max": 2372,
+            "stdev": 221.47
+          },
+          "fcp": {
+            "n": 5,
+            "min": 1292,
+            "median": 1324,
+            "max": 1384,
+            "stdev": 35.15
+          },
+          "ttfb": {
+            "n": 5,
+            "min": 152.9,
+            "median": 153.2,
+            "max": 158.6,
+            "stdev": 2.21
+          },
+          "transferBytes": {
+            "n": 5,
+            "min": 531770,
+            "median": 531770,
+            "max": 531770,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 5,
+            "min": 27,
+            "median": 27,
+            "max": 27,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 5,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 0.0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 5,
+            "min": 4,
+            "median": 5,
+            "max": 6,
+            "stdev": 0.63
+          },
+          "longAnimationFrames": {
+            "n": 5,
+            "min": 8,
+            "median": 8,
+            "max": 9,
+            "stdev": 0.4
+          },
+          "longFrameWorstMs": {
+            "n": 5,
+            "min": 979.8,
+            "median": 1002.5,
+            "max": 1125,
+            "stdev": 62.06
+          },
+          "longFrameScriptMs": {
+            "n": 5,
+            "min": 571.2,
+            "median": 578.7,
+            "max": 612.7,
+            "stdev": 15.8
+          },
+          "longFrameLayoutMs": {
+            "n": 5,
+            "min": 335.3,
+            "median": 1345.7,
+            "max": 1395.5,
+            "stdev": 420.76
+          },
+          "blockingExcessWithinWindow": {
+            "n": 5,
+            "min": 480,
+            "median": 499,
+            "max": 1420,
+            "stdev": 410.66
+          },
+          "interactiveEventLab": {
+            "n": 5,
+            "min": 192,
+            "median": 216,
+            "max": 328,
+            "stdev": 49.68
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 5
+        }
+      },
+      "unlimited": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 288,
+            "median": 292,
+            "max": 516,
+            "stdev": 106.55
+          },
+          "fcp": {
+            "n": 3,
+            "min": 288,
+            "median": 292,
+            "max": 516,
+            "stdev": 106.55
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 6,
+            "median": 6.2,
+            "max": 7.3,
+            "stdev": 0.57
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 531770,
+            "median": 531770,
+            "max": 531770,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 27,
+            "median": 27,
+            "max": 27,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 1,
+            "median": 1,
+            "max": 1,
+            "stdev": 0.0
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 2,
+            "median": 3,
+            "max": 4,
+            "stdev": 0.82
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 190.9,
+            "median": 195.2,
+            "max": 251.5,
+            "stdev": 27.61
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 43,
+            "median": 46.5,
+            "max": 88.6,
+            "stdev": 20.72
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 126.4,
+            "median": 129.6,
+            "max": 209.0,
+            "stdev": 38.21
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 9,
+            "stdev": 4.24
+          },
+          "interactiveEventLab": {
+            "n": 3,
+            "min": 72,
+            "median": 72,
+            "max": 72,
+            "stdev": 0.0
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "hs": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 1876,
+            "median": 1912,
+            "max": 2092,
+            "stdev": 94.49
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1276,
+            "median": 1312,
+            "max": 1332,
+            "stdev": 23.17
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 152.9,
+            "median": 152.9,
+            "max": 153.4,
+            "stdev": 0.24
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 338976,
+            "median": 338976,
+            "max": 338976,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 10,
+            "median": 10,
+            "max": 10,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 0.0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 4,
+            "median": 4,
+            "max": 4,
+            "stdev": 0.0
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 6,
+            "median": 6,
+            "max": 6,
+            "stdev": 0.0
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 993.6,
+            "median": 1007.5,
+            "max": 1057,
+            "stdev": 27.21
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 486.5,
+            "median": 504.9,
+            "max": 523.8,
+            "stdev": 15.23
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 578.0,
+            "median": 741.9,
+            "max": 749.0,
+            "stdev": 78.99
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 613,
+            "median": 631,
+            "max": 657,
+            "stdev": 18.06
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "journey": {
+      "direct": {
+        "samples": 5,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 5,
+            "min": 2248,
+            "median": 2764,
+            "max": 2840,
+            "stdev": 259.09
+          },
+          "fcp": {
+            "n": 5,
+            "min": 1316,
+            "median": 1328,
+            "max": 1576,
+            "stdev": 100.54
+          },
+          "ttfb": {
+            "n": 5,
+            "min": 152.8,
+            "median": 152.9,
+            "max": 155,
+            "stdev": 0.84
+          },
+          "transferBytes": {
+            "n": 5,
+            "min": 928513,
+            "median": 1249979,
+            "max": 1249979,
+            "stdev": 128586.4
+          },
+          "requests": {
+            "n": 5,
+            "min": 21,
+            "median": 21,
+            "max": 21,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 5,
+            "min": 0,
+            "median": 0.01,
+            "max": 0.01,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 5,
+            "min": 4,
+            "median": 4,
+            "max": 5,
+            "stdev": 0.4
+          },
+          "longAnimationFrames": {
+            "n": 5,
+            "min": 8,
+            "median": 9,
+            "max": 10,
+            "stdev": 0.75
+          },
+          "longFrameWorstMs": {
+            "n": 5,
+            "min": 1020.4,
+            "median": 1028.1,
+            "max": 1033.7,
+            "stdev": 4.77
+          },
+          "longFrameScriptMs": {
+            "n": 5,
+            "min": 864.6,
+            "median": 901.0,
+            "max": 1022.0,
+            "stdev": 57.38
+          },
+          "longFrameLayoutMs": {
+            "n": 5,
+            "min": 872.4,
+            "median": 902.7,
+            "max": 1006.2,
+            "stdev": 47.87
+          },
+          "blockingExcessWithinWindow": {
+            "n": 5,
+            "min": 629,
+            "median": 672,
+            "max": 784,
+            "stdev": 59.15
+          },
+          "interactiveEventLab": {
+            "n": 5,
+            "min": 160,
+            "median": 160,
+            "max": 224,
+            "stdev": 24.79
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 5
+        }
+      },
+      "unlimited": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 208,
+            "median": 220,
+            "max": 284,
+            "stdev": 33.36
+          },
+          "fcp": {
+            "n": 3,
+            "min": 208,
+            "median": 220,
+            "max": 284,
+            "stdev": 33.36
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 6.4,
+            "median": 7.1,
+            "max": 8.2,
+            "stdev": 0.74
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 1249979,
+            "median": 1249979,
+            "max": 1249979,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 21,
+            "median": 21,
+            "max": 21,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 1,
+            "median": 2,
+            "max": 2,
+            "stdev": 0.47
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 4,
+            "stdev": 0.47
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 155.9,
+            "median": 158.1,
+            "max": 159.5,
+            "stdev": 1.48
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 104.7,
+            "median": 107.6,
+            "max": 110.4,
+            "stdev": 2.33
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 88.6,
+            "median": 92.9,
+            "max": 138.8,
+            "stdev": 22.72
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 2,
+            "median": 4,
+            "max": 6,
+            "stdev": 1.63
+          },
+          "interactiveEventLab": {
+            "n": 3,
+            "min": 56,
+            "median": 56,
+            "max": 64,
+            "stdev": 3.77
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "journeyEN": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 2732,
+            "median": 2760,
+            "max": 2816,
+            "stdev": 34.92
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1304,
+            "median": 1320,
+            "max": 1324,
+            "stdev": 8.64
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 153,
+            "median": 153,
+            "max": 154.4,
+            "stdev": 0.66
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 1182974,
+            "median": 1314998,
+            "max": 1314998,
+            "stdev": 62236.71
+          },
+          "requests": {
+            "n": 3,
+            "min": 22,
+            "median": 22,
+            "max": 22,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0.02,
+            "median": 0.02,
+            "max": 0.02,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 4,
+            "median": 4,
+            "max": 4,
+            "stdev": 0.0
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 8,
+            "median": 8,
+            "max": 9,
+            "stdev": 0.47
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 1009.6,
+            "median": 1015.9,
+            "max": 1027.3,
+            "stdev": 7.33
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 831.5,
+            "median": 833.5,
+            "max": 835.9,
+            "stdev": 1.8
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 849.1,
+            "median": 853.9,
+            "max": 904.3,
+            "stdev": 24.97
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 609,
+            "median": 612,
+            "max": 623,
+            "stdev": 6.02
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "odonto": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 1544,
+            "median": 1548,
+            "max": 1564,
+            "stdev": 8.64
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1096,
+            "median": 1104,
+            "max": 1124,
+            "stdev": 11.78
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 152.9,
+            "median": 153.1,
+            "max": 153.6,
+            "stdev": 0.29
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 209360,
+            "median": 209360,
+            "max": 209360,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 12,
+            "median": 12,
+            "max": 12,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 3,
+            "stdev": 0.0
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 4,
+            "median": 4,
+            "max": 4,
+            "stdev": 0.0
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 797,
+            "median": 797.1,
+            "max": 822.8,
+            "stdev": 12.14
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 215.6,
+            "median": 224.8,
+            "max": 233.9,
+            "stdev": 7.47
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 405.2,
+            "median": 406.5,
+            "max": 754.1,
+            "stdev": 164.17
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 417,
+            "median": 423,
+            "max": 449,
+            "stdev": 13.89
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "projects": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 2028,
+            "median": 2604,
+            "max": 2860,
+            "stdev": 347.94
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1112,
+            "median": 1136,
+            "max": 1152,
+            "stdev": 16.44
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 153.1,
+            "median": 153.1,
+            "max": 153.9,
+            "stdev": 0.38
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 399576,
+            "median": 399576,
+            "max": 399576,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 11,
+            "median": 11,
+            "max": 11,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 4,
+            "stdev": 0.47
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 6,
+            "median": 7,
+            "max": 7,
+            "stdev": 0.47
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 832.2,
+            "median": 832.9,
+            "max": 851.8,
+            "stdev": 9.08
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 561.4,
+            "median": 575.4,
+            "max": 580.7,
+            "stdev": 8.14
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 425.7,
+            "median": 427.4,
+            "max": 435.9,
+            "stdev": 4.46
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 741,
+            "median": 742,
+            "max": 793,
+            "stdev": 24.28
+          }
+        },
+        "lcpCandidates": {
+          "IMG showcase-cover-fill": 3
+        }
+      }
+    },
+    "services": {
+      "direct": {
+        "samples": 5,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 5,
+            "min": 2460,
+            "median": 2464,
+            "max": 3440,
+            "stdev": 390.41
+          },
+          "fcp": {
+            "n": 5,
+            "min": 1356,
+            "median": 1364,
+            "max": 1412,
+            "stdev": 20.92
+          },
+          "ttfb": {
+            "n": 5,
+            "min": 152.8,
+            "median": 153.1,
+            "max": 153.5,
+            "stdev": 0.27
+          },
+          "transferBytes": {
+            "n": 5,
+            "min": 349152,
+            "median": 349152,
+            "max": 349152,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 5,
+            "min": 13,
+            "median": 13,
+            "max": 13,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 5,
+            "min": 0.01,
+            "median": 0.01,
+            "max": 0.01,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 5,
+            "min": 4,
+            "median": 4,
+            "max": 5,
+            "stdev": 0.4
+          },
+          "longAnimationFrames": {
+            "n": 5,
+            "min": 8,
+            "median": 10,
+            "max": 10,
+            "stdev": 0.8
+          },
+          "longFrameWorstMs": {
+            "n": 5,
+            "min": 1053.1,
+            "median": 1067.9,
+            "max": 1101.3,
+            "stdev": 16.02
+          },
+          "longFrameScriptMs": {
+            "n": 5,
+            "min": 702.5,
+            "median": 725.7,
+            "max": 749.6,
+            "stdev": 17.08
+          },
+          "longFrameLayoutMs": {
+            "n": 5,
+            "min": 1230.9,
+            "median": 1328.6,
+            "max": 1333.2,
+            "stdev": 39.23
+          },
+          "blockingExcessWithinWindow": {
+            "n": 5,
+            "min": 575,
+            "median": 588,
+            "max": 603,
+            "stdev": 11.18
+          },
+          "interactiveEventLab": {
+            "n": 5,
+            "min": 168,
+            "median": 168,
+            "max": 232,
+            "stdev": 24.99
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 5
+        }
+      },
+      "unlimited": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 324,
+            "median": 336,
+            "max": 348,
+            "stdev": 9.8
+          },
+          "fcp": {
+            "n": 3,
+            "min": 324,
+            "median": 336,
+            "max": 348,
+            "stdev": 9.8
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 8,
+            "median": 8.2,
+            "max": 8.5,
+            "stdev": 0.21
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 349152,
+            "median": 349152,
+            "max": 349152,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 13,
+            "median": 13,
+            "max": 13,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0,
+            "median": 0,
+            "max": 0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 1,
+            "median": 2,
+            "max": 2,
+            "stdev": 0.47
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 2,
+            "median": 3,
+            "max": 4,
+            "stdev": 0.82
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 231.8,
+            "median": 236.3,
+            "max": 248.2,
+            "stdev": 6.92
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 52,
+            "median": 56,
+            "max": 96.7,
+            "stdev": 20.2
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 127,
+            "median": 128.7,
+            "max": 136.1,
+            "stdev": 3.95
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 57,
+            "median": 58,
+            "max": 65,
+            "stdev": 3.56
+          },
+          "interactiveEventLab": {
+            "n": 3,
+            "min": 64,
+            "median": 64,
+            "max": 72,
+            "stdev": 3.77
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    },
+    "soft": {
+      "direct": {
+        "samples": 3,
+        "errors": [],
+        "metrics": {
+          "lcp": {
+            "n": 3,
+            "min": 1960,
+            "median": 2000,
+            "max": 2008,
+            "stdev": 21.0
+          },
+          "fcp": {
+            "n": 3,
+            "min": 1308,
+            "median": 1316,
+            "max": 1320,
+            "stdev": 4.99
+          },
+          "ttfb": {
+            "n": 3,
+            "min": 153,
+            "median": 153.5,
+            "max": 154.7,
+            "stdev": 0.71
+          },
+          "transferBytes": {
+            "n": 3,
+            "min": 390229,
+            "median": 390229,
+            "max": 390229,
+            "stdev": 0.0
+          },
+          "requests": {
+            "n": 3,
+            "min": 16,
+            "median": 16,
+            "max": 16,
+            "stdev": 0.0
+          },
+          "cls": {
+            "n": 3,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 0.0,
+            "stdev": 0.0
+          },
+          "longTasks": {
+            "n": 3,
+            "min": 3,
+            "median": 3,
+            "max": 3,
+            "stdev": 0.0
+          },
+          "longAnimationFrames": {
+            "n": 3,
+            "min": 7,
+            "median": 7,
+            "max": 7,
+            "stdev": 0.0
+          },
+          "longFrameWorstMs": {
+            "n": 3,
+            "min": 994.9,
+            "median": 999,
+            "max": 1013.2,
+            "stdev": 7.84
+          },
+          "longFrameScriptMs": {
+            "n": 3,
+            "min": 483.7,
+            "median": 484.1,
+            "max": 487.1,
+            "stdev": 1.52
+          },
+          "longFrameLayoutMs": {
+            "n": 3,
+            "min": 797.0,
+            "median": 800.3,
+            "max": 811.4,
+            "stdev": 6.16
+          },
+          "blockingExcessWithinWindow": {
+            "n": 3,
+            "min": 299,
+            "median": 305,
+            "max": 306,
+            "stdev": 3.09
+          }
+        },
+        "lcpCandidates": {
+          "IMG": 3
+        }
+      }
+    }
+  },
+  "rawTraceBreakdown": {
+    "after-home-direct-1-trace.json.gz": {
+      "RunTask": {
+        "count": 23052,
+        "wallMaxMs": 885.046,
+        "threadForWallMaxMs": 223.383,
+        "threadMaxMs": 223.383
+      },
+      "Paint": {
+        "count": 129,
+        "wallMaxMs": 75.64,
+        "threadForWallMaxMs": 18.918,
+        "threadMaxMs": 18.918
+      },
+      "GPUTask": {
+        "count": 248,
+        "wallMaxMs": 349.213,
+        "threadForWallMaxMs": 21.973,
+        "threadMaxMs": 61.54
+      },
+      "UpdateLayoutTree": {
+        "count": 419,
+        "wallMaxMs": 133.165,
+        "threadForWallMaxMs": 34.473,
+        "threadMaxMs": 34.473
+      },
+      "RasterTask": {
+        "count": 218,
+        "wallMaxMs": 1.997,
+        "threadForWallMaxMs": 1.991,
+        "threadMaxMs": 1.991
+      },
+      "EvaluateScript": {
+        "count": 4,
+        "wallMaxMs": 71.374,
+        "threadForWallMaxMs": 17.919,
+        "threadMaxMs": 17.919
+      },
+      "FunctionCall": {
+        "count": 345,
+        "wallMaxMs": 190.744,
+        "threadForWallMaxMs": 48.997,
+        "threadMaxMs": 48.997
+      }
+    },
+    "after-home-simulate-1-trace.json.gz": {
+      "RunTask": {
+        "count": 8650,
+        "wallMaxMs": 1372.541,
+        "threadForWallMaxMs": 0.257,
+        "threadMaxMs": 172.809
+      },
+      "UpdateLayoutTree": {
+        "count": 93,
+        "wallMaxMs": 33.815,
+        "threadForWallMaxMs": 32.489,
+        "threadMaxMs": 32.489
+      },
+      "Paint": {
+        "count": 50,
+        "wallMaxMs": 16.54,
+        "threadForWallMaxMs": 16.28,
+        "threadMaxMs": 16.28
+      },
+      "EvaluateScript": {
+        "count": 3,
+        "wallMaxMs": 4.004,
+        "threadForWallMaxMs": 3.005,
+        "threadMaxMs": 3.005
+      },
+      "FunctionCall": {
+        "count": 196,
+        "wallMaxMs": 47.989,
+        "threadForWallMaxMs": 47.793,
+        "threadMaxMs": 47.793
+      },
+      "GPUTask": {
+        "count": 131,
+        "wallMaxMs": 414.861,
+        "threadForWallMaxMs": 27.412,
+        "threadMaxMs": 42.698
+      },
+      "RasterTask": {
+        "count": 85,
+        "wallMaxMs": 1.394,
+        "threadForWallMaxMs": 1.394,
+        "threadMaxMs": 1.394
+      }
+    },
+    "after-journey-direct-1-trace.json.gz": {
+      "RunTask": {
+        "count": 29220,
+        "wallMaxMs": 460.683,
+        "threadForWallMaxMs": 116.091,
+        "threadMaxMs": 116.091
+      },
+      "GPUTask": {
+        "count": 355,
+        "wallMaxMs": 255.707,
+        "threadForWallMaxMs": 12.0,
+        "threadMaxMs": 14.075
+      },
+      "RasterTask": {
+        "count": 191,
+        "wallMaxMs": 0.918,
+        "threadForWallMaxMs": 0.848,
+        "threadMaxMs": 0.848
+      },
+      "UpdateLayoutTree": {
+        "count": 254,
+        "wallMaxMs": 66.876,
+        "threadForWallMaxMs": 16.873,
+        "threadMaxMs": 16.873
+      },
+      "EvaluateScript": {
+        "count": 4,
+        "wallMaxMs": 71.647,
+        "threadForWallMaxMs": 18.786,
+        "threadMaxMs": 18.786
+      },
+      "FunctionCall": {
+        "count": 455,
+        "wallMaxMs": 370.72,
+        "threadForWallMaxMs": 93.128,
+        "threadMaxMs": 93.128
+      },
+      "Paint": {
+        "count": 118,
+        "wallMaxMs": 25.14,
+        "threadForWallMaxMs": 6.179,
+        "threadMaxMs": 6.179
+      }
+    },
+    "after-journey-simulate-1-trace.json.gz": {
+      "RunTask": {
+        "count": 9102,
+        "wallMaxMs": 1043.35,
+        "threadForWallMaxMs": 0.353,
+        "threadMaxMs": 176.8
+      },
+      "UpdateLayoutTree": {
+        "count": 115,
+        "wallMaxMs": 23.945,
+        "threadForWallMaxMs": 22.674,
+        "threadMaxMs": 22.674
+      },
+      "Paint": {
+        "count": 29,
+        "wallMaxMs": 5.785,
+        "threadForWallMaxMs": 5.702,
+        "threadMaxMs": 5.702
+      },
+      "EvaluateScript": {
+        "count": 4,
+        "wallMaxMs": 3.586,
+        "threadForWallMaxMs": 2.588,
+        "threadMaxMs": 2.588
+      },
+      "FunctionCall": {
+        "count": 192,
+        "wallMaxMs": 353.226,
+        "threadForWallMaxMs": 7.19,
+        "threadMaxMs": 175.951
+      },
+      "GPUTask": {
+        "count": 195,
+        "wallMaxMs": 355.257,
+        "threadForWallMaxMs": 35.133,
+        "threadMaxMs": 35.133
+      },
+      "RasterTask": {
+        "count": 59,
+        "wallMaxMs": 1.475,
+        "threadForWallMaxMs": 1.327,
+        "threadMaxMs": 1.327
+      }
+    },
+    "after-services-direct-1-trace.json.gz": {
+      "RunTask": {
+        "count": 19462,
+        "wallMaxMs": 1155.225,
+        "threadForWallMaxMs": 289.698,
+        "threadMaxMs": 289.698
+      },
+      "RasterTask": {
+        "count": 215,
+        "wallMaxMs": 1.148,
+        "threadForWallMaxMs": 0.69,
+        "threadMaxMs": 0.898
+      },
+      "GPUTask": {
+        "count": 260,
+        "wallMaxMs": 413.982,
+        "threadForWallMaxMs": 37.932,
+        "threadMaxMs": 37.932
+      },
+      "UpdateLayoutTree": {
+        "count": 395,
+        "wallMaxMs": 230.018,
+        "threadForWallMaxMs": 57.627,
+        "threadMaxMs": 57.627
+      },
+      "EvaluateScript": {
+        "count": 4,
+        "wallMaxMs": 72.901,
+        "threadForWallMaxMs": 18.068,
+        "threadMaxMs": 18.068
+      },
+      "FunctionCall": {
+        "count": 215,
+        "wallMaxMs": 289.992,
+        "threadForWallMaxMs": 72.245,
+        "threadMaxMs": 72.245
+      },
+      "Paint": {
+        "count": 264,
+        "wallMaxMs": 134.646,
+        "threadForWallMaxMs": 33.08,
+        "threadMaxMs": 33.08
+      }
+    },
+    "after-services-simulate-1-trace.json.gz": {
+      "RunTask": {
+        "count": 7788,
+        "wallMaxMs": 1750.494,
+        "threadForWallMaxMs": 0.93,
+        "threadMaxMs": 210.893
+      },
+      "UpdateLayoutTree": {
+        "count": 102,
+        "wallMaxMs": 37.586,
+        "threadForWallMaxMs": 37.521,
+        "threadMaxMs": 37.521
+      },
+      "Paint": {
+        "count": 206,
+        "wallMaxMs": 29.943,
+        "threadForWallMaxMs": 29.128,
+        "threadMaxMs": 29.128
+      },
+      "EvaluateScript": {
+        "count": 3,
+        "wallMaxMs": 3.872,
+        "threadForWallMaxMs": 2.879,
+        "threadMaxMs": 2.879
+      },
+      "GPUTask": {
+        "count": 150,
+        "wallMaxMs": 626.409,
+        "threadForWallMaxMs": 74.883,
+        "threadMaxMs": 74.883
+      },
+      "RasterTask": {
+        "count": 87,
+        "wallMaxMs": 1.5,
+        "threadForWallMaxMs": 1.061,
+        "threadMaxMs": 1.061
+      },
+      "FunctionCall": {
+        "count": 229,
+        "wallMaxMs": 45.183,
+        "threadForWallMaxMs": 45.026,
+        "threadMaxMs": 45.026
+      }
+    }
+  },
+  "short": {
+    "window": "load + 950 ms",
+    "profile": "11.3 B, CDP direto",
+    "samples": {
+      "/": [
+        {
+          "lcp": 2664,
+          "requests": 27,
+          "js": 124225,
+          "transfer": 531770,
+          "routeScripts": [],
+          "taskMs": 4079.91
+        },
+        {
+          "lcp": 1888,
+          "requests": 27,
+          "js": 124225,
+          "transfer": 531770,
+          "routeScripts": [],
+          "taskMs": 3994.4519999999998
+        },
+        {
+          "lcp": 1788,
+          "requests": 27,
+          "js": 124225,
+          "transfer": 531770,
+          "routeScripts": [],
+          "taskMs": 3624.8689999999997
+        }
+      ],
+      "/projetos/": [
+        {
+          "lcp": 3300,
+          "requests": 11,
+          "js": 124225,
+          "transfer": 399576,
+          "routeScripts": [],
+          "taskMs": 3559.2259999999997
+        },
+        {
+          "lcp": 2840,
+          "requests": 11,
+          "js": 124225,
+          "transfer": 399576,
+          "routeScripts": [],
+          "taskMs": 2468.2309999999998
+        },
+        {
+          "lcp": 3020,
+          "requests": 11,
+          "js": 124225,
+          "transfer": 399576,
+          "routeScripts": [],
+          "taskMs": 2393.222
+        }
+      ],
+      "/servicos/": [
+        {
+          "lcp": 3188,
+          "requests": 13,
+          "js": 148776,
+          "transfer": 349152,
+          "routeScripts": [
+            "/assets/services-store-B1xpQp_K.js"
+          ],
+          "taskMs": 3425.799
+        },
+        {
+          "lcp": 3280,
+          "requests": 13,
+          "js": 148776,
+          "transfer": 349152,
+          "routeScripts": [
+            "/assets/services-store-B1xpQp_K.js"
+          ],
+          "taskMs": 3588.121
+        },
+        {
+          "lcp": 3400,
+          "requests": 13,
+          "js": 148776,
+          "transfer": 349152,
+          "routeScripts": [
+            "/assets/services-store-B1xpQp_K.js"
+          ],
+          "taskMs": 3704.85
+        }
+      ],
+      "/contato/": [
+        {
+          "lcp": 2992,
+          "requests": 13,
+          "js": 133498,
+          "transfer": 359329,
+          "routeScripts": [
+            "/assets/contact-page-Czpvdtrx.js"
+          ],
+          "taskMs": 2311.562
+        },
+        {
+          "lcp": 3004,
+          "requests": 13,
+          "js": 133498,
+          "transfer": 359329,
+          "routeScripts": [
+            "/assets/contact-page-Czpvdtrx.js"
+          ],
+          "taskMs": 2345.79
+        },
+        {
+          "lcp": 3032,
+          "requests": 13,
+          "js": 133498,
+          "transfer": 359329,
+          "routeScripts": [
+            "/assets/contact-page-Czpvdtrx.js"
+          ],
+          "taskMs": 2383.799
+        }
+      ],
+      "/habilidades/": [
+        {
+          "lcp": 2224,
+          "requests": 24,
+          "js": 134932,
+          "transfer": 309841,
+          "routeScripts": [
+            "/assets/skills-page-D1X0ZJtz.js"
+          ],
+          "taskMs": 2443.219
+        },
+        {
+          "lcp": 1752,
+          "requests": 24,
+          "js": 134932,
+          "transfer": 309841,
+          "routeScripts": [
+            "/assets/skills-page-D1X0ZJtz.js"
+          ],
+          "taskMs": 2785.4269999999997
+        },
+        {
+          "lcp": 1924,
+          "requests": 24,
+          "js": 134932,
+          "transfer": 309841,
+          "routeScripts": [
+            "/assets/skills-page-D1X0ZJtz.js"
+          ],
+          "taskMs": 2785.2070000000003
+        }
+      ],
+      "/sobre/trajetoria/": [
+        {
+          "lcp": 2368,
+          "requests": 13,
+          "js": 135256,
+          "transfer": 431010,
+          "routeScripts": [
+            "/assets/journey-DIf90Oac.js"
+          ],
+          "taskMs": 2787.652
+        },
+        {
+          "lcp": 2368,
+          "requests": 12,
+          "js": 135256,
+          "transfer": 429898,
+          "routeScripts": [
+            "/assets/journey-DIf90Oac.js"
+          ],
+          "taskMs": 2498.833
+        },
+        {
+          "lcp": 2400,
+          "requests": 12,
+          "js": 135256,
+          "transfer": 429898,
+          "routeScripts": [
+            "/assets/journey-DIf90Oac.js"
+          ],
+          "taskMs": 2506.405
+        }
+      ]
+    }
+  },
+  "lighthouse": [
+    {
+      "key": "home",
+      "profile": "11.0",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 69,
+      "first-contentful-paint": 989.70705,
+      "largest-contentful-paint": 1665.4141,
+      "total-blocking-time": 3132.5,
+      "cumulative-layout-shift": 0.0002813739171003029,
+      "speed-index": 3773.5029575488197,
+      "report": "after-home-11.0-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "home",
+      "profile": "simulate",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 63,
+      "first-contentful-paint": 1544.6975,
+      "largest-contentful-paint": 2355.6975,
+      "total-blocking-time": 5212.65125,
+      "cumulative-layout-shift": 0,
+      "speed-index": 5759.476319786561,
+      "report": "after-home-simulate-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "home",
+      "profile": "devtools",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 66,
+      "first-contentful-paint": 1438.516,
+      "largest-contentful-paint": 2678.498,
+      "total-blocking-time": 2007.1379999999995,
+      "cumulative-layout-shift": 0.0002704763933247577,
+      "speed-index": 4388,
+      "report": "after-home-devtools-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "journey",
+      "profile": "11.0",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 65,
+      "first-contentful-paint": 936.2436,
+      "largest-contentful-paint": 2568.4872000000005,
+      "total-blocking-time": 5114.878199999999,
+      "cumulative-layout-shift": 0.0002276832595600707,
+      "speed-index": 4166.089362601402,
+      "report": "after-journey-11.0-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "journey",
+      "profile": "simulate",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 60,
+      "first-contentful-paint": 1805.8053,
+      "largest-contentful-paint": 2870.8053,
+      "total-blocking-time": 5038.09735,
+      "cumulative-layout-shift": 0,
+      "speed-index": 5051.110268560818,
+      "report": "after-journey-simulate-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "journey",
+      "profile": "devtools",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 66,
+      "first-contentful-paint": 1710.946,
+      "largest-contentful-paint": 2937.61,
+      "total-blocking-time": 1510.1549999999993,
+      "cumulative-layout-shift": 0.01125040040705366,
+      "speed-index": 4554,
+      "report": "after-journey-devtools-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "services",
+      "profile": "11.0",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 64,
+      "first-contentful-paint": 1332.1347,
+      "largest-contentful-paint": 2190.1347,
+      "total-blocking-time": 5664.999999999999,
+      "cumulative-layout-shift": 0.01440923417176896,
+      "speed-index": 5432.8233072421845,
+      "report": "after-services-11.0-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "services",
+      "profile": "simulate",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 63,
+      "first-contentful-paint": 1352.5396,
+      "largest-contentful-paint": 2268.5396,
+      "total-blocking-time": 7393.7302,
+      "cumulative-layout-shift": 0,
+      "speed-index": 6285.392067644518,
+      "report": "after-services-simulate-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    },
+    {
+      "key": "services",
+      "profile": "devtools",
+      "index": 1,
+      "identity": {
+        "assets": "f77f5f1641e53a270b7d1ec384f3acf3ba2bed4ae5e70e5989f096b0b9287329",
+        "html": {
+          "home": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49",
+          "journey": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9",
+          "services": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+        }
+      },
+      "score": 56.00000000000001,
+      "first-contentful-paint": 1360.676,
+      "largest-contentful-paint": 4347.375,
+      "total-blocking-time": 2251.4700000000003,
+      "cumulative-layout-shift": 0.01285150856525719,
+      "speed-index": 3525,
+      "report": "after-services-devtools-1.json.gz",
+      "chromeFlags": [
+        "--headless=new",
+        "--no-first-run",
+        "--disable-extensions"
+      ]
+    }
+  ]
+}

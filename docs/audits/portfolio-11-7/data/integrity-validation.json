@@ -1,0 +1,14 @@
+{
+  "head": "54d50bb3666d0f962c85759697a8a41cf238cb21",
+  "baselineHead": "54d50bb3666d0f962c85759697a8a41cf238cb21",
+  "headMatches": true,
+  "diff": "aa243f6f126d076b8e4f5cb3c35812594adb6bab",
+  "baselineDiff": "aa243f6f126d076b8e4f5cb3c35812594adb6bab",
+  "diffMatches": true,
+  "statusDifferenceCount": 0,
+  "rootRelease": {
+    "fileCount": 256,
+    "matchesIsolatedRelease": true,
+    "manifestSha256": "cb87936587ca3f757dea01ed7a9812105e532815c4af02eea9640e2b4b8dc855"
+  }
+}

@@ -1,0 +1,2635 @@
+{
+  "release": {
+    "site": "https://alexgianasi.com/",
+    "sitemapEntries": 50,
+    "robots": "User-agent: *\nAllow: /\nSitemap: https://alexgianasi.com/sitemap.xml\n",
+    "titlesSharedByTranslations": [
+      "Landing Pages | Alex Gianasi",
+      "OdontoFlow | Alex Gianasi",
+      "Hard Skills | Alexsander Gianasi",
+      "Soft Skills | Alexsander Gianasi"
+    ],
+    "referenceTargets": 157,
+    "externalDestinations": [
+      [
+        "https",
+        "github.com"
+      ],
+      [
+        "https",
+        "wa.me"
+      ],
+      [
+        "https",
+        "www.hsimas.com"
+      ],
+      [
+        "https",
+        "www.instagram.com"
+      ],
+      [
+        "https",
+        "www.linkedin.com"
+      ]
+    ],
+    "fileCount": 256,
+    "bytes": 37039311,
+    "manifestSha256": "cb87936587ca3f757dea01ed7a9812105e532815c4af02eea9640e2b4b8dc855",
+    "manifest": [
+      {
+        "path": "404.html",
+        "bytes": 16326,
+        "sha256": "9c58c77e1c71493123f79f2bdab2fb2e8dc57826a5725a169eeb01dd886b5cbe"
+      },
+      {
+        "path": "apple-touch-icon.png",
+        "bytes": 11188,
+        "sha256": "5e6a65b48795b4f880e4177e4d9c90c7ece26b45aa01933f208619797a1fc7bb"
+      },
+      {
+        "path": "assets/circle-check-2V_PnI10.js",
+        "bytes": 342,
+        "sha256": "54bac07a2d3c5f8129c857a90104e5460a7ec0b2064ff97ea9899efeb028cf71"
+      },
+      {
+        "path": "assets/clipboard-list-CG8yUi8X.js",
+        "bytes": 575,
+        "sha256": "fbf63c957cc08c1f8a3963076e853ddaa3eeb237a4bd75ce967c26739ef26a98"
+      },
+      {
+        "path": "assets/compass-BkQAAq1-.js",
+        "bytes": 415,
+        "sha256": "f51dce7ae91e88250857f98888a0e7a7dfc941cd55a850325f6a9b71c1907f9e"
+      },
+      {
+        "path": "assets/contact-page-B7-V7s_v.css",
+        "bytes": 12952,
+        "sha256": "2d89ab86fb00e82dc6da5602f955a4b4b91ddcedc8cc0c897ad2efea7b35a344"
+      },
+      {
+        "path": "assets/contact-page-Czpvdtrx.js",
+        "bytes": 16819,
+        "sha256": "fd1e97acad1a196458f07e5613c5f257240b38975f08c7135d899dd1557c18dc"
+      },
+      {
+        "path": "assets/downloads/Alexsander_Gianasi_Curriculo.pdf",
+        "bytes": 72052,
+        "sha256": "7e7615076735d84c7b3971c9a06e1f60a710641f0819dd92deb3e0723c850ee2"
+      },
+      {
+        "path": "assets/email-delivery-D-GqOHch.js",
+        "bytes": 68,
+        "sha256": "9fdb0eee94613a6e9f2a1b154feeced64142645ffd4d8f3013dd71e596f95150"
+      },
+      {
+        "path": "assets/heart-handshake-HsUHnvgI.js",
+        "bytes": 622,
+        "sha256": "20b146c0464d4107323696efef63efb920adaa43300d1332e7a6255d43afebd1"
+      },
+      {
+        "path": "assets/img/hs.webp",
+        "bytes": 64954,
+        "sha256": "98223852bcae5ff0530d61ff9ddb33e02240ce989a5461e0f908fc4905f150a7"
+      },
+      {
+        "path": "assets/img/odontoflow-site.webp",
+        "bytes": 48504,
+        "sha256": "87542f97899251ef5526161dc6f63b84f1f1b427e10185c3dad3f4553ba51658"
+      },
+      {
+        "path": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+        "bytes": 25960,
+        "sha256": "ca157063339ac4ad418f214f3abfed119b0798ab4d377386ce5c9e5a7a435ebd"
+      },
+      {
+        "path": "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+        "bytes": 18748,
+        "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+      },
+      {
+        "path": "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+        "bytes": 11232,
+        "sha256": "6e9e020a25f9b56d418f2c085b1d3c09725a4da23fe693a5b463064606732190"
+      },
+      {
+        "path": "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+        "bytes": 18996,
+        "sha256": "1be3448e292fbf05ffe176fe1e43f135013d50b1e7d324ad1a558f623d3bb6f6"
+      },
+      {
+        "path": "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+        "bytes": 85068,
+        "sha256": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956"
+      },
+      {
+        "path": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+        "bytes": 48256,
+        "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+      },
+      {
+        "path": "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+        "bytes": 10252,
+        "sha256": "5c66f9e07e90c6d4ac4922cc68d60de26c17b1858e677fb5e603fce3952b3ff2"
+      },
+      {
+        "path": "assets/interactive-BPh96_cs.js",
+        "bytes": 5261,
+        "sha256": "6a1947c2b864f3ae3bf9bafec02e29b111a5d27568916c492f2cfecfb3909914"
+      },
+      {
+        "path": "assets/journey-DIf90Oac.js",
+        "bytes": 24703,
+        "sha256": "0facef0b1fec182ed2d14fa79d5be3376918f7a99aa80a118493a1c1de7cebde"
+      },
+      {
+        "path": "assets/jsx-runtime-hBtjmZxa.js",
+        "bytes": 226846,
+        "sha256": "3c705514370df103dd1879e2fc4062a01b090a36562a7ada0a6c3499fddd1793"
+      },
+      {
+        "path": "assets/light-rays-CRFFNe4m.js",
+        "bytes": 16330,
+        "sha256": "3738dfbb09be33a7394a91ffac431433f7d857950cb4c6c0b58deed551338a9a"
+      },
+      {
+        "path": "assets/main-BFovj9tN.js",
+        "bytes": 180507,
+        "sha256": "af2c519c1e0f65996773bb5349469c6cab4fc9da7237ee45500b4bba86386afd"
+      },
+      {
+        "path": "assets/main-CcdJnJX0.css",
+        "bytes": 154204,
+        "sha256": "60f48a8d91671ae1da4d3f8596791ac192a1baf6d8b3def4e4652d4144bee7cc"
+      },
+      {
+        "path": "assets/odontoflow-BSGeC7To.js",
+        "bytes": 17188,
+        "sha256": "ea9a8bef3cfbd91c61f5644bbf63e458aac82b0699a7ca60adb34a157e052ebb"
+      },
+      {
+        "path": "assets/odontoflow-kTMFZ7Rw.css",
+        "bytes": 15273,
+        "sha256": "d848e2eda2ec5d4437ee2f3cb11db3ce04bd79995f4acffba8a6dae5bbc45e3f"
+      },
+      {
+        "path": "assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2",
+        "bytes": 21728,
+        "sha256": "38e3b8fd8045048eb311d90170a4429ed2c8f405852dc3d91b5af8452758703f"
+      },
+      {
+        "path": "assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+        "bytes": 27348,
+        "sha256": "153fc85b70298beeb1d61a5f723331649e7f23bb77302a66e61cb3e2fbdb5e79"
+      },
+      {
+        "path": "assets/plus-jakarta-sans-vietnamese-wght-normal-qRpaaN48.woff2",
+        "bytes": 8352,
+        "sha256": "b275d1258601dda240fc6a1d4a6cad56e691d898f5cdf1b0e4fd6ca0022d8e40"
+      },
+      {
+        "path": "assets/services-store-B1xpQp_K.js",
+        "bytes": 63744,
+        "sha256": "c06633fb9f579e7b58f47ba9abfb2ba61b6a6d29217c50e8602357dfc9851fd0"
+      },
+      {
+        "path": "assets/shield-check-Bfgt2Pm4.js",
+        "bytes": 484,
+        "sha256": "c8b297afb00df5660b5fe9777113e451273e3ecb72199028202d17f238d28b2b"
+      },
+      {
+        "path": "assets/skills-page-D-uyDzBv.css",
+        "bytes": 12236,
+        "sha256": "df2882c526518bad9c8dc36c91fa52241edc6c510d84fb424bc929735c5c82d4"
+      },
+      {
+        "path": "assets/skills-page-D1X0ZJtz.js",
+        "bytes": 21611,
+        "sha256": "416f348f5e1eceb9bcca00a20910e8ae659766e20ccfee0869d4324ae979f395"
+      },
+      {
+        "path": "brand/alex-a.svg",
+        "bytes": 812,
+        "sha256": "c950658e8180a5c924a81d4377b71a24de1c02172a7cd1c98db96f7cd39eb46e"
+      },
+      {
+        "path": "contato/index.html",
+        "bytes": 36028,
+        "sha256": "ab302536331072671c150f1f6cdfd2d806cebe52c2e476b47eab36ef13131b8a"
+      },
+      {
+        "path": "demo-media/odontoflow/consultorio-1280.webp",
+        "bytes": 60532,
+        "sha256": "0fbb531052acc647bc55511a99a426de46fc9e8f91470d815580ebc2c2a6232c"
+      },
+      {
+        "path": "demo-media/odontoflow/consultorio-640.webp",
+        "bytes": 24556,
+        "sha256": "dc9046e34203360861b6cfe2cd596b0844f7947f0a4f2c8c75c4f16da8400a4b"
+      },
+      {
+        "path": "demo-media/odontoflow/favicon.svg",
+        "bytes": 371,
+        "sha256": "f791e105970ba095a107c738ddc5040ebdf64ef5ff44db67ff3418f109011345"
+      },
+      {
+        "path": "demo-media/odontoflow/recepcao.webp",
+        "bytes": 10654,
+        "sha256": "1b0c25c9499d01dcd85e1755ccd7f47ff4c835bd11df232c871adaaaa6997a2b"
+      },
+      {
+        "path": "demo-media/padaria/baker-hands.webp",
+        "bytes": 33112,
+        "sha256": "15863fa7ee81490d802b99f989cde8aae42faaed520c0a418cbb69586d7d33ac"
+      },
+      {
+        "path": "demo-media/padaria/bakery-interior.webp",
+        "bytes": 41208,
+        "sha256": "1b6318fa417162574491b131b0184d5701d32803fad8aabbb9c8b96894cb4592"
+      },
+      {
+        "path": "demo-media/padaria/cake.webp",
+        "bytes": 30138,
+        "sha256": "e578559d36142f482d593ff1c8a6a11ee79668c052374548c6d891ca5f21275b"
+      },
+      {
+        "path": "demo-media/padaria/coffee.webp",
+        "bytes": 21672,
+        "sha256": "03471dc74fc63d40dfe5591aaf4b155b9413f366df30eb130e04b1008213ea27"
+      },
+      {
+        "path": "demo-media/padaria/croissant.webp",
+        "bytes": 22488,
+        "sha256": "81795bb805fe403cc0497334afcd4730a8d1a9eb02120076651229f768bb8c77"
+      },
+      {
+        "path": "demo-media/padaria/french-bread.webp",
+        "bytes": 44602,
+        "sha256": "6877c6834114baaa9a3c9dccebbea7b29ad7e0d8bd0a39ce8115421d0cf997cd"
+      },
+      {
+        "path": "demo-media/padaria/gallery-1.webp",
+        "bytes": 49672,
+        "sha256": "be656a7f8d91d1fa60efc2bc33d499f6169adb83a59d4537419b46bb1f37ec94"
+      },
+      {
+        "path": "demo-media/padaria/gallery-2.webp",
+        "bytes": 51780,
+        "sha256": "19938b8d1cf5eaf0e101dc3dcdd6d9d5e9d6c26ad4ee81243f8995376beefd10"
+      },
+      {
+        "path": "demo-media/padaria/gallery-3.webp",
+        "bytes": 32460,
+        "sha256": "5b7fab488e9ea8b4fadc8f24c683220ba3324923527886b8966b1d67b48f4f1d"
+      },
+      {
+        "path": "demo-media/padaria/gallery-4.webp",
+        "bytes": 49506,
+        "sha256": "deff038484977fb6a653235102953f8ec6d462390ab24b3d2d4fedaad42cd8ae"
+      },
+      {
+        "path": "demo-media/padaria/gallery-5.webp",
+        "bytes": 43054,
+        "sha256": "4bb13123e6977677e70622f66195f06d31eb734b4fbd8eab66e7ad890dadcbfa"
+      },
+      {
+        "path": "demo-media/padaria/gallery-6.webp",
+        "bytes": 53176,
+        "sha256": "552f011b60ce808c0c4da57ecf4b8a78ff2e7f9a87965b71163be68603a1d675"
+      },
+      {
+        "path": "demo-media/padaria/hero-bread.webp",
+        "bytes": 78610,
+        "sha256": "e9705ff0e2b78666d554088a1d79d6812bbd79e49ce46ba2b08941ef1253b1f0"
+      },
+      {
+        "path": "demo-media/padaria/sonho.webp",
+        "bytes": 37808,
+        "sha256": "34fc23d37cfb3c4cb53689466d745c129379685c69b76f18b7c645033316091b"
+      },
+      {
+        "path": "en/404.html",
+        "bytes": 16264,
+        "sha256": "3429a72aa7e9a8b3fb24cd3ce795fa43c816e56e77f68021607c212fc3afef45"
+      },
+      {
+        "path": "en/about/index.html",
+        "bytes": 25843,
+        "sha256": "56aac908736be06c17e979d991400b84990efedbc6ab9f3900961d921d97a063"
+      },
+      {
+        "path": "en/about/journey/index.html",
+        "bytes": 48622,
+        "sha256": "dc99c4ba476632197957fedd9969d34eb62e992766fa200e56afabc9cc1a6bfb"
+      },
+      {
+        "path": "en/contact/index.html",
+        "bytes": 35751,
+        "sha256": "552f0d395593cd134a60155cb284c441e28e1d73a45d6aa5dac6b8648b9519c4"
+      },
+      {
+        "path": "en/projects/bella-massa/index.html",
+        "bytes": 30498,
+        "sha256": "e7901db123540b6028d2950894796c5ddb86ba62a6e5dfd0017e9a7b0de55eca"
+      },
+      {
+        "path": "en/projects/bella-massa/technical/index.html",
+        "bytes": 31536,
+        "sha256": "59f8b69dd226a857697c9e6e441c23f25360dbeda8433a4ecb1715eda54c5e6e"
+      },
+      {
+        "path": "en/projects/hs-imas/index.html",
+        "bytes": 30179,
+        "sha256": "9f61855bc68ccae665fe0eaa60af3bd42474a6a20616533c87d49c50e07e4d52"
+      },
+      {
+        "path": "en/projects/hs-imas/technical/index.html",
+        "bytes": 29690,
+        "sha256": "d804031191ffe725647b46d7c465d4707817b11cf34ea6182bc643389dc3a3b8"
+      },
+      {
+        "path": "en/projects/index.html",
+        "bytes": 37486,
+        "sha256": "898af9cf33750f596e81eb5a519872af34a5a57926a8bc02812f4f6eb4c47554"
+      },
+      {
+        "path": "en/projects/odontoflow/index.html",
+        "bytes": 29480,
+        "sha256": "1c02341085e0eab327f6eef492098b495c30cf627cbc8337e0f40ddacace9cc7"
+      },
+      {
+        "path": "en/projects/odontoflow/technical/index.html",
+        "bytes": 29582,
+        "sha256": "9c67fb35d9b971513410e862ecae14c629b970df6d79490b749317f7eb00ac05"
+      },
+      {
+        "path": "en/services/agendamento/index.html",
+        "bytes": 18386,
+        "sha256": "fe5f01e90550765cd6a99605b6669defb08e566d01e84bd2e7bf22d2d3c3ad06"
+      },
+      {
+        "path": "en/services/agentes-ia/index.html",
+        "bytes": 18228,
+        "sha256": "4b564969e6f55c25a8a49724f10a7ae24c1f1d3216474efe03ea0e5dd5f41633"
+      },
+      {
+        "path": "en/services/automacoes/index.html",
+        "bytes": 18208,
+        "sha256": "8e9c627bb9d2070ce9087ebb7915873a30dc3b41d39920867fc9f1c90ac4381d"
+      },
+      {
+        "path": "en/services/catalogos-digitais/index.html",
+        "bytes": 18317,
+        "sha256": "cbe4695e2ab25a0b806d7cdf94196da9448a3653343488c3746262fce2be765c"
+      },
+      {
+        "path": "en/services/index.html",
+        "bytes": 85507,
+        "sha256": "1f3755db8648d4546babef5828f74723e1af5fcf996f80e7c44ae9fd23b6cdfc"
+      },
+      {
+        "path": "en/services/landing-pages/index.html",
+        "bytes": 18274,
+        "sha256": "817ad16b618141cfea9f6995b7fcd7f5e4b10f14e9bdaf02a85dae7de2cfab9a"
+      },
+      {
+        "path": "en/services/lojas-virtuais/index.html",
+        "bytes": 18391,
+        "sha256": "2755d9be9d4eae18f64d7d06c1c21721f76e954bcad10cc434eb60f81ba2bb31"
+      },
+      {
+        "path": "en/services/manutencao/index.html",
+        "bytes": 18295,
+        "sha256": "bb475f3f6d53741e4861658d690dde4b7cc5aeba2fa0379af1e06885ee9d3f79"
+      },
+      {
+        "path": "en/services/odontoflow/index.html",
+        "bytes": 18719,
+        "sha256": "59fbf7a5a5fc7f3200ceb2006b245947c7ee7dd75d2e79f2ef34d05575d20197"
+      },
+      {
+        "path": "en/services/portfolios/index.html",
+        "bytes": 18273,
+        "sha256": "e3e792f96c07be2c2d6c0b802cddc53f02d18a572093eb8e72bd71bb8bf82db7"
+      },
+      {
+        "path": "en/services/sistemas-personalizados/index.html",
+        "bytes": 18292,
+        "sha256": "ebaecedda8e8483f463582e1abec202288dca71fe64309480c1e83261ecbc2fe"
+      },
+      {
+        "path": "en/services/sites-institucionais/index.html",
+        "bytes": 18467,
+        "sha256": "72cdbbe006f184aad2a356b8a356faffbe5e7b6dc33924c886c4e5431304a6b3"
+      },
+      {
+        "path": "en/skills/index.html",
+        "bytes": 51747,
+        "sha256": "f45e2a6241dcb1ea8d08db64fa0f892eacc1f50070b152f12d57724baf507824"
+      },
+      {
+        "path": "en/skills/soft-skills/index.html",
+        "bytes": 37894,
+        "sha256": "5aaf1ae13238165a0c64cc8fd7a88b145a0ff0e016f605ee402a38823ae0af28"
+      },
+      {
+        "path": "en.html",
+        "bytes": 60493,
+        "sha256": "b88f2b07ebed49f537e20c3eb17fde80c4b0b3d4397f57440474b90d6ceaf9b6"
+      },
+      {
+        "path": "favicon-96.png",
+        "bytes": 5284,
+        "sha256": "aaf9f51e11ff68a6142088573eeb65cbe44c81585eb4d147e75c4e502e639838"
+      },
+      {
+        "path": "favicon.svg",
+        "bytes": 606,
+        "sha256": "286368e3c6189caaeb49777945f8cd791560993b52ae1d812885872712f9b82d"
+      },
+      {
+        "path": "habilidades/index.html",
+        "bytes": 52071,
+        "sha256": "507e3b32946b4ff016d20186f31b215fd85199c953827f670b8278b2e7a8bf18"
+      },
+      {
+        "path": "habilidades/soft-skills/index.html",
+        "bytes": 38284,
+        "sha256": "02be099a52cb15cdf3b6cbca03cf2e0465101951d9d9614c57c24e5f0ff1e1e3"
+      },
+      {
+        "path": "icons/technologies/c.svg",
+        "bytes": 511,
+        "sha256": "cafe43fbeedf09e13c80d029b0bf698ce37006d79018c151cf45631c227f5deb"
+      },
+      {
+        "path": "icons/technologies/css.svg",
+        "bytes": 1494,
+        "sha256": "25b8fae9cc6e4d5ae96a6d5c3d2fe0951be0d9296fa059913ac609857dc99de1"
+      },
+      {
+        "path": "icons/technologies/docker.svg",
+        "bytes": 1780,
+        "sha256": "ba1fb157870b2ec02e054aed42154ac7418e25af91ec321fd328d17cad4023cd"
+      },
+      {
+        "path": "icons/technologies/figma.svg",
+        "bytes": 1108,
+        "sha256": "b9171110637bb953781a04044d9957478ae84f6a7ac597a25c0bfdfb3292a45e"
+      },
+      {
+        "path": "icons/technologies/git.svg",
+        "bytes": 441,
+        "sha256": "ae0cc33bc3fc7c29c500c90a029e32f21fdb9297e0b3d59948da27b2607e8a2c"
+      },
+      {
+        "path": "icons/technologies/github.svg",
+        "bytes": 837,
+        "sha256": "476ba7aa67b86da7d6e7567b08a4bf0eb1a2fd28da5fc243f8ee39a2f1ea6773"
+      },
+      {
+        "path": "icons/technologies/html5.svg",
+        "bytes": 342,
+        "sha256": "6dbc134a2c0ede550ef086cd5ebc5c0af7ddf6c4318d4fe54706aaf6a4e4714e"
+      },
+      {
+        "path": "icons/technologies/javascript.svg",
+        "bytes": 989,
+        "sha256": "673a6f54d0788fccd0f0b024cc4372c98a9f1c1f43859ec6227a599630f236c7"
+      },
+      {
+        "path": "icons/technologies/nextdotjs.svg",
+        "bytes": 337,
+        "sha256": "1d806f2ddfe4eb9599dba14d79a6cc79c5fa55b93805fcd1ab186773a8c42c53"
+      },
+      {
+        "path": "icons/technologies/nodedotjs.svg",
+        "bytes": 1623,
+        "sha256": "6c7826737490eb559312b3fdc8853db70ef48a9e035d1bac019efd6e1a1e1371"
+      },
+      {
+        "path": "icons/technologies/postgresql.svg",
+        "bytes": 5220,
+        "sha256": "bc45b1c56d0b1501dea387dbec4fda450d2ebc35244a620791815509d8c41dba"
+      },
+      {
+        "path": "icons/technologies/python.svg",
+        "bytes": 1533,
+        "sha256": "a762008752dc999ad54e7e477194f12a1b2ce07c735be1f21b3b3af8f26eb7af"
+      },
+      {
+        "path": "icons/technologies/react.svg",
+        "bytes": 2941,
+        "sha256": "37c8c23bc6ea999ad58b7f3883fc08b7e22128ec25adcca60ae1046ff878bcc3"
+      },
+      {
+        "path": "icons/technologies/tailwindcss.svg",
+        "bytes": 617,
+        "sha256": "34074570b0fbe21cad76e3bb14224945949c27f5f120d1098bb50d7837169d79"
+      },
+      {
+        "path": "icons/technologies/typescript.svg",
+        "bytes": 1309,
+        "sha256": "662b9b049a06df067089cacc32c8a40e14b08e13b5874f397ccf3e70ef15872c"
+      },
+      {
+        "path": "images/contact/hero-1152.webp",
+        "bytes": 180292,
+        "sha256": "d76e1e18cc1cb294bba28b21dbdbf13cb3b35b6434be4f52e8d68ae0f515468d"
+      },
+      {
+        "path": "images/contact/hero-640.webp",
+        "bytes": 76948,
+        "sha256": "7254269698dfc296dc9c55814a751969c616c9cb3dbfc7524b927cbe7d5d535b"
+      },
+      {
+        "path": "images/contact/hero-800.webp",
+        "bytes": 102216,
+        "sha256": "f2adf3a2c15b158932054445ea15fab7c7ccd8110437ba23cd2189f915b59540"
+      },
+      {
+        "path": "images/journey/ai.webp",
+        "bytes": 131724,
+        "sha256": "1c55238af8b351d1fb1b3381f5ac2084a4515b58e750c4c77b526cb4aad1cd29"
+      },
+      {
+        "path": "images/journey/curiosity.webp",
+        "bytes": 79950,
+        "sha256": "7f7480df4afd67aa3fcfcf9dc7e79a88634a624fe5d8d95019a55061b7e74def"
+      },
+      {
+        "path": "images/journey/development.webp",
+        "bytes": 72978,
+        "sha256": "a0015ce335c3562fee5d78050c5eeec76278a23ccecab4f710e0571614955684"
+      },
+      {
+        "path": "images/journey/fatherhood.webp",
+        "bytes": 66764,
+        "sha256": "6cfb7993ab08b0dc735b2b05e28e95c0b28d9534d2ed0caf8b09be31e6c2d89b"
+      },
+      {
+        "path": "images/journey/future.webp",
+        "bytes": 120762,
+        "sha256": "996b83da5c99e8424e490d4a592c5d75014579921284942c828b6219512fd1cf"
+      },
+      {
+        "path": "images/journey/hero-640.webp",
+        "bytes": 39206,
+        "sha256": "10b7e0287a3396f6c9d1fff76a28e024ac26baf7eb9039228bfdce9e8d49efa6"
+      },
+      {
+        "path": "images/journey/hero.webp",
+        "bytes": 98308,
+        "sha256": "46765437ae4b4d08731e6494bf437c3b44f1e37634ab10e9d9fdb5d1c4d31092"
+      },
+      {
+        "path": "images/journey/hs-imas.webp",
+        "bytes": 200104,
+        "sha256": "9e490416a63b99d47b6f561e78f6d2f4c78a7f6b6201cc3d17044840cabcdcdd"
+      },
+      {
+        "path": "images/journey/minecraft.webp",
+        "bytes": 92422,
+        "sha256": "d7dd6eaa5657b297aea8a31b98c3bbd4f6245070ced709ff23fd9e21c60624bc"
+      },
+      {
+        "path": "images/journey/routine-cinematic.webp",
+        "bytes": 136652,
+        "sha256": "1cb0882d3aa78f8618f979032355b5ce66e9d15aa9b083e14121c4808c54341b"
+      },
+      {
+        "path": "images/journey/routine.webp",
+        "bytes": 72224,
+        "sha256": "ad349bf0ae20535194e438927b3531c8975e87c7a0b9c3b580a7c18004b02f75"
+      },
+      {
+        "path": "images/journey/study.webp",
+        "bytes": 80784,
+        "sha256": "fc0e293f0c54fe05eae02b843c8bcbe5db62fd436a7bc9f3ba942497bc0ab485"
+      },
+      {
+        "path": "images/profile/about-480.webp",
+        "bytes": 47420,
+        "sha256": "57b23e67bf5a9f183f9448461257e3390f2eaffd5e96d19943d0a0d48d06d028"
+      },
+      {
+        "path": "images/profile/about-640.webp",
+        "bytes": 78058,
+        "sha256": "541bd9bc9eb209dbae21834ff8d87feedfecc8c7007cfabbd4fa5187a2d855f3"
+      },
+      {
+        "path": "images/profile/about-880.webp",
+        "bytes": 170814,
+        "sha256": "78f27788bd66e058a287bf5d457e1416113881a0046d7291a8cadad4426d080c"
+      },
+      {
+        "path": "images/profile/about-hoodie-480.webp",
+        "bytes": 29516,
+        "sha256": "3a756f3391a4becf015386b7d912fa515b8faf80934dd41869b2cc9eb7af0bf2"
+      },
+      {
+        "path": "images/profile/about-hoodie-640.webp",
+        "bytes": 44960,
+        "sha256": "6c7a67599313f798204c50fe7c672846c5741acf0fe8d0f9573f3f009ee3537e"
+      },
+      {
+        "path": "images/profile/about-hoodie-880.webp",
+        "bytes": 77308,
+        "sha256": "f3604f8691c7dedafefa0acad14f8911ab38d10a7270af5d8e2a8bd423fd2960"
+      },
+      {
+        "path": "images/profile/about-illustration-480.webp",
+        "bytes": 30510,
+        "sha256": "f39b842827170599dc85d4eddd0110fb309f58e16d43b69745d570c848af9c3f"
+      },
+      {
+        "path": "images/profile/about-illustration-640.webp",
+        "bytes": 44694,
+        "sha256": "9968bff2a00d953f0a443077853ae8d34c78ed342724ff234ef737b1bddf67d0"
+      },
+      {
+        "path": "images/profile/about-illustration-880.webp",
+        "bytes": 71694,
+        "sha256": "a80c53723942f62d6ba60a5b98d778b6581e013177fb37f8f97e40925093e95a"
+      },
+      {
+        "path": "images/profile/about-seated-480.webp",
+        "bytes": 26520,
+        "sha256": "614d34ba2903db1ce7aab00f5bfe57cfc3404e28f53f8d8f678f232349283443"
+      },
+      {
+        "path": "images/profile/about-seated-640.webp",
+        "bytes": 39352,
+        "sha256": "afadce1a6cc07204f0dddd742c6ee171c017bde13c4c5045d12fe6844d48a55a"
+      },
+      {
+        "path": "images/profile/about-seated-880.webp",
+        "bytes": 65634,
+        "sha256": "c3360bd3a852868232ce6a40f0850b3d1b586f394b29f85f1907022ffbe62be1"
+      },
+      {
+        "path": "images/profile/about-transparent-480.webp",
+        "bytes": 26864,
+        "sha256": "a0e652ca2b94b6d57f12484f716a45223d2ae8e1fd7c56270b9b57a320f8c318"
+      },
+      {
+        "path": "images/profile/about-transparent-640.webp",
+        "bytes": 38612,
+        "sha256": "fceceaae3aecabf90015ae8a4031fdaf7f385c1ac6d1c2cc550603a3042176cf"
+      },
+      {
+        "path": "images/profile/about-transparent-880.webp",
+        "bytes": 61356,
+        "sha256": "b3b55c5ec5133a77fdea0b597e3614d9f25bce09198a7a9125c7000fcdcc86bc"
+      },
+      {
+        "path": "images/profile/hero-480.webp",
+        "bytes": 44504,
+        "sha256": "52bf870f04dc4b1b8228b2f78eea03d9caee6fa6c23f079a054bf4fde9cb3c5e"
+      },
+      {
+        "path": "images/profile/hero-640.webp",
+        "bytes": 70550,
+        "sha256": "8234fd5cc4a13af00c9b6ac9c5438c441009a56076e2a0427ffdffc4712ad5cc"
+      },
+      {
+        "path": "images/profile/hero-880.webp",
+        "bytes": 136870,
+        "sha256": "d31ad39e054b782eb85983d4e8729c328a5c191abaa0d888ecdf882b87c211e8"
+      },
+      {
+        "path": "images/profile/hero-illustration-480.webp",
+        "bytes": 14802,
+        "sha256": "a0589a0c3242d18fdf2fc12ff23b3a177a868d119f6eb87f94c11e793eb03f74"
+      },
+      {
+        "path": "images/profile/hero-illustration-640.webp",
+        "bytes": 21602,
+        "sha256": "40e322e6dad74770052e27d667b565465b97a3c9f8a6b2890fcdf0e9a5b730bc"
+      },
+      {
+        "path": "images/profile/hero-illustration-880.webp",
+        "bytes": 33328,
+        "sha256": "1284b4a18836db3c61f46df480fd0bea90ed4ea8b3acf2401aa618dd508a3937"
+      },
+      {
+        "path": "images/profile/hero-transparent-480.webp",
+        "bytes": 25942,
+        "sha256": "c9d8c14f5bdfda4a4ecf301b119e9195864d04acde4b010a0d221b9605a227ca"
+      },
+      {
+        "path": "images/profile/hero-transparent-640.webp",
+        "bytes": 38394,
+        "sha256": "6f8e0267a0241f2b6a025fd6a40147a66c3fe7c0f130057c3f9683d4b4fec8c6"
+      },
+      {
+        "path": "images/profile/hero-transparent-880.webp",
+        "bytes": 60752,
+        "sha256": "b2788a5ddad2cce734d308f3a3086a8df70ab2f8674a185f7b94b824682be925"
+      },
+      {
+        "path": "images/projects/bella-massa/capa.png",
+        "bytes": 1470132,
+        "sha256": "10f9103c6fa742293d7e20806c6d648a03abe367a1e2ab796cd09f84ca431d0e"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/baker-hands.webp",
+        "bytes": 84486,
+        "sha256": "c30e3398606a74a3d2cf4c1db9550393db014bf1866f02cc72ba69bd50427cb8"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/bakery-interior.webp",
+        "bytes": 102874,
+        "sha256": "061df98a991eaed15d418daedf09e20d8e269821060f5029ea3dbc17d2859d83"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/cake.webp",
+        "bytes": 79632,
+        "sha256": "491638b72c8c258f1b6eb06d16abfbdd699d3b88e7d4fe5a0cc806d64d907e0c"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/coffee.webp",
+        "bytes": 52874,
+        "sha256": "44946fa6c5777f32dce5d38481d7b819efa308645f2087ce4722d3dc7a9f7601"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/croissant.webp",
+        "bytes": 65044,
+        "sha256": "1d69c06c3817e5ed36d7a9703202c6a3bcf0d2b2f30cf597fb86745e92d91052"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/french-bread.webp",
+        "bytes": 113850,
+        "sha256": "fc939e47baed057104a9e62cc682697cb2f5fe20ae804992b0e0e28e949037cd"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-1.webp",
+        "bytes": 109198,
+        "sha256": "fc76704075b05dd3430a6e579b658f3a06a4afd065e0e9f79f59b88d3107256e"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-2.webp",
+        "bytes": 126838,
+        "sha256": "bb8b7a37c78efa09893c209e7865c3af13c77a51eb408b4a0a26f142400ef1b0"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-3.webp",
+        "bytes": 79564,
+        "sha256": "9c6016470cf286443febf6cc1099a8912785aeb5fcde205376a3b843e8804311"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-4.webp",
+        "bytes": 119556,
+        "sha256": "5af969852dcfd5ac0c650fba336ea509949cfb8aa8d807a717086111d04ce04f"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-5.webp",
+        "bytes": 100740,
+        "sha256": "7b4a757e6f611409b37a81220e045260c9c08d0762d58877e85752b99973a1f3"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-6.webp",
+        "bytes": 136274,
+        "sha256": "e78fda528e00c3127b8944f72bdbf1d064721ac974a4db1d22eb97fe4c677f67"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/hero-bread.webp",
+        "bytes": 92654,
+        "sha256": "bd4de3768d7d581e533f6ab927d7ddfae85062ae9616a84f9a7887379ee7badd"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/sonho.webp",
+        "bytes": 106708,
+        "sha256": "402aaaec3c743b4de975256fc956791ac0993be06eeff189f64cf901978b59f9"
+      },
+      {
+        "path": "images/projects/bella-massa/vitrine.png",
+        "bytes": 1506268,
+        "sha256": "cba12c56dc39ceb83121aed778246fe9f8ac65ac7d3dcd795634ebb89a381536"
+      },
+      {
+        "path": "images/projects/bella-mobile.webp",
+        "bytes": 41552,
+        "sha256": "ac9b418f6a39d4bc2d251cf52c85e1b95866b4fb2f5b31beeebc07ba8c77dc6e"
+      },
+      {
+        "path": "images/projects/hs-mobile.webp",
+        "bytes": 29970,
+        "sha256": "73528eaefb3150e43700c94f39727842d5ea8a17eec246a23939189f20e06d31"
+      },
+      {
+        "path": "images/projects/odonto-mobile.webp",
+        "bytes": 35016,
+        "sha256": "75888da7036e4dbca93414b371de27419f5b5696a2cde7b2baa3191dc57f5d49"
+      },
+      {
+        "path": "images/services/ai-640.webp",
+        "bytes": 58620,
+        "sha256": "2c6543fe410def84d90c24c6b7189807c7d51665be0f1784a3332e12a2997a60"
+      },
+      {
+        "path": "images/services/ai-800.webp",
+        "bytes": 75440,
+        "sha256": "45a1fa42fdde10140fc4fce88ecb75f95544e6a1d4e3059e43e5a74fe8f6235e"
+      },
+      {
+        "path": "images/services/ai-original.png",
+        "bytes": 2023162,
+        "sha256": "71dee1aa7472cc17868788760988c130f19194e9359b79d2b36512ea4146c557"
+      },
+      {
+        "path": "images/share-en.jpg",
+        "bytes": 70388,
+        "sha256": "13c21f1a83f9343c3c1ce49a862be13b98f6c1fc25f9950e769f26d4c7a8b57b"
+      },
+      {
+        "path": "images/share-pt.jpg",
+        "bytes": 71499,
+        "sha256": "5a1bdd61402a69eda6d6e550d5ec61ade84cdd3a549dc7045662cffe03952f60"
+      },
+      {
+        "path": "index.html",
+        "bytes": 61017,
+        "sha256": "0012ef43e04c984d1db9cc654a901f444f72188e472f8c863f67cb23ae7e7d49"
+      },
+      {
+        "path": "projects/odontoflow/index.html",
+        "bytes": 22299,
+        "sha256": "6af9e57175d884cedb263c63d661b2ab11e223e85278582f0c6d2282788a7836"
+      },
+      {
+        "path": "projects/padaria/__next.__PAGE__.txt",
+        "bytes": 2745,
+        "sha256": "efbd95f3671c1dbee8a563b73d4acf10091c529cb2c049bc2f7e68435561be89"
+      },
+      {
+        "path": "projects/padaria/__next._full.txt",
+        "bytes": 8938,
+        "sha256": "c872927f070cd1969d870e51e7b4e21c0738f87a9ec36e3b5c85ef4bc054649d"
+      },
+      {
+        "path": "projects/padaria/__next._head.txt",
+        "bytes": 2415,
+        "sha256": "d31e6a41373ee7e7daf506e26a3533cddb43b534f9cf0e1c53883a335089cc48"
+      },
+      {
+        "path": "projects/padaria/__next._index.txt",
+        "bytes": 2432,
+        "sha256": "876baff73a36f2efa5b9a65da5cf085d4fded7d45364d8c1e01bb673f61d53ed"
+      },
+      {
+        "path": "projects/padaria/__next._tree.txt",
+        "bytes": 856,
+        "sha256": "5ce7615438ce7d2216edc9c007351c2ac40dbd7d3e1f7fdb5d33ef18c6cb8105"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+        "bytes": 202264,
+        "sha256": "453954fcc33736f82aa9b6080c1099ec3eada551c17cbcf22e71adb63ba3f53d"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+        "bytes": 22466,
+        "sha256": "19693612a30296546e9031ed0f285bf2cc373a539a945996df4346f0811818d4"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/03~yq9q893hmn.js",
+        "bytes": 112594,
+        "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+        "bytes": 135353,
+        "sha256": "84ee0ea6cbb8193bd27a3c9b7eab9ab58da3851ee1611b6d0e74b9de3e326b8c"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+        "bytes": 52529,
+        "sha256": "5ec8b4d6ab2f4d165681b2fd5a2a0b6a1df3504d37d569caee0a0707bdba1934"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0fsi8lw5utejl.js",
+        "bytes": 282,
+        "sha256": "e9786b1305894e4119bb9811a816dac9cf576755596dd989ee15b455749fc35e"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+        "bytes": 143314,
+        "sha256": "94e1e01897f3534b8bf7e2f2bffcbc3263c1b2b70cc12fba87282ac6fe6d6daf"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+        "bytes": 3817,
+        "sha256": "f3ed451331625a93ce1f278ba0b9c9b5014352d7dfdb2a6ab9ce1713f884238a"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+        "bytes": 3184,
+        "sha256": "e81201c919693c354b3c2f8d036733dc92aa6ad54d67ea946e9a44e3180584e3"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+        "bytes": 227314,
+        "sha256": "96729d17b8a2af53780da369d20c5a17d99f8e8b76282bee3ef314c46fae5830"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+        "bytes": 57741,
+        "sha256": "b4d6c8629d198bfdd45a81d8101c224d12484adb25836d5a7df47615a7c5f449"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+        "bytes": 10597,
+        "sha256": "55ae5f3080383b3a4a05199e44f86546aadb738ae44e811840d6815211a3df1a"
+      },
+      {
+        "path": "projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_buildManifest.js",
+        "bytes": 219,
+        "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+      },
+      {
+        "path": "projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_clientMiddlewareManifest.js",
+        "bytes": 96,
+        "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+      },
+      {
+        "path": "projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_ssgManifest.js",
+        "bytes": 80,
+        "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/14e23f9b59180572-s.08.c8psu~gif9.woff2",
+        "bytes": 9056,
+        "sha256": "8fa67d5f0ab2a1d0b924729a0411a069b384d7a236edd96a6767ef342a6d048f"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/20f1c48c725d3555-s.09l1jz5ihg0p~.woff2",
+        "bytes": 2988,
+        "sha256": "f74c0a0ebbe359255553a5445ccf2a75973d9c70807452ca12820b7bcfc9bbb9"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+        "bytes": 38460,
+        "sha256": "5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+        "bytes": 14168,
+        "sha256": "7a7ce1a34f3e9944fe88fc61abbc93b6db383afa2b90815fd7ccea456fbce4e5"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/65c558afe41e89d6-s.113htgw8u-emy.woff2",
+        "bytes": 21144,
+        "sha256": "d7f9db9b1034978ebebdf7312aa4aee55dff3ef6039e7ff71413780bd4a05558"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+        "bytes": 13980,
+        "sha256": "d4ae5188a65370ecfe28f42293bbee8297cfd5712c6aadfdb270d48f2bcd88b0"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/b49b0d9b851e4899-s.0yfy_qj1.2qn0.woff2",
+        "bytes": 20980,
+        "sha256": "5628567856d60d714e7a35bcac9e3de08b336d63b12138f61b970990a1ee9547"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/b529365fa126a3f2-s.17~hndooavd5u.woff2",
+        "bytes": 2988,
+        "sha256": "b85c84c655bcbba3bd628b2c1fea0fbdb5b158a9022281a2f910e82fd6da5098"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/d74bdd14d6019bc6-s.02x781ca3~dwt.woff2",
+        "bytes": 3028,
+        "sha256": "78e850d569834892d3f4bdfd2084c7a7c0dc64ae4226f3231af30dae706400e2"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+        "bytes": 13912,
+        "sha256": "7bb29c58eadc0f0c7b704f5fce2490d10cb62efa55797a09c9b8f91b3b54cb34"
+      },
+      {
+        "path": "projects/padaria/apple-icon.png",
+        "bytes": 2626,
+        "sha256": "da678942d4656a903f61000551cc51c09464d7a223faaae304e8210e1ca19257"
+      },
+      {
+        "path": "projects/padaria/icon-dark-32x32.png",
+        "bytes": 585,
+        "sha256": "8a1570b2955c3748b6844356a7487d88c60f9f1e699e870a3452a3decd1ba03c"
+      },
+      {
+        "path": "projects/padaria/icon-light-32x32.png",
+        "bytes": 566,
+        "sha256": "83145e5bb033ace23cd8e7fbb63e7c39733aaf58f8a7280d7800995cced6f7c2"
+      },
+      {
+        "path": "projects/padaria/icon.svg",
+        "bytes": 1304,
+        "sha256": "263f117c0c69a44d3206a5702105c178ebaa164bca325f3c3973a13bd948f1bf"
+      },
+      {
+        "path": "projects/padaria/images/baker-hands.png",
+        "bytes": 1519481,
+        "sha256": "dd22161965bd017fecd406df8c5e83db4bf19cf2943477562cf9530f2bf114ea"
+      },
+      {
+        "path": "projects/padaria/images/baker-hands.webp",
+        "bytes": 84486,
+        "sha256": "c30e3398606a74a3d2cf4c1db9550393db014bf1866f02cc72ba69bd50427cb8"
+      },
+      {
+        "path": "projects/padaria/images/bakery-interior.png",
+        "bytes": 1506200,
+        "sha256": "c504e148e0822c2f088d56f9c47d8afe7329d2ce553dcfe130268135fed280b3"
+      },
+      {
+        "path": "projects/padaria/images/bakery-interior.webp",
+        "bytes": 102874,
+        "sha256": "061df98a991eaed15d418daedf09e20d8e269821060f5029ea3dbc17d2859d83"
+      },
+      {
+        "path": "projects/padaria/images/cake.png",
+        "bytes": 1493246,
+        "sha256": "3fd6591b7efd15d3d04070408f0789fa1e5b143c13611f6597db6cc055a3b271"
+      },
+      {
+        "path": "projects/padaria/images/cake.webp",
+        "bytes": 79632,
+        "sha256": "491638b72c8c258f1b6eb06d16abfbdd699d3b88e7d4fe5a0cc806d64d907e0c"
+      },
+      {
+        "path": "projects/padaria/images/coffee.png",
+        "bytes": 1338495,
+        "sha256": "17373bd4f7ce89ed7e1430c3fa49456f9071514428454b9a67f76e08ff862ab2"
+      },
+      {
+        "path": "projects/padaria/images/coffee.webp",
+        "bytes": 52874,
+        "sha256": "44946fa6c5777f32dce5d38481d7b819efa308645f2087ce4722d3dc7a9f7601"
+      },
+      {
+        "path": "projects/padaria/images/croissant.png",
+        "bytes": 1397111,
+        "sha256": "5ab074278310e7c72c84dc8f30206baa29f93a3f059931673475eb3d8f1745ed"
+      },
+      {
+        "path": "projects/padaria/images/croissant.webp",
+        "bytes": 65044,
+        "sha256": "1d69c06c3817e5ed36d7a9703202c6a3bcf0d2b2f30cf597fb86745e92d91052"
+      },
+      {
+        "path": "projects/padaria/images/french-bread.png",
+        "bytes": 1603270,
+        "sha256": "9f00d5512f335a3be803fa598cb2a37045a378431090a2b759c2be0bc3717eaa"
+      },
+      {
+        "path": "projects/padaria/images/french-bread.webp",
+        "bytes": 113850,
+        "sha256": "fc939e47baed057104a9e62cc682697cb2f5fe20ae804992b0e0e28e949037cd"
+      },
+      {
+        "path": "projects/padaria/images/gallery-1.png",
+        "bytes": 1506268,
+        "sha256": "cba12c56dc39ceb83121aed778246fe9f8ac65ac7d3dcd795634ebb89a381536"
+      },
+      {
+        "path": "projects/padaria/images/gallery-1.webp",
+        "bytes": 109198,
+        "sha256": "fc76704075b05dd3430a6e579b658f3a06a4afd065e0e9f79f59b88d3107256e"
+      },
+      {
+        "path": "projects/padaria/images/gallery-2.png",
+        "bytes": 1638233,
+        "sha256": "1a81aa8f1f7a694bf20bcbdc6c86cd4d4a596a1bdc473be73c06c753c94c80d1"
+      },
+      {
+        "path": "projects/padaria/images/gallery-2.webp",
+        "bytes": 126838,
+        "sha256": "bb8b7a37c78efa09893c209e7865c3af13c77a51eb408b4a0a26f142400ef1b0"
+      },
+      {
+        "path": "projects/padaria/images/gallery-3.png",
+        "bytes": 1458294,
+        "sha256": "bcc99955d7af4d33c84068fbd1ef4d423357d725272f1978aa95bd34f50b1318"
+      },
+      {
+        "path": "projects/padaria/images/gallery-3.webp",
+        "bytes": 79564,
+        "sha256": "9c6016470cf286443febf6cc1099a8912785aeb5fcde205376a3b843e8804311"
+      },
+      {
+        "path": "projects/padaria/images/gallery-4.png",
+        "bytes": 1562715,
+        "sha256": "6950f10eaf1a9930f6f691b7ad6f0f1f45d0be4370e8cc4cfdd03cc208231d2a"
+      },
+      {
+        "path": "projects/padaria/images/gallery-4.webp",
+        "bytes": 119556,
+        "sha256": "5af969852dcfd5ac0c650fba336ea509949cfb8aa8d807a717086111d04ce04f"
+      },
+      {
+        "path": "projects/padaria/images/gallery-5.png",
+        "bytes": 1467189,
+        "sha256": "f4842abced3c7c90b023ca37c52a6633666c4e01d13c0084400fe8322117852c"
+      },
+      {
+        "path": "projects/padaria/images/gallery-5.webp",
+        "bytes": 100740,
+        "sha256": "7b4a757e6f611409b37a81220e045260c9c08d0762d58877e85752b99973a1f3"
+      },
+      {
+        "path": "projects/padaria/images/gallery-6.png",
+        "bytes": 1605247,
+        "sha256": "f999348ac4b3d44f5b06992c133ceb303d4bd15914da04d31a43571426def375"
+      },
+      {
+        "path": "projects/padaria/images/gallery-6.webp",
+        "bytes": 136274,
+        "sha256": "e78fda528e00c3127b8944f72bdbf1d064721ac974a4db1d22eb97fe4c677f67"
+      },
+      {
+        "path": "projects/padaria/images/hero-bread.png",
+        "bytes": 1470132,
+        "sha256": "10f9103c6fa742293d7e20806c6d648a03abe367a1e2ab796cd09f84ca431d0e"
+      },
+      {
+        "path": "projects/padaria/images/hero-bread.webp",
+        "bytes": 92654,
+        "sha256": "bd4de3768d7d581e533f6ab927d7ddfae85062ae9616a84f9a7887379ee7badd"
+      },
+      {
+        "path": "projects/padaria/images/sonho.png",
+        "bytes": 1572541,
+        "sha256": "86fc07614789d45328293c1b7859d9ccdb5272a72f99bc4303d4633b905faab6"
+      },
+      {
+        "path": "projects/padaria/images/sonho.webp",
+        "bytes": 106708,
+        "sha256": "402aaaec3c743b4de975256fc956791ac0993be06eeff189f64cf901978b59f9"
+      },
+      {
+        "path": "projects/padaria/index.html",
+        "bytes": 47737,
+        "sha256": "2c89ca2c20b22f56cb35a0ef4af90b5e4598bd03e05071949a2fadb0221a90ba"
+      },
+      {
+        "path": "projects/padaria/index.txt",
+        "bytes": 8938,
+        "sha256": "c872927f070cd1969d870e51e7b4e21c0738f87a9ec36e3b5c85ef4bc054649d"
+      },
+      {
+        "path": "projects/padaria/LICENSE.txt",
+        "bytes": 1095,
+        "sha256": "1ebfcbb1b0c675b952b15ece96a64d2683d574aa60316bd8b9d1780e7de73e84"
+      },
+      {
+        "path": "projects/padaria/portfolio-extras.css",
+        "bytes": 4400,
+        "sha256": "9a5f73b00218d3f678b23afaf38a266baf64323d3b2441d9347592071f0cdb3d"
+      },
+      {
+        "path": "projects/padaria/portfolio-extras.js",
+        "bytes": 4021,
+        "sha256": "bac3b9171ebf6d6efb99b3ce1f606ebbca7c8de395c4a57cba668e6cb5e7b10f"
+      },
+      {
+        "path": "projetos/bella-massa/index.html",
+        "bytes": 30898,
+        "sha256": "bf2dad980a7f9922be9fb98fcf5202f3230cc0b114dd4755662b2085b9574bf0"
+      },
+      {
+        "path": "projetos/bella-massa/tecnica/index.html",
+        "bytes": 31836,
+        "sha256": "7a14e2aea3065ca52fe3b4b6423bbd6678b6f21b28556954e770b73abf64638e"
+      },
+      {
+        "path": "projetos/hs-imas/index.html",
+        "bytes": 30623,
+        "sha256": "8749bf986251739beed0444a7d2cf7643baca0219db6ca9d4fa80db35f84054f"
+      },
+      {
+        "path": "projetos/hs-imas/tecnica/index.html",
+        "bytes": 29903,
+        "sha256": "a33cd462a71dd04eab9b4494993ab9e79225e3f318d9005cbe70f7bd5427f325"
+      },
+      {
+        "path": "projetos/index.html",
+        "bytes": 37965,
+        "sha256": "9de66a9324f43d3da71c54d321ead08b92084ab8aeba15434ae7c345e6df7c94"
+      },
+      {
+        "path": "projetos/odontoflow/index.html",
+        "bytes": 29951,
+        "sha256": "21743c38eab5601950ef9bc9e8490d339c1fb179a146be37a213bbbfba6c6c86"
+      },
+      {
+        "path": "projetos/odontoflow/tecnica/index.html",
+        "bytes": 29894,
+        "sha256": "cbd5df92631e7dd32fc4de36a442d19a24802d5fed9c9b43aea44d1b88292507"
+      },
+      {
+        "path": "robots.txt",
+        "bytes": 68,
+        "sha256": "ecccc21b45acd2b4f7fff35bc6c1e0caab5ddad28024cd03e3476723d08bd3d8"
+      },
+      {
+        "path": "services.html",
+        "bytes": 85266,
+        "sha256": "4562fdae7448343a090a629ea74f126b4420dce16018b0029885361435c038d5"
+      },
+      {
+        "path": "servicos/agendamento/index.html",
+        "bytes": 18538,
+        "sha256": "667e3c95b4e525c5da15105eea5468f3db2096f0f473cc83f1ac71ba53013a60"
+      },
+      {
+        "path": "servicos/agentes-ia/index.html",
+        "bytes": 18464,
+        "sha256": "9da7aea882c4da509d4439728ef7c8f126de49fcc813a012f97d5007a61bf802"
+      },
+      {
+        "path": "servicos/automacoes/index.html",
+        "bytes": 18346,
+        "sha256": "8e8376f86f3db00cc34e8ad90507b125bb64dafdb3d1ab2277540c58699f08f2"
+      },
+      {
+        "path": "servicos/catalogos-digitais/index.html",
+        "bytes": 18403,
+        "sha256": "f54057a2ac8ef675d85d8a4c4001a0ef93a461cfec4b28cbc0a5d978f79163bf"
+      },
+      {
+        "path": "servicos/index.html",
+        "bytes": 86657,
+        "sha256": "bf60a458ab22722145fbeea79897f0349949a60f499bc88bd1fff4907313799d"
+      },
+      {
+        "path": "servicos/landing-pages/index.html",
+        "bytes": 18348,
+        "sha256": "c45fc45a53c0f48e6c2ee77c968a4418b948eb7f9d0b68678bc896b5cbca39ee"
+      },
+      {
+        "path": "servicos/lojas-virtuais/index.html",
+        "bytes": 18447,
+        "sha256": "bcecb31a5b86103967211785beb715804c31bd10662f9612c12f447853bf5e41"
+      },
+      {
+        "path": "servicos/manutencao/index.html",
+        "bytes": 18420,
+        "sha256": "1082630bf8577ab616517e2afcc5b6947473cffb07f35120427421aa14ac590d"
+      },
+      {
+        "path": "servicos/odontoflow/index.html",
+        "bytes": 18905,
+        "sha256": "4517cff1bcfad65875e522eb6d1a83e865eb1add531885da1862a6f1920c2201"
+      },
+      {
+        "path": "servicos/portfolios/index.html",
+        "bytes": 18379,
+        "sha256": "f968cb174b256742bf3dde97d39e84a25bb08076e4c3e51dd7e556e3fce68fc1"
+      },
+      {
+        "path": "servicos/sistemas-personalizados/index.html",
+        "bytes": 18443,
+        "sha256": "dfded369c840001bd9012e9096e523b16ba101991db5831476eb8bbbe628f97e"
+      },
+      {
+        "path": "servicos/sites-institucionais/index.html",
+        "bytes": 18552,
+        "sha256": "47f3c5f3b5827d5fc345fca3247ec2829fe6057ba03a9485e2e72f4216a32bd6"
+      },
+      {
+        "path": "servicos.html",
+        "bytes": 86419,
+        "sha256": "edbc0b4e37734d9faae86ee1e9fcc831927ea41bab2e3b8c40e5ee49e5b2bf6b"
+      },
+      {
+        "path": "sitemap.xml",
+        "bytes": 3600,
+        "sha256": "ec7947d2730941f8088a16af845a8ba0fa8c2e8488ce33bbd00c9d44c2ce873b"
+      },
+      {
+        "path": "sobre/index.html",
+        "bytes": 26099,
+        "sha256": "e658cdcb2ba49bfa1590f99b2156ca4bcdb89d6ef365f6171e8c3e5e5b912a97"
+      },
+      {
+        "path": "sobre/trajetoria/index.html",
+        "bytes": 48784,
+        "sha256": "cbeb68b383992256dde14afa92d701e26f9b202fbef116fa6349ded4e0490fb9"
+      }
+    ]
+  },
+  "staging": {
+    "site": "https://portfolio.example.invalid/portfolio/",
+    "sitemapEntries": 0,
+    "robots": "User-agent: *\nAllow: /\n",
+    "titlesSharedByTranslations": [
+      "Landing Pages | Alex Gianasi",
+      "OdontoFlow | Alex Gianasi",
+      "Hard Skills | Alexsander Gianasi",
+      "Soft Skills | Alexsander Gianasi"
+    ],
+    "referenceTargets": 157,
+    "externalDestinations": [
+      [
+        "https",
+        "github.com"
+      ],
+      [
+        "https",
+        "wa.me"
+      ],
+      [
+        "https",
+        "www.hsimas.com"
+      ],
+      [
+        "https",
+        "www.instagram.com"
+      ],
+      [
+        "https",
+        "www.linkedin.com"
+      ]
+    ],
+    "fileCount": 255,
+    "bytes": 37048436,
+    "manifestSha256": "39b3618ab50bc52c7d467f7534b8ad2a88711cd1d2311411672784cb0bf7d0bf",
+    "manifest": [
+      {
+        "path": "404.html",
+        "bytes": 16336,
+        "sha256": "c2e9ca9a1698d877106cc209fdc2b92e47c8614083fab8a3881c01bcd8e63069"
+      },
+      {
+        "path": "apple-touch-icon.png",
+        "bytes": 11188,
+        "sha256": "5e6a65b48795b4f880e4177e4d9c90c7ece26b45aa01933f208619797a1fc7bb"
+      },
+      {
+        "path": "assets/circle-check-2V_PnI10.js",
+        "bytes": 342,
+        "sha256": "54bac07a2d3c5f8129c857a90104e5460a7ec0b2064ff97ea9899efeb028cf71"
+      },
+      {
+        "path": "assets/clipboard-list-CG8yUi8X.js",
+        "bytes": 575,
+        "sha256": "fbf63c957cc08c1f8a3963076e853ddaa3eeb237a4bd75ce967c26739ef26a98"
+      },
+      {
+        "path": "assets/compass-BkQAAq1-.js",
+        "bytes": 415,
+        "sha256": "f51dce7ae91e88250857f98888a0e7a7dfc941cd55a850325f6a9b71c1907f9e"
+      },
+      {
+        "path": "assets/contact-page-B7-V7s_v.css",
+        "bytes": 12952,
+        "sha256": "2d89ab86fb00e82dc6da5602f955a4b4b91ddcedc8cc0c897ad2efea7b35a344"
+      },
+      {
+        "path": "assets/contact-page-Czpvdtrx.js",
+        "bytes": 16819,
+        "sha256": "fd1e97acad1a196458f07e5613c5f257240b38975f08c7135d899dd1557c18dc"
+      },
+      {
+        "path": "assets/downloads/Alexsander_Gianasi_Curriculo.pdf",
+        "bytes": 72052,
+        "sha256": "7e7615076735d84c7b3971c9a06e1f60a710641f0819dd92deb3e0723c850ee2"
+      },
+      {
+        "path": "assets/email-delivery-D-GqOHch.js",
+        "bytes": 68,
+        "sha256": "9fdb0eee94613a6e9f2a1b154feeced64142645ffd4d8f3013dd71e596f95150"
+      },
+      {
+        "path": "assets/heart-handshake-HsUHnvgI.js",
+        "bytes": 622,
+        "sha256": "20b146c0464d4107323696efef63efb920adaa43300d1332e7a6255d43afebd1"
+      },
+      {
+        "path": "assets/img/hs.webp",
+        "bytes": 64954,
+        "sha256": "98223852bcae5ff0530d61ff9ddb33e02240ce989a5461e0f908fc4905f150a7"
+      },
+      {
+        "path": "assets/img/odontoflow-site.webp",
+        "bytes": 48504,
+        "sha256": "87542f97899251ef5526161dc6f63b84f1f1b427e10185c3dad3f4553ba51658"
+      },
+      {
+        "path": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+        "bytes": 25960,
+        "sha256": "ca157063339ac4ad418f214f3abfed119b0798ab4d377386ce5c9e5a7a435ebd"
+      },
+      {
+        "path": "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+        "bytes": 18748,
+        "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+      },
+      {
+        "path": "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+        "bytes": 11232,
+        "sha256": "6e9e020a25f9b56d418f2c085b1d3c09725a4da23fe693a5b463064606732190"
+      },
+      {
+        "path": "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+        "bytes": 18996,
+        "sha256": "1be3448e292fbf05ffe176fe1e43f135013d50b1e7d324ad1a558f623d3bb6f6"
+      },
+      {
+        "path": "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+        "bytes": 85068,
+        "sha256": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956"
+      },
+      {
+        "path": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+        "bytes": 48256,
+        "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+      },
+      {
+        "path": "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+        "bytes": 10252,
+        "sha256": "5c66f9e07e90c6d4ac4922cc68d60de26c17b1858e677fb5e603fce3952b3ff2"
+      },
+      {
+        "path": "assets/interactive-BPh96_cs.js",
+        "bytes": 5261,
+        "sha256": "6a1947c2b864f3ae3bf9bafec02e29b111a5d27568916c492f2cfecfb3909914"
+      },
+      {
+        "path": "assets/journey-DIf90Oac.js",
+        "bytes": 24703,
+        "sha256": "0facef0b1fec182ed2d14fa79d5be3376918f7a99aa80a118493a1c1de7cebde"
+      },
+      {
+        "path": "assets/jsx-runtime-hBtjmZxa.js",
+        "bytes": 226846,
+        "sha256": "3c705514370df103dd1879e2fc4062a01b090a36562a7ada0a6c3499fddd1793"
+      },
+      {
+        "path": "assets/light-rays-CRFFNe4m.js",
+        "bytes": 16330,
+        "sha256": "3738dfbb09be33a7394a91ffac431433f7d857950cb4c6c0b58deed551338a9a"
+      },
+      {
+        "path": "assets/main-BFovj9tN.js",
+        "bytes": 180507,
+        "sha256": "af2c519c1e0f65996773bb5349469c6cab4fc9da7237ee45500b4bba86386afd"
+      },
+      {
+        "path": "assets/main-CcdJnJX0.css",
+        "bytes": 154204,
+        "sha256": "60f48a8d91671ae1da4d3f8596791ac192a1baf6d8b3def4e4652d4144bee7cc"
+      },
+      {
+        "path": "assets/odontoflow-BSGeC7To.js",
+        "bytes": 17188,
+        "sha256": "ea9a8bef3cfbd91c61f5644bbf63e458aac82b0699a7ca60adb34a157e052ebb"
+      },
+      {
+        "path": "assets/odontoflow-kTMFZ7Rw.css",
+        "bytes": 15273,
+        "sha256": "d848e2eda2ec5d4437ee2f3cb11db3ce04bd79995f4acffba8a6dae5bbc45e3f"
+      },
+      {
+        "path": "assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2",
+        "bytes": 21728,
+        "sha256": "38e3b8fd8045048eb311d90170a4429ed2c8f405852dc3d91b5af8452758703f"
+      },
+      {
+        "path": "assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+        "bytes": 27348,
+        "sha256": "153fc85b70298beeb1d61a5f723331649e7f23bb77302a66e61cb3e2fbdb5e79"
+      },
+      {
+        "path": "assets/plus-jakarta-sans-vietnamese-wght-normal-qRpaaN48.woff2",
+        "bytes": 8352,
+        "sha256": "b275d1258601dda240fc6a1d4a6cad56e691d898f5cdf1b0e4fd6ca0022d8e40"
+      },
+      {
+        "path": "assets/services-store-B1xpQp_K.js",
+        "bytes": 63744,
+        "sha256": "c06633fb9f579e7b58f47ba9abfb2ba61b6a6d29217c50e8602357dfc9851fd0"
+      },
+      {
+        "path": "assets/shield-check-Bfgt2Pm4.js",
+        "bytes": 484,
+        "sha256": "c8b297afb00df5660b5fe9777113e451273e3ecb72199028202d17f238d28b2b"
+      },
+      {
+        "path": "assets/skills-page-D-uyDzBv.css",
+        "bytes": 12236,
+        "sha256": "df2882c526518bad9c8dc36c91fa52241edc6c510d84fb424bc929735c5c82d4"
+      },
+      {
+        "path": "assets/skills-page-D1X0ZJtz.js",
+        "bytes": 21611,
+        "sha256": "416f348f5e1eceb9bcca00a20910e8ae659766e20ccfee0869d4324ae979f395"
+      },
+      {
+        "path": "brand/alex-a.svg",
+        "bytes": 812,
+        "sha256": "c950658e8180a5c924a81d4377b71a24de1c02172a7cd1c98db96f7cd39eb46e"
+      },
+      {
+        "path": "contato/index.html",
+        "bytes": 36191,
+        "sha256": "0f4e38656caed6c39c1414dfac710862750af1701c2f5fafec538b5a0de6c675"
+      },
+      {
+        "path": "demo-media/odontoflow/consultorio-1280.webp",
+        "bytes": 60532,
+        "sha256": "0fbb531052acc647bc55511a99a426de46fc9e8f91470d815580ebc2c2a6232c"
+      },
+      {
+        "path": "demo-media/odontoflow/consultorio-640.webp",
+        "bytes": 24556,
+        "sha256": "dc9046e34203360861b6cfe2cd596b0844f7947f0a4f2c8c75c4f16da8400a4b"
+      },
+      {
+        "path": "demo-media/odontoflow/favicon.svg",
+        "bytes": 371,
+        "sha256": "f791e105970ba095a107c738ddc5040ebdf64ef5ff44db67ff3418f109011345"
+      },
+      {
+        "path": "demo-media/odontoflow/recepcao.webp",
+        "bytes": 10654,
+        "sha256": "1b0c25c9499d01dcd85e1755ccd7f47ff4c835bd11df232c871adaaaa6997a2b"
+      },
+      {
+        "path": "demo-media/padaria/baker-hands.webp",
+        "bytes": 33112,
+        "sha256": "15863fa7ee81490d802b99f989cde8aae42faaed520c0a418cbb69586d7d33ac"
+      },
+      {
+        "path": "demo-media/padaria/bakery-interior.webp",
+        "bytes": 41208,
+        "sha256": "1b6318fa417162574491b131b0184d5701d32803fad8aabbb9c8b96894cb4592"
+      },
+      {
+        "path": "demo-media/padaria/cake.webp",
+        "bytes": 30138,
+        "sha256": "e578559d36142f482d593ff1c8a6a11ee79668c052374548c6d891ca5f21275b"
+      },
+      {
+        "path": "demo-media/padaria/coffee.webp",
+        "bytes": 21672,
+        "sha256": "03471dc74fc63d40dfe5591aaf4b155b9413f366df30eb130e04b1008213ea27"
+      },
+      {
+        "path": "demo-media/padaria/croissant.webp",
+        "bytes": 22488,
+        "sha256": "81795bb805fe403cc0497334afcd4730a8d1a9eb02120076651229f768bb8c77"
+      },
+      {
+        "path": "demo-media/padaria/french-bread.webp",
+        "bytes": 44602,
+        "sha256": "6877c6834114baaa9a3c9dccebbea7b29ad7e0d8bd0a39ce8115421d0cf997cd"
+      },
+      {
+        "path": "demo-media/padaria/gallery-1.webp",
+        "bytes": 49672,
+        "sha256": "be656a7f8d91d1fa60efc2bc33d499f6169adb83a59d4537419b46bb1f37ec94"
+      },
+      {
+        "path": "demo-media/padaria/gallery-2.webp",
+        "bytes": 51780,
+        "sha256": "19938b8d1cf5eaf0e101dc3dcdd6d9d5e9d6c26ad4ee81243f8995376beefd10"
+      },
+      {
+        "path": "demo-media/padaria/gallery-3.webp",
+        "bytes": 32460,
+        "sha256": "5b7fab488e9ea8b4fadc8f24c683220ba3324923527886b8966b1d67b48f4f1d"
+      },
+      {
+        "path": "demo-media/padaria/gallery-4.webp",
+        "bytes": 49506,
+        "sha256": "deff038484977fb6a653235102953f8ec6d462390ab24b3d2d4fedaad42cd8ae"
+      },
+      {
+        "path": "demo-media/padaria/gallery-5.webp",
+        "bytes": 43054,
+        "sha256": "4bb13123e6977677e70622f66195f06d31eb734b4fbd8eab66e7ad890dadcbfa"
+      },
+      {
+        "path": "demo-media/padaria/gallery-6.webp",
+        "bytes": 53176,
+        "sha256": "552f011b60ce808c0c4da57ecf4b8a78ff2e7f9a87965b71163be68603a1d675"
+      },
+      {
+        "path": "demo-media/padaria/hero-bread.webp",
+        "bytes": 78610,
+        "sha256": "e9705ff0e2b78666d554088a1d79d6812bbd79e49ce46ba2b08941ef1253b1f0"
+      },
+      {
+        "path": "demo-media/padaria/sonho.webp",
+        "bytes": 37808,
+        "sha256": "34fc23d37cfb3c4cb53689466d745c129379685c69b76f18b7c645033316091b"
+      },
+      {
+        "path": "en/404.html",
+        "bytes": 16274,
+        "sha256": "9bc80b92c25fc6b12d4c4b1e1358e16df5511b97de6252663e44536c1422f5a6"
+      },
+      {
+        "path": "en/about/index.html",
+        "bytes": 26106,
+        "sha256": "c0c0bf19f91c08e9177676d396e7aa3fd3f1ddc0458bd8f08245cde1bed09c83"
+      },
+      {
+        "path": "en/about/journey/index.html",
+        "bytes": 48885,
+        "sha256": "a60dfe78153e3988027bf4e7336a8bec5dd8a048b268cdf6143f918cd40568aa"
+      },
+      {
+        "path": "en/contact/index.html",
+        "bytes": 35914,
+        "sha256": "1450b2bb1b882996eadca29e0b319e4c7bbccc8c92c01dbeb5c38035d466e8be"
+      },
+      {
+        "path": "en/projects/bella-massa/index.html",
+        "bytes": 30761,
+        "sha256": "40f7f7d4a63b19f69b2c18fc25568361eb7c2db1a04b7631bee6d464152b7e57"
+      },
+      {
+        "path": "en/projects/bella-massa/technical/index.html",
+        "bytes": 31799,
+        "sha256": "73244f3390e7e574a7a14b200e1ae3b68a0f6015924d182d5d4397fc8fb2df1f"
+      },
+      {
+        "path": "en/projects/hs-imas/index.html",
+        "bytes": 30442,
+        "sha256": "20d65fff8ef543abb5e807251ea6c03f99a987baafbea57e7ea1bd484b365929"
+      },
+      {
+        "path": "en/projects/hs-imas/technical/index.html",
+        "bytes": 29953,
+        "sha256": "c7caa150050f968ace080c531c0c3b0970c0ae768a4df180bed8db7b01fd7175"
+      },
+      {
+        "path": "en/projects/index.html",
+        "bytes": 37649,
+        "sha256": "89f0cd0593717bd1113d05b7b5e22da18ce332ad79edce02b73d7924dd890acc"
+      },
+      {
+        "path": "en/projects/odontoflow/index.html",
+        "bytes": 29743,
+        "sha256": "f6443eb5459789d5e8a2c547519e08fe64a7e87af514e0c9731bfed1dcaa9779"
+      },
+      {
+        "path": "en/projects/odontoflow/technical/index.html",
+        "bytes": 29845,
+        "sha256": "ac09967fb00392b084276ecedd0261fd70350b89730ad8217120ec9b457093a2"
+      },
+      {
+        "path": "en/services/agendamento/index.html",
+        "bytes": 18549,
+        "sha256": "3b14b4d22c2a5f3be5e774e91a9aee440858cff0bf250d7146fe33e2d1c43e55"
+      },
+      {
+        "path": "en/services/agentes-ia/index.html",
+        "bytes": 18391,
+        "sha256": "3068d19d13ab15dae1e094093205eaa4e5c3cd1a237ad5cfa3437b008e0c4c0d"
+      },
+      {
+        "path": "en/services/automacoes/index.html",
+        "bytes": 18371,
+        "sha256": "e1f3e8ff10376a76aa8db7f268ec8a24160254e0814f4b14a9bb543d46032f30"
+      },
+      {
+        "path": "en/services/catalogos-digitais/index.html",
+        "bytes": 18480,
+        "sha256": "a374e2e967c2ec883bdaf2b2388704d18acaceac2370e383195f4560123be923"
+      },
+      {
+        "path": "en/services/index.html",
+        "bytes": 85670,
+        "sha256": "80d5daa83ee9ced82e58bbd947e87be84b1a46dfd99a1dd3cdbb5a0312862a99"
+      },
+      {
+        "path": "en/services/landing-pages/index.html",
+        "bytes": 18437,
+        "sha256": "08a422d1317b1e0d102cd210c4ebd41941bf292ec7fe4a359a64094d2251e571"
+      },
+      {
+        "path": "en/services/lojas-virtuais/index.html",
+        "bytes": 18554,
+        "sha256": "7e561d33f625d680cfa841612a02a5279c46f6ee12a5254e611111f580b99400"
+      },
+      {
+        "path": "en/services/manutencao/index.html",
+        "bytes": 18458,
+        "sha256": "869f66e0c1991565b277a0e92218f7746575a7f0a906c580550c861dea7453ba"
+      },
+      {
+        "path": "en/services/odontoflow/index.html",
+        "bytes": 18882,
+        "sha256": "b611478d86186f6fa7ac715c8a0b370b9cf6dbc4686c5c122b66797c307f577c"
+      },
+      {
+        "path": "en/services/portfolios/index.html",
+        "bytes": 18436,
+        "sha256": "590561dbaabbf45e3880540a8d4c5137e2ed72944db029d224d74e09958f1f60"
+      },
+      {
+        "path": "en/services/sistemas-personalizados/index.html",
+        "bytes": 18455,
+        "sha256": "20c74ac5ce531b7b24fa48cf23a3ed50db77353e08c22d7c66a2ff6b89270f6b"
+      },
+      {
+        "path": "en/services/sites-institucionais/index.html",
+        "bytes": 18630,
+        "sha256": "c360c501e60134a11e84e8cc062b60ae7c1ce8266cb198805cdc9eff9882838e"
+      },
+      {
+        "path": "en/skills/index.html",
+        "bytes": 51910,
+        "sha256": "22baba0fc62aac8f8db18a6f7bf37b77a9b294328c2e578edb087419d3581bd7"
+      },
+      {
+        "path": "en/skills/soft-skills/index.html",
+        "bytes": 38057,
+        "sha256": "c9fd6639ee7bb12002e5de74dd9508bb34ec4b6daaf27b7f5873ac32770ec4c1"
+      },
+      {
+        "path": "en.html",
+        "bytes": 60736,
+        "sha256": "8c5cd3d36fb8590301d2372608388cbc6ed417e3396c7493aeeb4d5b56aca573"
+      },
+      {
+        "path": "favicon-96.png",
+        "bytes": 5284,
+        "sha256": "aaf9f51e11ff68a6142088573eeb65cbe44c81585eb4d147e75c4e502e639838"
+      },
+      {
+        "path": "favicon.svg",
+        "bytes": 606,
+        "sha256": "286368e3c6189caaeb49777945f8cd791560993b52ae1d812885872712f9b82d"
+      },
+      {
+        "path": "habilidades/index.html",
+        "bytes": 52234,
+        "sha256": "25d927e29e99a0a1c0c3cffed94503c5811db39454007f5ffac8176f2e877c9b"
+      },
+      {
+        "path": "habilidades/soft-skills/index.html",
+        "bytes": 38447,
+        "sha256": "73c01c7fe2010c87367ef4eef08aa2fc81a22c8e160dea9d13bde641c362dec2"
+      },
+      {
+        "path": "icons/technologies/c.svg",
+        "bytes": 511,
+        "sha256": "cafe43fbeedf09e13c80d029b0bf698ce37006d79018c151cf45631c227f5deb"
+      },
+      {
+        "path": "icons/technologies/css.svg",
+        "bytes": 1494,
+        "sha256": "25b8fae9cc6e4d5ae96a6d5c3d2fe0951be0d9296fa059913ac609857dc99de1"
+      },
+      {
+        "path": "icons/technologies/docker.svg",
+        "bytes": 1780,
+        "sha256": "ba1fb157870b2ec02e054aed42154ac7418e25af91ec321fd328d17cad4023cd"
+      },
+      {
+        "path": "icons/technologies/figma.svg",
+        "bytes": 1108,
+        "sha256": "b9171110637bb953781a04044d9957478ae84f6a7ac597a25c0bfdfb3292a45e"
+      },
+      {
+        "path": "icons/technologies/git.svg",
+        "bytes": 441,
+        "sha256": "ae0cc33bc3fc7c29c500c90a029e32f21fdb9297e0b3d59948da27b2607e8a2c"
+      },
+      {
+        "path": "icons/technologies/github.svg",
+        "bytes": 837,
+        "sha256": "476ba7aa67b86da7d6e7567b08a4bf0eb1a2fd28da5fc243f8ee39a2f1ea6773"
+      },
+      {
+        "path": "icons/technologies/html5.svg",
+        "bytes": 342,
+        "sha256": "6dbc134a2c0ede550ef086cd5ebc5c0af7ddf6c4318d4fe54706aaf6a4e4714e"
+      },
+      {
+        "path": "icons/technologies/javascript.svg",
+        "bytes": 989,
+        "sha256": "673a6f54d0788fccd0f0b024cc4372c98a9f1c1f43859ec6227a599630f236c7"
+      },
+      {
+        "path": "icons/technologies/nextdotjs.svg",
+        "bytes": 337,
+        "sha256": "1d806f2ddfe4eb9599dba14d79a6cc79c5fa55b93805fcd1ab186773a8c42c53"
+      },
+      {
+        "path": "icons/technologies/nodedotjs.svg",
+        "bytes": 1623,
+        "sha256": "6c7826737490eb559312b3fdc8853db70ef48a9e035d1bac019efd6e1a1e1371"
+      },
+      {
+        "path": "icons/technologies/postgresql.svg",
+        "bytes": 5220,
+        "sha256": "bc45b1c56d0b1501dea387dbec4fda450d2ebc35244a620791815509d8c41dba"
+      },
+      {
+        "path": "icons/technologies/python.svg",
+        "bytes": 1533,
+        "sha256": "a762008752dc999ad54e7e477194f12a1b2ce07c735be1f21b3b3af8f26eb7af"
+      },
+      {
+        "path": "icons/technologies/react.svg",
+        "bytes": 2941,
+        "sha256": "37c8c23bc6ea999ad58b7f3883fc08b7e22128ec25adcca60ae1046ff878bcc3"
+      },
+      {
+        "path": "icons/technologies/tailwindcss.svg",
+        "bytes": 617,
+        "sha256": "34074570b0fbe21cad76e3bb14224945949c27f5f120d1098bb50d7837169d79"
+      },
+      {
+        "path": "icons/technologies/typescript.svg",
+        "bytes": 1309,
+        "sha256": "662b9b049a06df067089cacc32c8a40e14b08e13b5874f397ccf3e70ef15872c"
+      },
+      {
+        "path": "images/contact/hero-1152.webp",
+        "bytes": 180292,
+        "sha256": "d76e1e18cc1cb294bba28b21dbdbf13cb3b35b6434be4f52e8d68ae0f515468d"
+      },
+      {
+        "path": "images/contact/hero-640.webp",
+        "bytes": 76948,
+        "sha256": "7254269698dfc296dc9c55814a751969c616c9cb3dbfc7524b927cbe7d5d535b"
+      },
+      {
+        "path": "images/contact/hero-800.webp",
+        "bytes": 102216,
+        "sha256": "f2adf3a2c15b158932054445ea15fab7c7ccd8110437ba23cd2189f915b59540"
+      },
+      {
+        "path": "images/journey/ai.webp",
+        "bytes": 131724,
+        "sha256": "1c55238af8b351d1fb1b3381f5ac2084a4515b58e750c4c77b526cb4aad1cd29"
+      },
+      {
+        "path": "images/journey/curiosity.webp",
+        "bytes": 79950,
+        "sha256": "7f7480df4afd67aa3fcfcf9dc7e79a88634a624fe5d8d95019a55061b7e74def"
+      },
+      {
+        "path": "images/journey/development.webp",
+        "bytes": 72978,
+        "sha256": "a0015ce335c3562fee5d78050c5eeec76278a23ccecab4f710e0571614955684"
+      },
+      {
+        "path": "images/journey/fatherhood.webp",
+        "bytes": 66764,
+        "sha256": "6cfb7993ab08b0dc735b2b05e28e95c0b28d9534d2ed0caf8b09be31e6c2d89b"
+      },
+      {
+        "path": "images/journey/future.webp",
+        "bytes": 120762,
+        "sha256": "996b83da5c99e8424e490d4a592c5d75014579921284942c828b6219512fd1cf"
+      },
+      {
+        "path": "images/journey/hero-640.webp",
+        "bytes": 39206,
+        "sha256": "10b7e0287a3396f6c9d1fff76a28e024ac26baf7eb9039228bfdce9e8d49efa6"
+      },
+      {
+        "path": "images/journey/hero.webp",
+        "bytes": 98308,
+        "sha256": "46765437ae4b4d08731e6494bf437c3b44f1e37634ab10e9d9fdb5d1c4d31092"
+      },
+      {
+        "path": "images/journey/hs-imas.webp",
+        "bytes": 200104,
+        "sha256": "9e490416a63b99d47b6f561e78f6d2f4c78a7f6b6201cc3d17044840cabcdcdd"
+      },
+      {
+        "path": "images/journey/minecraft.webp",
+        "bytes": 92422,
+        "sha256": "d7dd6eaa5657b297aea8a31b98c3bbd4f6245070ced709ff23fd9e21c60624bc"
+      },
+      {
+        "path": "images/journey/routine-cinematic.webp",
+        "bytes": 136652,
+        "sha256": "1cb0882d3aa78f8618f979032355b5ce66e9d15aa9b083e14121c4808c54341b"
+      },
+      {
+        "path": "images/journey/routine.webp",
+        "bytes": 72224,
+        "sha256": "ad349bf0ae20535194e438927b3531c8975e87c7a0b9c3b580a7c18004b02f75"
+      },
+      {
+        "path": "images/journey/study.webp",
+        "bytes": 80784,
+        "sha256": "fc0e293f0c54fe05eae02b843c8bcbe5db62fd436a7bc9f3ba942497bc0ab485"
+      },
+      {
+        "path": "images/profile/about-480.webp",
+        "bytes": 47420,
+        "sha256": "57b23e67bf5a9f183f9448461257e3390f2eaffd5e96d19943d0a0d48d06d028"
+      },
+      {
+        "path": "images/profile/about-640.webp",
+        "bytes": 78058,
+        "sha256": "541bd9bc9eb209dbae21834ff8d87feedfecc8c7007cfabbd4fa5187a2d855f3"
+      },
+      {
+        "path": "images/profile/about-880.webp",
+        "bytes": 170814,
+        "sha256": "78f27788bd66e058a287bf5d457e1416113881a0046d7291a8cadad4426d080c"
+      },
+      {
+        "path": "images/profile/about-hoodie-480.webp",
+        "bytes": 29516,
+        "sha256": "3a756f3391a4becf015386b7d912fa515b8faf80934dd41869b2cc9eb7af0bf2"
+      },
+      {
+        "path": "images/profile/about-hoodie-640.webp",
+        "bytes": 44960,
+        "sha256": "6c7a67599313f798204c50fe7c672846c5741acf0fe8d0f9573f3f009ee3537e"
+      },
+      {
+        "path": "images/profile/about-hoodie-880.webp",
+        "bytes": 77308,
+        "sha256": "f3604f8691c7dedafefa0acad14f8911ab38d10a7270af5d8e2a8bd423fd2960"
+      },
+      {
+        "path": "images/profile/about-illustration-480.webp",
+        "bytes": 30510,
+        "sha256": "f39b842827170599dc85d4eddd0110fb309f58e16d43b69745d570c848af9c3f"
+      },
+      {
+        "path": "images/profile/about-illustration-640.webp",
+        "bytes": 44694,
+        "sha256": "9968bff2a00d953f0a443077853ae8d34c78ed342724ff234ef737b1bddf67d0"
+      },
+      {
+        "path": "images/profile/about-illustration-880.webp",
+        "bytes": 71694,
+        "sha256": "a80c53723942f62d6ba60a5b98d778b6581e013177fb37f8f97e40925093e95a"
+      },
+      {
+        "path": "images/profile/about-seated-480.webp",
+        "bytes": 26520,
+        "sha256": "614d34ba2903db1ce7aab00f5bfe57cfc3404e28f53f8d8f678f232349283443"
+      },
+      {
+        "path": "images/profile/about-seated-640.webp",
+        "bytes": 39352,
+        "sha256": "afadce1a6cc07204f0dddd742c6ee171c017bde13c4c5045d12fe6844d48a55a"
+      },
+      {
+        "path": "images/profile/about-seated-880.webp",
+        "bytes": 65634,
+        "sha256": "c3360bd3a852868232ce6a40f0850b3d1b586f394b29f85f1907022ffbe62be1"
+      },
+      {
+        "path": "images/profile/about-transparent-480.webp",
+        "bytes": 26864,
+        "sha256": "a0e652ca2b94b6d57f12484f716a45223d2ae8e1fd7c56270b9b57a320f8c318"
+      },
+      {
+        "path": "images/profile/about-transparent-640.webp",
+        "bytes": 38612,
+        "sha256": "fceceaae3aecabf90015ae8a4031fdaf7f385c1ac6d1c2cc550603a3042176cf"
+      },
+      {
+        "path": "images/profile/about-transparent-880.webp",
+        "bytes": 61356,
+        "sha256": "b3b55c5ec5133a77fdea0b597e3614d9f25bce09198a7a9125c7000fcdcc86bc"
+      },
+      {
+        "path": "images/profile/hero-480.webp",
+        "bytes": 44504,
+        "sha256": "52bf870f04dc4b1b8228b2f78eea03d9caee6fa6c23f079a054bf4fde9cb3c5e"
+      },
+      {
+        "path": "images/profile/hero-640.webp",
+        "bytes": 70550,
+        "sha256": "8234fd5cc4a13af00c9b6ac9c5438c441009a56076e2a0427ffdffc4712ad5cc"
+      },
+      {
+        "path": "images/profile/hero-880.webp",
+        "bytes": 136870,
+        "sha256": "d31ad39e054b782eb85983d4e8729c328a5c191abaa0d888ecdf882b87c211e8"
+      },
+      {
+        "path": "images/profile/hero-illustration-480.webp",
+        "bytes": 14802,
+        "sha256": "a0589a0c3242d18fdf2fc12ff23b3a177a868d119f6eb87f94c11e793eb03f74"
+      },
+      {
+        "path": "images/profile/hero-illustration-640.webp",
+        "bytes": 21602,
+        "sha256": "40e322e6dad74770052e27d667b565465b97a3c9f8a6b2890fcdf0e9a5b730bc"
+      },
+      {
+        "path": "images/profile/hero-illustration-880.webp",
+        "bytes": 33328,
+        "sha256": "1284b4a18836db3c61f46df480fd0bea90ed4ea8b3acf2401aa618dd508a3937"
+      },
+      {
+        "path": "images/profile/hero-transparent-480.webp",
+        "bytes": 25942,
+        "sha256": "c9d8c14f5bdfda4a4ecf301b119e9195864d04acde4b010a0d221b9605a227ca"
+      },
+      {
+        "path": "images/profile/hero-transparent-640.webp",
+        "bytes": 38394,
+        "sha256": "6f8e0267a0241f2b6a025fd6a40147a66c3fe7c0f130057c3f9683d4b4fec8c6"
+      },
+      {
+        "path": "images/profile/hero-transparent-880.webp",
+        "bytes": 60752,
+        "sha256": "b2788a5ddad2cce734d308f3a3086a8df70ab2f8674a185f7b94b824682be925"
+      },
+      {
+        "path": "images/projects/bella-massa/capa.png",
+        "bytes": 1470132,
+        "sha256": "10f9103c6fa742293d7e20806c6d648a03abe367a1e2ab796cd09f84ca431d0e"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/baker-hands.webp",
+        "bytes": 84486,
+        "sha256": "c30e3398606a74a3d2cf4c1db9550393db014bf1866f02cc72ba69bd50427cb8"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/bakery-interior.webp",
+        "bytes": 102874,
+        "sha256": "061df98a991eaed15d418daedf09e20d8e269821060f5029ea3dbc17d2859d83"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/cake.webp",
+        "bytes": 79632,
+        "sha256": "491638b72c8c258f1b6eb06d16abfbdd699d3b88e7d4fe5a0cc806d64d907e0c"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/coffee.webp",
+        "bytes": 52874,
+        "sha256": "44946fa6c5777f32dce5d38481d7b819efa308645f2087ce4722d3dc7a9f7601"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/croissant.webp",
+        "bytes": 65044,
+        "sha256": "1d69c06c3817e5ed36d7a9703202c6a3bcf0d2b2f30cf597fb86745e92d91052"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/french-bread.webp",
+        "bytes": 113850,
+        "sha256": "fc939e47baed057104a9e62cc682697cb2f5fe20ae804992b0e0e28e949037cd"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-1.webp",
+        "bytes": 109198,
+        "sha256": "fc76704075b05dd3430a6e579b658f3a06a4afd065e0e9f79f59b88d3107256e"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-2.webp",
+        "bytes": 126838,
+        "sha256": "bb8b7a37c78efa09893c209e7865c3af13c77a51eb408b4a0a26f142400ef1b0"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-3.webp",
+        "bytes": 79564,
+        "sha256": "9c6016470cf286443febf6cc1099a8912785aeb5fcde205376a3b843e8804311"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-4.webp",
+        "bytes": 119556,
+        "sha256": "5af969852dcfd5ac0c650fba336ea509949cfb8aa8d807a717086111d04ce04f"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-5.webp",
+        "bytes": 100740,
+        "sha256": "7b4a757e6f611409b37a81220e045260c9c08d0762d58877e85752b99973a1f3"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/gallery-6.webp",
+        "bytes": 136274,
+        "sha256": "e78fda528e00c3127b8944f72bdbf1d064721ac974a4db1d22eb97fe4c677f67"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/hero-bread.webp",
+        "bytes": 92654,
+        "sha256": "bd4de3768d7d581e533f6ab927d7ddfae85062ae9616a84f9a7887379ee7badd"
+      },
+      {
+        "path": "images/projects/bella-massa/optimized/sonho.webp",
+        "bytes": 106708,
+        "sha256": "402aaaec3c743b4de975256fc956791ac0993be06eeff189f64cf901978b59f9"
+      },
+      {
+        "path": "images/projects/bella-massa/vitrine.png",
+        "bytes": 1506268,
+        "sha256": "cba12c56dc39ceb83121aed778246fe9f8ac65ac7d3dcd795634ebb89a381536"
+      },
+      {
+        "path": "images/projects/bella-mobile.webp",
+        "bytes": 41552,
+        "sha256": "ac9b418f6a39d4bc2d251cf52c85e1b95866b4fb2f5b31beeebc07ba8c77dc6e"
+      },
+      {
+        "path": "images/projects/hs-mobile.webp",
+        "bytes": 29970,
+        "sha256": "73528eaefb3150e43700c94f39727842d5ea8a17eec246a23939189f20e06d31"
+      },
+      {
+        "path": "images/projects/odonto-mobile.webp",
+        "bytes": 35016,
+        "sha256": "75888da7036e4dbca93414b371de27419f5b5696a2cde7b2baa3191dc57f5d49"
+      },
+      {
+        "path": "images/services/ai-640.webp",
+        "bytes": 58620,
+        "sha256": "2c6543fe410def84d90c24c6b7189807c7d51665be0f1784a3332e12a2997a60"
+      },
+      {
+        "path": "images/services/ai-800.webp",
+        "bytes": 75440,
+        "sha256": "45a1fa42fdde10140fc4fce88ecb75f95544e6a1d4e3059e43e5a74fe8f6235e"
+      },
+      {
+        "path": "images/services/ai-original.png",
+        "bytes": 2023162,
+        "sha256": "71dee1aa7472cc17868788760988c130f19194e9359b79d2b36512ea4146c557"
+      },
+      {
+        "path": "images/share-en.jpg",
+        "bytes": 70388,
+        "sha256": "13c21f1a83f9343c3c1ce49a862be13b98f6c1fc25f9950e769f26d4c7a8b57b"
+      },
+      {
+        "path": "images/share-pt.jpg",
+        "bytes": 71499,
+        "sha256": "5a1bdd61402a69eda6d6e550d5ec61ade84cdd3a549dc7045662cffe03952f60"
+      },
+      {
+        "path": "index.html",
+        "bytes": 61260,
+        "sha256": "99d4c1c5c8b1a0a44ce475132cab133d9b0bfcb6e67d4cc64ada66efbc832491"
+      },
+      {
+        "path": "projects/odontoflow/index.html",
+        "bytes": 22299,
+        "sha256": "6af9e57175d884cedb263c63d661b2ab11e223e85278582f0c6d2282788a7836"
+      },
+      {
+        "path": "projects/padaria/__next.__PAGE__.txt",
+        "bytes": 3045,
+        "sha256": "b667f1c6b996a5f8b8e023d5e221c2522bfd113cff9276dc67fadef5b5a84ba1"
+      },
+      {
+        "path": "projects/padaria/__next._full.txt",
+        "bytes": 9518,
+        "sha256": "6a5f871b1489ae31891eab8efac9a9504736e84335100775e738fd0b896d7c65"
+      },
+      {
+        "path": "projects/padaria/__next._head.txt",
+        "bytes": 2515,
+        "sha256": "2003b1d3607cdd2304e8f58ac5651d6ae177e2ec1fcc8ee1bc6a31cb41dd6442"
+      },
+      {
+        "path": "projects/padaria/__next._index.txt",
+        "bytes": 2532,
+        "sha256": "93b1f1630fbda95e2104fe43b6632a78cbdbc0e42b07a3e5e346b65de429b38f"
+      },
+      {
+        "path": "projects/padaria/__next._tree.txt",
+        "bytes": 916,
+        "sha256": "031aee5733e0f351819e209c8601d61b61cd7e04f2bc17a22e0d8d576fe2e881"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/019heu8t6_-b_.js",
+        "bytes": 202294,
+        "sha256": "700c8cccc89198d94b54c8df6855173bbe6f5db9724160607f292da5850cba08"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/02yc90psx--ft.js",
+        "bytes": 22466,
+        "sha256": "19693612a30296546e9031ed0f285bf2cc373a539a945996df4346f0811818d4"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/03~yq9q893hmn.js",
+        "bytes": 112594,
+        "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0b8~0qw.2bnvu.css",
+        "bytes": 135353,
+        "sha256": "84ee0ea6cbb8193bd27a3c9b7eab9ab58da3851ee1611b6d0e74b9de3e326b8c"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0cje14_narrpx.js",
+        "bytes": 52529,
+        "sha256": "5ec8b4d6ab2f4d165681b2fd5a2a0b6a1df3504d37d569caee0a0707bdba1934"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0fsi8lw5utejl.js",
+        "bytes": 282,
+        "sha256": "e9786b1305894e4119bb9811a816dac9cf576755596dd989ee15b455749fc35e"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0p72~87ck8szq.js",
+        "bytes": 143344,
+        "sha256": "b49004907afe4aa0ef307aee15592090581bc1f5ac234e18b44fd625468594d7"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0s33i2x5o39t..css",
+        "bytes": 3817,
+        "sha256": "f3ed451331625a93ce1f278ba0b9c9b5014352d7dfdb2a6ab9ce1713f884238a"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/0ya5kixflpvgt.js",
+        "bytes": 3184,
+        "sha256": "e81201c919693c354b3c2f8d036733dc92aa6ad54d67ea946e9a44e3180584e3"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/10u3y4bw1ayzs.js",
+        "bytes": 227314,
+        "sha256": "96729d17b8a2af53780da369d20c5a17d99f8e8b76282bee3ef314c46fae5830"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/16i6fmniw2hxr.js",
+        "bytes": 57741,
+        "sha256": "b4d6c8629d198bfdd45a81d8101c224d12484adb25836d5a7df47615a7c5f449"
+      },
+      {
+        "path": "projects/padaria/_next/static/chunks/turbopack-15l5w5z8.nz6_.js",
+        "bytes": 10607,
+        "sha256": "351aca96430d8dea3361573bf00dec0643302e8810246061625a5ff5d2a9ae43"
+      },
+      {
+        "path": "projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_buildManifest.js",
+        "bytes": 219,
+        "sha256": "9476e0afd3f9da68a64e6ec58631191fd3eaca62c9f5a377e7517fe9a89e59ea"
+      },
+      {
+        "path": "projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_clientMiddlewareManifest.js",
+        "bytes": 96,
+        "sha256": "5483e3295dc35dfe29ea932efc85341c916f10ff78ff5b0e965e003710893a4a"
+      },
+      {
+        "path": "projects/padaria/_next/static/iUupTJcewW4iLgJ166BTh/_ssgManifest.js",
+        "bytes": 80,
+        "sha256": "678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/14e23f9b59180572-s.08.c8psu~gif9.woff2",
+        "bytes": 9056,
+        "sha256": "8fa67d5f0ab2a1d0b924729a0411a069b384d7a236edd96a6767ef342a6d048f"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/20f1c48c725d3555-s.09l1jz5ihg0p~.woff2",
+        "bytes": 2988,
+        "sha256": "f74c0a0ebbe359255553a5445ccf2a75973d9c70807452ca12820b7bcfc9bbb9"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/2a65768255d6b625-s.p.14by5b4al-y~f.woff2",
+        "bytes": 38460,
+        "sha256": "5d91eb5d522a03081946c44c8ca17c902230dfed5f0f9b5014262135d47b15b2"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/345c85a432359eed-s.p.0az0.9544w3d6.woff2",
+        "bytes": 14168,
+        "sha256": "7a7ce1a34f3e9944fe88fc61abbc93b6db383afa2b90815fd7ccea456fbce4e5"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/65c558afe41e89d6-s.113htgw8u-emy.woff2",
+        "bytes": 21144,
+        "sha256": "d7f9db9b1034978ebebdf7312aa4aee55dff3ef6039e7ff71413780bd4a05558"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/8e451580e5e95631-s.p.0put2--9ix-3p.woff2",
+        "bytes": 13980,
+        "sha256": "d4ae5188a65370ecfe28f42293bbee8297cfd5712c6aadfdb270d48f2bcd88b0"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/b49b0d9b851e4899-s.0yfy_qj1.2qn0.woff2",
+        "bytes": 20980,
+        "sha256": "5628567856d60d714e7a35bcac9e3de08b336d63b12138f61b970990a1ee9547"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/b529365fa126a3f2-s.17~hndooavd5u.woff2",
+        "bytes": 2988,
+        "sha256": "b85c84c655bcbba3bd628b2c1fea0fbdb5b158a9022281a2f910e82fd6da5098"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/d74bdd14d6019bc6-s.02x781ca3~dwt.woff2",
+        "bytes": 3028,
+        "sha256": "78e850d569834892d3f4bdfd2084c7a7c0dc64ae4226f3231af30dae706400e2"
+      },
+      {
+        "path": "projects/padaria/_next/static/media/f30fd2e485acf1bc-s.p.0_qs2mjxez25z.woff2",
+        "bytes": 13912,
+        "sha256": "7bb29c58eadc0f0c7b704f5fce2490d10cb62efa55797a09c9b8f91b3b54cb34"
+      },
+      {
+        "path": "projects/padaria/apple-icon.png",
+        "bytes": 2626,
+        "sha256": "da678942d4656a903f61000551cc51c09464d7a223faaae304e8210e1ca19257"
+      },
+      {
+        "path": "projects/padaria/icon-dark-32x32.png",
+        "bytes": 585,
+        "sha256": "8a1570b2955c3748b6844356a7487d88c60f9f1e699e870a3452a3decd1ba03c"
+      },
+      {
+        "path": "projects/padaria/icon-light-32x32.png",
+        "bytes": 566,
+        "sha256": "83145e5bb033ace23cd8e7fbb63e7c39733aaf58f8a7280d7800995cced6f7c2"
+      },
+      {
+        "path": "projects/padaria/icon.svg",
+        "bytes": 1304,
+        "sha256": "263f117c0c69a44d3206a5702105c178ebaa164bca325f3c3973a13bd948f1bf"
+      },
+      {
+        "path": "projects/padaria/images/baker-hands.png",
+        "bytes": 1519481,
+        "sha256": "dd22161965bd017fecd406df8c5e83db4bf19cf2943477562cf9530f2bf114ea"
+      },
+      {
+        "path": "projects/padaria/images/baker-hands.webp",
+        "bytes": 84486,
+        "sha256": "c30e3398606a74a3d2cf4c1db9550393db014bf1866f02cc72ba69bd50427cb8"
+      },
+      {
+        "path": "projects/padaria/images/bakery-interior.png",
+        "bytes": 1506200,
+        "sha256": "c504e148e0822c2f088d56f9c47d8afe7329d2ce553dcfe130268135fed280b3"
+      },
+      {
+        "path": "projects/padaria/images/bakery-interior.webp",
+        "bytes": 102874,
+        "sha256": "061df98a991eaed15d418daedf09e20d8e269821060f5029ea3dbc17d2859d83"
+      },
+      {
+        "path": "projects/padaria/images/cake.png",
+        "bytes": 1493246,
+        "sha256": "3fd6591b7efd15d3d04070408f0789fa1e5b143c13611f6597db6cc055a3b271"
+      },
+      {
+        "path": "projects/padaria/images/cake.webp",
+        "bytes": 79632,
+        "sha256": "491638b72c8c258f1b6eb06d16abfbdd699d3b88e7d4fe5a0cc806d64d907e0c"
+      },
+      {
+        "path": "projects/padaria/images/coffee.png",
+        "bytes": 1338495,
+        "sha256": "17373bd4f7ce89ed7e1430c3fa49456f9071514428454b9a67f76e08ff862ab2"
+      },
+      {
+        "path": "projects/padaria/images/coffee.webp",
+        "bytes": 52874,
+        "sha256": "44946fa6c5777f32dce5d38481d7b819efa308645f2087ce4722d3dc7a9f7601"
+      },
+      {
+        "path": "projects/padaria/images/croissant.png",
+        "bytes": 1397111,
+        "sha256": "5ab074278310e7c72c84dc8f30206baa29f93a3f059931673475eb3d8f1745ed"
+      },
+      {
+        "path": "projects/padaria/images/croissant.webp",
+        "bytes": 65044,
+        "sha256": "1d69c06c3817e5ed36d7a9703202c6a3bcf0d2b2f30cf597fb86745e92d91052"
+      },
+      {
+        "path": "projects/padaria/images/french-bread.png",
+        "bytes": 1603270,
+        "sha256": "9f00d5512f335a3be803fa598cb2a37045a378431090a2b759c2be0bc3717eaa"
+      },
+      {
+        "path": "projects/padaria/images/french-bread.webp",
+        "bytes": 113850,
+        "sha256": "fc939e47baed057104a9e62cc682697cb2f5fe20ae804992b0e0e28e949037cd"
+      },
+      {
+        "path": "projects/padaria/images/gallery-1.png",
+        "bytes": 1506268,
+        "sha256": "cba12c56dc39ceb83121aed778246fe9f8ac65ac7d3dcd795634ebb89a381536"
+      },
+      {
+        "path": "projects/padaria/images/gallery-1.webp",
+        "bytes": 109198,
+        "sha256": "fc76704075b05dd3430a6e579b658f3a06a4afd065e0e9f79f59b88d3107256e"
+      },
+      {
+        "path": "projects/padaria/images/gallery-2.png",
+        "bytes": 1638233,
+        "sha256": "1a81aa8f1f7a694bf20bcbdc6c86cd4d4a596a1bdc473be73c06c753c94c80d1"
+      },
+      {
+        "path": "projects/padaria/images/gallery-2.webp",
+        "bytes": 126838,
+        "sha256": "bb8b7a37c78efa09893c209e7865c3af13c77a51eb408b4a0a26f142400ef1b0"
+      },
+      {
+        "path": "projects/padaria/images/gallery-3.png",
+        "bytes": 1458294,
+        "sha256": "bcc99955d7af4d33c84068fbd1ef4d423357d725272f1978aa95bd34f50b1318"
+      },
+      {
+        "path": "projects/padaria/images/gallery-3.webp",
+        "bytes": 79564,
+        "sha256": "9c6016470cf286443febf6cc1099a8912785aeb5fcde205376a3b843e8804311"
+      },
+      {
+        "path": "projects/padaria/images/gallery-4.png",
+        "bytes": 1562715,
+        "sha256": "6950f10eaf1a9930f6f691b7ad6f0f1f45d0be4370e8cc4cfdd03cc208231d2a"
+      },
+      {
+        "path": "projects/padaria/images/gallery-4.webp",
+        "bytes": 119556,
+        "sha256": "5af969852dcfd5ac0c650fba336ea509949cfb8aa8d807a717086111d04ce04f"
+      },
+      {
+        "path": "projects/padaria/images/gallery-5.png",
+        "bytes": 1467189,
+        "sha256": "f4842abced3c7c90b023ca37c52a6633666c4e01d13c0084400fe8322117852c"
+      },
+      {
+        "path": "projects/padaria/images/gallery-5.webp",
+        "bytes": 100740,
+        "sha256": "7b4a757e6f611409b37a81220e045260c9c08d0762d58877e85752b99973a1f3"
+      },
+      {
+        "path": "projects/padaria/images/gallery-6.png",
+        "bytes": 1605247,
+        "sha256": "f999348ac4b3d44f5b06992c133ceb303d4bd15914da04d31a43571426def375"
+      },
+      {
+        "path": "projects/padaria/images/gallery-6.webp",
+        "bytes": 136274,
+        "sha256": "e78fda528e00c3127b8944f72bdbf1d064721ac974a4db1d22eb97fe4c677f67"
+      },
+      {
+        "path": "projects/padaria/images/hero-bread.png",
+        "bytes": 1470132,
+        "sha256": "10f9103c6fa742293d7e20806c6d648a03abe367a1e2ab796cd09f84ca431d0e"
+      },
+      {
+        "path": "projects/padaria/images/hero-bread.webp",
+        "bytes": 92654,
+        "sha256": "bd4de3768d7d581e533f6ab927d7ddfae85062ae9616a84f9a7887379ee7badd"
+      },
+      {
+        "path": "projects/padaria/images/sonho.png",
+        "bytes": 1572541,
+        "sha256": "86fc07614789d45328293c1b7859d9ccdb5272a72f99bc4303d4633b905faab6"
+      },
+      {
+        "path": "projects/padaria/images/sonho.webp",
+        "bytes": 106708,
+        "sha256": "402aaaec3c743b4de975256fc956791ac0993be06eeff189f64cf901978b59f9"
+      },
+      {
+        "path": "projects/padaria/index.html",
+        "bytes": 48667,
+        "sha256": "fb29b48ae83110b92e0c6557ae9ca72685a01539717d8da9f4b0f7b9f21e6576"
+      },
+      {
+        "path": "projects/padaria/index.txt",
+        "bytes": 9518,
+        "sha256": "6a5f871b1489ae31891eab8efac9a9504736e84335100775e738fd0b896d7c65"
+      },
+      {
+        "path": "projects/padaria/LICENSE.txt",
+        "bytes": 1095,
+        "sha256": "1ebfcbb1b0c675b952b15ece96a64d2683d574aa60316bd8b9d1780e7de73e84"
+      },
+      {
+        "path": "projects/padaria/portfolio-extras.css",
+        "bytes": 4400,
+        "sha256": "9a5f73b00218d3f678b23afaf38a266baf64323d3b2441d9347592071f0cdb3d"
+      },
+      {
+        "path": "projects/padaria/portfolio-extras.js",
+        "bytes": 4021,
+        "sha256": "bac3b9171ebf6d6efb99b3ce1f606ebbca7c8de395c4a57cba668e6cb5e7b10f"
+      },
+      {
+        "path": "projetos/bella-massa/index.html",
+        "bytes": 31161,
+        "sha256": "aa123dc944011ff6dd60219bafe7e1fe4124549dc2c5d2dcdc77e13cfc56a549"
+      },
+      {
+        "path": "projetos/bella-massa/tecnica/index.html",
+        "bytes": 32099,
+        "sha256": "e312b117dffaf1f80daedb714dcd1a14368af3b9916d5e7b9ad0970170e64f5b"
+      },
+      {
+        "path": "projetos/hs-imas/index.html",
+        "bytes": 30886,
+        "sha256": "eb7840ee336870ba4b127e11b245ecfc419a5a51dcf0d07345eb7ff8c3e04e1f"
+      },
+      {
+        "path": "projetos/hs-imas/tecnica/index.html",
+        "bytes": 30166,
+        "sha256": "b47522df94096af3a055335517f9374b520cf91997687db1a6cf84958ed4339f"
+      },
+      {
+        "path": "projetos/index.html",
+        "bytes": 38128,
+        "sha256": "06ce3e6ac287805b0f45a4357b12fe884800c30787fbaeddb1490a20be23afa0"
+      },
+      {
+        "path": "projetos/odontoflow/index.html",
+        "bytes": 30214,
+        "sha256": "77f5008f3023dfd4a3f352c0854346e482e544f1925223f16468a31411616368"
+      },
+      {
+        "path": "projetos/odontoflow/tecnica/index.html",
+        "bytes": 30157,
+        "sha256": "306f507ddea0d33141df8b70f46128e60be3bef6a17a863b05f9773855a51a1f"
+      },
+      {
+        "path": "robots.txt",
+        "bytes": 23,
+        "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+      },
+      {
+        "path": "services.html",
+        "bytes": 85326,
+        "sha256": "0c53013a0d9c192854b4ddfd9fd02523db8207733ad0652a45bb3ed7caeb9fea"
+      },
+      {
+        "path": "servicos/agendamento/index.html",
+        "bytes": 18701,
+        "sha256": "ef43e0651c3c6818ade1fd454b24f1e2710d5f45eab9f3be4f990b2fa4c1ff91"
+      },
+      {
+        "path": "servicos/agentes-ia/index.html",
+        "bytes": 18627,
+        "sha256": "78dd67dd67ffb98efe159fa6c5e0c792ac24ed0f6417c316067a0df52921103f"
+      },
+      {
+        "path": "servicos/automacoes/index.html",
+        "bytes": 18509,
+        "sha256": "861d3751c7ee716c62e7020d4874f12bda8879632daa4c3c123828927e2b9186"
+      },
+      {
+        "path": "servicos/catalogos-digitais/index.html",
+        "bytes": 18566,
+        "sha256": "280b1bc2ca0ab1663fd1d7f5c2503d39cc77aa8c022c51b6734ed06fb0791591"
+      },
+      {
+        "path": "servicos/index.html",
+        "bytes": 86820,
+        "sha256": "0b16d94eddcc811b7b11feea61913aca0734ff1a8ad52ef3e04afb681dd869bd"
+      },
+      {
+        "path": "servicos/landing-pages/index.html",
+        "bytes": 18511,
+        "sha256": "11d987438337f5df2a11ab81d4d119ea90ac8cc0b0bec92bdd483cafd8651209"
+      },
+      {
+        "path": "servicos/lojas-virtuais/index.html",
+        "bytes": 18610,
+        "sha256": "cec4a715096cd362e7bab3fa09dcbc6a7a17ea2c1491422e8c21394576b0e0d6"
+      },
+      {
+        "path": "servicos/manutencao/index.html",
+        "bytes": 18583,
+        "sha256": "775dcb9173ea935a83828a6019856d9207229e587be3cd92bf49013607cdc02b"
+      },
+      {
+        "path": "servicos/odontoflow/index.html",
+        "bytes": 19068,
+        "sha256": "8223f5599b322978d0bab5dccd753108cfeff46e831f330fc8027647f5a59fd0"
+      },
+      {
+        "path": "servicos/portfolios/index.html",
+        "bytes": 18542,
+        "sha256": "bbcee97e93a9c144afda9c8f35ada9706944c0fc96399336cd082e5ed1a2d4d4"
+      },
+      {
+        "path": "servicos/sistemas-personalizados/index.html",
+        "bytes": 18606,
+        "sha256": "4a8d89782ad8378a7367c90d31aa33d676015853b529891c66d30ad883e10262"
+      },
+      {
+        "path": "servicos/sites-institucionais/index.html",
+        "bytes": 18715,
+        "sha256": "b78c7a2187a16ba2c31f715d4c31237ec7d459baa877c1cd619bd338be5c3222"
+      },
+      {
+        "path": "servicos.html",
+        "bytes": 86479,
+        "sha256": "fa56c2ef170c36812fc9bbf20d7ee08a155109662f855a2a3f6583ae1f5fa6bd"
+      },
+      {
+        "path": "sobre/index.html",
+        "bytes": 26362,
+        "sha256": "d7103920c12479ea165dfc1f5ebf5f9630bb1c91ff7323a79b8fdcc1feca66c3"
+      },
+      {
+        "path": "sobre/trajetoria/index.html",
+        "bytes": 49047,
+        "sha256": "abe70253fcade30353996c342bf03e4d9dbf0302952084930f4b3ad893a0549d"
+      }
+    ]
+  }
+}

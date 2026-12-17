@@ -34,7 +34,7 @@ flowchart LR
 
 A entrada principal e os aliases antigos de Serviços são HTML do Vite. O script acrescenta páginas profundas, perspectivas comerciais e técnicas, e rotas localizadas de erro. As páginas geradas mantêm uma base relativa que também funciona sob subdiretório. A OdontoFlow é pré-renderizada pelo mesmo pipeline. A Bella Massa mantém seu runtime próprio e é copiada pelo Vite a partir de `public/`. [Entradas e preview](../vite.config.ts) · [Prerender](../scripts/render.mjs) · [Imagens Bella Massa](../scripts/prepare-bakery.mjs)
 
-Defina `SITE_URL` para gerar as URLs canônicas, alternativas, sitemap e metadados de compartilhamento. Inclua o subdiretório quando o host usar um prefixo. A entrega serve `dist/`. Configure o host com erro HTTP 404 e o documento no idioma da rota. O preview valida a configuração local. [README](../README.md) · [Fluxo de publicação de projetos](PROJECT_IMPORT_WORKFLOW.md)
+O perfil `release` exige `SITE_URL` HTTPS para gerar canônicas, alternativas, sitemap e metadados de compartilhamento. Inclua o subdiretório quando o host usar um prefixo. A entrega serve `dist/`. Configure o host com erro HTTP 404 e o documento no idioma da rota. [Guia de publicação](audits/portfolio-11-6/DEPLOYMENT-GUIDE.md)
 
 ## Conteúdo, estado e fronteiras
 

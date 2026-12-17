@@ -10,4 +10,6 @@ export const contactPrivacyCopy = {
     'While you fill it in, this site keeps the draft on the current page. For questions about your data, ',
   ),
   email: local('fale comigo por e-mail', 'email me'),
+  unavailable: local('O envio pelo formulário está indisponível. Para continuar,', 'Form delivery is unavailable. To get in touch,'),
+  timeout: local('O envio demorou e o recebimento ficou sem confirmação. Para confirmar,', 'The request took too long to confirm delivery. To check whether it arrived,'),
 }

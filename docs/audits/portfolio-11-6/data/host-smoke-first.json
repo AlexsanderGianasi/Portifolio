@@ -1,0 +1,656 @@
+{
+  "staging": {
+    "mount": "/portfolio/",
+    "samples": [
+      {
+        "path": "",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "10046",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:30 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/jsx-runtime-hBtjmZxa.js",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-encoding": "gzip",
+          "content-length": "69631",
+          "content-type": "text/javascript; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:30 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/main-CcdJnJX0.css",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "34378",
+          "content-type": "text/css; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/main-CcdJnJX0.css",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "34378",
+          "content-type": "text/css; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-length": "25960",
+          "content-type": "font/woff2",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "en.html",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "9612",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "servicos.html?source=fixture",
+        "status": 308,
+        "headers": {
+          "connection": "keep-alive",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "location": "/portfolio/servicos/?source=fixture",
+          "transfer-encoding": "chunked"
+        }
+      },
+      {
+        "path": "en/missing-audit/deep/",
+        "status": 404,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "4143",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "unavailable-audit/",
+        "status": 404,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "4264",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/missing-audit.js",
+        "status": 404,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "transfer-encoding": "chunked",
+          "x-content-type-options": "nosniff"
+        }
+      },
+      {
+        "path": "images/profile/hero-transparent-640.webp",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-length": "38394",
+          "content-type": "image/webp",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "favicon.svg",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-length": "606",
+          "content-type": "image/svg+xml",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/downloads/Alexsander_Gianasi_Curriculo.pdf",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-length": "72052",
+          "content-type": "application/pdf",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "robots.txt",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "27",
+          "content-type": "text/plain; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "projects/odontoflow/",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "4405",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "projects/padaria/",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "7884",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-GFtoUc+2WbIWfAsM/uVy4CyG5nhYVkXHoxvm4iJc0Ss=' 'sha256-MDCxMZJkTV/DvSVqaAFYJa04RW2h+hAGFbUieodiV9E=' 'sha256-Snz51J4+u+Vm7k3iTdUxm5framsLhbztbRh5r0Aelr8=' 'sha256-BUYkO9bYmSfqziX913pOv142vf2WMeebMHxn8oY9n3s=' 'sha256-xT14ZUOVeIcnGBjW5mEyIQmzex+RhA0Btyb/dEL9qYU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:31 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-robots-tag": "noindex"
+        }
+      }
+    ],
+    "violations": [
+      {
+        "path": "",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "en/about/journey/",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "projetos/",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "servicos/",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "en/contact/",
+        "directive": "font-src",
+        "blocked": "data"
+      }
+    ],
+    "endpoints": [],
+    "disabledFormPreservesDraft": true
+  },
+  "release": {
+    "mount": "/",
+    "samples": [
+      {
+        "path": "",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "9988",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "assets/jsx-runtime-hBtjmZxa.js",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-encoding": "gzip",
+          "content-length": "69631",
+          "content-type": "text/javascript; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "assets/main-CcdJnJX0.css",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "34378",
+          "content-type": "text/css; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "assets/main-CcdJnJX0.css",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "34378",
+          "content-type": "text/css; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=31536000, immutable",
+          "connection": "keep-alive",
+          "content-length": "25960",
+          "content-type": "font/woff2",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "en.html",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "9603",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "servicos.html?source=fixture",
+        "status": 308,
+        "headers": {
+          "connection": "keep-alive",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "location": "/servicos/?source=fixture",
+          "transfer-encoding": "chunked"
+        }
+      },
+      {
+        "path": "en/missing-audit/deep/",
+        "status": 404,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "4151",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "unavailable-audit/",
+        "status": 404,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "4271",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-yMeoxg0bICN3N8ewCq1eX6p0Exh37STgNmfjoLFlrBE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "assets/missing-audit.js",
+        "status": 404,
+        "headers": {
+          "cache-control": "no-store",
+          "connection": "keep-alive",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "transfer-encoding": "chunked",
+          "x-content-type-options": "nosniff"
+        }
+      },
+      {
+        "path": "images/profile/hero-transparent-640.webp",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-length": "38394",
+          "content-type": "image/webp",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "favicon.svg",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-length": "606",
+          "content-type": "image/svg+xml",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "assets/downloads/Alexsander_Gianasi_Curriculo.pdf",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-length": "72052",
+          "content-type": "application/pdf",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "robots.txt",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "66",
+          "content-type": "text/plain; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "sitemap.xml",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "450",
+          "content-type": "application/xml; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY"
+        }
+      },
+      {
+        "path": "projects/odontoflow/",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "4405",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-robots-tag": "noindex"
+        }
+      },
+      {
+        "path": "projects/padaria/",
+        "status": 200,
+        "headers": {
+          "cache-control": "public, max-age=0, must-revalidate",
+          "connection": "keep-alive",
+          "content-encoding": "br",
+          "content-length": "7892",
+          "content-security-policy-report-only": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-+Cf600fvdtVWZcWxDyJ/VwvsxUJ1dV1sonw7Vnc0fAQ=' 'sha256-G1+IQeMjoWlXdVXHDs8IpeaPVvdy1A9byCV2efla+5I=' 'sha256-Snz51J4+u+Vm7k3iTdUxm5framsLhbztbRh5r0Aelr8=' 'sha256-bu+m3aCaILiLyQCT6w+CQwz7EDZQMj9ZKLEJGy6o92s=' 'sha256-eaLexmoD0ICx+A3BFgvtVz4ToTGp2T+9PY7gPbM3iZg='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; frame-src 'self' https://www.hsimas.com; connect-src 'self' https://api.emailjs.com; form-action 'self' mailto:",
+          "content-type": "text/html; charset=utf-8",
+          "date": "Wed, 16 Dec 2026 14:25:42 GMT",
+          "keep-alive": "timeout=5",
+          "permissions-policy": "camera=(), microphone=(), geolocation=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "SAMEORIGIN",
+          "x-robots-tag": "noindex"
+        }
+      }
+    ],
+    "violations": [
+      {
+        "path": "",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "en/about/journey/",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "projetos/",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "servicos/",
+        "directive": "font-src",
+        "blocked": "data"
+      },
+      {
+        "path": "en/contact/",
+        "directive": "font-src",
+        "blocked": "data"
+      }
+    ],
+    "endpoints": [],
+    "disabledFormPreservesDraft": true
+  }
+}

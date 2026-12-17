@@ -1,0 +1,53 @@
+[
+  {
+    "owner": "Proprietário e host",
+    "status": "pendente",
+    "scope": [
+      "implantação autorizada",
+      "HTTPS, CSP e HSTS",
+      "cache e compressão",
+      "rotas de erro, sitemap e rollback"
+    ]
+  },
+  {
+    "owner": "Proprietário e EmailJS",
+    "status": "pendente",
+    "scope": [
+      "conta, templates e origens permitidas",
+      "autorização e entrega real",
+      "retenção e acesso"
+    ]
+  },
+  {
+    "owner": "Proprietário",
+    "status": "pendente",
+    "scope": [
+      "LinkedIn e WhatsApp físico",
+      "autoria, experiências, inglês e PDF"
+    ]
+  },
+  {
+    "owner": "QA físico",
+    "status": "pendente",
+    "scope": [
+      "iPhone, iPad e Android",
+      "teclado virtual, pinch, safe areas e orientação",
+      "VoiceOver e TalkBack"
+    ]
+  },
+  {
+    "owner": "Performance",
+    "status": "pendente",
+    "scope": [
+      "composição e hardware distinto",
+      "INP de campo"
+    ]
+  },
+  {
+    "owner": "Plataformas sociais",
+    "status": "pendente",
+    "scope": [
+      "processamento de prévias PT e EN"
+    ]
+  }
+]

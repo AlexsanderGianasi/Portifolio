@@ -26,7 +26,6 @@ export const staticAssets = [portrait.src, heroPortrait.src, links.resume, ...pr
   ...(image ? [image.src] : []), ...(gallery ?? []).map((item) => item.src),
 ])]
 export { projects }
-export const shareImage = portrait
 
 export const person = {
   '@context': 'https://schema.org',

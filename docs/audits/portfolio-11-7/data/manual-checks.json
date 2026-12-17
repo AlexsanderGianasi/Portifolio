@@ -1,0 +1,90 @@
+[
+  {
+    "flow": "touch-landscape-service",
+    "visible": true
+  },
+  {
+    "flow": "text-resize",
+    "path": "/",
+    "before": {
+      "root": 640,
+      "viewport": 640
+    },
+    "after": {
+      "root": 640,
+      "viewport": 640,
+      "height": 768,
+      "clipping": []
+    }
+  },
+  {
+    "flow": "text-resize",
+    "path": "/sobre/trajetoria/",
+    "before": {
+      "root": 640,
+      "viewport": 640
+    },
+    "after": {
+      "root": 640,
+      "viewport": 640,
+      "height": 768,
+      "clipping": []
+    }
+  },
+  {
+    "flow": "text-resize",
+    "path": "/projetos/",
+    "before": {
+      "root": 625,
+      "viewport": 640
+    },
+    "after": {
+      "root": 889,
+      "viewport": 640,
+      "height": 768,
+      "clipping": []
+    }
+  },
+  {
+    "flow": "text-resize",
+    "path": "/habilidades/",
+    "before": {
+      "root": 640,
+      "viewport": 640
+    },
+    "after": {
+      "root": 770,
+      "viewport": 640,
+      "height": 768,
+      "clipping": []
+    }
+  },
+  {
+    "flow": "text-resize",
+    "path": "/servicos/",
+    "before": {
+      "root": 625,
+      "viewport": 640
+    },
+    "after": {
+      "root": 625,
+      "viewport": 640,
+      "height": 768,
+      "clipping": []
+    }
+  },
+  {
+    "flow": "text-resize",
+    "path": "/contato/",
+    "before": {
+      "root": 640,
+      "viewport": 640
+    },
+    "after": {
+      "root": 640,
+      "viewport": 640,
+      "height": 768,
+      "clipping": []
+    }
+  }
+]

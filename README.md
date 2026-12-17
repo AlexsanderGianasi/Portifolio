@@ -22,13 +22,15 @@ pnpm build
 pnpm preview
 ```
 
-Rode `pnpm test:unit` para regras de catálogo, busca e rotas, e `pnpm test:projects` para o fluxo de importação. Para a suíte de navegador, instale o Chromium com `pnpm exec playwright install chromium` e rode `pnpm test:e2e` com o build atualizado. O Playwright abre um preview próprio na porta 4587. [Configuração e matriz cross-browser](docs/TESTING.md)
+Rode `pnpm test:unit` para regras de catálogo, busca e rotas, e `pnpm test:projects` para o fluxo de importação. Para a suíte de navegador, instale o Chromium, gere o build com `PORTFOLIO_BUILD=test` e rode `pnpm test:e2e`. O perfil de teste usa IDs sintéticos e o Playwright intercepta o envio. [Configuração e matriz cross-browser](docs/TESTING.md)
 
 Um único comando prepara o portfólio e as demos em `dist/`. A OdontoFlow é uma entrada própria do Vite. A Bella Massa é a exportação estática revisada em `public/projects/padaria/`. Em `projects/padaria/`, o manifesto dos WebP alimenta a etapa de assets e os componentes React registram uma implementação histórica. [Entradas e demos](docs/ARCHITECTURE.md#entradas-rotas-e-publicação)
 
 | Variável | Uso |
 | --- | --- |
-| `SITE_URL` | URL pública para gerar canônicas, `hreflang` e metadados. Inclua o prefixo se a hospedagem servir o site em subdiretório |
+| `PORTFOLIO_BUILD` | `local` por padrão. Use `test` para a suíte, `staging` para validação em ambiente separado e `release` para a entrega indexável |
+| `SITE_URL` | URL HTTPS em staging e release. Inclua o prefixo quando a hospedagem servir em subdiretório |
+| `VITE_EMAILJS_SERVICE_ID`, `VITE_EMAILJS_TEMPLATE_ID`, `VITE_EMAILJS_PUBLIC_KEY` | Valores públicos da integração. Em release, configure o trio ou defina `PORTFOLIO_CONTACT=off` explicitamente |
 | `PLAYWRIGHT_CHANNEL` | Use `msedge` para selecionar o Microsoft Edge instalado |
 
 ## Rotas

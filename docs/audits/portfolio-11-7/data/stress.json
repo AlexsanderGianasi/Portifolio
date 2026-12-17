@@ -1,0 +1,233 @@
+{
+  "services": {
+    "completed": 20,
+    "errors": [],
+    "samples": [
+      {
+        "step": 0,
+        "documents": 8,
+        "nodes": 1881,
+        "jsEventListeners": 294
+      },
+      {
+        "step": 1,
+        "documents": 8,
+        "nodes": 2139,
+        "jsEventListeners": 387,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 10,
+        "documents": 8,
+        "nodes": 4336,
+        "jsEventListeners": 1226,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 20,
+        "documents": 8,
+        "nodes": 6776,
+        "jsEventListeners": 2156,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": "gc",
+        "documents": 2,
+        "nodes": 5281,
+        "jsEventListeners": 527
+      }
+    ]
+  },
+  "projects": {
+    "completed": 20,
+    "errors": [],
+    "samples": [
+      {
+        "step": 0,
+        "documents": 8,
+        "nodes": 983,
+        "jsEventListeners": 277
+      },
+      {
+        "step": 1,
+        "documents": 8,
+        "nodes": 1311,
+        "jsEventListeners": 351,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 10,
+        "documents": 8,
+        "nodes": 4182,
+        "jsEventListeners": 1019,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 20,
+        "documents": 8,
+        "nodes": 7372,
+        "jsEventListeners": 1775,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": "gc",
+        "documents": 2,
+        "nodes": 928,
+        "jsEventListeners": 276
+      }
+    ]
+  },
+  "mascot": {
+    "completed": 20,
+    "errors": [],
+    "samples": [
+      {
+        "step": 0,
+        "documents": 38,
+        "nodes": 1294,
+        "jsEventListeners": 324
+      },
+      {
+        "step": 1,
+        "documents": 38,
+        "nodes": 1305,
+        "jsEventListeners": 328,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 10,
+        "documents": 38,
+        "nodes": 1334,
+        "jsEventListeners": 346,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 20,
+        "documents": 38,
+        "nodes": 1359,
+        "jsEventListeners": 366,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": "gc",
+        "documents": 17,
+        "nodes": 1206,
+        "jsEventListeners": 323
+      }
+    ]
+  },
+  "theme": {
+    "completed": 20,
+    "errors": [],
+    "samples": [
+      {
+        "step": 0,
+        "documents": 8,
+        "nodes": 813,
+        "jsEventListeners": 244
+      },
+      {
+        "step": 1,
+        "documents": 8,
+        "nodes": 818,
+        "jsEventListeners": 257,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 10,
+        "documents": 8,
+        "nodes": 841,
+        "jsEventListeners": 257,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": 20,
+        "documents": 8,
+        "nodes": 861,
+        "jsEventListeners": 257,
+        "frames": 1,
+        "focus": 1
+      },
+      {
+        "step": "gc",
+        "documents": 2,
+        "nodes": 776,
+        "jsEventListeners": 254
+      }
+    ]
+  },
+  "journey": {
+    "completed": 20,
+    "timings": [
+      1623.5,
+      2010.699999999255,
+      1924.2000000001863,
+      2003.7999999998137,
+      2013.4000000003725,
+      2005.2999999998137,
+      1995.4000000003725,
+      2001.9000000003725,
+      1997.3999999994412,
+      1997.7999999998137,
+      2007.4000000003725,
+      2040.7000000001863,
+      2005.7999999998137,
+      2000.7999999998137,
+      1994.9000000003725,
+      2002.5,
+      2005,
+      2008.5999999996275,
+      2001.5,
+      2005.2000000001863
+    ],
+    "chapters": [
+      "minecraft",
+      "descoberta",
+      "rotina",
+      "proposito",
+      "primeiro-projeto",
+      "evolucao",
+      "inteligencia-artificial",
+      "valores",
+      "futuro",
+      "valores",
+      "inteligencia-artificial",
+      "evolucao",
+      "primeiro-projeto",
+      "proposito",
+      "rotina",
+      "descoberta",
+      "minecraft",
+      "curiosidade",
+      "minecraft",
+      "descoberta"
+    ],
+    "errors": []
+  },
+  "fallback": {
+    "activeCinematic": 0,
+    "headings": [
+      "It all began with curiosity.",
+      "From Minecraft to my first lines of code.",
+      "Figuring out what I wanted to do.",
+      "When time became my biggest challenge.",
+      "A new sense of purpose.",
+      "Putting what I learned into practice.",
+      "Learning, building, and growing.",
+      "Artificial intelligence as a learning tool.",
+      "The principles that guide my journey.",
+      "I’m still writing my story."
+    ]
+  }
+}

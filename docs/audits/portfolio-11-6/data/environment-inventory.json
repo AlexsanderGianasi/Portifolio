@@ -1,0 +1,15 @@
+{
+  "tools": { "node": "24.13.1", "pnpm": "12.23.0", "install": "pnpm install --frozen-lockfile" },
+  "config": [
+    {"name": "PORTFOLIO_BUILD", "default": "local", "required": false, "scope": "build", "values": ["local", "test", "staging", "release"], "public": "Efeitos visíveis em metadados e disponibilidade do formulário."},
+    {"name": "SITE_URL", "required": "staging e release", "default": null, "scope": "prerender e assets da demo exportada", "public": "Origem e prefixo dos metadados. HTTPS e host explícito."},
+    {"name": "PORTFOLIO_CONTACT", "required": "off quando se pretende desabilitar explicitamente no release", "default": null, "scope": "build", "missing": "Ativa com trio público completo. Staging fica desabilitado. Release exige decisão explícita."},
+    {"name": "VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, VITE_EMAILJS_PUBLIC_KEY", "default": null, "required": "release com envio habilitado", "scope": "ambiente de processo ou arquivos .env do Vite", "public": "Os três são públicos e fazem parte do chunk de envio quando habilitado. O perfil test usa IDs sintéticos. Credenciais privadas permanecem fora."},
+    {"name": "Vite base", "default": "./", "scope": "documentos HTML estáticos e entrega portátil", "production": "Paths do prerender são relativos ao nível do documento. Erros usam o prefixo público para servir fallback profundo. O prefixo também é aplicado ao export Bella Massa."},
+    {"name": "review", "default": "inativo", "scope": "servidor de desenvolvimento em loopback", "missing": "Catálogo usa apenas projetos publicados; o build rejeita review."},
+    {"name": "PLAYWRIGHT_CHANNEL", "default": "Chromium gerenciado", "scope": "testes", "public": false}
+  ],
+  "external": ["GitHub", "LinkedIn", "Instagram", "WhatsApp", "HS Imãs", "EmailJS quando habilitado", "Cliente de e-mail via mailto"],
+  "confirmation": ["Domínio principal e host definitivo", "Política do formulário e dados públicos do EmailJS", "Raiz da hospedagem ou prefixo"],
+  "demos": ["OdontoFlow como entrada independente Vite", "Bella Massa como export estático revisado com derivados WebP"]
+}

@@ -1,0 +1,31 @@
+{
+  "geometry": {
+    "total": 2494,
+    "categories": {
+      "desktop": 352,
+      "portrait": 352,
+      "landscape": 192,
+      "tablet": 352,
+      "sweep": 1246
+    },
+    "sweepWidths": 89,
+    "screenshots": 48,
+    "overflow": 0,
+    "mascotHits": 0
+  },
+  "axe": {
+    "contexts": 54,
+    "errors": 0,
+    "violations": {},
+    "review": {
+      "color-contrast": 52,
+      "label-content-name-mismatch": 2
+    }
+  },
+  "manifest": {
+    "sha256": "cb87936587ca3f757dea01ed7a9812105e532815c4af02eea9640e2b4b8dc855",
+    "sameAs116": true,
+    "files": 256,
+    "bytes": 37039311
+  }
+}

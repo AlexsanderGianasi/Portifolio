@@ -143,6 +143,8 @@ p { color: var(--muted); }
 .contact-form textarea { resize: vertical; }
 .contact-privacy { color: var(--muted); font-size: .86rem; line-height: 1.55; }
 .contact-privacy a { color: var(--accent); text-decoration: underline; text-underline-offset: .18em; }
+.asset-recovery { position: relative; z-index: 2; margin: 1rem; padding: 1rem; color: var(--text); background: var(--panel); border: 1px solid var(--line); }
+.asset-recovery .button { margin-top: .5rem; }
 .contact-form button { justify-self: start; }
 .contact-form button:disabled { opacity: .72; cursor: wait; }
 .feedback { min-height: 1.45rem; color: var(--success-text); font-size: .86rem; }

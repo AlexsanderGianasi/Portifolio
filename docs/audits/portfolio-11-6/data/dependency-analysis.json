@@ -1,0 +1,23 @@
+{
+  "advisory": "https://github.com/advisories/GHSA-3924-r96c-gp9w",
+  "minimatch": {
+    "before": "11.0.9",
+    "after": "11.0.10",
+    "scope": "dev/lint e parser"
+  },
+  "allAfter": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "productionAfter": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0
+  },
+  "source": "pnpm audit em 16 de dezembro de 2026"
+}

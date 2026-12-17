@@ -1,0 +1,26 @@
+[
+  {
+    "url": "/images/profile/hero-transparent-480.webp",
+    "error": "net::ERR_FAILED"
+  },
+  {
+    "url": "/assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2",
+    "error": "net::ERR_FAILED"
+  },
+  {
+    "url": "/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+    "error": "net::ERR_FAILED"
+  },
+  {
+    "url": "/projects/odontoflow/",
+    "error": "net::ERR_FAILED"
+  },
+  {
+    "url": "/assets/contact-page-Czpvdtrx.js",
+    "error": "net::ERR_FAILED"
+  },
+  {
+    "url": "/assets/contact-page-Czpvdtrx.js",
+    "error": "net::ERR_FAILED"
+  }
+]

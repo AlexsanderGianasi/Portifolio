@@ -56,6 +56,6 @@ if (page === 'home' && movedSections.includes(fragment)) {
   }
   markStartup?.('route-start')
   const screen = loadRouteScreen(page)
-  if (screen) void screen.then(mount)
+  if (screen) void screen.then(mount).catch(() => window.dispatchEvent(new Event('portfolio:asset-error')))
   else mount({})
 }

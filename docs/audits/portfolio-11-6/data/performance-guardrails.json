@@ -1,0 +1,371 @@
+{
+  "budgets": [
+    {
+      "file": "index.html",
+      "delivery": {
+        "jsGzip": 123625,
+        "cssGzip": 33208
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 335,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "sobre/trajetoria/index.html",
+      "delivery": {
+        "jsGzip": 133523,
+        "cssGzip": 33208
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 334,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "projetos/index.html",
+      "delivery": {
+        "jsGzip": 123625,
+        "cssGzip": 33208
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 335,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "habilidades/index.html",
+      "delivery": {
+        "jsGzip": 132309,
+        "cssGzip": 36315
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 332,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "habilidades/soft-skills/index.html",
+      "delivery": {
+        "jsGzip": 132309,
+        "cssGzip": 36315
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 332,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "servicos/index.html",
+      "delivery": {
+        "jsGzip": 146633,
+        "cssGzip": 33208
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 507,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "contato/index.html",
+      "delivery": {
+        "jsGzip": 131929,
+        "cssGzip": 36536
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 509,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "projetos/hs-imas/index.html",
+      "delivery": {
+        "jsGzip": 123625,
+        "cssGzip": 33208
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 335,
+        "cssGzip": 39
+      }
+    },
+    {
+      "file": "projects/odontoflow/index.html",
+      "delivery": {
+        "jsGzip": 76167,
+        "cssGzip": 4384
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 0,
+        "cssGzip": 0
+      }
+    },
+    {
+      "file": "projects/padaria/index.html",
+      "delivery": {
+        "jsGzip": 251411,
+        "cssGzip": 23610
+      },
+      "exceeded": [],
+      "passed": true,
+      "delta": {
+        "jsGzip": 0,
+        "cssGzip": 0
+      }
+    }
+  ],
+  "runtime": {
+    "window": "load + 950 ms",
+    "profile": "11.3 B, CDP direto",
+    "samples": {
+      "/": [
+        {
+          "lcp": 2784,
+          "requests": 27,
+          "js": 124225,
+          "transfer": 531770,
+          "routeScripts": [],
+          "taskMs": 4042.037
+        },
+        {
+          "lcp": 1872,
+          "requests": 27,
+          "js": 124225,
+          "transfer": 531770,
+          "routeScripts": [],
+          "taskMs": 3376.853
+        },
+        {
+          "lcp": 1800,
+          "requests": 27,
+          "js": 124225,
+          "transfer": 531770,
+          "routeScripts": [],
+          "taskMs": 3822.036
+        }
+      ],
+      "/projetos/": [
+        {
+          "lcp": 3268,
+          "requests": 11,
+          "js": 124225,
+          "transfer": 399576,
+          "routeScripts": [],
+          "taskMs": 3541.5359999999996
+        },
+        {
+          "lcp": 2896,
+          "requests": 11,
+          "js": 124225,
+          "transfer": 399576,
+          "routeScripts": [],
+          "taskMs": 2227.44
+        },
+        {
+          "lcp": 2576,
+          "requests": 11,
+          "js": 124225,
+          "transfer": 399576,
+          "routeScripts": [],
+          "taskMs": 2106.2949999999996
+        }
+      ],
+      "/servicos/": [
+        {
+          "lcp": 3160,
+          "requests": 13,
+          "js": 148776,
+          "transfer": 349152,
+          "routeScripts": [
+            "/assets/services-store-B1xpQp_K.js"
+          ],
+          "taskMs": 3341.867
+        },
+        {
+          "lcp": 3204,
+          "requests": 13,
+          "js": 148776,
+          "transfer": 349152,
+          "routeScripts": [
+            "/assets/services-store-B1xpQp_K.js"
+          ],
+          "taskMs": 3361.1209999999996
+        },
+        {
+          "lcp": 3168,
+          "requests": 13,
+          "js": 148776,
+          "transfer": 349152,
+          "routeScripts": [
+            "/assets/services-store-B1xpQp_K.js"
+          ],
+          "taskMs": 3315.176
+        }
+      ],
+      "/contato/": [
+        {
+          "lcp": 2884,
+          "requests": 13,
+          "js": 133498,
+          "transfer": 359329,
+          "routeScripts": [
+            "/assets/contact-page-Czpvdtrx.js"
+          ],
+          "taskMs": 2198.065
+        },
+        {
+          "lcp": 2432,
+          "requests": 13,
+          "js": 133498,
+          "transfer": 359329,
+          "routeScripts": [
+            "/assets/contact-page-Czpvdtrx.js"
+          ],
+          "taskMs": 2175.152
+        },
+        {
+          "lcp": 2404,
+          "requests": 13,
+          "js": 133498,
+          "transfer": 359329,
+          "routeScripts": [
+            "/assets/contact-page-Czpvdtrx.js"
+          ],
+          "taskMs": 2175.94
+        }
+      ],
+      "/habilidades/": [
+        {
+          "lcp": 2472,
+          "requests": 24,
+          "js": 134932,
+          "transfer": 309841,
+          "routeScripts": [
+            "/assets/skills-page-D1X0ZJtz.js"
+          ],
+          "taskMs": 3025.038
+        },
+        {
+          "lcp": 1764,
+          "requests": 24,
+          "js": 134932,
+          "transfer": 309841,
+          "routeScripts": [
+            "/assets/skills-page-D1X0ZJtz.js"
+          ],
+          "taskMs": 2692.5530000000003
+        },
+        {
+          "lcp": 1696,
+          "requests": 24,
+          "js": 134932,
+          "transfer": 309841,
+          "routeScripts": [
+            "/assets/skills-page-D1X0ZJtz.js"
+          ],
+          "taskMs": 2652.303
+        }
+      ],
+      "/sobre/trajetoria/": [
+        {
+          "lcp": 2348,
+          "requests": 13,
+          "js": 135256,
+          "transfer": 431010,
+          "routeScripts": [
+            "/assets/journey-DIf90Oac.js"
+          ],
+          "taskMs": 2745.833
+        },
+        {
+          "lcp": 2380,
+          "requests": 12,
+          "js": 135256,
+          "transfer": 429898,
+          "routeScripts": [
+            "/assets/journey-DIf90Oac.js"
+          ],
+          "taskMs": 2493.2729999999997
+        },
+        {
+          "lcp": 2396,
+          "requests": 12,
+          "js": 135256,
+          "transfer": 429898,
+          "routeScripts": [
+            "/assets/journey-DIf90Oac.js"
+          ],
+          "taskMs": 2495.294
+        }
+      ]
+    },
+    "median": {
+      "/": {
+        "lcp": 1872,
+        "js": 124225,
+        "transfer": 531770,
+        "taskMs": 3822.036,
+        "requests": 27
+      },
+      "/projetos/": {
+        "lcp": 2896,
+        "js": 124225,
+        "transfer": 399576,
+        "taskMs": 2227.44,
+        "requests": 11
+      },
+      "/servicos/": {
+        "lcp": 3168,
+        "js": 148776,
+        "transfer": 349152,
+        "taskMs": 3341.867,
+        "requests": 13
+      },
+      "/contato/": {
+        "lcp": 2432,
+        "js": 133498,
+        "transfer": 359329,
+        "taskMs": 2175.94,
+        "requests": 13
+      },
+      "/habilidades/": {
+        "lcp": 1764,
+        "js": 134932,
+        "transfer": 309841,
+        "taskMs": 2692.5530000000003,
+        "requests": 24
+      },
+      "/sobre/trajetoria/": {
+        "lcp": 2380,
+        "js": 135256,
+        "transfer": 429898,
+        "taskMs": 2495.294,
+        "requests": 12
+      }
+    }
+  },
+  "priorReference": "../../portfolio-11-5/data/performance-guardrails.json",
+  "uploads": {
+    "files": 30983,
+    "bytes": 827427472,
+    "sha256": "448afa16d456eec00599d675421cd2b783523e4605a951acb76dbb530747ccf9"
+  },
+  "openIssue": "AUD-PERF-001"
+}

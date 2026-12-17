@@ -234,7 +234,7 @@ function IntentForm({ t, locale, onContextChange }: ContactPageProps) {
       <button type="submit" className="button liquid-glass-button contact-submit" data-glass-primary aria-describedby="contact-privacy" disabled={sending || intent !== selectedIntent} onPointerMove={reflectOnControl}>
         {text.send[intent][locale]}{sending ? <LoaderCircle className="form-spinner" size={18} aria-hidden="true" /> : <Send size={18} aria-hidden="true" />}
       </button>
-      <ContactFeedback t={t} status={status} />
+      <ContactFeedback t={t} status={status} locale={locale} />
     </form>
     <ul className="contact-trust" role="list">{text.trust.map((label, index) => {
       const Icon = trustIcons[index]
