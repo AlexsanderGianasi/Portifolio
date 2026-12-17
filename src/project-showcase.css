@@ -2,8 +2,8 @@
   background: radial-gradient(ellipse 68rem 28rem at 82% 0%, color-mix(in srgb, var(--brand) 18%, transparent), transparent 76%);
 }
 
-.catalog.showcase-catalog { max-width: 70rem; padding-block: clamp(1.45rem, 2.8vw, 2.5rem); }
-.showcase-hero { display: grid; align-items: center; gap: 1rem 2rem; margin-bottom: clamp(1rem, 2vw, 1.65rem); }
+.catalog.showcase-catalog { container: project-catalog / inline-size; max-width: 70rem; padding-block: clamp(1.45rem, 2.8vw, 2.5rem); overflow-wrap: anywhere; }
+.showcase-hero { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 1rem 2rem; margin-bottom: clamp(1rem, 2vw, 1.65rem); }
 .showcase-catalog .showcase-hero h1 { max-width: 17ch; margin-block: .35rem .6rem; font-size: clamp(2.25rem, 4.55vw, 4.5rem); }
 .showcase-hero h1 span { color: var(--accent); background: var(--gradient-ink); background-clip: text; -webkit-text-fill-color: transparent; }
 .showcase-hero p { max-width: 60ch; }
@@ -18,7 +18,8 @@
   .showcase-hero-art { display: block; }
 }
 
-.showcase-catalog .catalog-controls { position: relative; background: transparent; padding: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: end; margin-block: .7rem .4rem; }
+.showcase-catalog .catalog-controls { position: relative; background: transparent; padding: 0; grid-template-columns: minmax(0, 1fr) minmax(0, max-content); align-items: end; margin-block: .7rem .4rem; }
+.showcase-catalog .catalog-controls > * { min-inline-size: 0; }
 .showcase-search { grid-column: 1 / -1; }
 .showcase-search > span { position: relative; }
 .showcase-search svg { position: absolute; inset: 50% auto auto .7rem; translate: 0 -50%; color: var(--muted); pointer-events: none; }
@@ -26,11 +27,19 @@
 .showcase-advanced summary { width: fit-content; display: list-item; min-height: 2.75rem; cursor: pointer; font-size: .85rem; font-weight: 650; color: var(--accent); padding: .6rem .8rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--panel); }
 .showcase-advanced[open] .showcase-advanced-fields { position: absolute; z-index: 3; inset: calc(100% + .45rem) 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); align-items: end; gap: .65rem; padding: .85rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow-overlay); animation: showcase-enter 220ms var(--ease) both; }
 @media (min-width: 39rem) {
-  .showcase-catalog .catalog-controls { grid-template-columns: minmax(0, 1fr) minmax(9rem, .27fr) auto; }
+  .showcase-catalog .catalog-controls { grid-template-columns: minmax(0, 1fr) minmax(min(9rem, 31%), .27fr) minmax(0, max-content); }
   .showcase-search { grid-column: auto; }
+}
+@container project-catalog (width < 27rem) {
+  .showcase-catalog .catalog-controls { grid-template-columns: minmax(0, 1fr) minmax(0, max-content); }
+  .showcase-search { grid-column: 1 / -1; }
+}
+@container project-catalog (width < 14rem) {
+  .showcase-catalog .catalog-controls { grid-template-columns: minmax(0, 1fr); }
 }
 .showcase-catalog .filter-results { margin-block: .6rem; font-size: .9rem; }
 .showcase-catalog .projects { gap: clamp(.85rem, 1.7vw, 1.4rem); }
+.showcase-catalog .project-card { inline-size: 100%; }
 
 :is(.showcase-card,.project-expanded) {
   --glass-primary: var(--glass-color, var(--brand));

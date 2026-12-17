@@ -1,0 +1,13 @@
+{
+  "candidateManifest": "5f8abda3642b8bb974048e128ef0081c23ab6742b0791cf927a902b4c3ea5e1a",
+  "files": 255,
+  "matchesWorkspaceBuild": true,
+  "uploads": {
+    "files": 30983,
+    "bytes": 827427472,
+    "sha256": "448afa16d456eec00599d675421cd2b783523e4605a951acb76dbb530747ccf9"
+  },
+  "reflowCases": 1152,
+  "nativeZoomCases": 20,
+  "budgetChecks": 10
+}

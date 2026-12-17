@@ -72,10 +72,14 @@ export default defineConfig(({ mode, command }) => {
     '/projects/odontoflow/index.html', '/projects/padaria/index.html',
   ])
 
+  const email = readBuildEnvironment().email
   return {
     appType: 'mpa',
     base: './',
-    define: { __PORTFOLIO_EMAIL__: JSON.stringify(readBuildEnvironment().email) },
+    define: {
+      __PORTFOLIO_EMAIL__: JSON.stringify(email),
+      __PORTFOLIO_CONTACT_AVAILABLE__: JSON.stringify(email !== null),
+    },
     // Review fixtures can share node_modules with the running development server.
     cacheDir: review ? '.vite-review' : undefined,
     server: {

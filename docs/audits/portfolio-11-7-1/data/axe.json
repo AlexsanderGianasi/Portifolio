@@ -1,0 +1,1782 @@
+[
+  {
+    "path": "/projetos/",
+    "theme": "light",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".showcase-kicker"
+          ],
+          [
+            "h1"
+          ],
+          [
+            "h1 > span"
+          ],
+          [
+            "div[data-scroll-reveal=\"quiet\"] > p:nth-child(3)"
+          ],
+          [
+            ".project-filters > button:nth-child(1)"
+          ],
+          [
+            ".project-filters > button:nth-child(2)"
+          ],
+          [
+            ".project-filters > button:nth-child(3)"
+          ],
+          [
+            ".showcase-search"
+          ],
+          [
+            "form > label:nth-child(2)"
+          ],
+          [
+            ".filter-results"
+          ],
+          [
+            ".status-real"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hsimas.com/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hs-imas/\"][aria-label=\"Ver estudo de caso · HS Imãs\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".status-demo"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"odontoflow/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"odontoflow/\"][data-glass-primary=\"true\"][aria-haspopup=\"dialog\"]"
+          ],
+          [
+            ".status-personal"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"padaria/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"bella-massa/\"][data-glass-primary=\"true\"][aria-haspopup=\"dialog\"]"
+          ],
+          [
+            ".showcase-cta > h2"
+          ],
+          [
+            ".showcase-cta > p"
+          ],
+          [
+            ".actions > .button-primary.button"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/en/projects/",
+    "theme": "light",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".showcase-kicker"
+          ],
+          [
+            "h1"
+          ],
+          [
+            "h1 > span"
+          ],
+          [
+            "div[data-scroll-reveal=\"quiet\"] > p:nth-child(3)"
+          ],
+          [
+            ".project-filters > button:nth-child(1)"
+          ],
+          [
+            ".project-filters > button:nth-child(2)"
+          ],
+          [
+            ".project-filters > button:nth-child(3)"
+          ],
+          [
+            ".showcase-search"
+          ],
+          [
+            "form > label:nth-child(2)"
+          ],
+          [
+            ".filter-results"
+          ],
+          [
+            ".status-real"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hsimas.com/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hs-imas/\"][aria-label=\"View case study · HS Imãs\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".status-demo"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"odontoflow/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[aria-label=\"View case study · OdontoFlow\"][href$=\"odontoflow/\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".status-personal"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"padaria/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"bella-massa/\"][aria-label=\"View case study · Bella Massa\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".showcase-cta > h2"
+          ],
+          [
+            ".showcase-cta > p"
+          ],
+          [
+            ".actions > .button-primary.button"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/habilidades/",
+    "theme": "light",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#competencies-title"
+          ],
+          [
+            ".skills-hero-copy > p:nth-child(3)"
+          ],
+          [
+            ".button-primary.button[href$=\"habilidades/\"]"
+          ],
+          [
+            "#tab-skills"
+          ],
+          [
+            "#tab-skills-soft"
+          ],
+          [
+            ".skills-panel-heading > h2"
+          ],
+          [
+            ".skills-panel-heading > p"
+          ],
+          [
+            "#category-frontend"
+          ],
+          [
+            "section[data-category=\"frontend\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            "#category-backend"
+          ],
+          [
+            "section[data-category=\"backend\"] > p"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > strong"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"Back-end\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "ul[aria-label=\"Back-end\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-tooling"
+          ],
+          [
+            "section[data-category=\"tooling\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-ai"
+          ],
+          [
+            "section[data-category=\"ai\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"IA e automações\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "#category-fundamentals"
+          ],
+          [
+            "section[data-category=\"fundamentals\"] > p"
+          ],
+          [
+            "details[name=\"technologies-fundamentals\"] > summary > span > strong"
+          ],
+          [
+            "summary > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Fundamentos de programação\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Fundamentos de programação\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "#skills-evidence"
+          ],
+          [
+            "section[aria-labelledby=\"skills-evidence\"] > p"
+          ],
+          [
+            "article:nth-child(1) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(1) > div > h4"
+          ],
+          [
+            "a[aria-label=\"Ver estudo técnico · HS Imãs\"]"
+          ],
+          [
+            "article:nth-child(2) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(2) > div > h4"
+          ],
+          [
+            "article:nth-child(2) > div > .text-link"
+          ],
+          [
+            "article:nth-child(3) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(3) > div > h4"
+          ],
+          [
+            "article:nth-child(3) > div > .text-link[href$=\"tecnica/\"]"
+          ],
+          [
+            "#skills-ai"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(2)"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(3)"
+          ],
+          [
+            ".skills-ai-scene > div > .text-link"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(1)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(2)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(3)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(4)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(5)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(6)"
+          ],
+          [
+            "#skills-roadmap"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(1) > h4"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(2) > h4"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(3) > h4"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(3)"
+          ],
+          [
+            "#skills-contact"
+          ],
+          [
+            ".skills-contact > div:nth-child(1) > p"
+          ],
+          [
+            ".actions:nth-child(1) > .button-primary.button[download=\"\"]"
+          ],
+          [
+            ".text-link[href$=\"projetos/\"]"
+          ],
+          [
+            ".text-link[href$=\"trajetoria/\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/en/skills/",
+    "theme": "light",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#competencies-title"
+          ],
+          [
+            ".skills-hero-copy > p:nth-child(3)"
+          ],
+          [
+            ".button-primary.button[href$=\"skills/\"]"
+          ],
+          [
+            "#tab-skills"
+          ],
+          [
+            "#tab-skills-soft"
+          ],
+          [
+            ".skills-panel-heading > h2"
+          ],
+          [
+            ".skills-panel-heading > p"
+          ],
+          [
+            "#category-frontend"
+          ],
+          [
+            "section[data-category=\"frontend\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            "#category-backend"
+          ],
+          [
+            "section[data-category=\"backend\"] > p"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > strong"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"Back end\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "ul[aria-label=\"Back end\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-tooling"
+          ],
+          [
+            "section[data-category=\"tooling\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-ai"
+          ],
+          [
+            "section[data-category=\"ai\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"AI and automation\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "#category-fundamentals"
+          ],
+          [
+            "section[data-category=\"fundamentals\"] > p"
+          ],
+          [
+            "details[name=\"technologies-fundamentals\"] > summary > span > strong"
+          ],
+          [
+            "summary > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Programming foundations\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Programming foundations\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "#skills-evidence"
+          ],
+          [
+            "section[aria-labelledby=\"skills-evidence\"] > p"
+          ],
+          [
+            "article:nth-child(1) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(1) > div > h4"
+          ],
+          [
+            "article:nth-child(1) > div > .text-link"
+          ],
+          [
+            "article:nth-child(2) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(2) > div > h4"
+          ],
+          [
+            "article:nth-child(2) > div > .text-link"
+          ],
+          [
+            "article:nth-child(3) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(3) > div > h4"
+          ],
+          [
+            "article:nth-child(3) > div > .text-link"
+          ],
+          [
+            "#skills-ai"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(2)"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(3)"
+          ],
+          [
+            ".skills-ai-scene > div > .text-link"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(1)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(2)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(3)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(4)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(5)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(6)"
+          ],
+          [
+            "#skills-roadmap"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(1) > h4"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(2) > h4"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(3) > h4"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(3)"
+          ],
+          [
+            "#skills-contact"
+          ],
+          [
+            ".skills-contact > div:nth-child(1) > p"
+          ],
+          [
+            ".actions:nth-child(1) > .button-primary.button[download=\"\"]"
+          ],
+          [
+            ".text-link[href$=\"projects/\"]"
+          ],
+          [
+            ".text-link[href$=\"journey/\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/contato/",
+    "theme": "light",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#contact-form-title"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(1)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(2)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(3)"
+          ],
+          [
+            ".contact-field-note"
+          ],
+          [
+            "label[for=\"contact-service\"]"
+          ],
+          [
+            "label[for=\"contact-message\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/en/contact/",
+    "theme": "light",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#contact-form-title"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(1)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(2)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(3)"
+          ],
+          [
+            ".contact-field-note"
+          ],
+          [
+            "label[for=\"contact-service\"]"
+          ],
+          [
+            "label[for=\"contact-message\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/servicos/",
+    "theme": "light",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "path": "/en/services/",
+    "theme": "light",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "path": "/projetos/",
+    "theme": "dark",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".showcase-kicker"
+          ],
+          [
+            "h1"
+          ],
+          [
+            "h1 > span"
+          ],
+          [
+            "div[data-scroll-reveal=\"quiet\"] > p:nth-child(3)"
+          ],
+          [
+            ".project-filters > button:nth-child(1)"
+          ],
+          [
+            ".project-filters > button:nth-child(2)"
+          ],
+          [
+            ".project-filters > button:nth-child(3)"
+          ],
+          [
+            ".showcase-search"
+          ],
+          [
+            "form > label:nth-child(2)"
+          ],
+          [
+            ".filter-results"
+          ],
+          [
+            ".status-real"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hsimas.com/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hs-imas/\"][aria-label=\"Ver estudo de caso · HS Imãs\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".status-demo"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"odontoflow/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"odontoflow/\"][data-glass-primary=\"true\"][aria-haspopup=\"dialog\"]"
+          ],
+          [
+            ".status-personal"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"padaria/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"bella-massa/\"][data-glass-primary=\"true\"][aria-haspopup=\"dialog\"]"
+          ],
+          [
+            ".showcase-cta > h2"
+          ],
+          [
+            ".showcase-cta > p"
+          ],
+          [
+            ".actions > .button-primary.button"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/en/projects/",
+    "theme": "dark",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            ".showcase-kicker"
+          ],
+          [
+            "h1"
+          ],
+          [
+            "h1 > span"
+          ],
+          [
+            "div[data-scroll-reveal=\"quiet\"] > p:nth-child(3)"
+          ],
+          [
+            ".project-filters > button:nth-child(1)"
+          ],
+          [
+            ".project-filters > button:nth-child(2)"
+          ],
+          [
+            ".project-filters > button:nth-child(3)"
+          ],
+          [
+            ".showcase-search"
+          ],
+          [
+            "form > label:nth-child(2)"
+          ],
+          [
+            ".filter-results"
+          ],
+          [
+            ".status-real"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"HS Imãs\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hsimas.com/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"hs-imas/\"][aria-label=\"View case study · HS Imãs\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".status-demo"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"OdontoFlow\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"odontoflow/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[aria-label=\"View case study · OdontoFlow\"][href$=\"odontoflow/\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".status-personal"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > h3"
+          ],
+          [
+            "article[aria-label=\"Bella Massa\"] > .showcase-tilt > .showcase-rotator > .showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > p"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"padaria/\"][target=\"_blank\"][rel=\"noopener noreferrer\"]"
+          ],
+          [
+            ".showcase-front.showcase-face[aria-hidden=\"false\"] > .showcase-copy > .showcase-actions > a[href$=\"bella-massa/\"][aria-label=\"View case study · Bella Massa\"][data-glass-primary=\"true\"]"
+          ],
+          [
+            ".showcase-cta > h2"
+          ],
+          [
+            ".showcase-cta > p"
+          ],
+          [
+            ".actions > .button-primary.button"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/habilidades/",
+    "theme": "dark",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#competencies-title"
+          ],
+          [
+            ".skills-hero-copy > p:nth-child(3)"
+          ],
+          [
+            ".button-primary.button[href$=\"habilidades/\"]"
+          ],
+          [
+            "#tab-skills"
+          ],
+          [
+            "#tab-skills-soft"
+          ],
+          [
+            ".skills-panel-heading > h2"
+          ],
+          [
+            ".skills-panel-heading > p"
+          ],
+          [
+            "#category-frontend"
+          ],
+          [
+            "section[data-category=\"frontend\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            "#category-backend"
+          ],
+          [
+            "section[data-category=\"backend\"] > p"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > strong"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"Back-end\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "ul[aria-label=\"Back-end\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-tooling"
+          ],
+          [
+            "section[data-category=\"tooling\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-ai"
+          ],
+          [
+            "section[data-category=\"ai\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"IA e automações\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "#category-fundamentals"
+          ],
+          [
+            "section[data-category=\"fundamentals\"] > p"
+          ],
+          [
+            "details[name=\"technologies-fundamentals\"] > summary > span > strong"
+          ],
+          [
+            "summary > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Fundamentos de programação\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Fundamentos de programação\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "#skills-evidence"
+          ],
+          [
+            "section[aria-labelledby=\"skills-evidence\"] > p"
+          ],
+          [
+            "article:nth-child(1) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(1) > div > h4"
+          ],
+          [
+            "a[aria-label=\"Ver estudo técnico · HS Imãs\"]"
+          ],
+          [
+            "article:nth-child(2) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(2) > div > h4"
+          ],
+          [
+            "article:nth-child(2) > div > .text-link"
+          ],
+          [
+            "article:nth-child(3) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(3) > div > h4"
+          ],
+          [
+            "article:nth-child(3) > div > .text-link[href$=\"tecnica/\"]"
+          ],
+          [
+            "#skills-ai"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(2)"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(3)"
+          ],
+          [
+            ".skills-ai-scene > div > .text-link"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(1)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(2)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(3)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(4)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(5)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(6)"
+          ],
+          [
+            "#skills-roadmap"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(1) > h4"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(2) > h4"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(3) > h4"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(3)"
+          ],
+          [
+            "#skills-contact"
+          ],
+          [
+            ".skills-contact > div:nth-child(1) > p"
+          ],
+          [
+            ".actions:nth-child(1) > .button-primary.button[download=\"\"]"
+          ],
+          [
+            ".text-link[href$=\"projetos/\"]"
+          ],
+          [
+            ".text-link[href$=\"trajetoria/\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/en/skills/",
+    "theme": "dark",
+    "scope": "main",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#competencies-title"
+          ],
+          [
+            ".skills-hero-copy > p:nth-child(3)"
+          ],
+          [
+            ".button-primary.button[href$=\"skills/\"]"
+          ],
+          [
+            "#tab-skills"
+          ],
+          [
+            "#tab-skills-soft"
+          ],
+          [
+            ".skills-panel-heading > h2"
+          ],
+          [
+            ".skills-panel-heading > p"
+          ],
+          [
+            "#category-frontend"
+          ],
+          [
+            "section[data-category=\"frontend\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(7) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(8) > details[name=\"technologies-frontend\"] > summary > span > .technology-level[data-level=\"applied\"]"
+          ],
+          [
+            "#category-backend"
+          ],
+          [
+            "section[data-category=\"backend\"] > p"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > strong"
+          ],
+          [
+            "details[name=\"technologies-backend\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"Back end\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "ul[aria-label=\"Back end\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-tooling"
+          ],
+          [
+            "section[data-category=\"tooling\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > details[name=\"technologies-tooling\"] > summary > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(4) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(5) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(6) > .technology-label > span > .technology-level[data-level=\"deepening\"]"
+          ],
+          [
+            "#category-ai"
+          ],
+          [
+            "section[data-category=\"ai\"] > p"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(1) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "ul[aria-label=\"AI and automation\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"practical\"]"
+          ],
+          [
+            "#category-fundamentals"
+          ],
+          [
+            "section[data-category=\"fundamentals\"] > p"
+          ],
+          [
+            "details[name=\"technologies-fundamentals\"] > summary > span > strong"
+          ],
+          [
+            "summary > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Programming foundations\"] > .technology-row:nth-child(2) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(2) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "ul[aria-label=\"Programming foundations\"] > .technology-row:nth-child(3) > .technology-label > span > strong"
+          ],
+          [
+            ".technology-row:nth-child(3) > .technology-label > span > .technology-level[data-level=\"foundations\"]"
+          ],
+          [
+            "#skills-evidence"
+          ],
+          [
+            "section[aria-labelledby=\"skills-evidence\"] > p"
+          ],
+          [
+            "article:nth-child(1) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(1) > div > h4"
+          ],
+          [
+            "article:nth-child(1) > div > .text-link"
+          ],
+          [
+            "article:nth-child(2) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(2) > div > h4"
+          ],
+          [
+            "article:nth-child(2) > div > .text-link"
+          ],
+          [
+            "article:nth-child(3) > div > .skills-evidence-status"
+          ],
+          [
+            "article:nth-child(3) > div > h4"
+          ],
+          [
+            "article:nth-child(3) > div > .text-link"
+          ],
+          [
+            "#skills-ai"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(2)"
+          ],
+          [
+            ".skills-ai-scene > div > p:nth-child(3)"
+          ],
+          [
+            ".skills-ai-scene > div > .text-link"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(1)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(2)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(3)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(4)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(5)"
+          ],
+          [
+            ".skills-ai-flow > li:nth-child(6)"
+          ],
+          [
+            "#skills-roadmap"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(1) > h4"
+          ],
+          [
+            "li:nth-child(1) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(2) > h4"
+          ],
+          [
+            "li:nth-child(2) > p:nth-child(3)"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(1)"
+          ],
+          [
+            "li:nth-child(3) > h4"
+          ],
+          [
+            "li:nth-child(3) > p:nth-child(3)"
+          ],
+          [
+            "#skills-contact"
+          ],
+          [
+            ".skills-contact > div:nth-child(1) > p"
+          ],
+          [
+            ".actions:nth-child(1) > .button-primary.button[download=\"\"]"
+          ],
+          [
+            ".text-link[href$=\"projects/\"]"
+          ],
+          [
+            ".text-link[href$=\"journey/\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/contato/",
+    "theme": "dark",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#contact-form-title"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(1)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(2)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(3)"
+          ],
+          [
+            ".contact-field-note"
+          ],
+          [
+            "label[for=\"contact-service\"]"
+          ],
+          [
+            "label[for=\"contact-message\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/en/contact/",
+    "theme": "dark",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#contact-form-title"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(1)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(2)"
+          ],
+          [
+            ".contact-form-grid > label:nth-child(3)"
+          ],
+          [
+            ".contact-field-note"
+          ],
+          [
+            "label[for=\"contact-service\"]"
+          ],
+          [
+            "label[for=\"contact-message\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "path": "/servicos/",
+    "theme": "dark",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "path": "/en/services/",
+    "theme": "dark",
+    "scope": "#contact-form",
+    "violations": [],
+    "incomplete": []
+  }
+]

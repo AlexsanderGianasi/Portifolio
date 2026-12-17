@@ -1,0 +1,222 @@
+[
+  {
+    "path": "/projetos/",
+    "factor": 1,
+    "actual": 1,
+    "dpr": 1,
+    "viewport": 1264,
+    "screen": 1264,
+    "scrollWidth": 1249,
+    "heading": "Ideias que se transformam em soluções.",
+    "viewportHeight": 865
+  },
+  {
+    "path": "/projetos/",
+    "factor": 1.25,
+    "actual": 1.25,
+    "dpr": 1.25,
+    "viewport": 1011,
+    "screen": 1011,
+    "scrollWidth": 999,
+    "heading": "Ideias que se transformam em soluções.",
+    "viewportHeight": 692
+  },
+  {
+    "path": "/projetos/",
+    "factor": 1.5,
+    "actual": 1.5,
+    "dpr": 1.5,
+    "viewport": 843,
+    "screen": 843,
+    "scrollWidth": 833,
+    "heading": "Ideias que se transformam em soluções.",
+    "viewportHeight": 577
+  },
+  {
+    "path": "/projetos/",
+    "factor": 2,
+    "actual": 2,
+    "dpr": 2,
+    "viewport": 632,
+    "screen": 632,
+    "scrollWidth": 624,
+    "heading": "Ideias que se transformam em soluções.",
+    "viewportHeight": 432
+  },
+  {
+    "path": "/projetos/",
+    "factor": 4,
+    "actual": 3.9999999999999996,
+    "dpr": 4,
+    "viewport": 316,
+    "screen": 316,
+    "scrollWidth": 312,
+    "heading": "Ideias que se transformam em soluções.",
+    "viewportHeight": 216
+  },
+  {
+    "path": "/en/projects/",
+    "factor": 1,
+    "actual": 1,
+    "dpr": 1,
+    "viewport": 1264,
+    "screen": 1264,
+    "scrollWidth": 1249,
+    "heading": "Ideas that become solutions.",
+    "viewportHeight": 865
+  },
+  {
+    "path": "/en/projects/",
+    "factor": 1.25,
+    "actual": 1.25,
+    "dpr": 1.25,
+    "viewport": 1011,
+    "screen": 1011,
+    "scrollWidth": 999,
+    "heading": "Ideas that become solutions.",
+    "viewportHeight": 692
+  },
+  {
+    "path": "/en/projects/",
+    "factor": 1.5,
+    "actual": 1.5,
+    "dpr": 1.5,
+    "viewport": 843,
+    "screen": 843,
+    "scrollWidth": 833,
+    "heading": "Ideas that become solutions.",
+    "viewportHeight": 577
+  },
+  {
+    "path": "/en/projects/",
+    "factor": 2,
+    "actual": 2,
+    "dpr": 2,
+    "viewport": 632,
+    "screen": 632,
+    "scrollWidth": 624,
+    "heading": "Ideas that become solutions.",
+    "viewportHeight": 432
+  },
+  {
+    "path": "/en/projects/",
+    "factor": 4,
+    "actual": 3.9999999999999996,
+    "dpr": 4,
+    "viewport": 316,
+    "screen": 316,
+    "scrollWidth": 312,
+    "heading": "Ideas that become solutions.",
+    "viewportHeight": 216
+  },
+  {
+    "path": "/habilidades/",
+    "factor": 1,
+    "actual": 1,
+    "dpr": 1,
+    "viewport": 1264,
+    "screen": 1264,
+    "scrollWidth": 1264,
+    "heading": "Conhecimento que se transforma em soluções.",
+    "viewportHeight": 865
+  },
+  {
+    "path": "/habilidades/",
+    "factor": 1.25,
+    "actual": 1.25,
+    "dpr": 1.25,
+    "viewport": 1011,
+    "screen": 1011,
+    "scrollWidth": 1011,
+    "heading": "Conhecimento que se transforma em soluções.",
+    "viewportHeight": 692
+  },
+  {
+    "path": "/habilidades/",
+    "factor": 1.5,
+    "actual": 1.5,
+    "dpr": 1.5,
+    "viewport": 843,
+    "screen": 843,
+    "scrollWidth": 843,
+    "heading": "Conhecimento que se transforma em soluções.",
+    "viewportHeight": 577
+  },
+  {
+    "path": "/habilidades/",
+    "factor": 2,
+    "actual": 2,
+    "dpr": 2,
+    "viewport": 632,
+    "screen": 632,
+    "scrollWidth": 632,
+    "heading": "Conhecimento que se transforma em soluções.",
+    "viewportHeight": 432
+  },
+  {
+    "path": "/habilidades/",
+    "factor": 4,
+    "actual": 3.9999999999999996,
+    "dpr": 4,
+    "viewport": 316,
+    "screen": 316,
+    "scrollWidth": 316,
+    "heading": "Conhecimento que se transforma em soluções.",
+    "viewportHeight": 216
+  },
+  {
+    "path": "/en/skills/",
+    "factor": 1,
+    "actual": 1,
+    "dpr": 1,
+    "viewport": 1264,
+    "screen": 1264,
+    "scrollWidth": 1264,
+    "heading": "Knowledge put to work.",
+    "viewportHeight": 865
+  },
+  {
+    "path": "/en/skills/",
+    "factor": 1.25,
+    "actual": 1.25,
+    "dpr": 1.25,
+    "viewport": 1011,
+    "screen": 1011,
+    "scrollWidth": 1011,
+    "heading": "Knowledge put to work.",
+    "viewportHeight": 692
+  },
+  {
+    "path": "/en/skills/",
+    "factor": 1.5,
+    "actual": 1.5,
+    "dpr": 1.5,
+    "viewport": 843,
+    "screen": 843,
+    "scrollWidth": 843,
+    "heading": "Knowledge put to work.",
+    "viewportHeight": 577
+  },
+  {
+    "path": "/en/skills/",
+    "factor": 2,
+    "actual": 2,
+    "dpr": 2,
+    "viewport": 632,
+    "screen": 632,
+    "scrollWidth": 632,
+    "heading": "Knowledge put to work.",
+    "viewportHeight": 432
+  },
+  {
+    "path": "/en/skills/",
+    "factor": 4,
+    "actual": 3.9999999999999996,
+    "dpr": 4,
+    "viewport": 316,
+    "screen": 316,
+    "scrollWidth": 316,
+    "heading": "Knowledge put to work.",
+    "viewportHeight": 216
+  }
+]

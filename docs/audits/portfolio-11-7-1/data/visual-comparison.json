@@ -1,0 +1,79 @@
+[
+  {
+    "before": "before-bella-8s.png",
+    "after": "after-bella-8s.png",
+    "changedPixelsPct": 9.084335885283753,
+    "bounds": [
+      0,
+      0,
+      780,
+      1607
+    ]
+  },
+  {
+    "before": "before-habilidades-1280-100.png",
+    "after": "after-habilidades-1280-100.png",
+    "changedPixelsPct": 8.680555555555556e-05,
+    "bounds": [
+      1144,
+      320,
+      1145,
+      321
+    ]
+  },
+  {
+    "before": "before-habilidades-640-200.png",
+    "after": "after-habilidades-640-200.png",
+    "changedPixelsPct": 87.68778483072917,
+    "bounds": [
+      0,
+      6,
+      640,
+      768
+    ]
+  },
+  {
+    "before": "before-habilidades-soft-skills-1280-100.png",
+    "after": "after-habilidades-soft-skills-1280-100.png",
+    "changedPixelsPct": 0.003298611111111111,
+    "bounds": [
+      488,
+      265,
+      1203,
+      588
+    ]
+  },
+  {
+    "before": "before-habilidades-soft-skills-640-200.png",
+    "after": "after-habilidades-soft-skills-640-200.png",
+    "changedPixelsPct": 88.33577473958333,
+    "bounds": [
+      0,
+      6,
+      640,
+      768
+    ]
+  },
+  {
+    "before": "before-projetos-1280-100.png",
+    "after": "after-projetos-1280-100.png",
+    "changedPixelsPct": 2.4618055555555554,
+    "bounds": [
+      73,
+      566,
+      812,
+      900
+    ]
+  },
+  {
+    "before": "before-projetos-640-200.png",
+    "after": "after-projetos-640-200.png",
+    "changedPixelsPct": 87.5946044921875,
+    "bounds": [
+      0,
+      6,
+      625,
+      768
+    ]
+  }
+]

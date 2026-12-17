@@ -1,0 +1,9 @@
+{
+  "baselineManifest": "cb87936587ca3f757dea01ed7a9812105e532815c4af02eea9640e2b4b8dc855",
+  "candidateManifest": "5f8abda3642b8bb974048e128ef0081c23ab6742b0791cf927a902b4c3ea5e1a",
+  "bellaOnlyChanged": [
+    "projects/padaria/portfolio-extras.css"
+  ],
+  "bellaWebp": 14,
+  "manifestFiles": 255
+}

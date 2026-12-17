@@ -11,5 +11,8 @@ export const contactPrivacyCopy = {
   ),
   email: local('fale comigo por e-mail', 'email me'),
   unavailable: local('O envio pelo formulário está indisponível. Para continuar,', 'Form delivery is unavailable. To get in touch,'),
+  direct: local('O envio pelo formulário está indisponível. Fale comigo pelo WhatsApp ou por e-mail.',
+    'Form delivery is unavailable. Contact me on WhatsApp or by email.'),
+  directEmail: local('Enviar e-mail', 'Send an email'),
   timeout: local('O envio demorou e o recebimento ficou sem confirmação. Para confirmar,', 'The request took too long to confirm delivery. To check whether it arrived,'),
 }

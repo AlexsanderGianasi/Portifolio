@@ -1,0 +1,6434 @@
+[
+  {
+    "phase": "before",
+    "reducedMotion": "no-preference",
+    "run": 1,
+    "errors": [],
+    "samples": [
+      {
+        "at": 336.9000000000233,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 491.80000000004657,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 710.2000000000698,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 867.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1023.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2067.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2227.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2390.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2545.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2707.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3215.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3397.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3568.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3975.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4190.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4386.100000000093,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4636.300000000047,
+        "h1": true,
+        "heading": 0.376084,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4877,
+        "h1": true,
+        "heading": 0.735145,
+        "action": 0.0798403,
+        "loader": {
+          "opacity": 0.764784,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5121.100000000093,
+        "h1": true,
+        "heading": 0.962737,
+        "action": 0.507574,
+        "loader": {
+          "opacity": 0.0822431,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5336.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 0.814088,
+        "loader": null
+      },
+      {
+        "at": 5547,
+        "h1": true,
+        "heading": 1,
+        "action": 0.982484,
+        "loader": null
+      },
+      {
+        "at": 5751.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5969.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6200.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6406.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6604.100000000093,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6802.600000000093,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7012.600000000093,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7190.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7401.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7604.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7804.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 8013,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1992,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2644,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5284,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1992,
+        "name": "first-paint"
+      },
+      {
+        "at": 1992,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 489,
+        "duration": 70
+      },
+      {
+        "at": 1023.4000000000233,
+        "duration": 103
+      },
+      {
+        "at": 2090.600000000093,
+        "duration": 74
+      },
+      {
+        "at": 2842.3000000000466,
+        "duration": 339
+      },
+      {
+        "at": 3305.70000000007,
+        "duration": 66
+      },
+      {
+        "at": 3669.3000000000466,
+        "duration": 105
+      },
+      {
+        "at": 3814.20000000007,
+        "duration": 71
+      },
+      {
+        "at": 3886.4000000000233,
+        "duration": 89
+      },
+      {
+        "at": 3976.5,
+        "duration": 156
+      },
+      {
+        "at": 4581.70000000007,
+        "duration": 54
+      },
+      {
+        "at": 5008.600000000093,
+        "duration": 53
+      },
+      {
+        "at": 5068.20000000007,
+        "duration": 51
+      }
+    ],
+    "ready": 3836.5
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "no-preference",
+    "run": 1,
+    "errors": [],
+    "samples": [
+      {
+        "at": 283.79999999993015,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 439,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 642.7999999999302,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 815.3999999999069,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 971.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1943.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2100.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2252.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2403.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2557.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2715.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3170.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3356.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3521.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3934.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4148.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4342.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4561.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4760.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.473626,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5012.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.0563154,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5227.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5424.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5622.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5820,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6038.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6242,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6445.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6650.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6844.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7076.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7273,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7471.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7672.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7834.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 8045.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1728,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1728,
+        "name": "first-paint"
+      },
+      {
+        "at": 1728,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 437,
+        "duration": 54
+      },
+      {
+        "at": 971.0999999999767,
+        "duration": 112
+      },
+      {
+        "at": 1960.0999999999767,
+        "duration": 67
+      },
+      {
+        "at": 2822,
+        "duration": 314
+      },
+      {
+        "at": 3264.399999999907,
+        "duration": 66
+      },
+      {
+        "at": 3640.0999999999767,
+        "duration": 101
+      },
+      {
+        "at": 3778.6999999999534,
+        "duration": 70
+      },
+      {
+        "at": 3849.0999999999767,
+        "duration": 86
+      },
+      {
+        "at": 3935.6999999999534,
+        "duration": 155
+      },
+      {
+        "at": 4956,
+        "duration": 56
+      },
+      {
+        "at": 6863.699999999953,
+        "duration": 63
+      }
+    ],
+    "ready": 3799.5999999999767
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "no-preference",
+    "run": 2,
+    "errors": [],
+    "samples": [
+      {
+        "at": 280.69999999995343,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 444.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 649.2999999999302,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 819.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 976.9000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1908.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2061.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2214.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2370.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2530.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2693.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3156.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3335.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3500.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3929.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4186.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4402.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4731.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.915038,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4985.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.0210013,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5208.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5452.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5656.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5897.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6127.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6325.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6524.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6724.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6934.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7153.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7357.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7553.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7776.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7986.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1692,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1692,
+        "name": "first-paint"
+      },
+      {
+        "at": 1692,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 442.19999999995343,
+        "duration": 53
+      },
+      {
+        "at": 976.7999999999302,
+        "duration": 99
+      },
+      {
+        "at": 1927.0999999999767,
+        "duration": 65
+      },
+      {
+        "at": 2812.6999999999534,
+        "duration": 308
+      },
+      {
+        "at": 3242.6999999999534,
+        "duration": 67
+      },
+      {
+        "at": 3630.5,
+        "duration": 103
+      },
+      {
+        "at": 3771.0999999999767,
+        "duration": 71
+      },
+      {
+        "at": 3842.9000000000233,
+        "duration": 87
+      },
+      {
+        "at": 3930.29999999993,
+        "duration": 181
+      },
+      {
+        "at": 4446.29999999993,
+        "duration": 65
+      },
+      {
+        "at": 4512.199999999953,
+        "duration": 68
+      },
+      {
+        "at": 4581.400000000023,
+        "duration": 145
+      },
+      {
+        "at": 4732.79999999993,
+        "duration": 68
+      },
+      {
+        "at": 4802.5,
+        "duration": 74
+      },
+      {
+        "at": 4877.400000000023,
+        "duration": 55
+      },
+      {
+        "at": 4987.5,
+        "duration": 50
+      },
+      {
+        "at": 5038,
+        "duration": 56
+      },
+      {
+        "at": 5101.900000000023,
+        "duration": 50
+      },
+      {
+        "at": 5153.29999999993,
+        "duration": 53
+      },
+      {
+        "at": 5304.900000000023,
+        "duration": 51
+      },
+      {
+        "at": 5453.099999999977,
+        "duration": 55
+      },
+      {
+        "at": 5557.79999999993,
+        "duration": 53
+      },
+      {
+        "at": 5743.79999999993,
+        "duration": 52
+      }
+    ],
+    "ready": 3792.4000000000233
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "no-preference",
+    "run": 2,
+    "errors": [],
+    "samples": [
+      {
+        "at": 293.70000000006985,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 453.20000000006985,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 670.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 843.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1000.7000000000698,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1949.2000000000698,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2277.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2437.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2594.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2754.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3162.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3355.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3516.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3925.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4138.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4323.300000000047,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4547.400000000023,
+        "h1": true,
+        "heading": 0.327648,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4772.400000000023,
+        "h1": true,
+        "heading": 0.681281,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5030.099999999977,
+        "h1": true,
+        "heading": 0.904418,
+        "action": 0.373857,
+        "loader": {
+          "opacity": 0.378793,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5240.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 0.766305,
+        "loader": null
+      },
+      {
+        "at": 5444.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 0.953964,
+        "loader": null
+      },
+      {
+        "at": 5665.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5860,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6078,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6276.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6477.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6678.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6875.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7085.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7283.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7478.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7673.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7882,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1712,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2260,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5220,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1712,
+        "name": "first-paint"
+      },
+      {
+        "at": 1712,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 450.80000000004657,
+        "duration": 55
+      },
+      {
+        "at": 1000.2000000000698,
+        "duration": 104
+      },
+      {
+        "at": 1974.5,
+        "duration": 200
+      },
+      {
+        "at": 2811.5,
+        "duration": 316
+      },
+      {
+        "at": 3255.8000000000466,
+        "duration": 71
+      },
+      {
+        "at": 3627,
+        "duration": 101
+      },
+      {
+        "at": 3766.20000000007,
+        "duration": 74
+      },
+      {
+        "at": 3841.5,
+        "duration": 85
+      },
+      {
+        "at": 3926.9000000000233,
+        "duration": 157
+      },
+      {
+        "at": 4978.800000000047,
+        "duration": 50
+      }
+    ],
+    "ready": 3788.8000000000466
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "no-preference",
+    "run": 3,
+    "errors": [],
+    "samples": [
+      {
+        "at": 286.9000000000233,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 449.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 653,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 817.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 975.6999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2095.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2253.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2411.1999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2571.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2730.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3165.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3352.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3516.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3930.1999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4149.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4342.800000000047,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4538.599999999977,
+        "h1": true,
+        "heading": 0.30124,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4730.800000000047,
+        "h1": true,
+        "heading": 0.623617,
+        "action": 0,
+        "loader": {
+          "opacity": 0.643835,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4936,
+        "h1": true,
+        "heading": 0.866656,
+        "action": 0.301418,
+        "loader": null
+      },
+      {
+        "at": 5167.099999999977,
+        "h1": true,
+        "heading": 0.999137,
+        "action": 0.661112,
+        "loader": null
+      },
+      {
+        "at": 5375.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 0.903223,
+        "loader": null
+      },
+      {
+        "at": 5587.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5784.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5998.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6216.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6417.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6626.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6782,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6988.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7141.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7344.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7570.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7792.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 8024.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1756,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2104,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5224,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1756,
+        "name": "first-paint"
+      },
+      {
+        "at": 1756,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 447.4000000000233,
+        "duration": 55
+      },
+      {
+        "at": 975.1999999999534,
+        "duration": 113
+      },
+      {
+        "at": 1739.1999999999534,
+        "duration": 279
+      },
+      {
+        "at": 2815.9000000000233,
+        "duration": 315
+      },
+      {
+        "at": 3257.0999999999767,
+        "duration": 69
+      },
+      {
+        "at": 3631.0999999999767,
+        "duration": 98
+      },
+      {
+        "at": 3764.5,
+        "duration": 71
+      },
+      {
+        "at": 3836,
+        "duration": 94
+      },
+      {
+        "at": 3931,
+        "duration": 161
+      },
+      {
+        "at": 7470.699999999953,
+        "duration": 51
+      }
+    ],
+    "ready": 3785.9000000000233
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "no-preference",
+    "run": 3,
+    "errors": [],
+    "samples": [
+      {
+        "at": 290.29999999993015,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 447,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 657.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 829.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 988,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1933.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2086.9000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2241.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2393.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2548.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2704.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3138.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3322.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3484.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3881.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4105.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4266.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4483.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4691,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.704276,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4964.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.0821952,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5158.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5349.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5551.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5757.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5978.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6177.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6374.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6576.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6792.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7008.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7235.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7430.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7628.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7826.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 8038,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1704,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1704,
+        "name": "first-paint"
+      },
+      {
+        "at": 1704,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 445.19999999995343,
+        "duration": 55
+      },
+      {
+        "at": 987.6999999999534,
+        "duration": 105
+      },
+      {
+        "at": 1952.5,
+        "duration": 65
+      },
+      {
+        "at": 2792.0999999999767,
+        "duration": 311
+      },
+      {
+        "at": 3227.4000000000233,
+        "duration": 68
+      },
+      {
+        "at": 3608.0999999999767,
+        "duration": 101
+      },
+      {
+        "at": 3724.5999999999767,
+        "duration": 73
+      },
+      {
+        "at": 3798.0999999999767,
+        "duration": 84
+      },
+      {
+        "at": 3882.6999999999534,
+        "duration": 152
+      }
+    ],
+    "ready": 3747.4000000000233
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "no-preference",
+    "run": 4,
+    "errors": [],
+    "samples": [
+      {
+        "at": 276,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 439.39999999990687,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 641.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 809.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 968.7999999999302,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1888.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2041.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2192.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2351.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2511.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2670.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3159.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3340.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3505.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3935.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4141,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4325.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4537.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4734.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.378616,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4925.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.0361689,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5142.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5335.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5530.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5737.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5947.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6157.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6354.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6553.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6753.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6954.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7164,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7411.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7639.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7852.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1672,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1672,
+        "name": "first-paint"
+      },
+      {
+        "at": 1672,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 437.0999999999767,
+        "duration": 54
+      },
+      {
+        "at": 968.5,
+        "duration": 96
+      },
+      {
+        "at": 1906.8999999999069,
+        "duration": 63
+      },
+      {
+        "at": 2804.1999999999534,
+        "duration": 321
+      },
+      {
+        "at": 3249.399999999907,
+        "duration": 67
+      },
+      {
+        "at": 3634.399999999907,
+        "duration": 101
+      },
+      {
+        "at": 3777.0999999999767,
+        "duration": 72
+      },
+      {
+        "at": 3850,
+        "duration": 86
+      },
+      {
+        "at": 3936.5,
+        "duration": 151
+      },
+      {
+        "at": 7303.699999999953,
+        "duration": 53
+      },
+      {
+        "at": 7357.699999999953,
+        "duration": 53
+      }
+    ],
+    "ready": 3799.399999999907
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "no-preference",
+    "run": 4,
+    "errors": [],
+    "samples": [
+      {
+        "at": 281.4000000000233,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 436.80000000004657,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 648.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 815.1999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 979.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1916.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2079.1999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2233.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2392.6999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2553.6999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2708,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3144.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3321.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3480.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3916.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4130.199999999953,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4315.300000000047,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4537.199999999953,
+        "h1": true,
+        "heading": 0.337826,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4721.800000000047,
+        "h1": true,
+        "heading": 0.634008,
+        "action": 0,
+        "loader": {
+          "opacity": 0.527342,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4929.5,
+        "h1": true,
+        "heading": 0.873673,
+        "action": 0.314402,
+        "loader": {
+          "opacity": 0.0684628,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5151.699999999953,
+        "h1": true,
+        "heading": 0.999709,
+        "action": 0.671116,
+        "loader": null
+      },
+      {
+        "at": 5309.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 0.860778,
+        "loader": null
+      },
+      {
+        "at": 5518.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 0.993124,
+        "loader": null
+      },
+      {
+        "at": 5682.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5897.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6112.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6309.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6508.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6704.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6901.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7111.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7318.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7525.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7683,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7878.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1684,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2056,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5216,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1684,
+        "name": "first-paint"
+      },
+      {
+        "at": 1684,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 434.80000000004657,
+        "duration": 55
+      },
+      {
+        "at": 979.4000000000233,
+        "duration": 100
+      },
+      {
+        "at": 1937.0999999999767,
+        "duration": 70
+      },
+      {
+        "at": 2797.5,
+        "duration": 311
+      },
+      {
+        "at": 3231.1999999999534,
+        "duration": 66
+      },
+      {
+        "at": 3622.4000000000233,
+        "duration": 106
+      },
+      {
+        "at": 3763.4000000000233,
+        "duration": 68
+      },
+      {
+        "at": 3832,
+        "duration": 85
+      },
+      {
+        "at": 3917.5999999999767,
+        "duration": 157
+      },
+      {
+        "at": 4971.099999999977,
+        "duration": 53
+      }
+    ],
+    "ready": 3784.1999999999534
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "no-preference",
+    "run": 5,
+    "errors": [],
+    "samples": [
+      {
+        "at": 289.5999999999767,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 449.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 652.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 822.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 979.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1901.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2067.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2219.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2372.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2530.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2690.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3151.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3329.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3490.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3868.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4056.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4260.900000000023,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4435.800000000047,
+        "h1": true,
+        "heading": 0.243427,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4650,
+        "h1": true,
+        "heading": 0.596823,
+        "action": 0,
+        "loader": {
+          "opacity": 0.821247,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4848.800000000047,
+        "h1": true,
+        "heading": 0.834188,
+        "action": 0.243427,
+        "loader": {
+          "opacity": 0.178512,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5069.300000000047,
+        "h1": true,
+        "heading": 0.99331,
+        "action": 0.616153,
+        "loader": null
+      },
+      {
+        "at": 5267.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 0.861469,
+        "loader": null
+      },
+      {
+        "at": 5481,
+        "h1": true,
+        "heading": 1,
+        "action": 0.996396,
+        "loader": null
+      },
+      {
+        "at": 5682.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5875.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6093.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6285.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6492.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6691,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6857.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7053,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7248.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7442.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7637.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7832.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 8041.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1664,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2048,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5168,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1664,
+        "name": "first-paint"
+      },
+      {
+        "at": 1664,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 447,
+        "duration": 54
+      },
+      {
+        "at": 979.5999999999767,
+        "duration": 100
+      },
+      {
+        "at": 1923.5,
+        "duration": 74
+      },
+      {
+        "at": 2806.9000000000233,
+        "duration": 307
+      },
+      {
+        "at": 3239.70000000007,
+        "duration": 66
+      },
+      {
+        "at": 3603.20000000007,
+        "duration": 98
+      },
+      {
+        "at": 3716.3000000000466,
+        "duration": 69
+      },
+      {
+        "at": 3786,
+        "duration": 83
+      },
+      {
+        "at": 3869.4000000000233,
+        "duration": 151
+      }
+    ],
+    "ready": 3735.9000000000233
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "no-preference",
+    "run": 5,
+    "errors": [],
+    "samples": [
+      {
+        "at": 280.5999999999767,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 436.69999999995343,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 640.7999999999302,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 810.7999999999302,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 968.7999999999302,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1895.7999999999302,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2058.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2211.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2365.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2526.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2683.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3139.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3318.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3485.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3904.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4108.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4298.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4514.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4746,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.378456,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4968.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0.0562356,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5158.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5353.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5552,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5758.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5973.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6136.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6296.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6510.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6710.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6908.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7084.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7282.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7480.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7675.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7876.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1672,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1672,
+        "name": "first-paint"
+      },
+      {
+        "at": 1672,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 434.69999999995343,
+        "duration": 54
+      },
+      {
+        "at": 968.4000000000233,
+        "duration": 108
+      },
+      {
+        "at": 1913.7999999999302,
+        "duration": 66
+      },
+      {
+        "at": 2785.9000000000233,
+        "duration": 314
+      },
+      {
+        "at": 3227,
+        "duration": 66
+      },
+      {
+        "at": 3614.5999999999767,
+        "duration": 101
+      },
+      {
+        "at": 3750.6999999999534,
+        "duration": 68
+      },
+      {
+        "at": 3819.9000000000233,
+        "duration": 85
+      },
+      {
+        "at": 3905.5,
+        "duration": 150
+      }
+    ],
+    "ready": 3771.4000000000233
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "reduce",
+    "run": 1,
+    "errors": [],
+    "samples": [
+      {
+        "at": 281.5999999999767,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 442.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 648.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 817.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 976.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1891.7000000000698,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2043.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2202.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2359.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2519.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2672.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3134.20000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3335.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3499.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3868.20000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4047.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4204.800000000047,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4357.900000000023,
+        "h1": true,
+        "heading": 0.171098,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4514.70000000007,
+        "h1": true,
+        "heading": 0.432327,
+        "action": 0,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4670,
+        "h1": true,
+        "heading": 0.673974,
+        "action": 0,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4853.099999999977,
+        "h1": true,
+        "heading": 0.862847,
+        "action": 0.294444,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5014.5,
+        "h1": true,
+        "heading": 0.989804,
+        "action": 0.598728,
+        "loader": null
+      },
+      {
+        "at": 5173.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 0.806635,
+        "loader": null
+      },
+      {
+        "at": 5333.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 0.950519,
+        "loader": null
+      },
+      {
+        "at": 5494.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5651.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5811.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5970.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6131.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6290.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6450.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6611.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6771.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6931.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7090.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7250.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7411.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7570.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7731,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7890.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1676,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2024,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5104,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1676,
+        "name": "first-paint"
+      },
+      {
+        "at": 1676,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 440.5999999999767,
+        "duration": 55
+      },
+      {
+        "at": 976.2000000000698,
+        "duration": 107
+      },
+      {
+        "at": 1910.9000000000233,
+        "duration": 64
+      },
+      {
+        "at": 2794.5999999999767,
+        "duration": 308
+      },
+      {
+        "at": 3224.5999999999767,
+        "duration": 87
+      },
+      {
+        "at": 3611.4000000000233,
+        "duration": 93
+      },
+      {
+        "at": 3711.3000000000466,
+        "duration": 70
+      },
+      {
+        "at": 3782.5,
+        "duration": 86
+      },
+      {
+        "at": 3868.8000000000466,
+        "duration": 120
+      }
+    ],
+    "ready": 3734.5999999999767
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "reduce",
+    "run": 1,
+    "errors": [],
+    "samples": [
+      {
+        "at": 281.79999999993015,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 446.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 663.6999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 838.3999999999069,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 995.6999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1930.8999999999069,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2085.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2243.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2399.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2560.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2715.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3153.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3326.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3485.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3832,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4031.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4185.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4352.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4506.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4666.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4818,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4974.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5131.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5292,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5445.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5599.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5754.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5909.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6065.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6225.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6384.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6540.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6691.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6851.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7011.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7166.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7317.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7475.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7629,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7785.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7947.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1704,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1704,
+        "name": "first-paint"
+      },
+      {
+        "at": 1704,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 444.0999999999767,
+        "duration": 57
+      },
+      {
+        "at": 995,
+        "duration": 98
+      },
+      {
+        "at": 1946.6999999999534,
+        "duration": 60
+      },
+      {
+        "at": 2819.1999999999534,
+        "duration": 304
+      },
+      {
+        "at": 3238.79999999993,
+        "duration": 65
+      },
+      {
+        "at": 3578.0999999999767,
+        "duration": 85
+      },
+      {
+        "at": 3671.1999999999534,
+        "duration": 73
+      },
+      {
+        "at": 3744.6999999999534,
+        "duration": 88
+      },
+      {
+        "at": 3832.6999999999534,
+        "duration": 140
+      }
+    ],
+    "ready": 3694
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "reduce",
+    "run": 2,
+    "errors": [],
+    "samples": [
+      {
+        "at": 289.9000000000233,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 449.20000000006985,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 652.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 822.3000000000466,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 979.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1977.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2131.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2287.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2444.8000000000466,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2602.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2758.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3156.4000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3339.9000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3504.8000000000466,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3884.0999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4068.9000000000233,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4223.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4376.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4532.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4684.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4869.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 5028.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5187.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5347.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5501,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5654.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5811.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5965.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6119.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6275.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6426.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6586,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6745.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6906.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7066.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7228.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7386.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7547,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7706.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7866.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1760,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1760,
+        "name": "first-paint"
+      },
+      {
+        "at": 1760,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 446.9000000000233,
+        "duration": 54
+      },
+      {
+        "at": 979.2000000000698,
+        "duration": 121
+      },
+      {
+        "at": 1994.7000000000698,
+        "duration": 64
+      },
+      {
+        "at": 2799.20000000007,
+        "duration": 324
+      },
+      {
+        "at": 3251.5999999999767,
+        "duration": 67
+      },
+      {
+        "at": 3616.9000000000233,
+        "duration": 92
+      },
+      {
+        "at": 3718.5999999999767,
+        "duration": 72
+      },
+      {
+        "at": 3791.5999999999767,
+        "duration": 93
+      },
+      {
+        "at": 3884.8000000000466,
+        "duration": 129
+      }
+    ],
+    "ready": 3741.5999999999767
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "reduce",
+    "run": 2,
+    "errors": [],
+    "samples": [
+      {
+        "at": 281.0999999999767,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 446.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 650.6999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 819.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 976.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1894.1999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2045.8000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2200.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2355.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2514.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2670.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3145.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3333.5999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3497.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3846.6999999999534,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4029.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4183.400000000023,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4340.300000000047,
+        "h1": true,
+        "heading": 0.177576,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4500.400000000023,
+        "h1": true,
+        "heading": 0.459892,
+        "action": 0,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4667.199999999953,
+        "h1": true,
+        "heading": 0.696642,
+        "action": 0.0189995,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4836.099999999977,
+        "h1": true,
+        "heading": 0.86617,
+        "action": 0.300525,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4996,
+        "h1": true,
+        "heading": 0.990897,
+        "action": 0.603838,
+        "loader": null
+      },
+      {
+        "at": 5154.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 0.810542,
+        "loader": null
+      },
+      {
+        "at": 5315.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 0.952764,
+        "loader": null
+      },
+      {
+        "at": 5479.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5634.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5786.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5939.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6099.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6259.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6418.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6577.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6728.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6885.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7046.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7206,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7366.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7526,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7686.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7846.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 8006.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1700,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2032,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5072,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1700,
+        "name": "first-paint"
+      },
+      {
+        "at": 1700,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 445,
+        "duration": 54
+      },
+      {
+        "at": 976.3000000000466,
+        "duration": 100
+      },
+      {
+        "at": 1910.5,
+        "duration": 66
+      },
+      {
+        "at": 2805.8000000000466,
+        "duration": 305
+      },
+      {
+        "at": 3241.5999999999767,
+        "duration": 67
+      },
+      {
+        "at": 3599.5999999999767,
+        "duration": 83
+      },
+      {
+        "at": 3689.9000000000233,
+        "duration": 71
+      },
+      {
+        "at": 3761.5,
+        "duration": 85
+      },
+      {
+        "at": 3847.1999999999534,
+        "duration": 123
+      }
+    ],
+    "ready": 3712.1999999999534
+  },
+  {
+    "phase": "before",
+    "reducedMotion": "reduce",
+    "run": 3,
+    "errors": [],
+    "samples": [
+      {
+        "at": 275.60000000009313,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 439.60000000009313,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 644.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 814.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 970.5,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 1937.3000000000466,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 2089.100000000093,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2241.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2403.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2560.600000000093,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 2715.9000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3172.20000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3351.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3519.600000000093,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 3869.4000000000233,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4069.70000000007,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4223.100000000093,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4389.400000000023,
+        "h1": true,
+        "heading": 0.214888,
+        "action": 0,
+        "loader": {
+          "opacity": 1,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4542.600000000093,
+        "h1": true,
+        "heading": 0.491748,
+        "action": 0,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4697.800000000047,
+        "h1": true,
+        "heading": 0.705071,
+        "action": 0.0322856,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 4856.600000000093,
+        "h1": true,
+        "heading": 0.884879,
+        "action": 0.33555,
+        "loader": {
+          "opacity": 0,
+          "width": 390,
+          "height": 844,
+          "pointer": "auto"
+        }
+      },
+      {
+        "at": 5012,
+        "h1": true,
+        "heading": 0.988687,
+        "action": 0.593741,
+        "loader": null
+      },
+      {
+        "at": 5173.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 0.802811,
+        "loader": null
+      },
+      {
+        "at": 5332.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 0.948297,
+        "loader": null
+      },
+      {
+        "at": 5491.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5650.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5803.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5955.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6116.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6276.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6436.600000000093,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6595.800000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6756.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6916.20000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7075.900000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7236.100000000093,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7395.400000000023,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7555.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7715.300000000047,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7875.70000000007,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1728,
+        "tag": "DIV",
+        "text": "Demonstração de portfólio"
+      },
+      {
+        "at": 2076,
+        "tag": "DIV",
+        "text": "🥐"
+      },
+      {
+        "at": 5100,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1728,
+        "name": "first-paint"
+      },
+      {
+        "at": 1728,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 437.30000000004657,
+        "duration": 56
+      },
+      {
+        "at": 970.2000000000698,
+        "duration": 109
+      },
+      {
+        "at": 1956.3000000000466,
+        "duration": 66
+      },
+      {
+        "at": 2805,
+        "duration": 333
+      },
+      {
+        "at": 3262.9000000000233,
+        "duration": 67
+      },
+      {
+        "at": 3606.70000000007,
+        "duration": 90
+      },
+      {
+        "at": 3705,
+        "duration": 73
+      },
+      {
+        "at": 3779.100000000093,
+        "duration": 91
+      },
+      {
+        "at": 3870.100000000093,
+        "duration": 141
+      }
+    ],
+    "ready": 3728.5
+  },
+  {
+    "phase": "after",
+    "reducedMotion": "reduce",
+    "run": 3,
+    "errors": [],
+    "samples": [
+      {
+        "at": 285,
+        "h1": false,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 440.0999999999767,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 643.2999999999302,
+        "h1": true,
+        "heading": 0,
+        "action": 0,
+        "loader": null
+      },
+      {
+        "at": 817.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 973.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 1896.3999999999069,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 2054,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2210.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2368.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2525.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 2681.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3139.1999999999534,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3311.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3472.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 3824.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4008.5999999999767,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4166.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4327.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 1,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4487.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4639.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4812.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": {
+          "opacity": 0,
+          "width": 194.375,
+          "height": 69.75,
+          "pointer": "none"
+        }
+      },
+      {
+        "at": 4966.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5126.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5285.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5438.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5592.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5757.899999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 5911.099999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6071.79999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6231.199999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6392.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6551.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6711.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 6872,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7032.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7191.29999999993,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7351.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7511.399999999907,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7671.599999999977,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7831.5,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      },
+      {
+        "at": 7991.699999999953,
+        "h1": true,
+        "heading": 1,
+        "action": 1,
+        "loader": null
+      }
+    ],
+    "lcp": [
+      {
+        "at": 1696,
+        "tag": "H1",
+        "text": "O sabor artesanal queaquece seu dia"
+      }
+    ],
+    "paints": [
+      {
+        "at": 1696,
+        "name": "first-paint"
+      },
+      {
+        "at": 1696,
+        "name": "first-contentful-paint"
+      }
+    ],
+    "tasks": [
+      {
+        "at": 438,
+        "duration": 53
+      },
+      {
+        "at": 973.2999999999302,
+        "duration": 103
+      },
+      {
+        "at": 1914.5,
+        "duration": 59
+      },
+      {
+        "at": 2799.29999999993,
+        "duration": 307
+      },
+      {
+        "at": 3226.6999999999534,
+        "duration": 65
+      },
+      {
+        "at": 3569.5999999999767,
+        "duration": 86
+      },
+      {
+        "at": 3663.6999999999534,
+        "duration": 71
+      },
+      {
+        "at": 3735.5999999999767,
+        "duration": 89
+      },
+      {
+        "at": 3825,
+        "duration": 123
+      }
+    ],
+    "ready": 3685.899999999907
+  }
+]

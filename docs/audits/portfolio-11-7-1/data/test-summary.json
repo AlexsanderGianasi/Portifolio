@@ -1,0 +1,59 @@
+{
+  "before-edge": {
+    "startTime": "2026-12-16T15:34:24.675Z",
+    "duration": 191773.763,
+    "expected": 89,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "after-cross": {
+    "startTime": "2026-12-17T14:29:10.880Z",
+    "duration": 373751.64999999997,
+    "expected": 126,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "latest-edge": {
+    "startTime": "2026-12-17T14:39:52.791Z",
+    "duration": 319566.866,
+    "expected": 95,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "contact-off-edge-retest": {
+    "startTime": "2026-12-17T14:45:13.709Z",
+    "duration": 40491.801,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "contact-off-cross-retest": {
+    "startTime": "2026-12-17T14:45:13.700Z",
+    "duration": 58444.683,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "latest-cross": {
+    "startTime": "2026-12-17T14:39:52.790Z",
+    "duration": 532438.748,
+    "expected": 125,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "latest-cross-focus": {
+    "startTime": "2026-12-17T14:49:23.896Z",
+    "duration": 53840.871,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "latest-cross-covered": 126
+}

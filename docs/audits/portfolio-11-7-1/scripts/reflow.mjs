@@ -40,10 +40,17 @@ for (const [name, engine, channel] of [['Edge', chromium, 'msedge'], ['Chromium'
               const sections = [...main.querySelectorAll(':scope > *, :scope > div > section, .project-card, .tech-category')]
                 .filter(node => node.scrollWidth - node.clientWidth > 1).slice(0, 8)
                 .map(node => ({ name: node.className, inner: node.clientWidth, scroll: node.scrollWidth }))
+              const search = main.querySelector('.catalog-controls input[type="search"]')
+              const sort = main.querySelector('.catalog-controls select')
+              const inputStyle = search && getComputedStyle(search)
+              const controls = search && sort ? {
+                searchTextWidth: search.clientWidth - parseFloat(inputStyle.paddingLeft) - parseFloat(inputStyle.paddingRight),
+                sortLabelWidth: sort.closest('label').clientWidth, sortWidth: sort.clientWidth,
+              } : null
               window.scrollTo(10000, 0)
               const scroll = window.scrollX
               window.scrollTo(0, 0)
-              return { root: root.scrollWidth, viewport: right, scroll, overlap, sections, fontSize: getComputedStyle(root).fontSize }
+              return { root: root.scrollWidth, viewport: right, scroll, overlap, sections, controls, fontSize: getComputedStyle(root).fontSize }
             }, scale)
             records.push({ name, theme, path, width, height, scale, ...result })
             if (name === 'Edge' && theme === 'light' && !path.startsWith('/en/') &&

@@ -6,11 +6,12 @@
   background: radial-gradient(ellipse 47rem 33rem at 74% 0, var(--skill-wash), transparent 75%);
 }
 .skills-page[data-skill-view='skills-soft'] { --skill-light: #ad56cf; }
-.skills-page > .wrap { max-width: 81rem; }
+.skills-page > .wrap { max-width: 81rem; overflow-wrap: anywhere; }
 .skills-page p { max-width: 65ch; }
 .skills-page .button { min-height: 2.75rem; }
 .skills-hero {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
   gap: clamp(.7rem, 3.5vw, 3rem);
   padding-block: clamp(1.7rem, 4.4vw, 3.55rem) clamp(1rem, 2.7vw, 2.3rem);
@@ -55,7 +56,7 @@
 
 .skills-switcher-wrap { display: flex; justify-content: center; padding-block: .45rem; scroll-margin-block-start: calc(var(--header-height) + .8rem); }
 .skills-switcher {
-  position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, 1fr);
+  position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   width: min(100%, 28rem); gap: .25rem; padding: .25rem;
   border: 1px solid var(--skill-border); border-radius: 1rem;
   background: color-mix(in srgb, var(--panel) 90%, var(--skill-light));
@@ -92,7 +93,7 @@
 .skills-glass[data-pointing]::after { opacity: 1; }
 .tech-category, .soft-skill { padding: clamp(.85rem, 2vw, 1.35rem); }
 .skills-card-title { display: flex; gap: .7rem; align-items: center; margin-bottom: .65rem; }
-.skills-card-title h3 { font-size: clamp(1.15rem, 2vw, 1.48rem); }
+.skills-card-title h3 { min-inline-size: 0; font-size: clamp(1.15rem, 2vw, 1.48rem); }
 .skills-cube {
   display: grid; place-items: center; flex: 0 0 auto; width: 2.65rem; aspect-ratio: 1;
   border: 1px solid var(--skill-border); border-radius: .68rem; color: var(--accent);

@@ -10,7 +10,7 @@ import type { Copy, Locale } from './content'
 import { contactCopy as text } from './contact-content'
 import { contactFields, contactSubject, contactTopicForSubject, readContactContext } from './contact-intent'
 import type { ContactContext } from './contact-intent'
-import { ContactFeedback, ContactPrivacy, useContactSubmission } from './interactive'
+import { contactAvailable, ContactFeedback, ContactPrivacy, ContactUnavailable, useContactSubmission } from './interactive'
 import { reflectOnControl } from './project-showcase'
 import { portfolioHref } from './site-metadata'
 
@@ -188,18 +188,19 @@ function IntentForm({ t, locale, onContextChange }: ContactPageProps) {
         </label>
       })}
     </fieldset>
-    <form id="contact-form" ref={form} className="contact-form contact-intent-form" action={`mailto:${links.email}`} method="post" encType="text/plain"
+    <form id="contact-form" ref={form} className="contact-form contact-intent-form" action={contactAvailable ? `mailto:${links.email}` : undefined} method="post" encType="text/plain"
       onSubmit={event => {
         if (intent === selectedIntent) void submit(event)
         else event.preventDefault()
-      }} aria-labelledby="contact-form-title" tabIndex={-1}>
+      }} aria-labelledby="contact-form-title" aria-describedby={contactAvailable ? undefined : 'contact-unavailable'} tabIndex={-1}>
       <div className="contact-form-heading"><Mail size={21} aria-hidden="true" /><h3 id="contact-form-title">{text.formTitle[intent][locale]}</h3></div>
+      {!contactAvailable && <ContactUnavailable t={t} locale={locale} subject={intent === 'project' ? draft.subject : undefined} />}
       <input type="hidden" name="reason" value={reason} />
       <div className="contact-form-grid">
-        <label>{t.name}<input name="name" autoComplete="name" maxLength={120} required /></label>
-        <label>{t.email}<input type="email" name="email" autoComplete="email" maxLength={254} required /></label>
+        <label>{t.name}<input name="name" autoComplete="name" maxLength={120} required readOnly={!contactAvailable} /></label>
+        <label>{t.email}<input type="email" name="email" autoComplete="email" maxLength={254} required readOnly={!contactAvailable} /></label>
         <label hidden={intent === 'other'}>{text.company[locale]} <span className="contact-field-note">({text.optional[locale]})</span>
-          <input name="company" autoComplete="organization" maxLength={120} disabled={intent === 'other'} />
+          <input name="company" autoComplete="organization" maxLength={120} disabled={intent === 'other'} readOnly={!contactAvailable} />
         </label>
         {intent === 'project' && <div className="contact-select" key="service">
           <label htmlFor="contact-service">{text.service[locale]}</label>
@@ -222,16 +223,17 @@ function IntentForm({ t, locale, onContextChange }: ContactPageProps) {
           </select><ChevronDown size={16} aria-hidden="true" />
         </div>}
         {intent !== 'project' && <label className="contact-full-field" key={`subject-${intent}`}>{contactFields.subject[locale]}
-          <input name="subject" value={draft.subject} onChange={event => change('subject', event.target.value)} maxLength={120} required />
+          <input name="subject" value={draft.subject} onChange={event => change('subject', event.target.value)} maxLength={120} required readOnly={!contactAvailable} />
         </label>}
         <div className="contact-full-field" key={`message-${intent}`}>
           <label htmlFor="contact-message">{intent === 'project' ? text.projectMessage[locale] : t.message}</label>
-          <textarea id="contact-message" name="message" rows={4} maxLength={3000} value={draft.message} required
+          <textarea id="contact-message" name="message" rows={4} maxLength={3000} value={draft.message} required readOnly={!contactAvailable}
             placeholder={intent === 'project' ? text.projectPlaceholder[locale] : undefined} onChange={event => change('message', event.target.value)} />
         </div>
       </div>
-      <ContactPrivacy locale={locale} />
-      <button type="submit" className="button liquid-glass-button contact-submit" data-glass-primary aria-describedby="contact-privacy" disabled={sending || intent !== selectedIntent} onPointerMove={reflectOnControl}>
+      {contactAvailable && <ContactPrivacy locale={locale} />}
+      <button type="submit" className="button liquid-glass-button contact-submit" data-glass-primary
+        aria-describedby={contactAvailable ? 'contact-privacy' : 'contact-unavailable'} disabled={!contactAvailable || sending || intent !== selectedIntent} onPointerMove={reflectOnControl}>
         {text.send[intent][locale]}{sending ? <LoaderCircle className="form-spinner" size={18} aria-hidden="true" /> : <Send size={18} aria-hidden="true" />}
       </button>
       <ContactFeedback t={t} status={status} locale={locale} />
