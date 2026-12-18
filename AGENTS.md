@@ -9,18 +9,15 @@ Use dados profissionais e comerciais verificáveis. Identifique demonstrações 
 
 ## 2. Estado atual
 
-- **11.7.1** é a última versão de produto identificada. Correções locais concluídas.
+- **PORTFOLIO 12.0 — EXTERNAL ACTION REQUIRED.** Candidato oficial local em `dist/`, preparado a partir de `c39f245`.
+  O produto reproduz byte a byte a 11.7.1. Build `release`, `SITE_URL=https://alexgianasi.com/` e `PORTFOLIO_CONTACT=off`.
+- Em 18/12/2026, o domínio público continuava servindo outra versão. Trajetória e Hard Skills em PT/EN e `sitemap.xml` retornaram 404.
+  A publicação da 12.0 aguarda confirmação do ambiente, validação externa e autorização explícita.
 - Estão disponíveis Home, Sobre, Trajetória, Projetos, Hard e Soft Skills, Serviços, Contato e duas demos locais.
-- **Validação 11.8: LOCALLY READY — EXTERNAL VALIDATION PENDING.** O candidato usa release com EmailJS desabilitado e canais diretos ativos.
-- Em 17/12/2026, o domínio público servia uma versão diferente. Trajetória e Habilidades PT/EN e `sitemap.xml` retornaram 404.
-- O candidato passou em 13 cenários Edge, dois de toque em WebKit emulado, três de envio interceptado e dez orçamentos estáticos.
-  O axe encontrou zero violações em seis contextos, com contraste sobre efeitos para revisão manual.
-  A hospedagem do candidato, os aparelhos físicos, as tecnologias assistivas e a entrega real aguardam aceite.
-- Referência local da 11.7.1: build reproduzível com 255 arquivos, 50 URLs no sitemap e dez orçamentos estáticos.
-- Passaram 95 cenários Edge. A matriz cobre 126 execuções em Chromium, Firefox e WebKit.
-  Um lote do guia comercial em Firefox atingiu o timeout na última rodada concorrente e passou isoladamente.
-- A correção de reflow passou em 1.152 combinações em quatro navegadores e 20 cenários de zoom nativo do Chromium.
-  Esses resultados correspondem a testes locais. Use a lista de pendências para planejar o aceite externo.
+- Passaram lint, typecheck, 9 unitários, 5 testes de importação, 8 regressões Edge, build de release e 10 orçamentos estáticos.
+  O artefato tem 255 arquivos, 50 URLs no sitemap e SHA-256 do manifesto `5f8abda3642b8bb974048e128ef0081c23ab6742b0791cf927a902b4c3ea5e1a`.
+- A 11.8 confirmou localmente toque em WebKit emulado, envio interceptado e zero violações automáticas em seis contextos axe.
+  Validação em aparelhos físicos, tecnologias assistivas, contraste sobre efeitos e entrega real continuam pendentes.
 
 ## 3. Stack tecnológica
 
@@ -136,16 +133,18 @@ Prefira repetir um caso isolado para distinguir falha funcional de timeout sob c
 - `local`, `test` e `staging` usam noindex. `staging` exige `SITE_URL` HTTPS com o prefixo de montagem e mantém envio desabilitado.
   `release` exige a URL HTTPS definitiva e `PORTFOLIO_CONTACT=off` ou o trio público `VITE_EMAILJS_SERVICE_ID`,
   `VITE_EMAILJS_TEMPLATE_ID` e `VITE_EMAILJS_PUBLIC_KEY`. Evite credenciais privadas nos artefatos.
-- Publique somente `dist/`; preserve o acesso direto e as regras de aliases com query, barras e `index.html`.
-  Sirva `/404.html` ou `/en/404.html` com status 404, prevalência de arquivos reais e base de assets adequada à montagem.
-- No host, mantenha HTTP→HTTPS, MIME correto, compressão e revalidação do HTML, sitemap, erros e URLs estáveis.
-  Reserve cache longo para assets com hash. Examine CSP em Report-Only com hashes do release.
-  Preserve o enquadramento restrito do portfólio e o enquadramento na mesma origem para prévias autorizadas das demos.
-- Para rollback, guarde o artefato completo aprovado, o SHA do Git, o manifesto e a configuração do host.
-  Restaure a versão inteira de forma atômica e confira Home PT/EN, Contato, PDFs, demos, assets, sitemap e 404.
 - O layout usa CSS para reflow, evitando mascarar overflow no documento. Demos e iframes mantêm a revisão de privacidade e os fallbacks existentes.
 - Os dez orçamentos contam bytes gzip de JS/CSS referenciados no HTML. LCP/CLS/TBT de laboratório e INP de campo exigem métodos próprios.
 - Deploy, commit e push exigem autorização do proprietário. Alterações de preços, currículo e dados profissionais também.
+
+### Publicação, rollback e monitoramento
+
+1. Confirme painel, raiz de publicação, origem canônica e rollback. O HTTP identifica LiteSpeed. Prefira manter o host se ele aceitar regras por rota, cabeçalhos e troca reversível.
+2. Com o modo de contato aprovado, rode `pnpm build` com `PORTFOLIO_BUILD=release`, `SITE_URL` definitivo e `PORTFOLIO_CONTACT=off` para canais diretos. Rode `node scripts/check-budgets.mjs`. Guarde o SHA, o manifesto, a versão ativa completa e as regras do host.
+3. Após autorização, publique apenas o conteúdo de `dist/`, com troca reversível e assets com hash da versão anterior disponíveis durante a transição. Priorize arquivos reais, redirecione HTTP e aliases à origem canônica com query e sirva o 404 localizado com status 404 e base de assets correta.
+4. Compare hashes e confira TLS, MIME, compressão, cache, cabeçalhos, Home PT/EN, rotas, 404, demos, currículo, contato, canonical, sitemap e robots. Revalide HTML e URLs estáveis. Use cache longo para assets com hash. Teste CSP em Report-Only e preserve o enquadramento das prévias na mesma origem.
+5. Se rota essencial, asset ou contato falhar, reative a versão anterior inteira com suas regras. Revalide o cache e repita o smoke.
+6. Use o aviso de falha de assets, smoke HTTP e alertas ou logs existentes. Confira contatos, sitemap e indexação com acesso do proprietário. Valide retenção e acesso antes de qualquer coleta extra.
 
 ## 9. Pendências atuais
 
@@ -170,3 +169,5 @@ Prefira repetir um caso isolado para distinguir falha funcional de timeout sob c
 8. Substitua notas obsoletas. Evite um Markdown por alteração, uma pasta por versão, relatórios extensos ou conteúdo duplicado.
 9. Mantenha respostas objetivas. Preserve escopo, qualidade técnica e decisões aprovadas.
 10. Dependa de autorização para ampliar o escopo, abrir nova etapa ou publicar. Preserve trabalho local e os originais.
+11. Em manutenção, priorize segurança, regressões e links quebrados. Atualize dependências com revisão de impacto e testes proporcionais.
+    Revise importações, currículo, preços e condições quando houver mudanças confirmadas. Preserve as funcionalidades estáveis e a identidade aprovada.
