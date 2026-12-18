@@ -1,9 +1,0 @@
-{
-  "headBefore": "3a81272b21c1fe09f7bfeb29de0ca51cd0df8c95",
-  "headAfter": "3a81272b21c1fe09f7bfeb29de0ca51cd0df8c95",
-  "branch": "main",
-  "filesCompared": 260,
-  "sourceDifferences": [],
-  "workingStatusPreserved": true,
-  "notes": "dist and .prerender are generated and ignored; uploads remain read-only; audit artifacts excluded from snapshots"
-}

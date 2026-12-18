@@ -1,0 +1,14 @@
+{
+  "routes": [
+    { "file": "index.html", "budgets": { "jsGzip": 134000, "cssGzip": 36500 } },
+    { "file": "sobre/trajetoria/index.html", "budgets": { "jsGzip": 144000, "cssGzip": 36500 } },
+    { "file": "projetos/index.html", "budgets": { "jsGzip": 134000, "cssGzip": 36500 } },
+    { "file": "habilidades/index.html", "budgets": { "jsGzip": 143000, "cssGzip": 40000 } },
+    { "file": "habilidades/soft-skills/index.html", "budgets": { "jsGzip": 143000, "cssGzip": 40000 } },
+    { "file": "servicos/index.html", "budgets": { "jsGzip": 159000, "cssGzip": 36500 } },
+    { "file": "contato/index.html", "budgets": { "jsGzip": 142000, "cssGzip": 40000 } },
+    { "file": "projetos/hs-imas/index.html", "budgets": { "jsGzip": 134000, "cssGzip": 36500 } },
+    { "file": "projects/odontoflow/index.html", "budgets": { "jsGzip": 84000, "cssGzip": 5000 } },
+    { "file": "projects/padaria/index.html", "budgets": { "jsGzip": 276000, "cssGzip": 26000 } }
+  ]
+}

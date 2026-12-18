@@ -1,7 +1,0 @@
-# Segurança e privacidade
-
-O build limpo não apresentou caminhos privados, mapas de origem ou assinaturas de chaves procuradas pelo validador. Os IDs de teste ficam no perfil de testes e o release inspecionado desabilita o envio. O inventário confirma que o candidato é idêntico ao release da 11.6. A rotina foi defensiva, com inputs sintéticos e sem envio real. [Build](data/build-validation.json) · [Auditoria de produção](data/dependencies-production.json)
-
-Os dois formulários explicam finalidade, processamento e canal para dados. Texto e intenção ficam no estado da página. Tema, modo leitura, filtros e introdução usam armazenamento funcional. Não apareceu requisição externa inesperada no smoke bloqueado por origem. O formulário indisponível conservou o rascunho em staging e release. A suíte simulou sucesso, falha e timeout no perfil de teste. [Fluxo e destinatários da 11.6](../portfolio-11-6/data/privacy-inventory.json) · [Smoke local](data/host-smoke.json)
-
-O servidor de auditoria aplicou MIME, isolar contexto em iframe, referrer, cache e CSP Report-Only com hashes dos scripts. Não registrou violações no recorte exercitado. A política da hospedagem, o recebimento real pelo EmailJS, a retenção, a titularidade e as permissões no provedor seguem como aceite externo. A combinação de scripts e mesma origem nas demos é compatível com as prévias atuais e pede revisão quando novas origens entrarem no catálogo. [Política e limites](../portfolio-11-6/SECURITY-REPORT.md)
